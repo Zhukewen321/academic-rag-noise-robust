@@ -1,0 +1,806 @@
+{
+  "topic": "recurrent neural networks and sequence modeling",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_5684",
+      "title": "Learning Longer Memory in Recurrent Neural Networks",
+      "abstract": "  Recurrent neural network is a powerful model that learns temporal patterns in\nsequential data. For a long time, it was believed that recurrent networks are\ndifficult to train using simple optimizers, such as stochastic gradient\ndescent, due to the so-called vanishing gradient problem. In this paper, we\nshow that learning longer term patterns in real data, such as in natural\nlanguage, is perfectly possible using gradient descent. This is achieved by\nusing a slight structural modification of the simple recurrent neural network\narchitecture. We encourage some of the hidden units to change their state\nslowly by making part of the recurrent weight matrix close to identity, thus\nforming kind of a longer term memory. We evaluate our model in language\nmodeling experiments, where we obtain similar performance to the much more\ncomplex Long Short Term Memory (LSTM) networks (Hochreiter & Schmidhuber,\n1997).\n",
+      "similarity": 0.056976077867422335,
+      "distance": 16.551225662231445,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_26633",
+      "title": "Layer Flexible Adaptive Computational Time",
+      "abstract": "  Deep recurrent neural networks perform well on sequence data and are the\nmodel of choice. However, it is a daunting task to decide the structure of the\nnetworks, i.e. the number of layers, especially considering different\ncomputational needs of a sequence. We propose a layer flexible recurrent neural\nnetwork with adaptive computation time, and expand it to a sequence to sequence\nmodel. Different from the adaptive computation time model, our model has a\ndynamic number of transmission states which vary by step and sequence. We\nevaluate the model on a financial data set and Wikipedia language modeling.\nExperimental results show the performance improvement of 7\\% to 12\\% and\nindicate the model's ability to dynamically change the number of layers along\nwith the computational steps.\n",
+      "similarity": 0.05688163672708829,
+      "distance": 16.580366134643555,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_6552",
+      "title": "A Critical Review of Recurrent Neural Networks for Sequence Learning",
+      "abstract": "  Countless learning tasks require dealing with sequential data. Image\ncaptioning, speech synthesis, and music generation all require that a model\nproduce outputs that are sequences. In other domains, such as time series\nprediction, video analysis, and musical information retrieval, a model must\nlearn from inputs that are sequences. Interactive tasks, such as translating\nnatural language, engaging in dialogue, and controlling a robot, often demand\nboth capabilities. Recurrent neural networks (RNNs) are connectionist models\nthat capture the dynamics of sequences via cycles in the network of nodes.\nUnlike standard feedforward neural networks, recurrent networks retain a state\nthat can represent information from an arbitrarily long context window.\nAlthough recurrent neural networks have traditionally been difficult to train,\nand often contain millions of parameters, recent advances in network\narchitectures, optimization techniques, and parallel computation have enabled\nsuccessful large-scale learning with them. In recent years, systems based on\nlong short-term memory (LSTM) and bidirectional (BRNN) architectures have\ndemonstrated ground-breaking performance on tasks as varied as image\ncaptioning, language translation, and handwriting recognition. In this survey,\nwe review and synthesize the research that over the past three decades first\nyielded and then made practical these powerful learning models. When\nappropriate, we reconcile conflicting notation and nomenclature. Our goal is to\nprovide a self-contained explication of the state of the art together with a\nhistorical perspective and references to primary research.\n",
+      "similarity": 0.055872156294718464,
+      "distance": 16.89800262451172,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_74732",
+      "title": "Ensemble perspective for understanding temporal credit assignment",
+      "abstract": "  Recurrent neural networks are widely used for modeling spatio-temporal\nsequences in both nature language processing and neural population dynamics.\nHowever, understanding the temporal credit assignment is hard. Here, we propose\nthat each individual connection in the recurrent computation is modeled by a\nspike and slab distribution, rather than a precise weight value. We then derive\nthe mean-field algorithm to train the network at the ensemble level. The method\nis then applied to classify handwritten digits when pixels are read in\nsequence, and to the multisensory integration task that is a fundamental\ncognitive function of animals. Our model reveals important connections that\ndetermine the overall performance of the network. The model also shows how\nspatio-temporal information is processed through the hyperparameters of the\ndistribution, and moreover reveals distinct types of emergent neural\nselectivity. To provide a mechanistic analysis of the ensemble learning, we\nfirst derive an analytic solution of the learning at the\ninfinitely-large-network limit. We then carry out a low-dimensional projection\nof both neural and synaptic dynamics, analyze symmetry breaking in the\nparameter space, and finally demonstrate the role of stochastic plasticity in\nthe recurrent computation. Therefore, our study sheds light on mechanisms of\nhow weight uncertainty impacts the temporal credit assignment in recurrent\nneural networks from the ensemble perspective.\n",
+      "similarity": 0.05529758915766966,
+      "distance": 17.08397102355957,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_103519",
+      "title": "Path sampling of recurrent neural networks by incorporating known\n  physics",
+      "abstract": "  Recurrent neural networks have seen widespread use in modeling dynamical\nsystems in varied domains such as weather prediction, text prediction and\nseveral others. Often one wishes to supplement the experimentally observed\ndynamics with prior knowledge or intuition about the system. While the\nrecurrent nature of these networks allows them to model arbitrarily long\nmemories in the time series used in training, it makes it harder to impose\nprior knowledge or intuition through generic constraints. In this work, we\npresent a path sampling approach based on principle of Maximum Caliber that\nallows us to include generic thermodynamic or kinetic constraints into\nrecurrent neural networks. We show the method here for a widely used type of\nrecurrent neural network known as long short-term memory network in the context\nof supplementing time series collected from different application domains.\nThese include classical Molecular Dynamics of a protein and Monte Carlo\nsimulations of an open quantum system continuously losing photons to the\nenvironment and displaying Rabi oscillations. Our method can be easily\ngeneralized to other generative artificial intelligence models and to generic\ntime series in different areas of physical and social sciences, where one\nwishes to supplement limited data with intuition or theory based corrections.\n",
+      "similarity": 0.0542854154953567,
+      "distance": 17.421154022216797,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_3137",
+      "title": "Riemannian metrics for neural networks II: recurrent networks and\n  learning symbolic data sequences",
+      "abstract": "  Recurrent neural networks are powerful models for sequential data, able to\nrepresent complex dependencies in the sequence that simpler models such as\nhidden Markov models cannot handle. Yet they are notoriously hard to train.\nHere we introduce a training procedure using a gradient ascent in a Riemannian\nmetric: this produces an algorithm independent from design choices such as the\nencoding of parameters and unit activities. This metric gradient ascent is\ndesigned to have an algorithmic cost close to backpropagation through time for\nsparsely connected networks. We use this procedure on gated leaky neural\nnetworks (GLNNs), a variant of recurrent neural networks with an architecture\ninspired by finite automata and an evolution equation inspired by\ncontinuous-time networks. GLNNs trained with a Riemannian gradient are\ndemonstrated to effectively capture a variety of structures in synthetic\nproblems: basic block nesting as in context-free grammars (an important feature\nof natural languages, but difficult to learn), intersections of multiple\nindependent Markov-type relations, or long-distance relationships such as the\ndistant-XOR problem. This method does not require adjusting the network\nstructure or initial parameters: the network used is a sparse random graph and\nthe initialization is identical for all problems considered.\n",
+      "similarity": 0.05311657465526625,
+      "distance": 17.826515197753906,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_44441",
+      "title": "System Identification with Time-Aware Neural Sequence Models",
+      "abstract": "  Established recurrent neural networks are well-suited to solve a wide variety\nof prediction tasks involving discrete sequences. However, they do not perform\nas well in the task of dynamical system identification, when dealing with\nobservations from continuous variables that are unevenly sampled in time, for\nexample due to missing observations. We show how such neural sequence models\ncan be adapted to deal with variable step sizes in a natural way. In\nparticular, we introduce a time-aware and stationary extension of existing\nmodels (including the Gated Recurrent Unit) that allows them to deal with\nunevenly sampled system observations by adapting to the observation times,\nwhile facilitating higher-order temporal behavior. We discuss the properties\nand demonstrate the validity of the proposed approach, based on samples from\ntwo industrial input/output processes.\n",
+      "similarity": 0.05281102507508342,
+      "distance": 17.935440063476562,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_25415",
+      "title": "Linear Memory Networks",
+      "abstract": "  Recurrent neural networks can learn complex transduction problems that\nrequire maintaining and actively exploiting a memory of their inputs. Such\nmodels traditionally consider memory and input-output functionalities\nindissolubly entangled. We introduce a novel recurrent architecture based on\nthe conceptual separation between the functional input-output transformation\nand the memory mechanism, showing how they can be implemented through different\nneural components. By building on such conceptualization, we introduce the\nLinear Memory Network, a recurrent model comprising a feedforward neural\nnetwork, realizing the non-linear functional transformation, and a linear\nautoencoder for sequences, implementing the memory component. The resulting\narchitecture can be efficiently trained by building on closed-form solutions to\nlinear optimization problems. Further, by exploiting equivalence results\nbetween feedforward and recurrent neural networks we devise a pretraining\nschema for the proposed architecture. Experiments on polyphonic music datasets\nshow competitive results against gated recurrent networks and other state of\nthe art models.\n",
+      "similarity": 0.05204557283355469,
+      "distance": 18.213930130004883,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_11040",
+      "title": "Quasi-Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks are a powerful tool for modeling sequential data,\nbut the dependence of each timestep's computation on the previous timestep's\noutput limits parallelism and makes RNNs unwieldy for very long sequences. We\nintroduce quasi-recurrent neural networks (QRNNs), an approach to neural\nsequence modeling that alternates convolutional layers, which apply in parallel\nacross timesteps, and a minimalist recurrent pooling function that applies in\nparallel across channels. Despite lacking trainable recurrent layers, stacked\nQRNNs have better predictive accuracy than stacked LSTMs of the same hidden\nsize. Due to their increased parallelism, they are up to 16 times faster at\ntrain and test time. Experiments on language modeling, sentiment\nclassification, and character-level neural machine translation demonstrate\nthese advantages and underline the viability of QRNNs as a basic building block\nfor a variety of sequence tasks.\n",
+      "similarity": 0.05202665993205518,
+      "distance": 18.220914840698242,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_76025",
+      "title": "Introducing the Hidden Neural Markov Chain framework",
+      "abstract": "  Nowadays, neural network models achieve state-of-the-art results in many\nareas as computer vision or speech processing. For sequential data, especially\nfor Natural Language Processing (NLP) tasks, Recurrent Neural Networks (RNNs)\nand their extensions, the Long Short Term Memory (LSTM) network and the Gated\nRecurrent Unit (GRU), are among the most used models, having a \"term-to-term\"\nsequence processing. However, if many works create extensions and improvements\nof the RNN, few have focused on developing other ways for sequential data\nprocessing with neural networks in a \"term-to-term\" way. This paper proposes\nthe original Hidden Neural Markov Chain (HNMC) framework, a new family of\nsequential neural models. They are not based on the RNN but on the Hidden\nMarkov Model (HMM), a probabilistic graphical model. This neural extension is\npossible thanks to the recent Entropic Forward-Backward algorithm for HMM\nrestoration. We propose three different models: the classic HNMC, the HNMC2,\nand the HNMC-CN. After describing our models' whole construction, we compare\nthem with classic RNN and Bidirectional RNN (BiRNN) models for some sequence\nlabeling tasks: Chunking, Part-Of-Speech Tagging, and Named Entity Recognition.\nFor every experiment, whatever the architecture or the embedding method used,\none of our proposed models has the best results. It shows this new neural\nsequential framework's potential, which can open the way to new models, and\nmight eventually compete with the prevalent BiLSTM and BiGRU.\n",
+      "similarity": 0.05178992466828451,
+      "distance": 18.308774948120117,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_17019",
+      "title": "Character-level Recurrent Neural Networks in Practice: Comparing\n  Training and Sampling Schemes",
+      "abstract": "  Recurrent neural networks are nowadays successfully used in an abundance of\napplications, going from text, speech and image processing to recommender\nsystems. Backpropagation through time is the algorithm that is commonly used to\ntrain these networks on specific tasks. Many deep learning frameworks have\ntheir own implementation of training and sampling procedures for recurrent\nneural networks, while there are in fact multiple other possibilities to choose\nfrom and other parameters to tune. In existing literature this is very often\noverlooked or ignored. In this paper we therefore give an overview of possible\ntraining and sampling schemes for character-level recurrent neural networks to\nsolve the task of predicting the next token in a given sequence. We test these\ndifferent schemes on a variety of datasets, neural network architectures and\nparameter settings, and formulate a number of take-home recommendations. The\nchoice of training and sampling scheme turns out to be subject to a number of\ntrade-offs, such as training stability, sampling time, model performance and\nimplementation effort, but is largely independent of the data. Perhaps the most\nsurprising result is that transferring hidden states for correctly initializing\nthe model on subsequences often leads to unstable training behavior depending\non the dataset.\n",
+      "similarity": 0.05140612651903041,
+      "distance": 18.45293426513672,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_5714",
+      "title": "Sequence Modeling using Gated Recurrent Neural Networks",
+      "abstract": "  In this paper, we have used Recurrent Neural Networks to capture and model\nhuman motion data and generate motions by prediction of the next immediate data\npoint at each time-step. Our RNN is armed with recently proposed Gated\nRecurrent Units which has shown promising results in some sequence modeling\nproblems such as Machine Translation and Speech Synthesis. We demonstrate that\nthis model is able to capture long-term dependencies in data and generate\nrealistic motions.\n",
+      "similarity": 0.05132162824944899,
+      "distance": 18.484962463378906,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_80359",
+      "title": "Stochastic Recurrent Neural Network for Multistep Time Series\n  Forecasting",
+      "abstract": "  Time series forecasting based on deep architectures has been gaining\npopularity in recent years due to their ability to model complex non-linear\ntemporal dynamics. The recurrent neural network is one such model capable of\nhandling variable-length input and output. In this paper, we leverage recent\nadvances in deep generative models and the concept of state space models to\npropose a stochastic adaptation of the recurrent neural network for\nmultistep-ahead time series forecasting, which is trained with stochastic\ngradient variational Bayes. In our model design, the transition function of the\nrecurrent neural network, which determines the evolution of the hidden states,\nis stochastic rather than deterministic as in a regular recurrent neural\nnetwork; this is achieved by incorporating a latent random variable into the\ntransition process which captures the stochasticity of the temporal dynamics.\nOur model preserves the architectural workings of a recurrent neural network\nfor which all relevant information is encapsulated in its hidden states, and\nthis flexibility allows our model to be easily integrated into any deep\narchitecture for sequential modelling. We test our model on a wide range of\ndatasets from finance to healthcare; results show that the stochastic recurrent\nneural network consistently outperforms its deterministic counterpart.\n",
+      "similarity": 0.051218651792239576,
+      "distance": 18.524137496948242,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_87543",
+      "title": "Uncertainty-Aware Time-to-Event Prediction using Deep Kernel Accelerated\n  Failure Time Models",
+      "abstract": "  Recurrent neural network based solutions are increasingly being used in the\nanalysis of longitudinal Electronic Health Record data. However, most works\nfocus on prediction accuracy and neglect prediction uncertainty. We propose\nDeep Kernel Accelerated Failure Time models for the time-to-event prediction\ntask, enabling uncertainty-awareness of the prediction by a pipeline of a\nrecurrent neural network and a sparse Gaussian Process. Furthermore, a deep\nmetric learning based pre-training step is adapted to enhance the proposed\nmodel. Our model shows better point estimate performance than recurrent neural\nnetwork based baselines in experiments on two real-world datasets. More\nimportantly, the predictive variance from our model can be used to quantify the\nuncertainty estimates of the time-to-event prediction: Our model delivers\nbetter performance when it is more confident in its prediction. Compared to\nrelated methods, such as Monte Carlo Dropout, our model offers better\nuncertainty estimates by leveraging an analytical solution and is more\ncomputationally efficient.\n",
+      "similarity": 0.050587989077066964,
+      "distance": 18.76753807067871,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_45177",
+      "title": "Long Distance Relationships without Time Travel: Boosting the\n  Performance of a Sparse Predictive Autoencoder in Sequence Modeling",
+      "abstract": "  In sequence learning tasks such as language modelling, Recurrent Neural\nNetworks must learn relationships between input features separated by time.\nState of the art models such as LSTM and Transformer are trained by\nbackpropagation of losses into prior hidden states and inputs held in memory.\nThis allows gradients to flow from present to past and effectively learn with\nperfect hindsight, but at a significant memory cost. In this paper we show that\nit is possible to train high performance recurrent networks using information\nthat is local in time, and thereby achieve a significantly reduced memory\nfootprint. We describe a predictive autoencoder called bRSM featuring recurrent\nconnections, sparse activations, and a boosting rule for improved cell\nutilization. The architecture demonstrates near optimal performance on a\nnon-deterministic (stochastic) partially-observable sequence learning task\nconsisting of high-Markov-order sequences of MNIST digits. We find that this\nmodel learns these sequences faster and more completely than an LSTM, and offer\nseveral possible explanations why the LSTM architecture might struggle with the\npartially observable sequence structure in this task. We also apply our model\nto a next word prediction task on the Penn Treebank (PTB) dataset. We show that\na 'flattened' RSM network, when paired with a modern semantic word embedding\nand the addition of boosting, achieves 103.5 PPL (a 20-point improvement over\nthe best N-gram models), beating ordinary RNNs trained with BPTT and\napproaching the scores of early LSTM implementations. This work provides\nencouraging evidence that strong results on challenging tasks such as language\nmodelling may be possible using less memory intensive, biologically-plausible\ntraining regimes.\n",
+      "similarity": 0.05015449430140834,
+      "distance": 18.938392639160156,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_74005",
+      "title": "Echo State Network for two-dimensional turbulent moist Rayleigh-B\\'enard\n  convection",
+      "abstract": "  Recurrent neural networks are machine learning algorithms which are suited\nwell to predict time series. Echo state networks are one specific\nimplementation of such neural networks that can describe the evolution of\ndynamical systems by supervised machine learning without solving the underlying\nnonlinear mathematical equations. In this work, we apply an echo state network\nto approximate the evolution of two-dimensional moist Rayleigh-B\\'enard\nconvection and the resulting low-order turbulence statistics. We conduct\nlong-term direct numerical simulations in order to obtain training and test\ndata for the algorithm. Both sets are pre-processed by a Proper Orthogonal\nDecomposition (POD) using the snapshot method to reduce the amount of data. The\ntraining data comprise long time series of the first 150 most energetic POD\ncoefficients. The reservoir is subsequently fed by the data and results in\npredictions of future flow states. The predictions are thoroughly validated by\nthe data of the original simulation. Our results show good agreement of the\nlow-order statistics. This incorporates also derived statistical moments such\nas the cloud cover close to the top of the convection layer and the flux of\nliquid water across the domain. We conclude that our model is capable of\nlearning complex dynamics which is introduced here by the tight interaction of\nturbulence with the nonlinear thermodynamics of phase changes between vapor and\nliquid water. Our work opens new ways for the dynamic parametrization of\nsubgrid-scale transport in larger-scale circulation models.\n",
+      "similarity": 0.05013695936814701,
+      "distance": 18.94536590576172,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_31329",
+      "title": "Seq2Biseq: Bidirectional Output-wise Recurrent Neural Networks for\n  Sequence Modelling",
+      "abstract": "  During the last couple of years, Recurrent Neural Networks (RNN) have reached\nstate-of-the-art performances on most of the sequence modelling problems. In\nparticular, the \"sequence to sequence\" model and the neural CRF have proved to\nbe very effective in this domain. In this article, we propose a new RNN\narchitecture for sequence labelling, leveraging gated recurrent layers to take\narbitrarily long contexts into account, and using two decoders operating\nforward and backward. We compare several variants of the proposed solution and\ntheir performances to the state-of-the-art. Most of our results are better than\nthe state-of-the-art or very close to it and thanks to the use of recent\ntechnologies, our architecture can scale on corpora larger than those used in\nthis work.\n",
+      "similarity": 0.05009803884096303,
+      "distance": 18.960861206054688,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_36801",
+      "title": "R-Transformer: Recurrent Neural Network Enhanced Transformer",
+      "abstract": "  Recurrent Neural Networks have long been the dominating choice for sequence\nmodeling. However, it severely suffers from two issues: impotent in capturing\nvery long-term dependencies and unable to parallelize the sequential\ncomputation procedure. Therefore, many non-recurrent sequence models that are\nbuilt on convolution and attention operations have been proposed recently.\nNotably, models with multi-head attention such as Transformer have demonstrated\nextreme effectiveness in capturing long-term dependencies in a variety of\nsequence modeling tasks. Despite their success, however, these models lack\nnecessary components to model local structures in sequences and heavily rely on\nposition embeddings that have limited effects and require a considerable amount\nof design efforts. In this paper, we propose the R-Transformer which enjoys the\nadvantages of both RNNs and the multi-head attention mechanism while avoids\ntheir respective drawbacks. The proposed model can effectively capture both\nlocal structures and global long-term dependencies in sequences without any use\nof position embeddings. We evaluate R-Transformer through extensive experiments\nwith data from a wide range of domains and the empirical results show that\nR-Transformer outperforms the state-of-the-art methods by a large margin in\nmost of the tasks. We have made the code publicly available at\n\\url{https://github.com/DSE-MSU/R-transformer}.\n",
+      "similarity": 0.05005482479694299,
+      "distance": 18.97809410095215,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_18258",
+      "title": "An Empirical Evaluation of Generic Convolutional and Recurrent Networks\n  for Sequence Modeling",
+      "abstract": "  For most deep learning practitioners, sequence modeling is synonymous with\nrecurrent networks. Yet recent results indicate that convolutional\narchitectures can outperform recurrent networks on tasks such as audio\nsynthesis and machine translation. Given a new sequence modeling task or\ndataset, which architecture should one use? We conduct a systematic evaluation\nof generic convolutional and recurrent architectures for sequence modeling. The\nmodels are evaluated across a broad range of standard tasks that are commonly\nused to benchmark recurrent networks. Our results indicate that a simple\nconvolutional architecture outperforms canonical recurrent networks such as\nLSTMs across a diverse range of tasks and datasets, while demonstrating longer\neffective memory. We conclude that the common association between sequence\nmodeling and recurrent networks should be reconsidered, and convolutional\nnetworks should be regarded as a natural starting point for sequence modeling\ntasks. To assist related work, we have made code available at\nhttp://github.com/locuslab/TCN .\n",
+      "similarity": 0.05000215062808354,
+      "distance": 18.9991397857666,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_21538",
+      "title": "Learning The Sequential Temporal Information with Recurrent Neural\n  Networks",
+      "abstract": "  Recurrent Networks are one of the most powerful and promising artificial\nneural network algorithms to processing the sequential data such as natural\nlanguages, sound, time series data. Unlike traditional feed-forward network,\nRecurrent Network has a inherent feed back loop that allows to store the\ntemporal context information and pass the state of information to the entire\nsequences of the events. This helps to achieve the state of art performance in\nmany important tasks such as language modeling, stock market prediction, image\ncaptioning, speech recognition, machine translation and object tracking etc.,\nHowever, training the fully connected RNN and managing the gradient flow are\nthe complicated process. Many studies are carried out to address the mentioned\nlimitation. This article is intent to provide the brief details about recurrent\nneurons, its variances and trips & tricks to train the fully recurrent neural\nnetwork. This review work is carried out as a part of our IPO studio software\nmodule 'Multiple Object Tracking'.\n",
+      "similarity": 0.0498751902587519,
+      "distance": 19.050048828125,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_90318",
+      "title": "Applications of Recurrent Neural Network for Biometric Authentication &\n  Anomaly Detection",
+      "abstract": "  Recurrent Neural Networks are powerful machine learning frameworks that allow\nfor data to be saved and referenced in a temporal sequence. This opens many new\npossibilities in fields such as handwriting analysis and speech recognition.\nThis paper seeks to explore current research being conducted on RNNs in four\nvery important areas, being biometric authentication, expression recognition,\nanomaly detection, and applications to aircraft. This paper reviews the\nmethodologies, purpose, results, and the benefits and drawbacks of each\nproposed method below. These various methodologies all focus on how they can\nleverage distinct RNN architectures such as the popular Long Short-Term Memory\n(LSTM) RNN or a Deep-Residual RNN. This paper also examines which frameworks\nwork best in certain situations, and the advantages and disadvantages of each\npro-posed model.\n",
+      "similarity": 0.049596619746982394,
+      "distance": 19.16266441345215,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_10260",
+      "title": "Surprisal-Driven Feedback in Recurrent Networks",
+      "abstract": "  Recurrent neural nets are widely used for predicting temporal data. Their\ninherent deep feedforward structure allows learning complex sequential\npatterns. It is believed that top-down feedback might be an important missing\ningredient which in theory could help disambiguate similar patterns depending\non broader context. In this paper we introduce surprisal-driven recurrent\nnetworks, which take into account past error information when making new\npredictions. This is achieved by continuously monitoring the discrepancy\nbetween most recent predictions and the actual observations. Furthermore, we\nshow that it outperforms other stochastic and fully deterministic approaches on\nenwik8 character level prediction task achieving 1.37 BPC on the test portion\nof the text.\n",
+      "similarity": 0.049566029692839575,
+      "distance": 19.175107955932617,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_14568",
+      "title": "Tensorial Recurrent Neural Networks for Longitudinal Data Analysis",
+      "abstract": "  Traditional Recurrent Neural Networks assume vectorized data as inputs.\nHowever many data from modern science and technology come in certain structures\nsuch as tensorial time series data. To apply the recurrent neural networks for\nthis type of data, a vectorisation process is necessary, while such a\nvectorisation leads to the loss of the precise information of the spatial or\nlongitudinal dimensions. In addition, such a vectorized data is not an optimum\nsolution for learning the representation of the longitudinal data. In this\npaper, we propose a new variant of tensorial neural networks which directly\ntake tensorial time series data as inputs. We call this new variant as\nTensorial Recurrent Neural Network (TRNN). The proposed TRNN is based on tensor\nTucker decomposition.\n",
+      "similarity": 0.04881143802085617,
+      "distance": 19.487001419067383,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_59276",
+      "title": "Incremental Training of a Recurrent Neural Network Exploiting a\n  Multi-Scale Dynamic Memory",
+      "abstract": "  The effectiveness of recurrent neural networks can be largely influenced by\ntheir ability to store into their dynamical memory information extracted from\ninput sequences at different frequencies and timescales. Such a feature can be\nintroduced into a neural architecture by an appropriate modularization of the\ndynamic memory. In this paper we propose a novel incrementally trained\nrecurrent architecture targeting explicitly multi-scale learning. First, we\nshow how to extend the architecture of a simple RNN by separating its hidden\nstate into different modules, each subsampling the network hidden activations\nat different frequencies. Then, we discuss a training algorithm where new\nmodules are iteratively added to the model to learn progressively longer\ndependencies. Each new module works at a slower frequency than the previous\nones and it is initialized to encode the subsampled sequence of hidden\nactivations. Experimental results on synthetic and real-world datasets on\nspeech recognition and handwritten characters show that the modular\narchitecture and the incremental training algorithm improve the ability of\nrecurrent neural networks to capture long-term dependencies.\n",
+      "similarity": 0.04832432512148182,
+      "distance": 19.693511962890625,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_4172",
+      "title": "A Clockwork RNN",
+      "abstract": "  Sequence prediction and classification are ubiquitous and challenging\nproblems in machine learning that can require identifying complex dependencies\nbetween temporally distant inputs. Recurrent Neural Networks (RNNs) have the\nability, in theory, to cope with these temporal dependencies by virtue of the\nshort-term memory implemented by their recurrent (feedback) connections.\nHowever, in practice they are difficult to train successfully when the\nlong-term memory is required. This paper introduces a simple, yet powerful\nmodification to the standard RNN architecture, the Clockwork RNN (CW-RNN), in\nwhich the hidden layer is partitioned into separate modules, each processing\ninputs at its own temporal granularity, making computations only at its\nprescribed clock rate. Rather than making the standard RNN models more complex,\nCW-RNN reduces the number of RNN parameters, improves the performance\nsignificantly in the tasks tested, and speeds up the network evaluation. The\nnetwork is demonstrated in preliminary experiments involving two tasks: audio\nsignal generation and TIMIT spoken word classification, where it outperforms\nboth RNN and LSTM networks.\n",
+      "similarity": 0.04826873050057007,
+      "distance": 19.71734619140625,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_55917",
+      "title": "Learning Various Length Dependence by Dual Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks (RNNs) are widely used as a memory model for\nsequence-related problems. Many variants of RNN have been proposed to solve the\ngradient problems of training RNNs and process long sequences. Although some\nclassical models have been proposed, capturing long-term dependence while\nresponding to short-term changes remains a challenge. To this problem, we\npropose a new model named Dual Recurrent Neural Networks (DuRNN). The DuRNN\nconsists of two parts to learn the short-term dependence and progressively\nlearn the long-term dependence. The first part is a recurrent neural network\nwith constrained full recurrent connections to deal with short-term dependence\nin sequence and generate short-term memory. Another part is a recurrent neural\nnetwork with independent recurrent connections which helps to learn long-term\ndependence and generate long-term memory. A selection mechanism is added\nbetween two parts to help the needed long-term information transfer to the\nindependent neurons. Multiple modules can be stacked to form a multi-layer\nmodel for better performance. Our contributions are: 1) a new recurrent model\ndeveloped based on the divide-and-conquer strategy to learn long and short-term\ndependence separately, and 2) a selection mechanism to enhance the separating\nand learning of different temporal scales of dependence. Both theoretical\nanalysis and extensive experiments are conducted to validate the performance of\nour model, and we also conduct simple visualization experiments and ablation\nanalyses for the model interpretability. Experimental results indicate that the\nproposed DuRNN model can handle not only very long sequences (over 5000 time\nsteps), but also short sequences very well. Compared with many state-of-the-art\nRNN models, our model has demonstrated efficient and better performance.\n",
+      "similarity": 0.04806745256565327,
+      "distance": 19.80409812927246,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_9298",
+      "title": "Deep Action Sequence Learning for Causal Shape Transformation",
+      "abstract": "  Deep learning became the method of choice in recent year for solving a wide\nvariety of predictive analytics tasks. For sequence prediction, recurrent\nneural networks (RNN) are often the go-to architecture for exploiting\nsequential information where the output is dependent on previous computation.\nHowever, the dependencies of the computation lie in the latent domain which may\nnot be suitable for certain applications involving the prediction of a\nstep-wise transformation sequence that is dependent on the previous computation\nonly in the visible domain. We propose that a hybrid architecture of\nconvolution neural networks (CNN) and stacked autoencoders (SAE) is sufficient\nto learn a sequence of actions that nonlinearly transforms an input shape or\ndistribution into a target shape or distribution with the same support. While\nsuch a framework can be useful in a variety of problems such as robotic path\nplanning, sequential decision-making in games, and identifying material\nprocessing pathways to achieve desired microstructures, the application of the\nframework is exemplified by the control of fluid deformations in a microfluidic\nchannel by deliberately placing a sequence of pillars. Learning of a multistep\ntopological transform has significant implications for rapid advances in\nmaterial science and biomedical applications.\n",
+      "similarity": 0.04806554886419966,
+      "distance": 19.804922103881836,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_85234",
+      "title": "Feature Alignment for Approximated Reversibility in Neural Networks",
+      "abstract": "  We introduce feature alignment, a technique for obtaining approximate\nreversibility in artificial neural networks. By means of feature extraction, we\ncan train a neural network to learn an estimated map for its reverse process\nfrom outputs to inputs. Combined with variational autoencoders, we can generate\nnew samples from the same statistics as the training data. Improvements of the\nresults are obtained by using concepts from generative adversarial networks.\nFinally, we show that the technique can be modified for training neural\nnetworks locally, saving computational memory resources. Applying these\ntechniques, we report results for three vision generative tasks: MNIST,\nCIFAR-10, and celebA.\n",
+      "similarity": 0.04800539562597932,
+      "distance": 19.830991744995117,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_21635",
+      "title": "Universal Transformers",
+      "abstract": "  Recurrent neural networks (RNNs) sequentially process data by updating their\nstate with each new data point, and have long been the de facto choice for\nsequence modeling tasks. However, their inherently sequential computation makes\nthem slow to train. Feed-forward and convolutional architectures have recently\nbeen shown to achieve superior results on some sequence modeling tasks such as\nmachine translation, with the added advantage that they concurrently process\nall inputs in the sequence, leading to easy parallelization and faster training\ntimes. Despite these successes, however, popular feed-forward sequence models\nlike the Transformer fail to generalize in many simple tasks that recurrent\nmodels handle with ease, e.g. copying strings or even simple logical inference\nwhen the string or formula lengths exceed those observed at training time. We\npropose the Universal Transformer (UT), a parallel-in-time self-attentive\nrecurrent sequence model which can be cast as a generalization of the\nTransformer model and which addresses these issues. UTs combine the\nparallelizability and global receptive field of feed-forward sequence models\nlike the Transformer with the recurrent inductive bias of RNNs. We also add a\ndynamic per-position halting mechanism and find that it improves accuracy on\nseveral tasks. In contrast to the standard Transformer, under certain\nassumptions, UTs can be shown to be Turing-complete. Our experiments show that\nUTs outperform standard Transformers on a wide range of algorithmic and\nlanguage understanding tasks, including the challenging LAMBADA language\nmodeling task where UTs achieve a new state of the art, and machine translation\nwhere UTs achieve a 0.9 BLEU improvement over Transformers on the WMT14 En-De\ndataset.\n",
+      "similarity": 0.047990965079846876,
+      "distance": 19.837255477905273,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_80089",
+      "title": "Phase Transition Adaptation",
+      "abstract": "  Artificial Recurrent Neural Networks are a powerful information processing\nabstraction, and Reservoir Computing provides an efficient strategy to build\nrobust implementations by projecting external inputs into high dimensional\ndynamical system trajectories. In this paper, we propose an extension of the\noriginal approach, a local unsupervised learning mechanism we call Phase\nTransition Adaptation, designed to drive the system dynamics towards the `edge\nof stability'. Here, the complex behavior exhibited by the system elicits an\nenhancement in its overall computational capacity. We show experimentally that\nour approach consistently achieves its purpose over several datasets.\n",
+      "similarity": 0.04798136417169759,
+      "distance": 19.8414249420166,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_33829",
+      "title": "RecNets: Channel-wise Recurrent Convolutional Neural Networks",
+      "abstract": "  In this paper, we introduce Channel-wise recurrent convolutional neural\nnetworks (RecNets), a family of novel, compact neural network architectures for\ncomputer vision tasks inspired by recurrent neural networks (RNNs). RecNets\nbuild upon Channel-wise recurrent convolutional (CRC) layers, a novel type of\nconvolutional layer that splits the input channels into disjoint segments and\nprocesses them in a recurrent fashion. In this way, we simulate wide, yet\ncompact models, since the number of parameters is vastly reduced via the\nparameter sharing of the RNN formulation. Experimental results on the CIFAR-10\nand CIFAR-100 image classification tasks demonstrate the superior size-accuracy\ntrade-off of RecNets compared to other compact state-of-the-art architectures.\n",
+      "similarity": 0.04793209376255069,
+      "distance": 19.86284828186035,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_39577",
+      "title": "GEN: Highly Efficient SMILES Explorer Using Autodidactic Generative\n  Examination Networks",
+      "abstract": "  Recurrent neural networks have been widely used to generate millions of de\nnovo molecules in a known chemical space. These deep generative models are\ntypically setup with LSTM or GRU units and trained with canonical SMILEs. In\nthis study, we introduce a new robust architecture, Generative Examination\nNetworks GEN, based on bidirectional RNNs with concatenated sub-models to learn\nand generate molecular SMILES with a trained target space. GENs autonomously\nlearn the target space in a few epochs while being subjected to an independent\nonline examination mechanism to measure the quality of the generated set. Here\nwe have used online statistical quality control (SQC) on the percentage of\nvalid molecules SMILES as an examination measure to select the earliest\navailable stable model weights. Very high levels of valid SMILES (95-98%) can\nbe generated using multiple parallel encoding layers in combination with SMILES\naugmentation using unrestricted SMILES randomization. Our architecture combines\nan excellent novelty rate (85-90%) while generating SMILES with a strong\nconservation of the property space (95-99%). Our flexible examination mechanism\nis open to other quality criteria.\n",
+      "similarity": 0.04790488757078651,
+      "distance": 19.874696731567383,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_5467",
+      "title": "Learning Stochastic Recurrent Networks",
+      "abstract": "  Leveraging advances in variational inference, we propose to enhance recurrent\nneural networks with latent variables, resulting in Stochastic Recurrent\nNetworks (STORNs). The model i) can be trained with stochastic gradient\nmethods, ii) allows structured and multi-modal conditionals at each time step,\niii) features a reliable estimator of the marginal likelihood and iv) is a\ngeneralisation of deterministic recurrent neural networks. We evaluate the\nmethod on four polyphonic musical data sets and motion capture data.\n",
+      "similarity": 0.047829858648266055,
+      "distance": 19.907442092895508,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_13076",
+      "title": "Learning to Skim Text",
+      "abstract": "  Recurrent Neural Networks are showing much promise in many sub-areas of\nnatural language processing, ranging from document classification to machine\ntranslation to automatic question answering. Despite their promise, many\nrecurrent models have to read the whole text word by word, making it slow to\nhandle long documents. For example, it is difficult to use a recurrent network\nto read a book and answer questions about it. In this paper, we present an\napproach of reading text while skipping irrelevant information if needed. The\nunderlying model is a recurrent network that learns how far to jump after\nreading a few words of the input text. We employ a standard policy gradient\nmethod to train the model to make discrete jumping decisions. In our benchmarks\non four different tasks, including number prediction, sentiment analysis, news\narticle classification and automatic Q\\&A, our proposed model, a modified LSTM\nwith jumping, is up to 6 times faster than the standard sequential LSTM, while\nmaintaining the same or even better accuracy.\n",
+      "similarity": 0.04771764632214399,
+      "distance": 19.956607818603516,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_25332",
+      "title": "Bidirectional Quaternion Long-Short Term Memory Recurrent Neural\n  Networks for Speech Recognition",
+      "abstract": "  Recurrent neural networks (RNN) are at the core of modern automatic speech\nrecognition (ASR) systems. In particular, long-short term memory (LSTM)\nrecurrent neural networks have achieved state-of-the-art results in many speech\nrecognition tasks, due to their efficient representation of long and short term\ndependencies in sequences of inter-dependent features. Nonetheless, internal\ndependencies within the element composing multidimensional features are weakly\nconsidered by traditional real-valued representations. We propose a novel\nquaternion long-short term memory (QLSTM) recurrent neural network that takes\ninto account both the external relations between the features composing a\nsequence, and these internal latent structural dependencies with the quaternion\nalgebra. QLSTMs are compared to LSTMs during a memory copy-task and a realistic\napplication of speech recognition on the Wall Street Journal (WSJ) dataset.\nQLSTM reaches better performances during the two experiments with up to $2.8$\ntimes less learning parameters, leading to a more expressive representation of\nthe information.\n",
+      "similarity": 0.04758424773781324,
+      "distance": 20.015357971191406,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_11032",
+      "title": "Tying Word Vectors and Word Classifiers: A Loss Framework for Language\n  Modeling",
+      "abstract": "  Recurrent neural networks have been very successful at predicting sequences\nof words in tasks such as language modeling. However, all such models are based\non the conventional classification framework, where the model is trained\nagainst one-hot targets, and each word is represented both as an input and as\nan output in isolation. This causes inefficiencies in learning both in terms of\nutilizing all of the information and in terms of the number of parameters\nneeded to train. We introduce a novel theoretical framework that facilitates\nbetter learning in language modeling, and show that our framework leads to\ntying together the input embedding and the output projection matrices, greatly\nreducing the number of trainable variables. Our framework leads to state of the\nart performance on the Penn Treebank with a variety of network models.\n",
+      "similarity": 0.047468236386544245,
+      "distance": 20.06671905517578,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_78395",
+      "title": "A Practical Survey on Faster and Lighter Transformers",
+      "abstract": "  Recurrent neural networks are effective models to process sequences. However,\nthey are unable to learn long-term dependencies because of their inherent\nsequential nature. As a solution, Vaswani et al. introduced the Transformer, a\nmodel solely based on the attention mechanism that is able to relate any two\npositions of the input sequence, hence modelling arbitrary long dependencies.\nThe Transformer has improved the state-of-the-art across numerous sequence\nmodelling tasks. However, its effectiveness comes at the expense of a quadratic\ncomputational and memory complexity with respect to the sequence length,\nhindering its adoption. Fortunately, the deep learning community has always\nbeen interested in improving the models' efficiency, leading to a plethora of\nsolutions such as parameter sharing, pruning, mixed-precision, and knowledge\ndistillation. Recently, researchers have directly addressed the Transformer's\nlimitation by designing lower-complexity alternatives such as the Longformer,\nReformer, Linformer, and Performer. However, due to the wide range of\nsolutions, it has become challenging for the deep learning community to\ndetermine which methods to apply in practice to meet the desired trade-off\nbetween capacity, computation, and memory. This survey addresses this issue by\ninvestigating popular approaches to make the Transformer faster and lighter and\nby providing a comprehensive explanation of the methods' strengths,\nlimitations, and underlying assumptions.\n",
+      "similarity": 0.04738055362864002,
+      "distance": 20.10570526123047,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_13527",
+      "title": "Stochastic Sequential Neural Networks with Structured Inference",
+      "abstract": "  Unsupervised structure learning in high-dimensional time series data has\nattracted a lot of research interests. For example, segmenting and labelling\nhigh dimensional time series can be helpful in behavior understanding and\nmedical diagnosis. Recent advances in generative sequential modeling have\nsuggested to combine recurrent neural networks with state space models (e.g.,\nHidden Markov Models). This combination can model not only the long term\ndependency in sequential data, but also the uncertainty included in the hidden\nstates. Inheriting these advantages of stochastic neural sequential models, we\npropose a structured and stochastic sequential neural network, which models\nboth the long-term dependencies via recurrent neural networks and the\nuncertainty in the segmentation and labels via discrete random variables. For\naccurate and efficient inference, we present a bi-directional inference network\nby reparamterizing the categorical segmentation and labels with the recent\nproposed Gumbel-Softmax approximation and resort to the Stochastic Gradient\nVariational Bayes. We evaluate the proposed model in a number of tasks,\nincluding speech modeling, automatic segmentation and labeling in behavior\nunderstanding, and sequential multi-objects recognition. Experimental results\nhave demonstrated that our proposed model can achieve significant improvement\nover the state-of-the-art methods.\n",
+      "similarity": 0.04734245451187169,
+      "distance": 20.122690200805664,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_6726",
+      "title": "Author Identification using Multi-headed Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks (RNNs) are very good at modelling the flow of text,\nbut typically need to be trained on a far larger corpus than is available for\nthe PAN 2015 Author Identification task. This paper describes a novel approach\nwhere the output layer of a character-level RNN language model is split into\nseveral independent predictive sub-models, each representing an author, while\nthe recurrent layer is shared by all. This allows the recurrent layer to model\nthe language as a whole without over-fitting, while the outputs select aspects\nof the underlying model that reflect their author's style. The method proves\ncompetitive, ranking first in two of the four languages.\n",
+      "similarity": 0.04719416906881154,
+      "distance": 20.189058303833008,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_23010",
+      "title": "Recurrent World Models Facilitate Policy Evolution",
+      "abstract": "  A generative recurrent neural network is quickly trained in an unsupervised\nmanner to model popular reinforcement learning environments through compressed\nspatio-temporal representations. The world model's extracted features are fed\ninto compact and simple policies trained by evolution, achieving state of the\nart results in various environments. We also train our agent entirely inside of\nan environment generated by its own internal world model, and transfer this\npolicy back into the actual environment. Interactive version of paper at\nhttps://worldmodels.github.io\n",
+      "similarity": 0.04713862958402871,
+      "distance": 20.21402359008789,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_11252",
+      "title": "Variable Computation in Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks (RNNs) have been used extensively and with\nincreasing success to model various types of sequential data. Much of this\nprogress has been achieved through devising recurrent units and architectures\nwith the flexibility to capture complex statistics in the data, such as long\nrange dependency or localized attention phenomena. However, while many\nsequential data (such as video, speech or language) can have highly variable\ninformation flow, most recurrent models still consume input features at a\nconstant rate and perform a constant number of computations per time step,\nwhich can be detrimental to both speed and model capacity. In this paper, we\nexplore a modification to existing recurrent units which allows them to learn\nto vary the amount of computation they perform at each step, without prior\nknowledge of the sequence's time structure. We show experimentally that not\nonly do our models require fewer operations, they also lead to better\nperformance overall on evaluation tasks.\n",
+      "similarity": 0.04707387382404653,
+      "distance": 20.243206024169922,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_96275",
+      "title": "Modeling Irregular Time Series with Continuous Recurrent Units",
+      "abstract": "  Recurrent neural networks (RNNs) are a popular choice for modeling sequential\ndata. Modern RNN architectures assume constant time intervals between\nobservations. However, in many datasets (e.g. medical records) observation\ntimes are irregular and can carry important information. To address this\nchallenge, we propose continuous recurrent units (CRUs) -- a neural\narchitecture that can naturally handle irregular intervals between\nobservations. The CRU assumes a hidden state, which evolves according to a\nlinear stochastic differential equation and is integrated into an\nencoder-decoder framework. The recursive computations of the CRU can be derived\nusing the continuous-discrete Kalman filter and are in closed form. The\nresulting recurrent architecture has temporal continuity between hidden states\nand a gating mechanism that can optimally integrate noisy observations. We\nderive an efficient parameterization scheme for the CRU that leads to a fast\nimplementation (f-CRU). We empirically study the CRU on a number of challenging\ndatasets and find that it can interpolate irregular time-series better than\nmethods based on neural ordinary differential equations.\n",
+      "similarity": 0.04699798960893067,
+      "distance": 20.27750587463379,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_102165",
+      "title": "Saving RNN Computations with a Neuron-Level Fuzzy Memoization Scheme",
+      "abstract": "  Recurrent Neural Networks (RNNs) are a key technology for applications such\nas automatic speech recognition or machine translation. Unlike conventional\nfeed-forward DNNs, RNNs remember past information to improve the accuracy of\nfuture predictions and, therefore, they are very effective for sequence\nprocessing problems. For each application run, recurrent layers are executed\nmany times for processing a potentially large sequence of inputs (words,\nimages, audio frames, etc.). In this paper, we observe that the output of a\nneuron exhibits small changes in consecutive invocations.~We exploit this\nproperty to build a neuron-level fuzzy memoization scheme, which dynamically\ncaches each neuron's output and reuses it whenever it is predicted that the\ncurrent output will be similar to a previously computed result, avoiding in\nthis way the output computations.\n  The main challenge in this scheme is determining whether the new neuron's\noutput for the current input in the sequence will be similar to a recently\ncomputed result. To this end, we extend the recurrent layer with a much simpler\nBitwise Neural Network (BNN), and show that the BNN and RNN outputs are highly\ncorrelated: if two BNN outputs are very similar, the corresponding outputs in\nthe original RNN layer are likely to exhibit negligible changes. The BNN\nprovides a low-cost and effective mechanism for deciding when fuzzy memoization\ncan be applied with a small impact on accuracy. We evaluate our memoization\nscheme on top of a state-of-the-art accelerator for RNNs, for a variety of\ndifferent neural networks from multiple application domains. We show that our\ntechnique avoids more than 26.7\\% of computations, resulting in 21\\% energy\nsavings and 1.4x speedup on average.\n",
+      "similarity": 0.04697143761243099,
+      "distance": 20.289533615112305,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_21599",
+      "title": "On Training Recurrent Networks with Truncated Backpropagation Through\n  Time in Speech Recognition",
+      "abstract": "  Recurrent neural networks have been the dominant models for many speech and\nlanguage processing tasks. However, we understand little about the behavior and\nthe class of functions recurrent networks can realize. Moreover, the heuristics\nused during training complicate the analyses. In this paper, we study recurrent\nnetworks' ability to learn long-term dependency in the context of speech\nrecognition. We consider two decoding approaches, online and batch decoding,\nand show the classes of functions to which the decoding approaches correspond.\nWe then draw a connection between batch decoding and a popular training\napproach for recurrent networks, truncated backpropagation through time.\nChanging the decoding approach restricts the amount of past history recurrent\nnetworks can use for prediction, allowing us to analyze their ability to\nremember. Empirically, we utilize long-term dependency in subphonetic states,\nphonemes, and words, and show how the design decisions, such as the decoding\napproach, lookahead, context frames, and consecutive prediction, characterize\nthe behavior of recurrent networks. Finally, we draw a connection between\nMarkov processes and vanishing gradients. These results have implications for\nstudying the long-term dependency in speech data and how these properties are\nlearned by recurrent networks.\n",
+      "similarity": 0.04694111177504853,
+      "distance": 20.303287506103516,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_29270",
+      "title": "Designing recurrent neural networks by unfolding an l1-l1 minimization\n  algorithm",
+      "abstract": "  We propose a new deep recurrent neural network (RNN) architecture for\nsequential signal reconstruction. Our network is designed by unfolding the\niterations of the proximal gradient method that solves the l1-l1 minimization\nproblem. As such, our network leverages by design that signals have a sparse\nrepresentation and that the difference between consecutive signal\nrepresentations is also sparse. We evaluate the proposed model in the task of\nreconstructing video frames from compressive measurements and show that it\noutperforms several state-of-the-art RNN models.\n",
+      "similarity": 0.046851716864743244,
+      "distance": 20.343935012817383,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_14887",
+      "title": "Gradual Learning of Recurrent Neural Networks",
+      "abstract": "  Recurrent Neural Networks (RNNs) achieve state-of-the-art results in many\nsequence-to-sequence modeling tasks. However, RNNs are difficult to train and\ntend to suffer from overfitting. Motivated by the Data Processing Inequality\n(DPI), we formulate the multi-layered network as a Markov chain, introducing a\ntraining method that comprises training the network gradually and using\nlayer-wise gradient clipping. We found that applying our methods, combined with\npreviously introduced regularization and optimization methods, resulted in\nimprovements in state-of-the-art architectures operating in language modeling\ntasks.\n",
+      "similarity": 0.04676157738981836,
+      "distance": 20.38507843017578,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_13034",
+      "title": "Diagonal RNNs in Symbolic Music Modeling",
+      "abstract": "  In this paper, we propose a new Recurrent Neural Network (RNN) architecture.\nThe novelty is simple: We use diagonal recurrent matrices instead of full. This\nresults in better test likelihood and faster convergence compared to regular\nfull RNNs in most of our experiments. We show the benefits of using diagonal\nrecurrent matrices with popularly used LSTM and GRU architectures as well as\nwith the vanilla RNN architecture, on four standard symbolic music datasets.\n",
+      "similarity": 0.04667143510158591,
+      "distance": 20.426382064819336,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_12587",
+      "title": "Tree Memory Networks for Modelling Long-term Temporal Dependencies",
+      "abstract": "  In the domain of sequence modelling, Recurrent Neural Networks (RNN) have\nbeen capable of achieving impressive results in a variety of application areas\nincluding visual question answering, part-of-speech tagging and machine\ntranslation. However this success in modelling short term dependencies has not\nsuccessfully transitioned to application areas such as trajectory prediction,\nwhich require capturing both short term and long term relationships. In this\npaper, we propose a Tree Memory Network (TMN) for modelling long term and short\nterm relationships in sequence-to-sequence mapping problems. The proposed\nnetwork architecture is composed of an input module, controller and a memory\nmodule. In contrast to related literature, which models the memory as a\nsequence of historical states, we model the memory as a recursive tree\nstructure. This structure more effectively captures temporal dependencies\nacross both short term and long term sequences using its hierarchical\nstructure. We demonstrate the effectiveness and flexibility of the proposed TMN\nin two practical problems, aircraft trajectory modelling and pedestrian\ntrajectory modelling in a surveillance setting, and in both cases we outperform\nthe current state-of-the-art. Furthermore, we perform an in depth analysis on\nthe evolution of the memory module content over time and provide visual\nevidence on how the proposed TMN is able to map both long term and short term\nrelationships efficiently via a hierarchical structure.\n",
+      "similarity": 0.046283392912537656,
+      "distance": 20.606021881103516,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_13212",
+      "title": "Going Wider: Recurrent Neural Network With Parallel Cells",
+      "abstract": "  Recurrent Neural Network (RNN) has been widely applied for sequence modeling.\nIn RNN, the hidden states at current step are full connected to those at\nprevious step, thus the influence from less related features at previous step\nmay potentially decrease model's learning ability. We propose a simple\ntechnique called parallel cells (PCs) to enhance the learning ability of\nRecurrent Neural Network (RNN). In each layer, we run multiple small RNN cells\nrather than one single large cell. In this paper, we evaluate PCs on 2 tasks.\nOn language modeling task on PTB (Penn Tree Bank), our model outperforms state\nof art models by decreasing perplexity from 78.6 to 75.3. On Chinese-English\ntranslation task, our model increases BLEU score for 0.39 points than baseline\nmodel.\n",
+      "similarity": 0.046227782183953396,
+      "distance": 20.63201332092285,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_28828",
+      "title": "Compression of Recurrent Neural Networks for Efficient Language Modeling",
+      "abstract": "  Recurrent neural networks have proved to be an effective method for\nstatistical language modeling. However, in practice their memory and run-time\ncomplexity are usually too large to be implemented in real-time offline mobile\napplications. In this paper we consider several compression techniques for\nrecurrent neural networks including Long-Short Term Memory models. We make\nparticular attention to the high-dimensional output problem caused by the very\nlarge vocabulary size. We focus on effective compression methods in the context\nof their exploitation on devices: pruning, quantization, and matrix\ndecomposition approaches (low-rank factorization and tensor train\ndecomposition, in particular). For each model we investigate the trade-off\nbetween its size, suitability for fast inference and perplexity. We propose a\ngeneral pipeline for applying the most suitable methods to compress recurrent\nneural networks for language modeling. It has been shown in the experimental\nstudy with the Penn Treebank (PTB) dataset that the most efficient results in\nterms of speed and compression-perplexity balance are obtained by matrix\ndecomposition techniques.\n",
+      "similarity": 0.04622165266423278,
+      "distance": 20.6348819732666,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_20779",
+      "title": "Quaternion Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks (RNNs) are powerful architectures to model\nsequential data, due to their capability to learn short and long-term\ndependencies between the basic elements of a sequence. Nonetheless, popular\ntasks such as speech or images recognition, involve multi-dimensional input\nfeatures that are characterized by strong internal dependencies between the\ndimensions of the input vector. We propose a novel quaternion recurrent neural\nnetwork (QRNN), alongside with a quaternion long-short term memory neural\nnetwork (QLSTM), that take into account both the external relations and these\ninternal structural dependencies with the quaternion algebra. Similarly to\ncapsules, quaternions allow the QRNN to code internal dependencies by composing\nand processing multidimensional features as single entities, while the\nrecurrent operation reveals correlations between the elements composing the\nsequence. We show that both QRNN and QLSTM achieve better performances than RNN\nand LSTM in a realistic application of automatic speech recognition. Finally,\nwe show that QRNN and QLSTM reduce by a maximum factor of 3.3x the number of\nfree parameters needed, compared to real-valued RNNs and LSTMs to reach better\nresults, leading to a more compact representation of the relevant information.\n",
+      "similarity": 0.04622060950360856,
+      "distance": 20.6353702545166,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_64516",
+      "title": "Recurrent Graph Tensor Networks: A Low-Complexity Framework for\n  Modelling High-Dimensional Multi-Way Sequence",
+      "abstract": "  Recurrent Neural Networks (RNNs) are among the most successful machine\nlearning models for sequence modelling, but tend to suffer from an exponential\nincrease in the number of parameters when dealing with large multidimensional\ndata. To this end, we develop a multi-linear graph filter framework for\napproximating the modelling of hidden states in RNNs, which is embedded in a\ntensor network architecture to improve modelling power and reduce parameter\ncomplexity, resulting in a novel Recurrent Graph Tensor Network (RGTN). The\nproposed framework is validated through several multi-way sequence modelling\ntasks and benchmarked against traditional RNNs. By virtue of the domain aware\ninformation processing of graph filters and the expressive power of tensor\nnetworks, we show that the proposed RGTN is capable of not only out-performing\nstandard RNNs, but also mitigating the Curse of Dimensionality associated with\ntraditional RNNs, demonstrating superior properties in terms of performance and\ncomplexity.\n",
+      "similarity": 0.046138226531997104,
+      "distance": 20.674001693725586,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_11848",
+      "title": "Long Timescale Credit Assignment in NeuralNetworks with External Memory",
+      "abstract": "  Credit assignment in traditional recurrent neural networks usually involves\nback-propagating through a long chain of tied weight matrices. The length of\nthis chain scales linearly with the number of time-steps as the same network is\nrun at each time-step. This creates many problems, such as vanishing gradients,\nthat have been well studied. In contrast, a NNEM's architecture recurrent\nactivity doesn't involve a long chain of activity (though some architectures\nsuch as the NTM do utilize a traditional recurrent architecture as a\ncontroller). Rather, the externally stored embedding vectors are used at each\ntime-step, but no messages are passed from previous time-steps. This means that\nvanishing gradients aren't a problem, as all of the necessary gradient paths\nare short. However, these paths are extremely numerous (one per embedding\nvector in memory) and reused for a very long time (until it leaves the memory).\nThus, the forward-pass information of each memory must be stored for the entire\nduration of the memory. This is problematic as this additional storage far\nsurpasses that of the actual memories, to the extent that large memories on\ninfeasible to back-propagate through in high dimensional settings. One way to\nget around the need to hold onto forward-pass information is to recalculate the\nforward-pass whenever gradient information is available. However, if the\nobservations are too large to store in the domain of interest, direct\nreinstatement of a forward pass cannot occur. Instead, we rely on a learned\nautoencoder to reinstate the observation, and then use the embedding network to\nrecalculate the forward-pass. Since the recalculated embedding vector is\nunlikely to perfectly match the one stored in memory, we try out 2\napproximations to utilize error gradient w.r.t. the vector in memory.\n",
+      "similarity": 0.046025663647672195,
+      "distance": 20.727008819580078,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_67657",
+      "title": "Attention is All You Need in Speech Separation",
+      "abstract": "  Recurrent Neural Networks (RNNs) have long been the dominant architecture in\nsequence-to-sequence learning. RNNs, however, are inherently sequential models\nthat do not allow parallelization of their computations. Transformers are\nemerging as a natural alternative to standard RNNs, replacing recurrent\ncomputations with a multi-head attention mechanism. In this paper, we propose\nthe SepFormer, a novel RNN-free Transformer-based neural network for speech\nseparation. The SepFormer learns short and long-term dependencies with a\nmulti-scale approach that employs transformers. The proposed model achieves\nstate-of-the-art (SOTA) performance on the standard WSJ0-2/3mix datasets. It\nreaches an SI-SNRi of 22.3 dB on WSJ0-2mix and an SI-SNRi of 19.5 dB on\nWSJ0-3mix. The SepFormer inherits the parallelization advantages of\nTransformers and achieves a competitive performance even when downsampling the\nencoded representation by a factor of 8. It is thus significantly faster and it\nis less memory-demanding than the latest speech separation systems with\ncomparable performance.\n",
+      "similarity": 0.04602188209315435,
+      "distance": 20.72879409790039,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_31654",
+      "title": "Residual or Gate? Towards Deeper Graph Neural Networks for Inductive\n  Graph Representation Learning",
+      "abstract": "  In this paper, we study the problem of node representation learning with\ngraph neural networks. We present a graph neural network class named recurrent\ngraph neural network (RGNN), that address the shortcomings of prior methods. By\nusing recurrent units to capture the long-term dependency across layers, our\nmethods can successfully identify important information during recursive\nneighborhood expansion. In our experiments, we show that our model class\nachieves state-of-the-art results on three benchmarks: the Pubmed, Reddit, and\nPPI network datasets. Our in-depth analyses also demonstrate that incorporating\nrecurrent units is a simple yet effective method to prevent noisy information\nin graphs, which enables a deeper graph neural network.\n",
+      "similarity": 0.045943607159585176,
+      "distance": 20.76581382751465,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_73277",
+      "title": "Deep Cellular Recurrent Network for Efficient Analysis of Time-Series\n  Data with Spatial Information",
+      "abstract": "  Efficient processing of large-scale time series data is an intricate problem\nin machine learning. Conventional sensor signal processing pipelines with hand\nengineered feature extraction often involve huge computational cost with high\ndimensional data. Deep recurrent neural networks have shown promise in\nautomated feature learning for improved time-series processing. However,\ngeneric deep recurrent models grow in scale and depth with increased complexity\nof the data. This is particularly challenging in presence of high dimensional\ndata with temporal and spatial characteristics. Consequently, this work\nproposes a novel deep cellular recurrent neural network (DCRNN) architecture to\nefficiently process complex multi-dimensional time series data with spatial\ninformation. The cellular recurrent architecture in the proposed model allows\nfor location-aware synchronous processing of time series data from spatially\ndistributed sensor signal sources. Extensive trainable parameter sharing due to\ncellularity in the proposed architecture ensures efficiency in the use of\nrecurrent processing units with high-dimensional inputs. This study also\ninvestigates the versatility of the proposed DCRNN model for classification of\nmulti-class time series data from different application domains. Consequently,\nthe proposed DCRNN architecture is evaluated using two time-series datasets: a\nmultichannel scalp EEG dataset for seizure detection, and a machine fault\ndetection dataset obtained in-house. The results suggest that the proposed\narchitecture achieves state-of-the-art performance while utilizing\nsubstantially less trainable parameters when compared to comparable methods in\nthe literature.\n",
+      "similarity": 0.04590152911710157,
+      "distance": 20.7857666015625,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_11041",
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "abstract": "  Neural networks are powerful and flexible models that work well for many\ndifficult learning tasks in image, speech and natural language understanding.\nDespite their success, neural networks are still hard to design. In this paper,\nwe use a recurrent network to generate the model descriptions of neural\nnetworks and train this RNN with reinforcement learning to maximize the\nexpected accuracy of the generated architectures on a validation set. On the\nCIFAR-10 dataset, our method, starting from scratch, can design a novel network\narchitecture that rivals the best human-invented architecture in terms of test\nset accuracy. Our CIFAR-10 model achieves a test error rate of 3.65, which is\n0.09 percent better and 1.05x faster than the previous state-of-the-art model\nthat used a similar architectural scheme. On the Penn Treebank dataset, our\nmodel can compose a novel recurrent cell that outperforms the widely-used LSTM\ncell, and other state-of-the-art baselines. Our cell achieves a test set\nperplexity of 62.4 on the Penn Treebank, which is 3.6 perplexity better than\nthe previous state-of-the-art model. The cell can also be transferred to the\ncharacter language modeling task on PTB and achieves a state-of-the-art\nperplexity of 1.214.\n",
+      "similarity": 0.045806559443256276,
+      "distance": 20.830934524536133,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_91346",
+      "title": "Oscillatory Fourier Neural Network: A Compact and Efficient Architecture\n  for Sequential Processing",
+      "abstract": "  Tremendous progress has been made in sequential processing with the recent\nadvances in recurrent neural networks. However, recurrent architectures face\nthe challenge of exploding/vanishing gradients during training, and require\nsignificant computational resources to execute back-propagation through time.\nMoreover, large models are typically needed for executing complex sequential\ntasks. To address these challenges, we propose a novel neuron model that has\ncosine activation with a time varying component for sequential processing. The\nproposed neuron provides an efficient building block for projecting sequential\ninputs into spectral domain, which helps to retain long-term dependencies with\nminimal extra model parameters and computation. A new type of recurrent network\narchitecture, named Oscillatory Fourier Neural Network, based on the proposed\nneuron is presented and applied to various types of sequential tasks. We\ndemonstrate that recurrent neural network with the proposed neuron model is\nmathematically equivalent to a simplified form of discrete Fourier transform\napplied onto periodical activation. In particular, the computationally\nintensive back-propagation through time in training is eliminated, leading to\nfaster training while achieving the state of the art inference accuracy in a\ndiverse group of sequential tasks. For instance, applying the proposed model to\nsentiment analysis on IMDB review dataset reaches 89.4% test accuracy within 5\nepochs, accompanied by over 35x reduction in the model size compared to LSTM.\nThe proposed novel RNN architecture is well poised for intelligent sequential\nprocessing in resource constrained hardware.\n",
+      "similarity": 0.04557286788546528,
+      "distance": 20.942880630493164,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_82770",
+      "title": "Learning and Generalization in RNNs",
+      "abstract": "  Simple recurrent neural networks (RNNs) and their more advanced cousins LSTMs\netc. have been very successful in sequence modeling. Their theoretical\nunderstanding, however, is lacking and has not kept pace with the progress for\nfeedforward networks, where a reasonably complete understanding in the special\ncase of highly overparametrized one-hidden-layer networks has emerged. In this\npaper, we make progress towards remedying this situation by proving that RNNs\ncan learn functions of sequences. In contrast to the previous work that could\nonly deal with functions of sequences that are sums of functions of individual\ntokens in the sequence, we allow general functions. Conceptually and\ntechnically, we introduce new ideas which enable us to extract information from\nthe hidden state of the RNN in our proofs -- addressing a crucial weakness in\nprevious work. We illustrate our results on some regular language recognition\nproblems.\n",
+      "similarity": 0.04537528853519452,
+      "distance": 21.038427352905273,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_807",
+      "title": "Sparse neural networks with large learning diversity",
+      "abstract": "  Coded recurrent neural networks with three levels of sparsity are introduced.\nThe first level is related to the size of messages, much smaller than the\nnumber of available neurons. The second one is provided by a particular coding\nrule, acting as a local constraint in the neural activity. The third one is a\ncharacteristic of the low final connection density of the network after the\nlearning phase. Though the proposed network is very simple since it is based on\nbinary neurons and binary connections, it is able to learn a large number of\nmessages and recall them, even in presence of strong erasures. The performance\nof the network is assessed as a classifier and as an associative memory.\n",
+      "similarity": 0.04522198482221264,
+      "distance": 21.11313819885254,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_15443",
+      "title": "full-FORCE: A Target-Based Method for Training Recurrent Networks",
+      "abstract": "  Trained recurrent networks are powerful tools for modeling dynamic neural\ncomputations. We present a target-based method for modifying the full\nconnectivity matrix of a recurrent network to train it to perform tasks\ninvolving temporally complex input/output transformations. The method\nintroduces a second network during training to provide suitable \"target\"\ndynamics useful for performing the task. Because it exploits the full recurrent\nconnectivity, the method produces networks that perform tasks with fewer\nneurons and greater noise robustness than traditional least-squares (FORCE)\napproaches. In addition, we show how introducing additional input signals into\nthe target-generating network, which act as task hints, greatly extends the\nrange of tasks that can be learned and provides control over the complexity and\nnature of the dynamics of the trained, task-performing network.\n",
+      "similarity": 0.04519104708923518,
+      "distance": 21.128276824951172,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_88418",
+      "title": "Recurrent Neural Network-based Internal Model Control design for stable\n  nonlinear systems",
+      "abstract": "  Owing to their superior modeling capabilities, gated Recurrent Neural\nNetworks, such as Gated Recurrent Units (GRUs) and Long Short-Term Memory\nnetworks (LSTMs), have become popular tools for learning dynamical systems.\nThis paper aims to discuss how these networks can be adopted for the synthesis\nof Internal Model Control (IMC) architectures. To this end, first a gated\nrecurrent network is used to learn a model of the unknown input-output stable\nplant. Then, a controller gated recurrent network is trained to approximate the\nmodel inverse. The stability of these networks, ensured by means of a suitable\ntraining procedure, allows to guarantee the input-output closed-loop stability.\nThe proposed scheme is able to cope with the saturation of the control\nvariables, and can be deployed on low-power embedded controllers, as it\nrequires limited online computations. The approach is then tested on the\nQuadruple Tank benchmark system and compared to alternative control laws,\nresulting in remarkable closed-loop performances.\n",
+      "similarity": 0.045133540833575236,
+      "distance": 21.156471252441406,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_35893",
+      "title": "Reverse engineering recurrent networks for sentiment classification\n  reveals line attractor dynamics",
+      "abstract": "  Recurrent neural networks (RNNs) are a widely used tool for modeling\nsequential data, yet they are often treated as inscrutable black boxes. Given a\ntrained recurrent network, we would like to reverse engineer it--to obtain a\nquantitative, interpretable description of how it solves a particular task.\nEven for simple tasks, a detailed understanding of how recurrent networks work,\nor a prescription for how to develop such an understanding, remains elusive. In\nthis work, we use tools from dynamical systems analysis to reverse engineer\nrecurrent networks trained to perform sentiment classification, a foundational\nnatural language processing task. Given a trained network, we find fixed points\nof the recurrent dynamics and linearize the nonlinear system around these fixed\npoints. Despite their theoretical capacity to implement complex,\nhigh-dimensional computations, we find that trained networks converge to highly\ninterpretable, low-dimensional representations. In particular, the topological\nstructure of the fixed points and corresponding linearized dynamics reveal an\napproximate line attractor within the RNN, which we can use to quantitatively\nunderstand how the RNN solves the sentiment analysis task. Finally, we find\nthis mechanism present across RNN architectures (including LSTMs, GRUs, and\nvanilla RNNs) trained on multiple datasets, suggesting that our findings are\nnot unique to a particular architecture or dataset. Overall, these results\ndemonstrate that surprisingly universal and human interpretable computations\ncan arise across a range of recurrent networks.\n",
+      "similarity": 0.0451131403740871,
+      "distance": 21.16649055480957,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_58244",
+      "title": "Understanding Recurrent Neural Networks Using Nonequilibrium Response\n  Theory",
+      "abstract": "  Recurrent neural networks (RNNs) are brain-inspired models widely used in\nmachine learning for analyzing sequential data. The present work is a\ncontribution towards a deeper understanding of how RNNs process input signals\nusing the response theory from nonequilibrium statistical mechanics. For a\nclass of continuous-time stochastic RNNs (SRNNs) driven by an input signal, we\nderive a Volterra type series representation for their output. This\nrepresentation is interpretable and disentangles the input signal from the SRNN\narchitecture. The kernels of the series are certain recursively defined\ncorrelation functions with respect to the unperturbed dynamics that completely\ndetermine the output. Exploiting connections of this representation and its\nimplications to rough paths theory, we identify a universal feature -- the\nresponse feature, which turns out to be the signature of tensor product of the\ninput signal and a natural support basis. In particular, we show that SRNNs,\nwith only the weights in the readout layer optimized and the weights in the\nhidden layer kept fixed and not optimized, can be viewed as kernel machines\noperating on a reproducing kernel Hilbert space associated with the response\nfeature.\n",
+      "similarity": 0.04506622299102162,
+      "distance": 21.18956756591797,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_15415",
+      "title": "Lattice Recurrent Unit: Improving Convergence and Statistical Efficiency\n  for Sequence Modeling",
+      "abstract": "  Recurrent neural networks have shown remarkable success in modeling\nsequences. However low resource situations still adversely affect the\ngeneralizability of these models. We introduce a new family of models, called\nLattice Recurrent Units (LRU), to address the challenge of learning deep\nmulti-layer recurrent models with limited resources. LRU models achieve this\ngoal by creating distinct (but coupled) flow of information inside the units: a\nfirst flow along time dimension and a second flow along depth dimension. It\nalso offers a symmetry in how information can flow horizontally and vertically.\nWe analyze the effects of decoupling three different components of our LRU\nmodel: Reset Gate, Update Gate and Projected State. We evaluate this family on\nnew LRU models on computational convergence rates and statistical efficiency.\nOur experiments are performed on four publicly-available datasets, comparing\nwith Grid-LSTM and Recurrent Highway networks. Our results show that LRU has\nbetter empirical computational convergence rates and statistical efficiency\nvalues, along with learning more accurate language models.\n",
+      "similarity": 0.04495206275358992,
+      "distance": 21.245920181274414,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_10570",
+      "title": "Automatic Construction of a Recurrent Neural Network based Classifier\n  for Vehicle Passage Detection",
+      "abstract": "  Recurrent Neural Networks (RNNs) are extensively used for time-series\nmodeling and prediction. We propose an approach for automatic construction of a\nbinary classifier based on Long Short-Term Memory RNNs (LSTM-RNNs) for\ndetection of a vehicle passage through a checkpoint. As an input to the\nclassifier we use multidimensional signals of various sensors that are\ninstalled on the checkpoint. Obtained results demonstrate that the previous\napproach to handcrafting a classifier, consisting of a set of deterministic\nrules, can be successfully replaced by an automatic RNN training on an\nappropriately labelled data.\n",
+      "similarity": 0.0449307978745695,
+      "distance": 21.25644874572754,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_89279",
+      "title": "Attention-based Neural Load Forecasting: A Dynamic Feature Selection\n  Approach",
+      "abstract": "  Encoder-decoder-based recurrent neural network (RNN) has made significant\nprogress in sequence-to-sequence learning tasks such as machine translation and\nconversational models. Recent works have shown the advantage of this type of\nnetwork in dealing with various time series forecasting tasks. The present\npaper focuses on the problem of multi-horizon short-term load forecasting,\nwhich plays a key role in the power system's planning and operation. Leveraging\nthe encoder-decoder RNN, we develop an attention model to select the relevant\nfeatures and similar temporal information adaptively. First, input features are\nassigned with different weights by a feature selection attention layer, while\nthe updated historical features are encoded by a bi-directional long short-term\nmemory (BiLSTM) layer. Then, a decoder with hierarchical temporal attention\nenables a similar day selection, which re-evaluates the importance of\nhistorical information at each time step. Numerical results tested on the\ndataset of the global energy forecasting competition 2014 show that our\nproposed model significantly outperforms some existing forecasting schemes.\n",
+      "similarity": 0.04488784801720966,
+      "distance": 21.27774429321289,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_89688",
+      "title": "Sequence-to-Sequence Learning with Latent Neural Grammars",
+      "abstract": "  Sequence-to-sequence learning with neural networks has become the de facto\nstandard for sequence prediction tasks. This approach typically models the\nlocal distribution over the next word with a powerful neural network that can\ncondition on arbitrary context. While flexible and performant, these models\noften require large datasets for training and can fail spectacularly on\nbenchmarks designed to test for compositional generalization. This work\nexplores an alternative, hierarchical approach to sequence-to-sequence learning\nwith quasi-synchronous grammars, where each node in the target tree is\ntransduced by a node in the source tree. Both the source and target trees are\ntreated as latent and induced during training. We develop a neural\nparameterization of the grammar which enables parameter sharing over the\ncombinatorial space of derivation rules without the need for manual feature\nengineering. We apply this latent neural grammar to various domains -- a\ndiagnostic language navigation task designed to test for compositional\ngeneralization (SCAN), style transfer, and small-scale machine translation --\nand find that it performs respectably compared to standard baselines.\n",
+      "similarity": 0.04486392945650936,
+      "distance": 21.289621353149414,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_5871",
+      "title": "Gated Feedback Recurrent Neural Networks",
+      "abstract": "  In this work, we propose a novel recurrent neural network (RNN) architecture.\nThe proposed RNN, gated-feedback RNN (GF-RNN), extends the existing approach of\nstacking multiple recurrent layers by allowing and controlling signals flowing\nfrom upper recurrent layers to lower layers using a global gating unit for each\npair of layers. The recurrent signals exchanged between layers are gated\nadaptively based on the previous hidden states and the current input. We\nevaluated the proposed GF-RNN with different types of recurrent units, such as\ntanh, long short-term memory and gated recurrent units, on the tasks of\ncharacter-level language modeling and Python program evaluation. Our empirical\nevaluation of different RNN units, revealed that in both tasks, the GF-RNN\noutperforms the conventional approaches to build deep stacked RNNs. We suggest\nthat the improvement arises because the GF-RNN can adaptively assign different\nlayers to different timescales and layer-to-layer interactions (including the\ntop-down ones which are not usually present in a stacked RNN) by learning to\ngate these interactions.\n",
+      "similarity": 0.04482964984446073,
+      "distance": 21.306665420532227,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_28203",
+      "title": "State-Regularized Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks are a widely used class of neural architectures.\nThey have, however, two shortcomings. First, it is difficult to understand what\nexactly they learn. Second, they tend to work poorly on sequences requiring\nlong-term memorization, despite having this capacity in principle. We aim to\naddress both shortcomings with a class of recurrent networks that use a\nstochastic state transition mechanism between cell applications. This\nmechanism, which we term state-regularization, makes RNNs transition between a\nfinite set of learnable states. We evaluate state-regularized RNNs on (1)\nregular languages for the purpose of automata extraction; (2) nonregular\nlanguages such as balanced parentheses, palindromes, and the copy task where\nexternal memory is required; and (3) real-word sequence learning tasks for\nsentiment analysis, visual object recognition, and language modeling. We show\nthat state-regularization (a) simplifies the extraction of finite state\nautomata modeling an RNN's state transition dynamics; (b) forces RNNs to\noperate more like automata with external memory and less like finite state\nmachines; (c) makes RNNs have better interpretability and explainability.\n",
+      "similarity": 0.04482718523635916,
+      "distance": 21.307891845703125,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_32436",
+      "title": "Neural Machine Translation with Recurrent Highway Networks",
+      "abstract": "  Recurrent Neural Networks have lately gained a lot of popularity in language\nmodelling tasks, especially in neural machine translation(NMT). Very recent NMT\nmodels are based on Encoder-Decoder, where a deep LSTM based encoder is used to\nproject the source sentence to a fixed dimensional vector and then another deep\nLSTM decodes the target sentence from the vector. However there has been very\nlittle work on exploring architectures that have more than one layer in\nspace(i.e. in each time step). This paper examines the effectiveness of the\nsimple Recurrent Highway Networks(RHN) in NMT tasks. The model uses Recurrent\nHighway Neural Network in encoder and decoder, with attention .We also explore\nthe reconstructor model to improve adequacy. We demonstrate the effectiveness\nof all three approaches on the IWSLT English-Vietnamese dataset. We see that\nRHN performs on par with LSTM based models and even better in some cases.We see\nthat deep RHN models are easy to train compared to deep LSTM based models\nbecause of highway connections. The paper also investigates the effects of\nincreasing recurrent depth in each time step.\n",
+      "similarity": 0.04477432854690528,
+      "distance": 21.334226608276367,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_87915",
+      "title": "Gates are not what you need in RNNs",
+      "abstract": "  Recurrent neural networks have flourished in many areas. Consequently, we can\nsee new RNN cells being developed continuously, usually by creating or using\ngates in a new, original way. But what if we told you that gates in RNNs are\nredundant? In this paper, we propose a new recurrent cell called Residual\nRecurrent Unit (RRU) which beats traditional cells and does not employ a single\ngate. It is based on the residual shortcut connection together with linear\ntransformations, ReLU, and normalization. To evaluate our cell's effectiveness,\nwe compare its performance against the widely-used GRU and LSTM cells and the\nrecently proposed Mogrifier LSTM on several tasks including, polyphonic music\nmodeling, language modeling, and sentiment analysis. Our experiments show that\nRRU outperforms the traditional gated units on most of these tasks. Also, it\nhas better robustness to parameter selection, allowing immediate application in\nnew tasks without much tuning. We have implemented the RRU in TensorFlow, and\nthe code is made available at https://github.com/LUMII-Syslab/RRU .\n",
+      "similarity": 0.04473228399328258,
+      "distance": 21.3552188873291,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_112359",
+      "title": "Applying Policy Iteration for Training Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks are often used for learning time-series data. Based\non a few assumptions we model this learning task as a minimization problem of a\nnonlinear least-squares cost function. The special structure of the cost\nfunction allows us to build a connection to reinforcement learning. We exploit\nthis connection and derive a convergent, policy iteration-based algorithm.\nFurthermore, we argue that RNN training can be fit naturally into the\nreinforcement learning framework.\n",
+      "similarity": 0.04473220002909409,
+      "distance": 21.355260848999023,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_6233",
+      "title": "A Simple Way to Initialize Recurrent Networks of Rectified Linear Units",
+      "abstract": "  Learning long term dependencies in recurrent networks is difficult due to\nvanishing and exploding gradients. To overcome this difficulty, researchers\nhave developed sophisticated optimization techniques and network architectures.\nIn this paper, we propose a simpler solution that use recurrent neural networks\ncomposed of rectified linear units. Key to our solution is the use of the\nidentity matrix or its scaled version to initialize the recurrent weight\nmatrix. We find that our solution is comparable to LSTM on our four benchmarks:\ntwo toy problems involving long-range temporal structures, a large language\nmodeling problem and a benchmark speech recognition problem.\n",
+      "similarity": 0.044720619808028744,
+      "distance": 21.36104965209961,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_53793",
+      "title": "Interpretation of Deep Temporal Representations by Selective\n  Visualization of Internally Activated Nodes",
+      "abstract": "  Recently deep neural networks demonstrate competitive performances in\nclassification and regression tasks for many temporal or sequential data.\nHowever, it is still hard to understand the classification mechanisms of\ntemporal deep neural networks. In this paper, we propose two new frameworks to\nvisualize temporal representations learned from deep neural networks. Given\ninput data and output, our algorithm interprets the decision of temporal neural\nnetwork by extracting highly activated periods and visualizes a sub-sequence of\ninput data which contributes to activate the units. Furthermore, we\ncharacterize such sub-sequences with clustering and calculate the uncertainty\nof the suggested type and actual data. We also suggest Layer-wise Relevance\nfrom the output of a unit, not from the final output, with backward Monte-Carlo\ndropout to show the relevance scores of each input point to activate units with\nproviding a visual representation of the uncertainty about this impact.\n",
+      "similarity": 0.04465558073386564,
+      "distance": 21.393617630004883,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_17295",
+      "title": "Adaptive Recurrent Neural Network Based on Mixture Layer",
+      "abstract": "  Although Recurrent Neural Network (RNN) has been a powerful tool for modeling\nsequential data, its performance is inadequate when processing sequences with\nmultiple patterns. In this paper, we address this challenge by introducing a\nnovel mixture layer and constructing an adaptive RNN. The mixture layer\naugmented RNN (termed as M-RNN) partitions patterns in training sequences into\nseveral clusters and stores the principle patterns as prototype vectors of\ncomponents in a mixture model. By leveraging the mixture layer, the proposed\nmethod can adaptively update states according to the similarities between\nencoded inputs and prototype vectors, leading to a stronger capacity in\nassimilating sequences with multiple patterns. Moreover, our approach can be\nfurther extended by taking advantage of prior knowledge about data. Experiments\non both synthetic and real datasets demonstrate the effectiveness of the\nproposed method.\n",
+      "similarity": 0.04463431417844889,
+      "distance": 21.404287338256836,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_7455",
+      "title": "Optimizing and Contrasting Recurrent Neural Network Architectures",
+      "abstract": "  Recurrent Neural Networks (RNNs) have long been recognized for their\npotential to model complex time series. However, it remains to be determined\nwhat optimization techniques and recurrent architectures can be used to best\nrealize this potential. The experiments presented take a deep look into Hessian\nfree optimization, a powerful second order optimization method that has shown\npromising results, but still does not enjoy widespread use. This algorithm was\nused to train to a number of RNN architectures including standard RNNs, long\nshort-term memory, multiplicative RNNs, and stacked RNNs on the task of\ncharacter prediction. The insights from these experiments led to the creation\nof a new multiplicative LSTM hybrid architecture that outperformed both LSTM\nand multiplicative RNNs. When tested on a larger scale, multiplicative LSTM\nachieved character level modelling results competitive with the state of the\nart for RNNs using very different methodology.\n",
+      "similarity": 0.04456904074993994,
+      "distance": 21.43709945678711,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_16536",
+      "title": "Learning to Adapt by Minimizing Discrepancy",
+      "abstract": "  We explore whether useful temporal neural generative models can be learned\nfrom sequential data without back-propagation through time. We investigate the\nviability of a more neurocognitively-grounded approach in the context of\nunsupervised generative modeling of sequences. Specifically, we build on the\nconcept of predictive coding, which has gained influence in cognitive science,\nin a neural framework. To do so we develop a novel architecture, the Temporal\nNeural Coding Network, and its learning algorithm, Discrepancy Reduction. The\nunderlying directed generative model is fully recurrent, meaning that it\nemploys structural feedback connections and temporal feedback connections,\nyielding information propagation cycles that create local learning signals.\nThis facilitates a unified bottom-up and top-down approach for information\ntransfer inside the architecture. Our proposed algorithm shows promise on the\nbouncing balls generative modeling problem. Further experiments could be\nconducted to explore the strengths and weaknesses of our approach.\n",
+      "similarity": 0.04456451743419464,
+      "distance": 21.439376831054688,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_24975",
+      "title": "Recurrent Attention Unit",
+      "abstract": "  Recurrent Neural Network (RNN) has been successfully applied in many sequence\nlearning problems. Such as handwriting recognition, image description, natural\nlanguage processing and video motion analysis. After years of development,\nresearchers have improved the internal structure of the RNN and introduced many\nvariants. Among others, Gated Recurrent Unit (GRU) is one of the most widely\nused RNN model. However, GRU lacks the capability of adaptively paying\nattention to certain regions or locations, so that it may cause information\nredundancy or loss during leaning. In this paper, we propose a RNN model,\ncalled Recurrent Attention Unit (RAU), which seamlessly integrates the\nattention mechanism into the interior of GRU by adding an attention gate. The\nattention gate can enhance GRU's ability to remember long-term memory and help\nmemory cells quickly discard unimportant content. RAU is capable of extracting\ninformation from the sequential data by adaptively selecting a sequence of\nregions or locations and pay more attention to the selected regions during\nlearning. Extensive experiments on image classification, sentiment\nclassification and language modeling show that RAU consistently outperforms GRU\nand other baseline methods.\n",
+      "similarity": 0.0444841527411876,
+      "distance": 21.479915618896484,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_101091",
+      "title": "Context Uncertainty in Contextual Bandits with Applications to\n  Recommender Systems",
+      "abstract": "  Recurrent neural networks have proven effective in modeling sequential user\nfeedbacks for recommender systems. However, they usually focus solely on item\nrelevance and fail to effectively explore diverse items for users, therefore\nharming the system performance in the long run. To address this problem, we\npropose a new type of recurrent neural networks, dubbed recurrent exploration\nnetworks (REN), to jointly perform representation learning and effective\nexploration in the latent space. REN tries to balance relevance and exploration\nwhile taking into account the uncertainty in the representations. Our\ntheoretical analysis shows that REN can preserve the rate-optimal sublinear\nregret even when there exists uncertainty in the learned representations. Our\nempirical study demonstrates that REN can achieve satisfactory long-term\nrewards on both synthetic and real-world recommendation datasets, outperforming\nstate-of-the-art models.\n",
+      "similarity": 0.0444493956252926,
+      "distance": 21.497493743896484,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_17512",
+      "title": "Neural Dynamic Programming for Musical Self Similarity",
+      "abstract": "  We present a neural sequence model designed specifically for symbolic music.\nThe model is based on a learned edit distance mechanism which generalises a\nclassic recursion from computer sci- ence, leading to a neural dynamic program.\nRe- peated motifs are detected by learning the transfor- mations between them.\nWe represent the arising computational dependencies using a novel data\nstructure, the edit tree; this perspective suggests natural approximations\nwhich afford the scaling up of our otherwise cubic time algorithm. We\ndemonstrate our model on real and synthetic data; in all cases it out-performs\na strong stacked long short-term memory benchmark.\n",
+      "similarity": 0.04441862500409842,
+      "distance": 21.513078689575195,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_56703",
+      "title": "Liquid Time-constant Networks",
+      "abstract": "  We introduce a new class of time-continuous recurrent neural network models.\nInstead of declaring a learning system's dynamics by implicit nonlinearities,\nwe construct networks of linear first-order dynamical systems modulated via\nnonlinear interlinked gates. The resulting models represent dynamical systems\nwith varying (i.e., liquid) time-constants coupled to their hidden state, with\noutputs being computed by numerical differential equation solvers. These neural\nnetworks exhibit stable and bounded behavior, yield superior expressivity\nwithin the family of neural ordinary differential equations, and give rise to\nimproved performance on time-series prediction tasks. To demonstrate these\nproperties, we first take a theoretical approach to find bounds over their\ndynamics and compute their expressive power by the trajectory length measure in\nlatent trajectory space. We then conduct a series of time-series prediction\nexperiments to manifest the approximation capability of Liquid Time-Constant\nNetworks (LTCs) compared to classical and modern RNNs. Code and data are\navailable at https://github.com/raminmh/liquid_time_constant_networks\n",
+      "similarity": 0.04425582461090406,
+      "distance": 21.595895767211914,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_75057",
+      "title": "Fast Classification Learning with Neural Networks and Conceptors for\n  Speech Recognition and Car Driving Maneuvers",
+      "abstract": "  Recurrent neural networks are a powerful means in diverse applications. We\nshow that, together with so-called conceptors, they also allow fast learning,\nin contrast to other deep learning methods. In addition, a relatively small\nnumber of examples suffices to train neural networks with high accuracy. We\ndemonstrate this with two applications, namely speech recognition and detecting\ncar driving maneuvers. We improve the state of the art by application-specific\npreparation techniques: For speech recognition, we use mel frequency cepstral\ncoefficients leading to a compact representation of the frequency spectra, and\ndetecting car driving maneuvers can be done without the commonly used\npolynomial interpolation, as our evaluation suggests.\n",
+      "similarity": 0.0442326829048115,
+      "distance": 21.607717514038086,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_37039",
+      "title": "Properties of the geometry of solutions and capacity of multi-layer\n  neural networks with Rectified Linear Units activations",
+      "abstract": "  Rectified Linear Units (ReLU) have become the main model for the neural units\nin current deep learning systems. This choice has been originally suggested as\na way to compensate for the so called vanishing gradient problem which can\nundercut stochastic gradient descent (SGD) learning in networks composed of\nmultiple layers. Here we provide analytical results on the effects of ReLUs on\nthe capacity and on the geometrical landscape of the solution space in\ntwo-layer neural networks with either binary or real-valued weights. We study\nthe problem of storing an extensive number of random patterns and find that,\nquite unexpectedly, the capacity of the network remains finite as the number of\nneurons in the hidden layer increases, at odds with the case of threshold units\nin which the capacity diverges. Possibly more important, a large deviation\napproach allows us to find that the geometrical landscape of the solution space\nhas a peculiar structure: while the majority of solutions are close in distance\nbut still isolated, there exist rare regions of solutions which are much more\ndense than the similar ones in the case of threshold units. These solutions are\nrobust to perturbations of the weights and can tolerate large perturbations of\nthe inputs. The analytical results are corroborated by numerical findings.\n",
+      "similarity": 0.044226287549656594,
+      "distance": 21.610986709594727,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_76018",
+      "title": "The Uncanny Similarity of Recurrence and Depth",
+      "abstract": "  It is widely believed that deep neural networks contain layer specialization,\nwherein neural networks extract hierarchical features representing edges and\npatterns in shallow layers and complete objects in deeper layers. Unlike common\nfeed-forward models that have distinct filters at each layer, recurrent\nnetworks reuse the same parameters at various depths. In this work, we observe\nthat recurrent models exhibit the same hierarchical behaviors and the same\nperformance benefits with depth as feed-forward networks despite reusing the\nsame filters at every recurrence. By training models of various feed-forward\nand recurrent architectures on several datasets for image classification as\nwell as maze solving, we show that recurrent networks have the ability to\nclosely emulate the behavior of non-recurrent deep models, often doing so with\nfar fewer parameters.\n",
+      "similarity": 0.0442005159345959,
+      "distance": 21.624170303344727,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_8641",
+      "title": "Hierarchical Conflict Propagation: Sequence Learning in a Recurrent Deep\n  Neural Network",
+      "abstract": "  Recurrent neural networks (RNN) are capable of learning to encode and exploit\nactivation history over an arbitrary timescale. However, in practice, state of\nthe art gradient descent based training methods are known to suffer from\ndifficulties in learning long term dependencies. Here, we describe a novel\ntraining method that involves concurrent parallel cloned networks, each sharing\nthe same weights, each trained at different stimulus phase and each maintaining\nindependent activation histories. Training proceeds by recursively performing\nbatch-updates over the parallel clones as activation history is progressively\nincreased. This allows conflicts to propagate hierarchically from short-term\ncontexts towards longer-term contexts until they are resolved. We illustrate\nthe parallel clones method and hierarchical conflict propagation with a\ncharacter-level deep RNN tasked with memorizing a paragraph of Moby Dick (by\nHerman Melville).\n",
+      "similarity": 0.044195575334106556,
+      "distance": 21.626699447631836,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_58449",
+      "title": "Lipschitz Recurrent Neural Networks",
+      "abstract": "  Viewing recurrent neural networks (RNNs) as continuous-time dynamical\nsystems, we propose a recurrent unit that describes the hidden state's\nevolution with two parts: a well-understood linear component plus a Lipschitz\nnonlinearity. This particular functional form facilitates stability analysis of\nthe long-term behavior of the recurrent unit using tools from nonlinear systems\ntheory. In turn, this enables architectural design decisions before\nexperimentation. Sufficient conditions for global stability of the recurrent\nunit are obtained, motivating a novel scheme for constructing hidden-to-hidden\nmatrices. Our experiments demonstrate that the Lipschitz RNN can outperform\nexisting recurrent units on a range of benchmark tasks, including computer\nvision, language modeling and speech prediction tasks. Finally, through\nHessian-based analysis we demonstrate that our Lipschitz recurrent unit is more\nrobust with respect to input and parameter perturbations as compared to other\ncontinuous-time RNNs.\n",
+      "similarity": 0.0441666283369397,
+      "distance": 21.641529083251953,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_58930",
+      "title": "Recurrent Quantum Neural Networks",
+      "abstract": "  Recurrent neural networks are the foundation of many sequence-to-sequence\nmodels in machine learning, such as machine translation and speech synthesis.\nIn contrast, applied quantum computing is in its infancy. Nevertheless there\nalready exist quantum machine learning models such as variational quantum\neigensolvers which have been used successfully e.g. in the context of energy\nminimization tasks. In this work we construct a quantum recurrent neural\nnetwork (QRNN) with demonstrable performance on non-trivial tasks such as\nsequence learning and integer digit classification. The QRNN cell is built from\nparametrized quantum neurons, which, in conjunction with amplitude\namplification, create a nonlinear activation of polynomials of its inputs and\ncell state, and allow the extraction of a probability distribution over\npredicted classes at each step. To study the model's performance, we provide an\nimplementation in pytorch, which allows the relatively efficient optimization\nof parametrized quantum circuits with thousands of parameters. We establish a\nQRNN training setup by benchmarking optimization hyperparameters, and analyse\nsuitable network topologies for simple memorisation and sequence prediction\ntasks from Elman's seminal paper (1990) on temporal structure learning. We then\nproceed to evaluate the QRNN on MNIST classification, both by feeding the QRNN\neach image pixel-by-pixel; and by utilising modern data augmentation as\npreprocessing step. Finally, we analyse to what extent the unitary nature of\nthe network counteracts the vanishing gradient problem that plagues many\nexisting quantum classifiers and classical RNNs.\n",
+      "similarity": 0.04413382172625697,
+      "distance": 21.65835952758789,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_44190",
+      "title": "Eigenvalue Normalized Recurrent Neural Networks for Short Term Memory",
+      "abstract": "  Several variants of recurrent neural networks (RNNs) with orthogonal or\nunitary recurrent matrices have recently been developed to mitigate the\nvanishing/exploding gradient problem and to model long-term dependencies of\nsequences. However, with the eigenvalues of the recurrent matrix on the unit\ncircle, the recurrent state retains all input information which may\nunnecessarily consume model capacity. In this paper, we address this issue by\nproposing an architecture that expands upon an orthogonal/unitary RNN with a\nstate that is generated by a recurrent matrix with eigenvalues in the unit\ndisc. Any input to this state dissipates in time and is replaced with new\ninputs, simulating short-term memory. A gradient descent algorithm is derived\nfor learning such a recurrent matrix. The resulting method, called the\nEigenvalue Normalized RNN (ENRNN), is shown to be highly competitive in several\nexperiments.\n",
+      "similarity": 0.044121620922222736,
+      "distance": 21.66462516784668,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_20857",
+      "title": "Dynamical Isometry and a Mean Field Theory of RNNs: Gating Enables\n  Signal Propagation in Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks have gained widespread use in modeling sequence\ndata across various domains. While many successful recurrent architectures\nemploy a notion of gating, the exact mechanism that enables such remarkable\nperformance is not well understood. We develop a theory for signal propagation\nin recurrent networks after random initialization using a combination of mean\nfield theory and random matrix theory. To simplify our discussion, we introduce\na new RNN cell with a simple gating mechanism that we call the minimalRNN and\ncompare it with vanilla RNNs. Our theory allows us to define a maximum\ntimescale over which RNNs can remember an input. We show that this theory\npredicts trainability for both recurrent architectures. We show that gated\nrecurrent networks feature a much broader, more robust, trainable region than\nvanilla RNNs, which corroborates recent experimental findings. Finally, we\ndevelop a closed-form critical initialization scheme that achieves dynamical\nisometry in both vanilla RNNs and minimalRNNs. We show that this results in\nsignificantly improvement in training dynamics. Finally, we demonstrate that\nthe minimalRNN achieves comparable performance to its more complex\ncounterparts, such as LSTMs or GRUs, on a language modeling task.\n",
+      "similarity": 0.044119148156971495,
+      "distance": 21.665895462036133,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_86848",
+      "title": "Recurrent Parameter Generators",
+      "abstract": "  We present a generic method for recurrently using the same parameters for\nmany different convolution layers to build a deep network. Specifically, for a\nnetwork, we create a recurrent parameter generator (RPG), from which the\nparameters of each convolution layer are generated. Though using recurrent\nmodels to build a deep convolutional neural network (CNN) is not entirely new,\nour method achieves significant performance gain compared to the existing\nworks. We demonstrate how to build a one-layer neural network to achieve\nsimilar performance compared to other traditional CNN models on various\napplications and datasets. Such a method allows us to build an arbitrarily\ncomplex neural network with any amount of parameters. For example, we build a\nResNet34 with model parameters reduced by more than $400$ times, which still\nachieves $41.6\\%$ ImageNet top-1 accuracy. Furthermore, we demonstrate the RPG\ncan be applied at different scales, such as layers, blocks, or even\nsub-networks. Specifically, we use the RPG to build a ResNet18 network with the\nnumber of weights equivalent to one convolutional layer of a conventional\nResNet and show this model can achieve $67.2\\%$ ImageNet top-1 accuracy. The\nproposed method can be viewed as an inverse approach to model compression.\nRather than removing the unused parameters from a large model, it aims to\nsqueeze more information into a small number of parameters. Extensive\nexperiment results are provided to demonstrate the power of the proposed\nrecurrent parameter generator.\n",
+      "similarity": 0.04407670514254008,
+      "distance": 21.687721252441406,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_12432",
+      "title": "Machine Learning on Sequential Data Using a Recurrent Weighted Average",
+      "abstract": "  Recurrent Neural Networks (RNN) are a type of statistical model designed to\nhandle sequential data. The model reads a sequence one symbol at a time. Each\nsymbol is processed based on information collected from the previous symbols.\nWith existing RNN architectures, each symbol is processed using only\ninformation from the previous processing step. To overcome this limitation, we\npropose a new kind of RNN model that computes a recurrent weighted average\n(RWA) over every past processing step. Because the RWA can be computed as a\nrunning average, the computational overhead scales like that of any other RNN\narchitecture. The approach essentially reformulates the attention mechanism\ninto a stand-alone model. The performance of the RWA model is assessed on the\nvariable copy problem, the adding problem, classification of artificial\ngrammar, classification of sequences by length, and classification of the MNIST\nimages (where the pixels are read sequentially one at a time). On almost every\ntask, the RWA model is found to outperform a standard LSTM model.\n",
+      "similarity": 0.04400585493548752,
+      "distance": 21.7242488861084,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_41703",
+      "title": "Deep Independently Recurrent Neural Network (IndRNN)",
+      "abstract": "  Recurrent neural networks (RNNs) are known to be difficult to train due to\nthe gradient vanishing and exploding problems and thus difficult to learn\nlong-term patterns and construct deep networks. To address these problems, this\npaper proposes a new type of RNNs with the recurrent connection formulated as\nHadamard product, referred to as independently recurrent neural network\n(IndRNN), where neurons in the same layer are independent of each other and\nconnected across layers. Due to the better behaved gradient backpropagation,\nIndRNN with regulated recurrent weights effectively addresses the gradient\nvanishing and exploding problems and thus long-term dependencies can be\nlearned. Moreover, an IndRNN can work with non-saturated activation functions\nsuch as ReLU (rectified linear unit) and be still trained robustly. Different\ndeeper IndRNN architectures, including the basic stacked IndRNN, residual\nIndRNN and densely connected IndRNN, have been investigated, all of which can\nbe much deeper than the existing RNNs. Furthermore, IndRNN reduces the\ncomputation at each time step and can be over 10 times faster than the commonly\nused Long short-term memory (LSTM). Experimental results have shown that the\nproposed IndRNN is able to process very long sequences and construct very deep\nnetworks. Better performance has been achieved on various tasks with IndRNNs\ncompared with the traditional RNN, LSTM and the popular Transformer.\n",
+      "similarity": 0.04400129380024953,
+      "distance": 21.726604461669922,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_48065",
+      "title": "Encoding-based Memory Modules for Recurrent Neural Networks",
+      "abstract": "  Learning to solve sequential tasks with recurrent models requires the ability\nto memorize long sequences and to extract task-relevant features from them. In\nthis paper, we study the memorization subtask from the point of view of the\ndesign and training of recurrent neural networks. We propose a new model, the\nLinear Memory Network, which features an encoding-based memorization component\nbuilt with a linear autoencoder for sequences. We extend the memorization\ncomponent with a modular memory that encodes the hidden state sequence at\ndifferent sampling frequencies. Additionally, we provide a specialized training\nalgorithm that initializes the memory to efficiently encode the hidden\nactivations of the network. The experimental results on synthetic and\nreal-world datasets show that specializing the training algorithm to train the\nmemorization component always improves the final performance whenever the\nmemorization of long sequences is necessary to solve the problem.\n",
+      "similarity": 0.04397496850261679,
+      "distance": 21.740209579467773,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_34874",
+      "title": "LSTM Networks Can Perform Dynamic Counting",
+      "abstract": "  In this paper, we systematically assess the ability of standard recurrent\nnetworks to perform dynamic counting and to encode hierarchical\nrepresentations. All the neural models in our experiments are designed to be\nsmall-sized networks both to prevent them from memorizing the training sets and\nto visualize and interpret their behaviour at test time. Our results\ndemonstrate that the Long Short-Term Memory (LSTM) networks can learn to\nrecognize the well-balanced parenthesis language (Dyck-$1$) and the shuffles of\nmultiple Dyck-$1$ languages, each defined over different parenthesis-pairs, by\nemulating simple real-time $k$-counter machines. To the best of our knowledge,\nthis work is the first study to introduce the shuffle languages to analyze the\ncomputational power of neural networks. We also show that a single-layer LSTM\nwith only one hidden unit is practically sufficient for recognizing the\nDyck-$1$ language. However, none of our recurrent networks was able to yield a\ngood performance on the Dyck-$2$ language learning task, which requires a model\nto have a stack-like mechanism for recognition.\n",
+      "similarity": 0.04392198914281885,
+      "distance": 21.76763916015625,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_2388",
+      "title": "Sequence Transduction with Recurrent Neural Networks",
+      "abstract": "  Many machine learning tasks can be expressed as the transformation---or\n\\emph{transduction}---of input sequences into output sequences: speech\nrecognition, machine translation, protein secondary structure prediction and\ntext-to-speech to name but a few. One of the key challenges in sequence\ntransduction is learning to represent both the input and output sequences in a\nway that is invariant to sequential distortions such as shrinking, stretching\nand translating. Recurrent neural networks (RNNs) are a powerful sequence\nlearning architecture that has proven capable of learning such representations.\nHowever RNNs traditionally require a pre-defined alignment between the input\nand output sequences to perform transduction. This is a severe limitation since\n\\emph{finding} the alignment is the most difficult aspect of many sequence\ntransduction problems. Indeed, even determining the length of the output\nsequence is often challenging. This paper introduces an end-to-end,\nprobabilistic sequence transduction system, based entirely on RNNs, that is in\nprinciple able to transform any input sequence into any finite, discrete output\nsequence. Experimental results for phoneme recognition are provided on the\nTIMIT speech corpus.\n",
+      "similarity": 0.04392159543506538,
+      "distance": 21.76784324645996,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_12793",
+      "title": "Position-based Content Attention for Time Series Forecasting with\n  Sequence-to-sequence RNNs",
+      "abstract": "  We propose here an extended attention model for sequence-to-sequence\nrecurrent neural networks (RNNs) designed to capture (pseudo-)periods in time\nseries. This extended attention model can be deployed on top of any RNN and is\nshown to yield state-of-the-art performance for time series forecasting on\nseveral univariate and multivariate time series.\n",
+      "similarity": 0.04389587255488198,
+      "distance": 21.781185150146484,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_8693",
+      "title": "Training Input-Output Recurrent Neural Networks through Spectral Methods",
+      "abstract": "  We consider the problem of training input-output recurrent neural networks\n(RNN) for sequence labeling tasks. We propose a novel spectral approach for\nlearning the network parameters. It is based on decomposition of the\ncross-moment tensor between the output and a non-linear transformation of the\ninput, based on score functions. We guarantee consistent learning with\npolynomial sample and computational complexity under transparent conditions\nsuch as non-degeneracy of model parameters, polynomial activations for the\nneurons, and a Markovian evolution of the input sequence. We also extend our\nresults to Bidirectional RNN which uses both previous and future information to\noutput the label at each time point, and is employed in many NLP tasks such as\nPOS tagging.\n",
+      "similarity": 0.043854151288156305,
+      "distance": 21.802858352661133,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_10305",
+      "title": "Learning to generalize to new compositions in image understanding",
+      "abstract": "  Recurrent neural networks have recently been used for learning to describe\nimages using natural language. However, it has been observed that these models\ngeneralize poorly to scenes that were not observed during training, possibly\ndepending too strongly on the statistics of the text in the training data. Here\nwe propose to describe images using short structured representations, aiming to\ncapture the crux of a description. These structured representations allow us to\ntease-out and evaluate separately two types of generalization: standard\ngeneralization to new images with similar scenes, and generalization to new\ncombinations of known entities. We compare two learning approaches on the\nMS-COCO dataset: a state-of-the-art recurrent network based on an LSTM (Show,\nAttend and Tell), and a simple structured prediction model on top of a deep\nnetwork. We find that the structured model generalizes to new compositions\nsubstantially better than the LSTM, ~7 times the accuracy of predicting\nstructured representations. By providing a concrete method to quantify\ngeneralization for unseen combinations, we argue that structured\nrepresentations and compositional splits are a useful benchmark for image\ncaptioning, and advocate compositional models that capture linguistic and\nvisual structure.\n",
+      "similarity": 0.04375401153686917,
+      "distance": 21.85504722595215,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_19462",
+      "title": "Reconstruction of Simulation-Based Physical Field by Reconstruction\n  Neural Network Method",
+      "abstract": "  A variety of modeling techniques have been developed in the past decade to\nreduce the computational expense and improve the accuracy of modeling. In this\nstudy, a new framework of modeling is suggested. Compared with other popular\nmethods, a distinctive characteristic is \"from image based model to analysis\nbased model (e.g. stress, strain, and deformation)\". In such a framework, a\nreconstruction neural network (ReConNN) model designed for simulation-based\nphysical field's reconstruction is proposed. The ReConNN contains two submodels\nthat are convolutional neural network (CNN) and generative adversarial net-work\n(GAN). The CNN is employed to construct the mapping between contour images of\nphysical field and objective function. Subsequently, the GAN is utilized to\ngenerate more images which are similar to the existing contour images. Finally,\nLagrange polynomial is applied to complete the reconstruction. However, the\nexisting CNN models are commonly applied to the classification tasks, which\nseem to be difficult to handle with regression tasks of images. Meanwhile, the\nexisting GAN architectures are insufficient to generate high-accuracy \"pseudo\ncontour images\". Therefore, a ReConNN model based on a Convolution in\nConvolution (CIC) and a Convolutional AutoEncoder based on Wasserstein\nGenerative Adversarial Network (WGAN-CAE) is suggested. To evaluate the\nperformance of the proposed model representatively, a classical topology\noptimization procedure is considered. Then the ReConNN is utilized to the\nreconstruction of heat transfer process of a pin fin heat sink. It demonstrates\nthat the proposed ReConNN model is proved to be a potential capability to\nreconstruct physical field for multidisciplinary, such as structural\noptimization.\n",
+      "similarity": 0.04373260988392951,
+      "distance": 21.86623191833496,
+      "rank": 100
+    }
+  ]
+}

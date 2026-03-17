@@ -1,0 +1,871 @@
+{
+  "topic": "neural network model compression and quantization",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_33433",
+      "title": "Structured Compression by Weight Encryption for Unstructured Pruning and\n  Quantization",
+      "abstract": "  Model compression techniques, such as pruning and quantization, are becoming\nincreasingly important to reduce the memory footprints and the amount of\ncomputations. Despite model size reduction, achieving performance enhancement\non devices is, however, still challenging mainly due to the irregular\nrepresentations of sparse matrix formats. This paper proposes a new weight\nrepresentation scheme for Sparse Quantized Neural Networks, specifically\nachieved by fine-grained and unstructured pruning method. The representation is\nencrypted in a structured regular format, which can be efficiently decoded\nthrough XOR-gate network during inference in a parallel manner. We demonstrate\nvarious deep learning models that can be compressed and represented by our\nproposed format with fixed and high compression ratio. For example, for\nfully-connected layers of AlexNet on ImageNet dataset, we can represent the\nsparse weights by only 0.28 bits/weight for 1-bit quantization and 91% pruning\nrate with a fixed decoding rate and full memory bandwidth usage. Decoding\nthrough XOR-gate network can be performed without any model accuracy\ndegradation with additional patch data associated with small overhead.\n",
+      "similarity": 0.05851674785869897,
+      "distance": 16.08912467956543,
+      "rank": 1,
+      "hybrid_score": 0.03149801587301587
+    },
+    {
+      "id": "arxiv_27440",
+      "title": "ADMM-NN: An Algorithm-Hardware Co-Design Framework of DNNs Using\n  Alternating Direction Method of Multipliers",
+      "abstract": "  To facilitate efficient embedded and hardware implementations of deep neural\nnetworks (DNNs), two important categories of DNN model compression techniques:\nweight pruning and weight quantization are investigated. The former leverages\nthe redundancy in the number of weights, whereas the latter leverages the\nredundancy in bit representation of weights. However, there lacks a systematic\nframework of joint weight pruning and quantization of DNNs, thereby limiting\nthe available model compression ratio. Moreover, the computation reduction,\nenergy efficiency improvement, and hardware performance overhead need to be\naccounted for besides simply model size reduction.\n  To address these limitations, we present ADMM-NN, the first\nalgorithm-hardware co-optimization framework of DNNs using Alternating\nDirection Method of Multipliers (ADMM), a powerful technique to deal with\nnon-convex optimization problems with possibly combinatorial constraints. The\nfirst part of ADMM-NN is a systematic, joint framework of DNN weight pruning\nand quantization using ADMM. It can be understood as a smart regularization\ntechnique with regularization target dynamically updated in each ADMM\niteration, thereby resulting in higher performance in model compression than\nprior work. The second part is hardware-aware DNN optimizations to facilitate\nhardware-level implementations.\n  Without accuracy loss, we can achieve 85$\\times$ and 24$\\times$ pruning on\nLeNet-5 and AlexNet models, respectively, significantly higher than prior work.\nThe improvement becomes more significant when focusing on computation\nreductions. Combining weight pruning and quantization, we achieve 1,910$\\times$\nand 231$\\times$ reductions in overall model size on these two benchmarks, when\nfocusing on data storage. Highly promising results are also observed on other\nrepresentative DNNs such as VGGNet and ResNet-50.\n",
+      "similarity": 0.059438713604787675,
+      "distance": 15.824051856994629,
+      "rank": 2,
+      "hybrid_score": 0.03128054740957967
+    },
+    {
+      "id": "arxiv_109590",
+      "title": "OPQ: Compressing Deep Neural Networks with One-shot Pruning-Quantization",
+      "abstract": "  As Deep Neural Networks (DNNs) usually are overparameterized and have\nmillions of weight parameters, it is challenging to deploy these large DNN\nmodels on resource-constrained hardware platforms, e.g., smartphones. Numerous\nnetwork compression methods such as pruning and quantization are proposed to\nreduce the model size significantly, of which the key is to find suitable\ncompression allocation (e.g., pruning sparsity and quantization codebook) of\neach layer. Existing solutions obtain the compression allocation in an\niterative/manual fashion while finetuning the compressed model, thus suffering\nfrom the efficiency issue. Different from the prior art, we propose a novel\nOne-shot Pruning-Quantization (OPQ) in this paper, which analytically solves\nthe compression allocation with pre-trained weight parameters only. During\nfinetuning, the compression module is fixed and only weight parameters are\nupdated. To our knowledge, OPQ is the first work that reveals pre-trained model\nis sufficient for solving pruning and quantization simultaneously, without any\ncomplex iterative/manual optimization at the finetuning stage. Furthermore, we\npropose a unified channel-wise quantization method that enforces all channels\nof each layer to share a common codebook, which leads to low bit-rate\nallocation without introducing extra overhead brought by traditional\nchannel-wise quantization. Comprehensive experiments on ImageNet with\nAlexNet/MobileNet-V1/ResNet-50 show that our method improves accuracy and\ntraining efficiency while obtains significantly higher compression rates\ncompared to the state-of-the-art.\n",
+      "similarity": 0.057438493501621855,
+      "distance": 16.409927368164062,
+      "rank": 3,
+      "hybrid_score": 0.030776515151515152
+    },
+    {
+      "id": "arxiv_115885",
+      "title": "OPQ: Compressing Deep Neural Networks with One-shot Pruning-Quantization",
+      "abstract": "As Deep Neural Networks (DNNs) usually are overparameterized and have\nmillions of weight parameters, it is challenging to deploy these large DNN\nmodels on resource-constrained hardware platforms, e.g., smartphones. Numerous\nnetwork compression methods such as pruning and quantization are proposed to\nreduce the model size significantly, of which the key is to find suitable\ncompression allocation (e.g., pruning sparsity and quantization codebook) of\neach layer. Existing solutions obtain the compression allocation in an\niterative/manual fashion while finetuning the compressed model, thus suffering\nfrom the efficiency issue. Different from the prior art, we propose a novel\nOne-shot Pruning-Quantization (OPQ) in this paper, which analytically solves\nthe compression allocation with pre-trained weight parameters only. During\nfinetuning, the compression module is fixed and only weight parameters are\nupdated. To our knowledge, OPQ is the first work that reveals pre-trained model\nis sufficient for solving pruning and quantization simultaneously, without any\ncomplex iterative/manual optimization at the finetuning stage. Furthermore, we\npropose a unified channel-wise quantization method that enforces all channels\nof each layer to share a common codebook, which leads to low bit-rate\nallocation without introducing extra overhead brought by traditional\nchannel-wise quantization. Comprehensive experiments on ImageNet with\nAlexNet/MobileNet-V1/ResNet-50 show that our method improves accuracy and\ntraining efficiency while obtains significantly higher compression rates\ncompared to the state-of-the-art.",
+      "similarity": 0.057438493501621855,
+      "distance": 16.409927368164062,
+      "rank": 4,
+      "hybrid_score": 0.030309988518943745
+    },
+    {
+      "id": "arxiv_36176",
+      "title": "Weight Normalization based Quantization for Deep Neural Network\n  Compression",
+      "abstract": "  With the development of deep neural networks, the size of network models\nbecomes larger and larger. Model compression has become an urgent need for\ndeploying these network models to mobile or embedded devices. Model\nquantization is a representative model compression technique. Although a lot of\nquantization methods have been proposed, many of them suffer from a high\nquantization error caused by a long-tail distribution of network weights. In\nthis paper, we propose a novel quantization method, called weight normalization\nbased quantization (WNQ), for model compression. WNQ adopts weight\nnormalization to avoid the long-tail distribution of network weights and\nsubsequently reduces the quantization error. Experiments on CIFAR-100 and\nImageNet show that WNQ can outperform other baselines to achieve\nstate-of-the-art performance.\n",
+      "similarity": 0.05696381460075851,
+      "distance": 16.555004119873047,
+      "rank": 5,
+      "hybrid_score": 0.029631255487269532
+    },
+    {
+      "id": "arxiv_20266",
+      "title": "Retraining-Based Iterative Weight Quantization for Deep Neural Networks",
+      "abstract": "  Model compression has gained a lot of attention due to its ability to reduce\nhardware resource requirements significantly while maintaining accuracy of\nDNNs. Model compression is especially useful for memory-intensive recurrent\nneural networks because smaller memory footprint is crucial not only for\nreducing storage requirement but also for fast inference operations.\nQuantization is known to be an effective model compression method and\nresearchers are interested in minimizing the number of bits to represent\nparameters. In this work, we introduce an iterative technique to apply\nquantization, presenting high compression ratio without any modifications to\nthe training algorithm. In the proposed technique, weight quantization is\nfollowed by retraining the model with full precision weights. We show that\niterative retraining generates new sets of weights which can be quantized with\ndecreasing quantization loss at each iteration. We also show that quantization\nis efficiently able to leverage pruning, another effective model compression\nmethod. Implementation issues on combining the two methods are also addressed.\nOur experimental results demonstrate that an LSTM model using 1-bit quantized\nweights is sufficient for PTB dataset without any accuracy degradation while\nprevious methods demand at least 2-4 bits for quantized weights.\n",
+      "similarity": 0.06425352769806499,
+      "distance": 14.563347816467285,
+      "rank": 6,
+      "hybrid_score": 0.02738245361196181
+    },
+    {
+      "id": "arxiv_51046",
+      "title": "Kernel Quantization for Efficient Network Compression",
+      "abstract": "  This paper presents a novel network compression framework Kernel Quantization\n(KQ), targeting to efficiently convert any pre-trained full-precision\nconvolutional neural network (CNN) model into a low-precision version without\nsignificant performance loss. Unlike existing methods struggling with weight\nbit-length, KQ has the potential in improving the compression ratio by\nconsidering the convolution kernel as the quantization unit. Inspired by the\nevolution from weight pruning to filter pruning, we propose to quantize in both\nkernel and weight level. Instead of representing each weight parameter with a\nlow-bit index, we learn a kernel codebook and replace all kernels in the\nconvolution layer with corresponding low-bit indexes. Thus, KQ can represent\nthe weight tensor in the convolution layer with low-bit indexes and a kernel\ncodebook with limited size, which enables KQ to achieve significant compression\nratio. Then, we conduct a 6-bit parameter quantization on the kernel codebook\nto further reduce redundancy. Extensive experiments on the ImageNet\nclassification task prove that KQ needs 1.05 and 1.62 bits on average in VGG\nand ResNet18, respectively, to represent each parameter in the convolution\nlayer and achieves the state-of-the-art compression ratio with little accuracy\nloss.\n",
+      "similarity": 0.049809521484184806,
+      "distance": 19.07648277282715,
+      "rank": 7,
+      "hybrid_score": 0.02649445272396092
+    },
+    {
+      "id": "arxiv_43337",
+      "title": "A Programmable Approach to Neural Network Compression",
+      "abstract": "  Deep neural networks (DNNs) frequently contain far more weights, represented\nat a higher precision, than are required for the specific task which they are\ntrained to perform. Consequently, they can often be compressed using techniques\nsuch as weight pruning and quantization that reduce both the model size and\ninference time without appreciable loss in accuracy. However, finding the best\ncompression strategy and corresponding target sparsity for a given DNN,\nhardware platform, and optimization objective currently requires expensive,\nfrequently manual, trial-and-error experimentation. In this paper, we introduce\na programmable system for model compression called Condensa. Users\nprogrammatically compose simple operators, in Python, to build more complex and\npractically interesting compression strategies. Given a strategy and\nuser-provided objective (such as minimization of running time), Condensa uses a\nnovel Bayesian optimization-based algorithm to automatically infer desirable\nsparsities. Our experiments on four real-world DNNs demonstrate memory\nfootprint and hardware runtime throughput improvements of 188x and 2.59x,\nrespectively, using at most ten samples per search. We have released a\nreference implementation of Condensa at https://github.com/NVlabs/condensa.\n",
+      "similarity": 0.051836351966108946,
+      "distance": 18.291481018066406,
+      "rank": 8,
+      "hybrid_score": 0.023973585989089864
+    },
+    {
+      "id": "arxiv_16142",
+      "title": "Weightless: Lossy Weight Encoding For Deep Neural Network Compression",
+      "abstract": "  The large memory requirements of deep neural networks limit their deployment\nand adoption on many devices. Model compression methods effectively reduce the\nmemory requirements of these models, usually through applying transformations\nsuch as weight pruning or quantization. In this paper, we present a novel\nscheme for lossy weight encoding which complements conventional compression\ntechniques. The encoding is based on the Bloomier filter, a probabilistic data\nstructure that can save space at the cost of introducing random errors.\nLeveraging the ability of neural networks to tolerate these imperfections and\nby re-training around the errors, the proposed technique, Weightless, can\ncompress DNN weights by up to 496x with the same model accuracy. This results\nin up to a 1.51x improvement over the state-of-the-art.\n",
+      "similarity": 0.05613189401995892,
+      "distance": 16.815183639526367,
+      "rank": 9,
+      "hybrid_score": 0.02363150867823765
+    },
+    {
+      "id": "arxiv_30615",
+      "title": "Progressive DNN Compression: A Key to Achieve Ultra-High Weight Pruning\n  and Quantization Rates using ADMM",
+      "abstract": "  Weight pruning and weight quantization are two important categories of DNN\nmodel compression. Prior work on these techniques are mainly based on\nheuristics. A recent work developed a systematic frame-work of DNN weight\npruning using the advanced optimization technique ADMM (Alternating Direction\nMethods of Multipliers), achieving one of state-of-art in weight pruning\nresults. In this work, we first extend such one-shot ADMM-based framework to\nguarantee solution feasibility and provide fast convergence rate, and\ngeneralize to weight quantization as well. We have further developed a\nmulti-step, progressive DNN weight pruning and quantization framework, with\ndual benefits of (i) achieving further weight pruning/quantization thanks to\nthe special property of ADMM regularization, and (ii) reducing the search space\nwithin each step. Extensive experimental results demonstrate the superior\nperformance compared with prior work. Some highlights: (i) we achieve 246x,36x,\nand 8x weight pruning on LeNet-5, AlexNet, and ResNet-50 models, respectively,\nwith (almost) zero accuracy loss; (ii) even a significant 61x weight pruning in\nAlexNet (ImageNet) results in only minor degradation in actual accuracy\ncompared with prior work; (iii) we are among the first to derive notable weight\npruning results for ResNet and MobileNet models; (iv) we derive the first\nlossless, fully binarized (for all layers) LeNet-5 for MNIST and VGG-16 for\nCIFAR-10; and (v) we derive the first fully binarized (for all layers) ResNet\nfor ImageNet with reasonable accuracy loss.\n",
+      "similarity": 0.050332830217516146,
+      "distance": 18.867748260498047,
+      "rank": 10,
+      "hybrid_score": 0.023064687168610817
+    },
+    {
+      "id": "arxiv_53649",
+      "title": "Automatic low-bit hybrid quantization of neural networks through meta\n  learning",
+      "abstract": "  Model quantization is a widely used technique to compress and accelerate deep\nneural network (DNN) inference, especially when deploying to edge or IoT\ndevices with limited computation capacity and power consumption budget. The\nuniform bit width quantization across all the layers is usually sub-optimal and\nthe exploration of hybrid quantization for different layers is vital for\nefficient deep compression. In this paper, we employ the meta learning method\nto automatically realize low-bit hybrid quantization of neural networks. A\nMetaQuantNet, together with a Quantization function, are trained to generate\nthe quantized weights for the target DNN. Then, we apply a genetic algorithm to\nsearch the best hybrid quantization policy that meets compression constraints.\nWith the best searched quantization policy, we subsequently retrain or finetune\nto further improve the performance of the quantized target network. Extensive\nexperiments demonstrate the performance of searched hybrid quantization scheme\nsurpass that of uniform bitwidth counterpart. Compared to the existing\nreinforcement learning (RL) based hybrid quantization search approach that\nrelies on tedious explorations, our meta learning approach is more efficient\nand effective for any compression requirements since the MetaQuantNet only\nneeds be trained once.\n",
+      "similarity": 0.04862518712500224,
+      "distance": 19.565473556518555,
+      "rank": 11,
+      "hybrid_score": 0.02303921568627451
+    },
+    {
+      "id": "arxiv_36992",
+      "title": "Learning Multimodal Fixed-Point Weights using Gradient Descent",
+      "abstract": "  Due to their high computational complexity, deep neural networks are still\nlimited to powerful processing units. To promote a reduced model complexity by\ndint of low-bit fixed-point quantization, we propose a gradient-based\noptimization strategy to generate a symmetric mixture of Gaussian modes (SGM)\nwhere each mode belongs to a particular quantization stage. We achieve 2-bit\nstate-of-the-art performance and illustrate the model's ability for\nself-dependent weight adaptation during training.\n",
+      "similarity": 0.04972024019513009,
+      "distance": 19.112533569335938,
+      "rank": 12,
+      "hybrid_score": 0.022559217947111167
+    },
+    {
+      "id": "arxiv_84472",
+      "title": "Efficient Micro-Structured Weight Unification and Pruning for Neural\n  Network Compression",
+      "abstract": "  Compressing Deep Neural Network (DNN) models to alleviate the storage and\ncomputation requirements is essential for practical applications, especially\nfor resource limited devices. Although capable of reducing a reasonable amount\nof model parameters, previous unstructured or structured weight pruning methods\ncan hardly truly accelerate inference, either due to the poor hardware\ncompatibility of the unstructured sparsity or due to the low sparse rate of the\nstructurally pruned network. Aiming at reducing both storage and computation,\nas well as preserving the original task performance, we propose a generalized\nweight unification framework at a hardware compatible micro-structured level to\nachieve high amount of compression and acceleration. Weight coefficients of a\nselected micro-structured block are unified to reduce the storage and\ncomputation of the block without changing the neuron connections, which turns\nto a micro-structured pruning special case when all unified coefficients are\nset to zero, where neuron connections (hence storage and computation) are\ncompletely removed. In addition, we developed an effective training framework\nbased on the alternating direction method of multipliers (ADMM), which converts\nour complex constrained optimization into separately solvable subproblems.\nThrough iteratively optimizing the subproblems, the desired micro-structure can\nbe ensured with high compression ratio and low performance degradation. We\nextensively evaluated our method using a variety of benchmark models and\ndatasets for different applications. Experimental results demonstrate\nstate-of-the-art performance.\n",
+      "similarity": 0.051001423169748254,
+      "distance": 18.607295989990234,
+      "rank": 13,
+      "hybrid_score": 0.02180353122407868
+    },
+    {
+      "id": "arxiv_25262",
+      "title": "A Unified Framework of DNN Weight Pruning and Weight\n  Clustering/Quantization Using ADMM",
+      "abstract": "  Many model compression techniques of Deep Neural Networks (DNNs) have been\ninvestigated, including weight pruning, weight clustering and quantization,\netc. Weight pruning leverages the redundancy in the number of weights in DNNs,\nwhile weight clustering/quantization leverages the redundancy in the number of\nbit representations of weights. They can be effectively combined in order to\nexploit the maximum degree of redundancy. However, there lacks a systematic\ninvestigation in literature towards this direction.\n  In this paper, we fill this void and develop a unified, systematic framework\nof DNN weight pruning and clustering/quantization using Alternating Direction\nMethod of Multipliers (ADMM), a powerful technique in optimization theory to\ndeal with non-convex optimization problems. Both DNN weight pruning and\nclustering/quantization, as well as their combinations, can be solved in a\nunified manner. For further performance improvement in this framework, we adopt\nmultiple techniques including iterative weight quantization and retraining,\njoint weight clustering training and centroid updating, weight clustering\nretraining, etc. The proposed framework achieves significant improvements both\nin individual weight pruning and clustering/quantization problems, as well as\ntheir combinations. For weight pruning alone, we achieve 167x weight reduction\nin LeNet-5, 24.7x in AlexNet, and 23.4x in VGGNet, without any accuracy loss.\nFor the combination of DNN weight pruning and clustering/quantization, we\nachieve 1,910x and 210x storage reduction of weight data on LeNet-5 and\nAlexNet, respectively, without accuracy loss. Our codes and models are released\nat the link http://bit.ly/2D3F0np\n",
+      "similarity": 0.04706229159558464,
+      "distance": 20.24843406677246,
+      "rank": 14,
+      "hybrid_score": 0.020691609977324263
+    },
+    {
+      "id": "arxiv_35506",
+      "title": "Joint Regularization on Activations and Weights for Efficient Neural\n  Network Pruning",
+      "abstract": "  With the rapid scaling up of deep neural networks (DNNs), extensive research\nstudies on network model compression such as weight pruning have been performed\nfor improving deployment efficiency. This work aims to advance the compression\nbeyond the weights to neuron activations. We propose the joint regularization\ntechnique which simultaneously regulates the distribution of weights and\nactivations. By distinguishing and leveraging the significance difference among\nneuron responses and connections during learning, the jointly pruned network,\nnamely \\textit{JPnet}, optimizes the sparsity of activations and weights for\nimproving execution efficiency. The derived deep sparsification of JPnet\nreveals more optimization space for the existing DNN accelerators dedicated for\nsparse matrix operations. We thoroughly evaluate the effectiveness of joint\nregularization through various network models with different activation\nfunctions and on different datasets. With $0.4\\%$ degradation constraint on\ninference accuracy, a JPnet can save $72.3\\% \\sim 98.8\\%$ of computation cost\ncompared to the original dense models, with up to $5.2\\times$ and $12.3\\times$\nreductions in activation and weight numbers, respectively.\n",
+      "similarity": 0.0504298126561239,
+      "distance": 18.829540252685547,
+      "rank": 15,
+      "hybrid_score": 0.020422973253161933
+    },
+    {
+      "id": "arxiv_41659",
+      "title": "Automatic Neural Network Compression by Sparsity-Quantization Joint\n  Learning: A Constrained Optimization-based Approach",
+      "abstract": "  Deep Neural Networks (DNNs) are applied in a wide range of usecases. There is\nan increased demand for deploying DNNs on devices that do not have abundant\nresources such as memory and computation units. Recently, network compression\nthrough a variety of techniques such as pruning and quantization have been\nproposed to reduce the resource requirement. A key parameter that all existing\ncompression techniques are sensitive to is the compression ratio (e.g., pruning\nsparsity, quantization bitwidth) of each layer. Traditional solutions treat the\ncompression ratios of each layer as hyper-parameters, and tune them using human\nheuristic. Recent researchers start using black-box hyper-parameter\noptimizations, but they will introduce new hyper-parameters and have efficiency\nissue. In this paper, we propose a framework to jointly prune and quantize the\nDNNs automatically according to a target model size without using any\nhyper-parameters to manually set the compression ratio for each layer. In the\nexperiments, we show that our framework can compress the weights data of\nResNet-50 to be 836$\\times$ smaller without accuracy loss on CIFAR-10, and\ncompress AlexNet to be 205$\\times$ smaller without accuracy loss on ImageNet\nclassification.\n",
+      "similarity": 0.04982767100439316,
+      "distance": 19.069169998168945,
+      "rank": 16,
+      "hybrid_score": 0.02020408163265306
+    },
+    {
+      "id": "arxiv_43768",
+      "title": "What Do Compressed Deep Neural Networks Forget?",
+      "abstract": "  Deep neural network pruning and quantization techniques have demonstrated it\nis possible to achieve high levels of compression with surprisingly little\ndegradation to test set accuracy. However, this measure of performance conceals\nsignificant differences in how different classes and images are impacted by\nmodel compression techniques. We find that models with radically different\nnumbers of weights have comparable top-line performance metrics but diverge\nconsiderably in behavior on a narrow subset of the dataset. This small subset\nof data points, which we term Pruning Identified Exemplars (PIEs) are\nsystematically more impacted by the introduction of sparsity. Compression\ndisproportionately impacts model performance on the underrepresented long-tail\nof the data distribution. PIEs over-index on atypical or noisy images that are\nfar more challenging for both humans and algorithms to classify. Our work\nprovides intuition into the role of capacity in deep neural networks and the\ntrade-offs incurred by compression. An understanding of this disparate impact\nis critical given the widespread deployment of compressed models in the wild.\n",
+      "similarity": 0.05161978377678004,
+      "distance": 18.372417449951172,
+      "rank": 17,
+      "hybrid_score": 0.0198292220113852
+    },
+    {
+      "id": "arxiv_71028",
+      "title": "Mix and Match: A Novel FPGA-Centric Deep Neural Network Quantization\n  Framework",
+      "abstract": "  Deep Neural Networks (DNNs) have achieved extraordinary performance in\nvarious application domains. To support diverse DNN models, efficient\nimplementations of DNN inference on edge-computing platforms, e.g., ASICs,\nFPGAs, and embedded systems, are extensively investigated. Due to the huge\nmodel size and computation amount, model compression is a critical step to\ndeploy DNN models on edge devices. This paper focuses on weight quantization, a\nhardware-friendly model compression approach that is complementary to weight\npruning. Unlike existing methods that use the same quantization scheme for all\nweights, we propose the first solution that applies different quantization\nschemes for different rows of the weight matrix. It is motivated by (1) the\ndistribution of the weights in the different rows are not the same; and (2) the\npotential of achieving better utilization of heterogeneous FPGA hardware\nresources. To achieve that, we first propose a hardware-friendly quantization\nscheme named sum-of-power-of-2 (SP2) suitable for Gaussian-like weight\ndistribution, in which the multiplication arithmetic can be replaced with logic\nshifter and adder, thereby enabling highly efficient implementations with the\nFPGA LUT resources. In contrast, the existing fixed-point quantization is\nsuitable for Uniform-like weight distribution and can be implemented\nefficiently by DSP. Then to fully explore the resources, we propose an\nFPGA-centric mixed scheme quantization (MSQ) with an ensemble of the proposed\nSP2 and the fixed-point schemes. Combining the two schemes can maintain, or\neven increase accuracy due to better matching with weight distributions.\n",
+      "similarity": 0.048409968970004706,
+      "distance": 19.656902313232422,
+      "rank": 18,
+      "hybrid_score": 0.018526315789473682
+    },
+    {
+      "id": "arxiv_37841",
+      "title": "GDRQ: Group-based Distribution Reshaping for Quantization",
+      "abstract": "  Low-bit quantization is challenging to maintain high performance with limited\nmodel capacity (e.g., 4-bit for both weights and activations). Naturally, the\ndistribution of both weights and activations in deep neural network are\nGaussian-like. Nevertheless, due to the limited bitwidth of low-bit model,\nuniform-like distributed weights and activations have been proved to be more\nfriendly to quantization while preserving accuracy~\\cite{Han2015Learning}.\nMotivated by this, we propose Scale-Clip, a Distribution Reshaping technique\nthat can reshape weights or activations into a uniform-like distribution in a\ndynamic manner. Furthermore, to increase the model capability for a low-bit\nmodel, a novel Group-based Quantization algorithm is proposed to split the\nfilters into several groups. Different groups can learn different quantization\nparameters, which can be elegantly merged in to batch normalization layer\nwithout extra computational cost in the inference stage. Finally, we integrate\nScale-Clip technique with Group-based Quantization algorithm and propose the\nGroup-based Distribution Reshaping Quantization (GDQR) framework to further\nimprove the quantization performance. Experiments on various networks (e.g.\nVGGNet and ResNet) and vision tasks (e.g. classification, detection and\nsegmentation) demonstrate that our framework achieves good performance.\n",
+      "similarity": 0.04711115224582826,
+      "distance": 20.226396560668945,
+      "rank": 19,
+      "hybrid_score": 0.018260188087774295
+    },
+    {
+      "id": "arxiv_24358",
+      "title": "Rate Distortion For Model Compression: From Theory To Practice",
+      "abstract": "  The enormous size of modern deep neural networks makes it challenging to\ndeploy those models in memory and communication limited scenarios. Thus,\ncompressing a trained model without a significant loss in performance has\nbecome an increasingly important task. Tremendous advances has been made\nrecently, where the main technical building blocks are parameter pruning,\nparameter sharing (quantization), and low-rank factorization. In this paper, we\npropose principled approaches to improve upon the common heuristics used in\nthose building blocks, namely pruning and quantization.\n  We first study the fundamental limit for model compression via the rate\ndistortion theory. We bring the rate distortion function from data compression\nto model compression to quantify this fundamental limit. We prove a lower bound\nfor the rate distortion function and prove its achievability for linear models.\nAlthough this achievable compression scheme is intractable in practice, this\nanalysis motivates a novel model compression framework. This framework provides\na new objective function in model compression, which can be applied together\nwith other classes of model compressor such as pruning or quantization.\nTheoretically, we prove that the proposed scheme is optimal for compressing\none-hidden-layer ReLU neural networks. Empirically, we show that the proposed\nscheme improves upon the baseline in the compression-accuracy tradeoff.\n",
+      "similarity": 0.050860535725129906,
+      "distance": 18.661609649658203,
+      "rank": 20,
+      "hybrid_score": 0.01816635745207174
+    },
+    {
+      "id": "arxiv_100569",
+      "title": "Bit-serial Weight Pools: Compression and Arbitrary Precision Execution\n  of Neural Networks on Resource Constrained Processors",
+      "abstract": "  Applications of neural networks on edge systems have proliferated in recent\nyears but the ever-increasing model size makes neural networks not able to\ndeploy on resource-constrained microcontrollers efficiently. We propose\nbit-serial weight pools, an end-to-end framework that includes network\ncompression and acceleration of arbitrary sub-byte precision. The framework can\nachieve up to 8x compression compared to 8-bit networks by sharing a pool of\nweights across the entire network. We further propose a bit-serial lookup based\nsoftware implementation that allows runtime-bitwidth tradeoff and is able to\nachieve more than 2.8x speedup and 7.5x storage compression compared to 8-bit\nweight pool networks, with less than 1% accuracy drop.\n",
+      "similarity": 0.048793485292424665,
+      "distance": 19.494539260864258,
+      "rank": 21,
+      "hybrid_score": 0.01779500158177792
+    },
+    {
+      "id": "arxiv_36955",
+      "title": "An Inter-Layer Weight Prediction and Quantization for Deep Neural\n  Networks based on a Smoothly Varying Weight Hypothesis",
+      "abstract": "  Due to a resource-constrained environment, network compression has become an\nimportant part of deep neural networks research. In this paper, we propose a\nnew compression method, \\textit{Inter-Layer Weight Prediction} (ILWP) and\nquantization method which quantize the predicted residuals between the weights\nin all convolution layers based on an inter-frame prediction method in\nconventional video coding schemes. Furthermore, we found a phenomenon\n\\textit{Smoothly Varying Weight Hypothesis} (SVWH) which is that the weights in\nadjacent convolution layers share strong similarity in shapes and values, i.e.,\nthe weights tend to vary smoothly along with the layers. Based on SVWH, we\npropose a second ILWP and quantization method which quantize the predicted\nresiduals between the weights in adjacent convolution layers. Since the\npredicted weight residuals tend to follow Laplace distributions with very low\nvariance, the weight quantization can more effectively be applied, thus\nproducing more zero weights and enhancing the weight compression ratio. In\naddition, we propose a new \\textit{inter-layer loss} for eliminating\nnon-texture bits, which enabled us to more effectively store only texture bits.\nThat is, the proposed loss regularizes the weights such that the collocated\nweights between the adjacent two layers have the same values. Finally, we\npropose an ILWP with an inter-layer loss and quantization method. Our\ncomprehensive experiments show that the proposed method achieves a much higher\nweight compression rate at the same accuracy level compared with the previous\nquantization-based compression methods in deep neural networks.\n",
+      "similarity": 0.04791634088810579,
+      "distance": 19.869707107543945,
+      "rank": 22,
+      "hybrid_score": 0.01747674767476748
+    },
+    {
+      "id": "arxiv_32306",
+      "title": "Toward Extremely Low Bit and Lossless Accuracy in DNNs with Progressive\n  ADMM",
+      "abstract": "  Weight quantization is one of the most important techniques of Deep Neural\nNetworks (DNNs) model compression method. A recent work using systematic\nframework of DNN weight quantization with the advanced optimization algorithm\nADMM (Alternating Direction Methods of Multipliers) achieves one of\nstate-of-art results in weight quantization. In this work, we first extend such\nADMM-based framework to guarantee solution feasibility and we have further\ndeveloped a multi-step, progressive DNN weight quantization framework, with\ndual benefits of (i) achieving further weight quantization thanks to the\nspecial property of ADMM regularization, and (ii) reducing the search space\nwithin each step. Extensive experimental results demonstrate the superior\nperformance compared with prior work. Some highlights: we derive the first\nlossless and fully binarized (for all layers) LeNet-5 for MNIST; And we derive\nthe first fully binarized (for all layers) VGG-16 for CIFAR-10 and ResNet for\nImageNet with reasonable accuracy loss.\n",
+      "similarity": 0.048098064685166975,
+      "distance": 19.790857315063477,
+      "rank": 23,
+      "hybrid_score": 0.01734232565033721
+    },
+    {
+      "id": "arxiv_76654",
+      "title": "SWIS -- Shared Weight bIt Sparsity for Efficient Neural Network\n  Acceleration",
+      "abstract": "  Quantization is spearheading the increase in performance and efficiency of\nneural network computing systems making headway into commodity hardware. We\npresent SWIS - Shared Weight bIt Sparsity, a quantization framework for\nefficient neural network inference acceleration delivering improved performance\nand storage compression through an offline weight decomposition and scheduling\nalgorithm. SWIS can achieve up to 54.3% (19.8%) point accuracy improvement\ncompared to weight truncation when quantizing MobileNet-v2 to 4 (2) bits\npost-training (with retraining) showing the strength of leveraging shared\nbit-sparsity in weights. SWIS accelerator gives up to 6x speedup and 1.9x\nenergy improvement overstate of the art bit-serial architectures.\n",
+      "similarity": 0.04929874850903839,
+      "distance": 19.28449058532715,
+      "rank": 24,
+      "hybrid_score": 0.017125292740046837
+    },
+    {
+      "id": "arxiv_17470",
+      "title": "Universal Deep Neural Network Compression",
+      "abstract": "  In this paper, we investigate lossy compression of deep neural networks\n(DNNs) by weight quantization and lossless source coding for memory-efficient\ndeployment. Whereas the previous work addressed non-universal scalar\nquantization and entropy coding of DNN weights, we for the first time introduce\nuniversal DNN compression by universal vector quantization and universal source\ncoding. In particular, we examine universal randomized lattice quantization of\nDNNs, which randomizes DNN weights by uniform random dithering before lattice\nquantization and can perform near-optimally on any source without relying on\nknowledge of its probability distribution. Moreover, we present a method of\nfine-tuning vector quantized DNNs to recover the performance loss after\nquantization. Our experimental results show that the proposed universal DNN\ncompression scheme compresses the 32-layer ResNet (trained on CIFAR-10) and the\nAlexNet (trained on ImageNet) with compression ratios of $47.1$ and $42.5$,\nrespectively.\n",
+      "similarity": 0.04860136025741605,
+      "distance": 19.5755558013916,
+      "rank": 25,
+      "hybrid_score": 0.016811471356925903
+    },
+    {
+      "id": "arxiv_49611",
+      "title": "Post-training Quantization with Multiple Points: Mixed Precision without\n  Mixed Precision",
+      "abstract": "  We consider the post-training quantization problem, which discretizes the\nweights of pre-trained deep neural networks without re-training the model. We\npropose multipoint quantization, a quantization method that approximates a\nfull-precision weight vector using a linear combination of multiple vectors of\nlow-bit numbers; this is in contrast to typical quantization methods that\napproximate each weight using a single low precision number. Computationally,\nwe construct the multipoint quantization with an efficient greedy selection\nprocedure, and adaptively decides the number of low precision points on each\nquantized weight vector based on the error of its output. This allows us to\nachieve higher precision levels for important weights that greatly influence\nthe outputs, yielding an 'effect of mixed precision' but without physical mixed\nprecision implementations (which requires specialized hardware accelerators).\nEmpirically, our method can be implemented by common operands, bringing almost\nno memory and computation overhead. We show that our method outperforms a range\nof state-of-the-art methods on ImageNet classification and it can be\ngeneralized to more challenging tasks like PASCAL VOC object detection.\n",
+      "similarity": 0.04946463193150459,
+      "distance": 19.21646499633789,
+      "rank": 26,
+      "hybrid_score": 0.016807899712865046
+    },
+    {
+      "id": "arxiv_117132",
+      "title": "Online Model Compression for Federated Learning with Large Models",
+      "abstract": "This paper addresses the challenges of training large neural network models\nunder federated learning settings: high on-device memory usage and\ncommunication cost. The proposed Online Model Compression (OMC) provides a\nframework that stores model parameters in a compressed format and decompresses\nthem only when needed. We use quantization as the compression method in this\npaper and propose three methods, (1) using per-variable transformation, (2)\nweight matrices only quantization, and (3) partial parameter quantization, to\nminimize the impact on model accuracy. According to our experiments on two\nrecent neural networks for speech recognition and two different datasets, OMC\ncan reduce memory usage and communication cost of model parameters by up to 59%\nwhile attaining comparable accuracy and training speed when compared with\nfull-precision training.",
+      "similarity": 0.048938026127324855,
+      "distance": 19.43400764465332,
+      "rank": 27,
+      "hybrid_score": 0.016290726817042606
+    },
+    {
+      "id": "arxiv_108340",
+      "title": "Online Model Compression for Federated Learning with Large Models",
+      "abstract": "  This paper addresses the challenges of training large neural network models\nunder federated learning settings: high on-device memory usage and\ncommunication cost. The proposed Online Model Compression (OMC) provides a\nframework that stores model parameters in a compressed format and decompresses\nthem only when needed. We use quantization as the compression method in this\npaper and propose three methods, (1) using per-variable transformation, (2)\nweight matrices only quantization, and (3) partial parameter quantization, to\nminimize the impact on model accuracy. According to our experiments on two\nrecent neural networks for speech recognition and two different datasets, OMC\ncan reduce memory usage and communication cost of model parameters by up to 59%\nwhile attaining comparable accuracy and training speed when compared with\nfull-precision training.\n",
+      "similarity": 0.048938026127324855,
+      "distance": 19.43400764465332,
+      "rank": 28,
+      "hybrid_score": 0.016271409749670618
+    },
+    {
+      "id": "arxiv_96756",
+      "title": "Low-bit Quantization of Recurrent Neural Network Language Models Using\n  Alternating Direction Methods of Multipliers",
+      "abstract": "  The high memory consumption and computational costs of Recurrent neural\nnetwork language models (RNNLMs) limit their wider application on resource\nconstrained devices. In recent years, neural network quantization techniques\nthat are capable of producing extremely low-bit compression, for example,\nbinarized RNNLMs, are gaining increasing research interests. Directly training\nof quantized neural networks is difficult. By formulating quantized RNNLMs\ntraining as an optimization problem, this paper presents a novel method to\ntrain quantized RNNLMs from scratch using alternating direction methods of\nmultipliers (ADMM). This method can also flexibly adjust the trade-off between\nthe compression rate and model performance using tied low-bit quantization\ntables. Experiments on two tasks: Penn Treebank (PTB), and Switchboard (SWBD)\nsuggest the proposed ADMM quantization achieved a model size compression factor\nof up to 31 times over the full precision baseline RNNLMs. Faster convergence\nof 5 times in model training over the baseline binarized RNNLM quantization was\nalso obtained. Index Terms: Language models, Recurrent neural networks,\nQuantization, Alternating direction methods of multipliers.\n",
+      "bm25_score": 38.31389410098963,
+      "rank": 29,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_17563",
+      "title": "On the Universal Approximability and Complexity Bounds of Quantized ReLU\n  Neural Networks",
+      "abstract": "  Compression is a key step to deploy large neural networks on\nresource-constrained platforms. As a popular compression technique,\nquantization constrains the number of distinct weight values and thus reducing\nthe number of bits required to represent and store each weight. In this paper,\nwe study the representation power of quantized neural networks. First, we prove\nthe universal approximability of quantized ReLU networks on a wide class of\nfunctions. Then we provide upper bounds on the number of weights and the memory\nsize for a given approximation error bound and the bit-width of weights for\nfunction-independent and function-dependent structures. Our results reveal\nthat, to attain an approximation error bound of $\\epsilon$, the number of\nweights needed by a quantized network is no more than\n$\\mathcal{O}\\left(\\log^5(1/\\epsilon)\\right)$ times that of an unquantized\nnetwork. This overhead is of much lower order than the lower bound of the\nnumber of weights needed for the error bound, supporting the empirical success\nof various quantization techniques. To the best of our knowledge, this is the\nfirst in-depth study on the complexity bounds of quantized neural networks.\n",
+      "similarity": 0.058696014076618244,
+      "distance": 16.03693199157715,
+      "rank": 30,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_96121",
+      "title": "Toward Compact Parameter Representations for Architecture-Agnostic\n  Neural Network Compression",
+      "abstract": "  This paper investigates deep neural network (DNN) compression from the\nperspective of compactly representing and storing trained parameters. We\nexplore the previously overlooked opportunity of cross-layer\narchitecture-agnostic representation sharing for DNN parameters. To do this, we\ndecouple feedforward parameters from DNN architectures and leverage additive\nquantization, an extreme lossy compression method invented for image\ndescriptors, to compactly represent the parameters. The representations are\nthen finetuned on task objectives to improve task accuracy. We conduct\nextensive experiments on MobileNet-v2, VGG-11, ResNet-50, Feature Pyramid\nNetworks, and pruned DNNs trained for classification, detection, and\nsegmentation tasks. The conceptually simple scheme consistently outperforms\niterative unstructured pruning. Applied to ResNet-50 with 76.1% top-1 accuracy\non the ILSVRC12 classification challenge, it achieves a $7.2\\times$ compression\nratio with no accuracy loss and a $15.3\\times$ compression ratio at 74.79%\naccuracy. Further analyses suggest that representation sharing can frequently\nhappen across network layers and that learning shared representations for an\nentire DNN can achieve better accuracy at the same compression ratio than\ncompressing the model as multiple separate parts. We release PyTorch code to\nfacilitate DNN deployment on resource-constrained devices and spur future\nresearch on efficient representations and storage of DNN parameters.\n",
+      "similarity": 0.04946673675007895,
+      "distance": 19.215604782104492,
+      "rank": 31,
+      "hybrid_score": 0.015710872162485064
+    },
+    {
+      "id": "arxiv_73124",
+      "title": "Activation Density based Mixed-Precision Quantization for Energy\n  Efficient Neural Networks",
+      "abstract": "  As neural networks gain widespread adoption in embedded devices, there is a\nneed for model compression techniques to facilitate deployment in\nresource-constrained environments. Quantization is one of the go-to methods\nyielding state-of-the-art model compression. Most approaches take a fully\ntrained model, apply different heuristics to determine the optimal\nbit-precision for different layers of the network, and retrain the network to\nregain any drop in accuracy. Based on Activation Density (AD)-the proportion of\nnon-zero activations in a layer-we propose an in-training quantization method.\nOur method calculates bit-width for each layer during training yielding a mixed\nprecision model with competitive accuracy. Since we train lower precision\nmodels during training, our approach yields the final quantized model at lower\ntraining complexity and also eliminates the need for re-training. We run\nexperiments on benchmark datasets like CIFAR-10, CIFAR-100, TinyImagenet on\nVGG19/ResNet18 architectures and report the accuracy and energy estimates for\nthe same. We achieve ~4.5x benefit in terms of estimated\nmultiply-and-accumulate (MAC) reduction while reducing the training complexity\nby 50% in our experiments. To further evaluate the energy benefits of our\nproposed method, we develop a mixed-precision scalable Process In Memory (PIM)\nhardware accelerator platform. The hardware platform incorporates shift-add\nfunctionality for handling multi-bit precision neural network models.\nEvaluating the quantized models obtained with our proposed method on the PIM\nplatform yields ~5x energy reduction compared to 16-bit models. Additionally,\nwe find that integrating AD based quantization with AD based pruning (both\nconducted during training) yields up to ~198x and ~44x energy reductions for\nVGG19 and ResNet18 architectures respectively on PIM platform compared to\nbaseline 16-bit precision, unpruned models.\n",
+      "similarity": 0.05774762794784817,
+      "distance": 16.316728591918945,
+      "rank": 32,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_63617",
+      "title": "Transform Quantization for CNN (Convolutional Neural Network)\n  Compression",
+      "abstract": "  In this paper, we compress convolutional neural network (CNN) weights\npost-training via transform quantization. Previous CNN quantization techniques\ntend to ignore the joint statistics of weights and activations, producing\nsub-optimal CNN performance at a given quantization bit-rate, or consider their\njoint statistics during training only and do not facilitate efficient\ncompression of already trained CNN models. We optimally transform (decorrelate)\nand quantize the weights post-training using a rate-distortion framework to\nimprove compression at any given quantization bit-rate. Transform quantization\nunifies quantization and dimensionality reduction (decorrelation) techniques in\na single framework to facilitate low bit-rate compression of CNNs and efficient\ninference in the transform domain. We first introduce a theory of rate and\ndistortion for CNN quantization, and pose optimum quantization as a\nrate-distortion optimization problem. We then show that this problem can be\nsolved using optimal bit-depth allocation following decorrelation by the\noptimal End-to-end Learned Transform (ELT) we derive in this paper. Experiments\ndemonstrate that transform quantization advances the state of the art in CNN\ncompression in both retrained and non-retrained quantization scenarios. In\nparticular, we find that transform quantization with retraining is able to\ncompress CNN models such as AlexNet, ResNet and DenseNet to very low bit-rates\n(1-2 bits).\n",
+      "similarity": 0.04869557787035794,
+      "distance": 19.53574562072754,
+      "rank": 33,
+      "hybrid_score": 0.014692669520638444
+    },
+    {
+      "id": "arxiv_49443",
+      "title": "Variational Bayesian Quantization",
+      "abstract": "  We propose a novel algorithm for quantizing continuous latent representations\nin trained models. Our approach applies to deep probabilistic models, such as\nvariational autoencoders (VAEs), and enables both data and model compression.\nUnlike current end-to-end neural compression methods that cater the model to a\nfixed quantization scheme, our algorithm separates model design and training\nfrom quantization. Consequently, our algorithm enables \"plug-and-play\"\ncompression with variable rate-distortion trade-off, using a single trained\nmodel. Our algorithm can be seen as a novel extension of arithmetic coding to\nthe continuous domain, and uses adaptive quantization accuracy based on\nestimates of posterior uncertainty. Our experimental results demonstrate the\nimportance of taking into account posterior uncertainties, and show that image\ncompression with the proposed algorithm outperforms JPEG over a wide range of\nbit rates using only a single standard VAE. Further experiments on Bayesian\nneural word embeddings demonstrate the versatility of the proposed method.\n",
+      "similarity": 0.056603922289230314,
+      "distance": 16.6666202545166,
+      "rank": 34,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_60976",
+      "title": "Differentiable Joint Pruning and Quantization for Hardware Efficiency",
+      "abstract": "  We present a differentiable joint pruning and quantization (DJPQ) scheme. We\nframe neural network compression as a joint gradient-based optimization\nproblem, trading off between model pruning and quantization automatically for\nhardware efficiency. DJPQ incorporates variational information bottleneck based\nstructured pruning and mixed-bit precision quantization into a single\ndifferentiable loss function. In contrast to previous works which consider\npruning and quantization separately, our method enables users to find the\noptimal trade-off between both in a single training procedure. To utilize the\nmethod for more efficient hardware inference, we extend DJPQ to integrate\nstructured pruning with power-of-two bit-restricted quantization. We show that\nDJPQ significantly reduces the number of Bit-Operations (BOPs) for several\nnetworks while maintaining the top-1 accuracy of original floating-point models\n(e.g., 53x BOPs reduction in ResNet18 on ImageNet, 43x in MobileNetV2).\nCompared to the conventional two-stage approach, which optimizes pruning and\nquantization independently, our scheme outperforms in terms of both accuracy\nand BOPs. Even when considering bit-restricted quantization, DJPQ achieves\nlarger compression ratios and better accuracy than the two-stage approach.\n",
+      "bm25_score": 31.905343237784958,
+      "rank": 35,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_18370",
+      "title": "Deep Neural Network Compression with Single and Multiple Level\n  Quantization",
+      "abstract": "  Network quantization is an effective solution to compress deep neural\nnetworks for practical usage. Existing network quantization methods cannot\nsufficiently exploit the depth information to generate low-bit compressed\nnetwork. In this paper, we propose two novel network quantization approaches,\nsingle-level network quantization (SLQ) for high-bit quantization and\nmulti-level network quantization (MLQ) for extremely low-bit quantization\n(ternary).We are the first to consider the network quantization from both width\nand depth level. In the width level, parameters are divided into two parts: one\nfor quantization and the other for re-training to eliminate the quantization\nloss. SLQ leverages the distribution of the parameters to improve the width\nlevel. In the depth level, we introduce incremental layer compensation to\nquantize layers iteratively which decreases the quantization loss in each\niteration. The proposed approaches are validated with extensive experiments\nbased on the state-of-the-art neural networks including AlexNet, VGG-16,\nGoogleNet and ResNet-18. Both SLQ and MLQ achieve impressive results.\n",
+      "bm25_score": 31.536131717014598,
+      "rank": 36,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_74644",
+      "title": "GNN-RL Compression: Topology-Aware Network Pruning using Multi-stage\n  Graph Embedding and Reinforcement Learning",
+      "abstract": "  Model compression is an essential technique for deploying deep neural\nnetworks (DNNs) on power and memory-constrained resources. However, existing\nmodel-compression methods often rely on human expertise and focus on\nparameters' local importance, ignoring the rich topology information within\nDNNs. In this paper, we propose a novel multi-stage graph embedding technique\nbased on graph neural networks (GNNs) to identify the DNNs' topology and use\nreinforcement learning (RL) to find a suitable compression policy. We performed\nresource-constrained (i.e., FLOPs) channel pruning and compared our approach\nwith state-of-the-art compression methods using over-parameterized DNNs (e.g.,\nResNet and VGG-16) and mobile-friendly DNNs (e.g., MobileNet and ShuffleNet).\nWe evaluated our method on various models from typical to mobile-friendly\nnetworks, such as ResNet family, VGG-16, MobileNet-v1/v2, and ShuffleNet. The\nresults demonstrate that our method can prune dense networks (e.g., VGG-16) by\nup to 80% of their original FLOPs. More importantly, our method outperformed\nstate-of-the-art methods and achieved a higher accuracy by up to 1.84% for\nShuffleNet-v1. Furthermore, following our approach, the pruned VGG-16 achieved\na noticeable 1.38$\\times$ speed up and 141 MB GPU memory reduction.\n",
+      "similarity": 0.05504564231272583,
+      "distance": 17.1667423248291,
+      "rank": 37,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_38797",
+      "title": "Tiny but Accurate: A Pruned, Quantized and Optimized Memristor Crossbar\n  Framework for Ultra Efficient DNN Implementation",
+      "abstract": "  The state-of-art DNN structures involve intensive computation and high memory\nstorage. To mitigate the challenges, the memristor crossbar array has emerged\nas an intrinsically suitable matrix computation and low-power acceleration\nframework for DNN applications. However, the high accuracy solution for extreme\nmodel compression on memristor crossbar array architecture is still waiting for\nunraveling. In this paper, we propose a memristor-based DNN framework which\ncombines both structured weight pruning and quantization by incorporating\nalternating direction method of multipliers (ADMM) algorithm for better pruning\nand quantization performance. We also discover the non-optimality of the ADMM\nsolution in weight pruning and the unused data path in a structured pruned\nmodel. Motivated by these discoveries, we design a software-hardware\nco-optimization framework which contains the first proposed Network\nPurification and Unused Path Removal algorithms targeting on post-processing a\nstructured pruned model after ADMM steps. By taking memristor hardware\nconstraints into our whole framework, we achieve extreme high compression ratio\non the state-of-art neural network structures with minimum accuracy loss. For\nquantizing structured pruned model, our framework achieves nearly no accuracy\nloss after quantizing weights to 8-bit memristor weight representation. We\nshare our models at anonymous link https://bit.ly/2VnMUy0.\n",
+      "bm25_score": 31.284239987483105,
+      "rank": 38,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_36610",
+      "title": "Data-Independent Neural Pruning via Coresets",
+      "abstract": "  Previous work showed empirically that large neural networks can be\nsignificantly reduced in size while preserving their accuracy. Model\ncompression became a central research topic, as it is crucial for deployment of\nneural networks on devices with limited computational and memory resources. The\nmajority of the compression methods are based on heuristics and offer no\nworst-case guarantees on the trade-off between the compression rate and the\napproximation error for an arbitrarily new sample. We propose the first\nefficient, data-independent neural pruning algorithm with a provable trade-off\nbetween its compression rate and the approximation error for any future test\nsample. Our method is based on the coreset framework, which finds a small\nweighted subset of points that provably approximates the original inputs.\nSpecifically, we approximate the output of a layer of neurons by a coreset of\nneurons in the previous layer and discard the rest. We apply this framework in\na layer-by-layer fashion from the top to the bottom. Unlike previous works, our\ncoreset is data independent, meaning that it provably guarantees the accuracy\nof the function for any input $x\\in \\mathbb{R}^d$, including an adversarial\none. We demonstrate the effectiveness of our method on popular network\narchitectures. In particular, our coresets yield 90\\% compression of the\nLeNet-300-100 architecture on MNIST while improving the accuracy.\n",
+      "similarity": 0.054728571181026385,
+      "distance": 17.271991729736328,
+      "rank": 39,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_100868",
+      "title": "SPDY: Accurate Pruning with Speedup Guarantees",
+      "abstract": "  The recent focus on the efficiency of deep neural networks (DNNs) has led to\nsignificant work on model compression approaches, of which weight pruning is\none of the most popular. At the same time, there is rapidly-growing\ncomputational support for efficiently executing the unstructured-sparse models\nobtained via pruning. Yet, most existing pruning methods minimize just the\nnumber of remaining weights, i.e. the size of the model, rather than optimizing\nfor inference time. We address this gap by introducing SPDY, a new compression\nmethod which automatically determines layer-wise sparsity targets achieving a\ndesired inference speedup on a given system, while minimizing accuracy loss.\nSPDY is composed of two new techniques: the first is an efficient dynamic\nprogramming algorithm for solving the speedup-constrained layer-wise\ncompression problem assuming a set of given layer-wise sensitivity scores; the\nsecond is a local search procedure for determining accurate layer-wise\nsensitivity scores. Experiments across popular vision and language models show\nthat SPDY guarantees speedups while recovering higher accuracy relative to\nexisting strategies, both for one-shot and gradual pruning scenarios, and is\ncompatible with most existing pruning approaches. We also extend our approach\nto the recently-proposed task of pruning with very little data, where we\nachieve the best known accuracy recovery when pruning to the GPU-supported 2:4\nsparsity pattern.\n",
+      "similarity": 0.05409694419044541,
+      "distance": 17.485332489013672,
+      "rank": 40,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_58424",
+      "title": "Exploiting Weight Redundancy in CNNs: Beyond Pruning and Quantization",
+      "abstract": "  Pruning and quantization are proven methods for improving the performance and\nstorage efficiency of convolutional neural networks (CNNs). Pruning removes\nnear-zero weights in tensors and masks weak connections between neurons in\nneighbouring layers. Quantization reduces the precision of weights by replacing\nthem with numerically similar values that require less storage. In this paper,\nwe identify another form of redundancy in CNN weight tensors, in the form of\nrepeated patterns of similar values. We observe that pruning and quantization\nboth tend to drastically increase the number of repeated patterns in the weight\ntensors.\n  We investigate several compression schemes to take advantage of this\nstructure in CNN weight data, including multiple forms of Huffman coding, and\nother approaches inspired by block sparse matrix formats. We evaluate our\napproach on several well-known CNNs and find that we can achieve compaction\nratios of 1.4x to 3.1x in addition to the saving from pruning and quantization.\n",
+      "bm25_score": 30.701097575238713,
+      "rank": 41,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_68897",
+      "title": "Neural Network Compression Via Sparse Optimization",
+      "abstract": "  The compression of deep neural networks (DNNs) to reduce inference cost\nbecomes increasingly important to meet realistic deployment requirements of\nvarious applications. There have been a significant amount of work regarding\nnetwork compression, while most of them are heuristic rule-based or typically\nnot friendly to be incorporated into varying scenarios. On the other hand,\nsparse optimization yielding sparse solutions naturally fits the compression\nrequirement, but due to the limited study of sparse optimization in stochastic\nlearning, its extension and application onto model compression is rarely well\nexplored. In this work, we propose a model compression framework based on the\nrecent progress on sparse stochastic optimization. Compared to existing model\ncompression techniques, our method is effective and requires fewer extra\nengineering efforts to incorporate with varying applications, and has been\nnumerically demonstrated on benchmark compression tasks. Particularly, we\nachieve up to 7.2 and 2.9 times FLOPs reduction with the same level of\nevaluation accuracy on VGG16 for CIFAR10 and ResNet50 for ImageNet compared to\nthe baseline heavy models, respectively.\n",
+      "similarity": 0.05360427199939309,
+      "distance": 17.655229568481445,
+      "rank": 42,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_100125",
+      "title": "Neural Network Quantization with AI Model Efficiency Toolkit (AIMET)",
+      "abstract": "  While neural networks have advanced the frontiers in many machine learning\napplications, they often come at a high computational cost. Reducing the power\nand latency of neural network inference is vital to integrating modern networks\ninto edge devices with strict power and compute requirements. Neural network\nquantization is one of the most effective ways of achieving these savings, but\nthe additional noise it induces can lead to accuracy degradation. In this white\npaper, we present an overview of neural network quantization using AI Model\nEfficiency Toolkit (AIMET). AIMET is a library of state-of-the-art quantization\nand compression algorithms designed to ease the effort required for model\noptimization and thus drive the broader AI ecosystem towards low latency and\nenergy-efficient inference. AIMET provides users with the ability to simulate\nas well as optimize PyTorch and TensorFlow models. Specifically for\nquantization, AIMET includes various post-training quantization (PTQ, cf.\nchapter 4) and quantization-aware training (QAT, cf. chapter 5) techniques that\nguarantee near floating-point accuracy for 8-bit fixed-point inference. We\nprovide a practical guide to quantization via AIMET by covering PTQ and QAT\nworkflows, code examples and practical tips that enable users to efficiently\nand effectively quantize models using AIMET and reap the benefits of low-bit\ninteger inference.\n",
+      "bm25_score": 30.16681160236781,
+      "rank": 43,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_44686",
+      "title": "Structured Multi-Hashing for Model Compression",
+      "abstract": "  Despite the success of deep neural networks (DNNs), state-of-the-art models\nare too large to deploy on low-resource devices or common server configurations\nin which multiple models are held in memory. Model compression methods address\nthis limitation by reducing the memory footprint, latency, or energy\nconsumption of a model with minimal impact on accuracy. We focus on the task of\nreducing the number of learnable variables in the model. In this work we\ncombine ideas from weight hashing and dimensionality reductions resulting in a\nsimple and powerful structured multi-hashing method based on matrix products\nthat allows direct control of model size of any deep network and is trained\nend-to-end. We demonstrate the strength of our approach by compressing models\nfrom the ResNet, EfficientNet, and MobileNet architecture families. Our method\nallows us to drastically decrease the number of variables while maintaining\nhigh accuracy. For instance, by applying our approach to EfficentNet-B4 (16M\nparameters) we reduce it to to the size of B0 (5M parameters), while gaining\nover 3% in accuracy over B0 baseline. On the commonly used benchmark CIFAR10 we\nreduce the ResNet32 model by 75% with no loss in quality, and are able to do a\n10x compression while still achieving above 90% accuracy.\n",
+      "similarity": 0.052947649905721136,
+      "distance": 17.886579513549805,
+      "rank": 44,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_55576",
+      "title": "Position-based Scaled Gradient for Model Quantization and Pruning",
+      "abstract": "  We propose the position-based scaled gradient (PSG) that scales the gradient\ndepending on the position of a weight vector to make it more\ncompression-friendly. First, we theoretically show that applying PSG to the\nstandard gradient descent (GD), which is called PSGD, is equivalent to the GD\nin the warped weight space, a space made by warping the original weight space\nvia an appropriately designed invertible function. Second, we empirically show\nthat PSG acting as a regularizer to a weight vector is favorable for model\ncompression domains such as quantization and pruning. PSG reduces the gap\nbetween the weight distributions of a full-precision model and its compressed\ncounterpart. This enables the versatile deployment of a model either as an\nuncompressed mode or as a compressed mode depending on the availability of\nresources. The experimental results on CIFAR-10/100 and ImageNet datasets show\nthe effectiveness of the proposed PSG in both domains of pruning and\nquantization even for extremely low bits. The code is released in Github.\n",
+      "bm25_score": 30.011581431356557,
+      "rank": 45,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_35344",
+      "title": "Scalable Model Compression by Entropy Penalized Reparameterization",
+      "abstract": "  We describe a simple and general neural network weight compression approach,\nin which the network parameters (weights and biases) are represented in a\n\"latent\" space, amounting to a reparameterization. This space is equipped with\na learned probability model, which is used to impose an entropy penalty on the\nparameter representation during training, and to compress the representation\nusing a simple arithmetic coder after training. Classification accuracy and\nmodel compressibility is maximized jointly, with the bitrate--accuracy\ntrade-off specified by a hyperparameter. We evaluate the method on the MNIST,\nCIFAR-10 and ImageNet classification benchmarks using six distinct model\narchitectures. Our results show that state-of-the-art model compression can be\nachieved in a scalable and general way without requiring complex procedures\nsuch as multi-stage training.\n",
+      "similarity": 0.05283617217105606,
+      "distance": 17.926427841186523,
+      "rank": 46,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_28940",
+      "title": "FSNet: Compression of Deep Convolutional Neural Networks by Filter\n  Summary",
+      "abstract": "  We present a novel method of compression of deep Convolutional Neural\nNetworks (CNNs) by weight sharing through a new representation of convolutional\nfilters. The proposed method reduces the number of parameters of each\nconvolutional layer by learning a 1D vector termed Filter Summary (FS). The\nconvolutional filters are located in FS as overlapping 1D segments, and nearby\nfilters in FS share weights in their overlapping regions in a natural way. The\nresultant neural network based on such weight sharing scheme, termed Filter\nSummary CNNs or FSNet, has a FS in each convolution layer instead of a set of\nindependent filters in the conventional convolution layer. FSNet has the same\narchitecture as that of the baseline CNN to be compressed, and each convolution\nlayer of FSNet has the same number of filters from FS as that of the basline\nCNN in the forward process. With compelling computational acceleration ratio,\nthe parameter space of FSNet is much smaller than that of the baseline CNN. In\naddition, FSNet is quantization friendly. FSNet with weight quantization leads\nto even higher compression ratio without noticeable performance loss. We\nfurther propose Differentiable FSNet where the way filters share weights is\nlearned in a differentiable and end-to-end manner. Experiments demonstrate the\neffectiveness of FSNet in compression of CNNs for computer vision tasks\nincluding image classification and object detection, and the effectiveness of\nDFSNet is evidenced by the task of Neural Architecture Search.\n",
+      "bm25_score": 29.773388274473927,
+      "rank": 47,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_62828",
+      "title": "Data-Independent Structured Pruning of Neural Networks via Coresets",
+      "abstract": "  Model compression is crucial for deployment of neural networks on devices\nwith limited computational and memory resources. Many different methods show\ncomparable accuracy of the compressed model and similar compression rates.\nHowever, the majority of the compression methods are based on heuristics and\noffer no worst-case guarantees on the trade-off between the compression rate\nand the approximation error for an arbitrarily new sample. We propose the first\nefficient structured pruning algorithm with a provable trade-off between its\ncompression rate and the approximation error for any future test sample. Our\nmethod is based on the coreset framework and it approximates the output of a\nlayer of neurons/filters by a coreset of neurons/filters in the previous layer\nand discards the rest. We apply this framework in a layer-by-layer fashion from\nthe bottom to the top. Unlike previous works, our coreset is data independent,\nmeaning that it provably guarantees the accuracy of the function for any input\n$x\\in \\mathbb{R}^d$, including an adversarial one.\n",
+      "similarity": 0.052517391587869576,
+      "distance": 18.041311264038086,
+      "rank": 48,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_44448",
+      "title": "Quantization Networks",
+      "abstract": "  Although deep neural networks are highly effective, their high computational\nand memory costs severely challenge their applications on portable devices. As\na consequence, low-bit quantization, which converts a full-precision neural\nnetwork into a low-bitwidth integer version, has been an active and promising\nresearch topic. Existing methods formulate the low-bit quantization of networks\nas an approximation or optimization problem. Approximation-based methods\nconfront the gradient mismatch problem, while optimization-based methods are\nonly suitable for quantizing weights and could introduce high computational\ncost in the training stage. In this paper, we propose a novel perspective of\ninterpreting and implementing neural network quantization by formulating\nlow-bit quantization as a differentiable non-linear function (termed\nquantization function). The proposed quantization function can be learned in a\nlossless and end-to-end manner and works for any weights and activations of\nneural networks in a simple and uniform way. Extensive experiments on image\nclassification and object detection tasks show that our quantization networks\noutperform the state-of-the-art methods. We believe that the proposed method\nwill shed new insights on the interpretation of neural network quantization.\nOur code is available at\nhttps://github.com/aliyun/alibabacloud-quantization-networks.\n",
+      "bm25_score": 29.600317506886597,
+      "rank": 49,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_54576",
+      "title": "SmartExchange: Trading Higher-cost Memory Storage/Access for Lower-cost\n  Computation",
+      "abstract": "  We present SmartExchange, an algorithm-hardware co-design framework to trade\nhigher-cost memory storage/access for lower-cost computation, for\nenergy-efficient inference of deep neural networks (DNNs). We develop a novel\nalgorithm to enforce a specially favorable DNN weight structure, where each\nlayerwise weight matrix can be stored as the product of a small basis matrix\nand a large sparse coefficient matrix whose non-zero elements are all\npower-of-2. To our best knowledge, this algorithm is the first formulation that\nintegrates three mainstream model compression ideas: sparsification or pruning,\ndecomposition, and quantization, into one unified framework. The resulting\nsparse and readily-quantized DNN thus enjoys greatly reduced energy consumption\nin data movement as well as weight storage. On top of that, we further design a\ndedicated accelerator to fully utilize the SmartExchange-enforced weights to\nimprove both energy efficiency and latency performance. Extensive experiments\nshow that 1) on the algorithm level, SmartExchange outperforms state-of-the-art\ncompression techniques, including merely sparsification or pruning,\ndecomposition, and quantization, in various ablation studies based on nine DNN\nmodels and four datasets; and 2) on the hardware level, the proposed\nSmartExchange based accelerator can improve the energy efficiency by up to\n6.7$\\times$ and the speedup by up to 19.2$\\times$ over four state-of-the-art\nDNN accelerators, when benchmarked on seven DNN models (including four standard\nDNNs, two compact DNN models, and one segmentation model) and three datasets.\n",
+      "similarity": 0.05231683673769765,
+      "distance": 18.11430549621582,
+      "rank": 50,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_89395",
+      "title": "Compact representations of convolutional neural networks via weight\n  pruning and quantization",
+      "abstract": "  The state-of-the-art performance for several real-world problems is currently\nreached by convolutional neural networks (CNN). Such learning models exploit\nrecent results in the field of deep learning, typically leading to highly\nperforming, yet very large neural networks with (at least) millions of\nparameters. As a result, the deployment of such models is not possible when\nonly small amounts of RAM are available, or in general within resource-limited\nplatforms, and strategies to compress CNNs became thus of paramount importance.\nIn this paper we propose a novel lossless storage format for CNNs based on\nsource coding and leveraging both weight pruning and quantization. We\ntheoretically derive the space upper bounds for the proposed structures,\nshowing their relationship with both sparsity and quantization levels of the\nweight matrices. Both compression rates and excution times have been tested\nagainst reference methods for matrix compression, and an empirical evaluation\nof state-of-the-art quantization schemes based on weight sharing is also\ndiscussed, to assess their impact on the performance when applied to both\nconvolutional and fully connected layers. On four benchmarks for classification\nand regression problems and comparing to the baseline pre-trained uncompressed\nnetwork, we achieved a reduction of space occupancy up to 0.6% on fully\nconnected layers and 5.44% on the whole network, while performing at least as\ncompetitive as the baseline.\n",
+      "bm25_score": 29.561404748756765,
+      "rank": 51,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_20850",
+      "title": "Scalable Neural Network Compression and Pruning Using Hard Clustering\n  and L1 Regularization",
+      "abstract": "  We propose a simple and easy to implement neural network compression\nalgorithm that achieves results competitive with more complicated\nstate-of-the-art methods. The key idea is to modify the original optimization\nproblem by adding K independent Gaussian priors (corresponding to the k-means\nobjective) over the network parameters to achieve parameter quantization, as\nwell as an L1 penalty to achieve pruning. Unlike many existing\nquantization-based methods, our method uses hard clustering assignments of\nnetwork parameters, which adds minimal change or overhead to standard network\ntraining. We also demonstrate experimentally that tying neural network\nparameters provides less gain in generalization performance than changing\nnetwork architecture and connectivity patterns entirely.\n",
+      "similarity": 0.052218089564987365,
+      "distance": 18.15045166015625,
+      "rank": 52,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_32635",
+      "title": "Compressing Weight-updates for Image Artifacts Removal Neural Networks",
+      "abstract": "  In this paper, we present a novel approach for fine-tuning a decoder-side\nneural network in the context of image compression, such that the\nweight-updates are better compressible. At encoder side, we fine-tune a\npre-trained artifact removal network on target data by using a compression\nobjective applied on the weight-update. In particular, the compression\nobjective encourages weight-updates which are sparse and closer to quantized\nvalues. This way, the final weight-update can be compressed more efficiently by\npruning and quantization, and can be included into the encoded bitstream\ntogether with the image bitstream of a traditional codec. We show that this\napproach achieves reconstruction quality which is on-par or slightly superior\nto a traditional codec, at comparable bitrates. To our knowledge, this is the\nfirst attempt to combine image compression and neural network's weight update\ncompression.\n",
+      "similarity": 0.05207100450673289,
+      "distance": 18.204545974731445,
+      "rank": 53,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_36389",
+      "title": "Non-Structured DNN Weight Pruning -- Is It Beneficial in Any Platform?",
+      "abstract": "  Large deep neural network (DNN) models pose the key challenge to energy\nefficiency due to the significantly higher energy consumption of off-chip DRAM\naccesses than arithmetic or SRAM operations. It motivates the intensive\nresearch on model compression with two main approaches. Weight pruning\nleverages the redundancy in the number of weights and can be performed in a\nnon-structured, which has higher flexibility and pruning rate but incurs index\naccesses due to irregular weights, or structured manner, which preserves the\nfull matrix structure with lower pruning rate. Weight quantization leverages\nthe redundancy in the number of bits in weights. Compared to pruning,\nquantization is much more hardware-friendly, and has become a \"must-do\" step\nfor FPGA and ASIC implementations. This paper provides a definitive answer to\nthe question for the first time. First, we build ADMM-NN-S by extending and\nenhancing ADMM-NN, a recently proposed joint weight pruning and quantization\nframework. Second, we develop a methodology for fair and fundamental comparison\nof non-structured and structured pruning in terms of both storage and\ncomputation efficiency. Our results show that ADMM-NN-S consistently\noutperforms the prior art: (i) it achieves 348x, 36x, and 8x overall weight\npruning on LeNet-5, AlexNet, and ResNet-50, respectively, with (almost) zero\naccuracy loss; (ii) we demonstrate the first fully binarized (for all layers)\nDNNs can be lossless in accuracy in many cases. These results provide a strong\nbaseline and credibility of our study. Based on the proposed comparison\nframework, with the same accuracy and quantization, the results show that\nnon-structrued pruning is not competitive in terms of both storage and\ncomputation efficiency. Thus, we conclude that non-structured pruning is\nconsidered harmful. We urge the community not to continue the DNN inference\nacceleration for non-structured sparsity.\n",
+      "bm25_score": 29.45462625887419,
+      "rank": 54,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_38197",
+      "title": "Differentiable Soft Quantization: Bridging Full-Precision and Low-Bit\n  Neural Networks",
+      "abstract": "  Hardware-friendly network quantization (e.g., binary/uniform quantization)\ncan efficiently accelerate the inference and meanwhile reduce memory\nconsumption of the deep neural networks, which is crucial for model deployment\non resource-limited devices like mobile phones. However, due to the\ndiscreteness of low-bit quantization, existing quantization methods often face\nthe unstable training process and severe performance degradation. To address\nthis problem, in this paper we propose Differentiable Soft Quantization (DSQ)\nto bridge the gap between the full-precision and low-bit networks. DSQ can\nautomatically evolve during training to gradually approximate the standard\nquantization. Owing to its differentiable property, DSQ can help pursue the\naccurate gradients in backward propagation, and reduce the quantization loss in\nforward process with an appropriate clipping range. Extensive experiments over\nseveral popular network structures show that training low-bit neural networks\nwith DSQ can consistently outperform state-of-the-art quantization methods.\nBesides, our first efficient implementation for deploying 2 to 4-bit DSQ on\ndevices with ARM architecture achieves up to 1.7$\\times$ speed up, compared\nwith the open-source 8-bit high-performance inference framework NCNN. [31]\n",
+      "bm25_score": 29.43217099842582,
+      "rank": 55,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_89393",
+      "title": "DKM: Differentiable K-Means Clustering Layer for Neural Network\n  Compression",
+      "abstract": "  Deep neural network (DNN) model compression for efficient on-device inference\nis becoming increasingly important to reduce memory requirements and keep user\ndata on-device. To this end, we propose a novel differentiable k-means\nclustering layer (DKM) and its application to train-time weight\nclustering-based DNN model compression. DKM casts k-means clustering as an\nattention problem and enables joint optimization of the DNN parameters and\nclustering centroids. Unlike prior works that rely on additional regularizers\nand parameters, DKM-based compression keeps the original loss function and\nmodel architecture fixed. We evaluated DKM-based compression on various DNN\nmodels for computer vision and natural language processing (NLP) tasks. Our\nresults demonstrate that DKM delivers superior compression and accuracy\ntrade-off on ImageNet1k and GLUE benchmarks. For example, DKM-based compression\ncan offer 74.5% top-1 ImageNet1k accuracy on ResNet50 DNN model with 3.3MB\nmodel size (29.4x model compression factor). For MobileNet-v1, which is a\nchallenging DNN to compress, DKM delivers 63.9% top-1 ImageNet1k accuracy with\n0.72 MB model size (22.4x model compression factor). This result is 6.8% higher\ntop-1accuracy and 33% relatively smaller model size than the current\nstate-of-the-art DNN compression algorithms. Additionally, DKM enables\ncompression of DistilBERT model by 11.8x with minimal (1.1%) accuracy loss on\nGLUE NLP benchmarks.\n",
+      "similarity": 0.05176789481723678,
+      "distance": 18.316991806030273,
+      "rank": 56,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_20992",
+      "title": "GroupReduce: Block-Wise Low-Rank Approximation for Neural Language Model\n  Shrinking",
+      "abstract": "  Model compression is essential for serving large deep neural nets on devices\nwith limited resources or applications that require real-time responses. As a\ncase study, a state-of-the-art neural language model usually consists of one or\nmore recurrent layers sandwiched between an embedding layer used for\nrepresenting input tokens and a softmax layer for generating output tokens. For\nproblems with a very large vocabulary size, the embedding and the softmax\nmatrices can account for more than half of the model size. For instance, the\nbigLSTM model achieves state-of- the-art performance on the One-Billion-Word\n(OBW) dataset with around 800k vocabulary, and its word embedding and softmax\nmatrices use more than 6GBytes space, and are responsible for over 90% of the\nmodel parameters. In this paper, we propose GroupReduce, a novel compression\nmethod for neural language models, based on vocabulary-partition (block) based\nlow-rank matrix approximation and the inherent frequency distribution of tokens\n(the power-law distribution of words). The experimental results show our method\ncan significantly outperform traditional compression methods such as low-rank\napproximation and pruning. On the OBW dataset, our method achieved 6.6 times\ncompression rate for the embedding and softmax matrices, and when combined with\nquantization, our method can achieve 26 times compression rate, which\ntranslates to a factor of 12.8 times compression for the entire model with very\nlittle degradation in perplexity.\n",
+      "similarity": 0.0517600498045157,
+      "distance": 18.31991958618164,
+      "rank": 57,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_90080",
+      "title": "ECQ$^{\\text{x}}$: Explainability-Driven Quantization for Low-Bit and\n  Sparse DNNs",
+      "abstract": "  The remarkable success of deep neural networks (DNNs) in various applications\nis accompanied by a significant increase in network parameters and arithmetic\noperations. Such increases in memory and computational demands make deep\nlearning prohibitive for resource-constrained hardware platforms such as mobile\ndevices. Recent efforts aim to reduce these overheads, while preserving model\nperformance as much as possible, and include parameter reduction techniques,\nparameter quantization, and lossless compression techniques.\n  In this chapter, we develop and describe a novel quantization paradigm for\nDNNs: Our method leverages concepts of explainable AI (XAI) and concepts of\ninformation theory: Instead of assigning weight values based on their distances\nto the quantization clusters, the assignment function additionally considers\nweight relevances obtained from Layer-wise Relevance Propagation (LRP) and the\ninformation content of the clusters (entropy optimization). The ultimate goal\nis to preserve the most relevant weights in quantization clusters of highest\ninformation content.\n  Experimental results show that this novel Entropy-Constrained and\nXAI-adjusted Quantization (ECQ$^{\\text{x}}$) method generates ultra\nlow-precision (2-5 bit) and simultaneously sparse neural networks while\nmaintaining or even improving model performance. Due to reduced parameter\nprecision and high number of zero-elements, the rendered networks are highly\ncompressible in terms of file size, up to $103\\times$ compared to the\nfull-precision unquantized DNN model. Our approach was evaluated on different\ntypes of models and datasets (including Google Speech Commands, CIFAR-10 and\nPascal VOC) and compared with previous work.\n",
+      "bm25_score": 29.285586843027875,
+      "rank": 58,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_51431",
+      "title": "MINT: Deep Network Compression via Mutual Information-based Neuron\n  Trimming",
+      "abstract": "  Most approaches to deep neural network compression via pruning either\nevaluate a filter's importance using its weights or optimize an alternative\nobjective function with sparsity constraints. While these methods offer a\nuseful way to approximate contributions from similar filters, they often either\nignore the dependency between layers or solve a more difficult optimization\nobjective than standard cross-entropy. Our method, Mutual Information-based\nNeuron Trimming (MINT), approaches deep compression via pruning by enforcing\nsparsity based on the strength of the relationship between filters of adjacent\nlayers, across every pair of layers. The relationship is calculated using\nconditional geometric mutual information which evaluates the amount of similar\ninformation exchanged between the filters using a graph-based criterion. When\npruning a network, we ensure that retained filters contribute the majority of\nthe information towards succeeding layers which ensures high performance. Our\nnovel approach outperforms existing state-of-the-art compression-via-pruning\nmethods on the standard benchmarks for this task: MNIST, CIFAR-10, and\nILSVRC2012, across a variety of network architectures. In addition, we discuss\nour observations of a common denominator between our pruning methodology's\nresponse to adversarial attacks and calibration statistics when compared to the\noriginal network.\n",
+      "similarity": 0.0516822651840953,
+      "distance": 18.348997116088867,
+      "rank": 59,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_38978",
+      "title": "An Ultra-Efficient Memristor-Based DNN Framework with Structured Weight\n  Pruning and Quantization Using ADMM",
+      "abstract": "  The high computation and memory storage of large deep neural networks (DNNs)\nmodels pose intensive challenges to the conventional Von-Neumann architecture,\nincurring substantial data movements in the memory hierarchy. The memristor\ncrossbar array has emerged as a promising solution to mitigate the challenges\nand enable low-power acceleration of DNNs. Memristor-based weight pruning and\nweight quantization have been seperately investigated and proven effectiveness\nin reducing area and power consumption compared to the original DNN model.\nHowever, there has been no systematic investigation of memristor-based\nneuromorphic computing (NC) systems considering both weight pruning and weight\nquantization. In this paper, we propose an unified and systematic\nmemristor-based framework considering both structured weight pruning and weight\nquantization by incorporating alternating direction method of multipliers\n(ADMM) into DNNs training. We consider hardware constraints such as crossbar\nblocks pruning, conductance range, and mismatch between weight value and real\ndevices, to achieve high accuracy and low power and small area footprint. Our\nframework is mainly integrated by three steps, i.e., memristor-based ADMM\nregularized optimization, masked mapping and retraining. Experimental results\nshow that our proposed framework achieves 29.81X (20.88X) weight compression\nratio, with 98.38% (96.96%) and 98.29% (97.47%) power and area reduction on\nVGG-16 (ResNet-18) network where only have 0.5% (0.76%) accuracy loss, compared\nto the original DNN models. We share our models at link http://bit.ly/2Jp5LHJ.\n",
+      "bm25_score": 29.24709820754958,
+      "rank": 60,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_77467",
+      "title": "Learnable Companding Quantization for Accurate Low-bit Neural Networks",
+      "abstract": "  Quantizing deep neural networks is an effective method for reducing memory\nconsumption and improving inference speed, and is thus useful for\nimplementation in resource-constrained devices. However, it is still hard for\nextremely low-bit models to achieve accuracy comparable with that of\nfull-precision models. To address this issue, we propose learnable companding\nquantization (LCQ) as a novel non-uniform quantization method for 2-, 3-, and\n4-bit models. LCQ jointly optimizes model weights and learnable companding\nfunctions that can flexibly and non-uniformly control the quantization levels\nof weights and activations. We also present a new weight normalization\ntechnique that allows more stable training for quantization. Experimental\nresults show that LCQ outperforms conventional state-of-the-art methods and\nnarrows the gap between quantized and full-precision models for image\nclassification and object detection tasks. Notably, the 2-bit ResNet-50 model\non ImageNet achieves top-1 accuracy of 75.1% and reduces the gap to 1.7%,\nallowing LCQ to further exploit the potential of non-uniform quantization.\n",
+      "bm25_score": 28.99706020604537,
+      "rank": 61,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_101924",
+      "title": "F8Net: Fixed-Point 8-bit Only Multiplication for Network Quantization",
+      "abstract": "  Neural network quantization is a promising compression technique to reduce\nmemory footprint and save energy consumption, potentially leading to real-time\ninference. However, there is a performance gap between quantized and\nfull-precision models. To reduce it, existing quantization approaches require\nhigh-precision INT32 or full-precision multiplication during inference for\nscaling or dequantization. This introduces a noticeable cost in terms of\nmemory, speed, and required energy. To tackle these issues, we present F8Net, a\nnovel quantization framework consisting of only fixed-point 8-bit\nmultiplication. To derive our method, we first discuss the advantages of\nfixed-point multiplication with different formats of fixed-point numbers and\nstudy the statistical behavior of the associated fixed-point numbers. Second,\nbased on the statistical and algorithmic analysis, we apply different\nfixed-point formats for weights and activations of different layers. We\nintroduce a novel algorithm to automatically determine the right format for\neach layer during training. Third, we analyze a previous quantization algorithm\n-- parameterized clipping activation (PACT) -- and reformulate it using\nfixed-point arithmetic. Finally, we unify the recently proposed method for\nquantization fine-tuning and our fixed-point approach to show the potential of\nour method. We verify F8Net on ImageNet for MobileNet V1/V2 and ResNet18/50.\nOur approach achieves comparable and better performance, when compared not only\nto existing quantization techniques with INT32 multiplication or floating-point\narithmetic, but also to the full-precision counterparts, achieving\nstate-of-the-art performance.\n",
+      "similarity": 0.05136738544115238,
+      "distance": 18.467605590820312,
+      "rank": 62,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_30845",
+      "title": "Adversarial Robustness vs Model Compression, or Both?",
+      "abstract": "  It is well known that deep neural networks (DNNs) are vulnerable to\nadversarial attacks, which are implemented by adding crafted perturbations onto\nbenign examples. Min-max robust optimization based adversarial training can\nprovide a notion of security against adversarial attacks. However, adversarial\nrobustness requires a significantly larger capacity of the network than that\nfor the natural training with only benign examples. This paper proposes a\nframework of concurrent adversarial training and weight pruning that enables\nmodel compression while still preserving the adversarial robustness and\nessentially tackles the dilemma of adversarial training. Furthermore, this work\nstudies two hypotheses about weight pruning in the conventional setting and\nfinds that weight pruning is essential for reducing the network model size in\nthe adversarial setting, training a small model from scratch even with\ninherited initialization from the large model cannot achieve both adversarial\nrobustness and high standard accuracy. Code is available at\nhttps://github.com/yeshaokai/Robustness-Aware-Pruning-ADMM.\n",
+      "bm25_score": 28.42219235945906,
+      "rank": 63,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_46257",
+      "title": "EAST: Encoding-Aware Sparse Training for Deep Memory Compression of\n  ConvNets",
+      "abstract": "  The implementation of Deep Convolutional Neural Networks (ConvNets) on tiny\nend-nodes with limited non-volatile memory space calls for smart compression\nstrategies capable of shrinking the footprint yet preserving predictive\naccuracy. There exist a number of strategies for this purpose, from those that\nplay with the topology of the model or the arithmetic precision, e.g. pruning\nand quantization, to those that operate a model agnostic compression, e.g.\nweight encoding. The tighter the memory constraint, the higher the probability\nthat these techniques alone cannot meet the requirement, hence more awareness\nand cooperation across different optimizations become mandatory. This work\naddresses the issue by introducing EAST, Encoding-Aware Sparse Training, a\nnovel memory-constrained training procedure that leads quantized ConvNets\ntowards deep memory compression. EAST implements an adaptive group pruning\ndesigned to maximize the compression rate of the weight encoding scheme (the\nLZ4 algorithm in this work). If compared to existing methods, EAST meets the\nmemory constraint with lower sparsity, hence ensuring higher accuracy. Results\nconducted on a state-of-the-art ConvNet (ResNet-9) deployed on a low-power\nmicrocontroller (ARM Cortex-M4) validate the proposal.\n",
+      "similarity": 0.050797016946419984,
+      "distance": 18.686195373535156,
+      "rank": 64,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_52908",
+      "title": "A Unified DNN Weight Compression Framework Using Reweighted Optimization\n  Methods",
+      "abstract": "  To address the large model size and intensive computation requirement of deep\nneural networks (DNNs), weight pruning techniques have been proposed and\ngenerally fall into two categories, i.e., static regularization-based pruning\nand dynamic regularization-based pruning. However, the former method currently\nsuffers either complex workloads or accuracy degradation, while the latter one\ntakes a long time to tune the parameters to achieve the desired pruning rate\nwithout accuracy loss. In this paper, we propose a unified DNN weight pruning\nframework with dynamically updated regularization terms bounded by the\ndesignated constraint, which can generate both non-structured sparsity and\ndifferent kinds of structured sparsity. We also extend our method to an\nintegrated framework for the combination of different DNN compression tasks.\n",
+      "bm25_score": 28.348440115108605,
+      "rank": 65,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_15892",
+      "title": "Efficient Inferencing of Compressed Deep Neural Networks",
+      "abstract": "  Large number of weights in deep neural networks makes the models difficult to\nbe deployed in low memory environments such as, mobile phones, IOT edge devices\nas well as \"inferencing as a service\" environments on cloud. Prior work has\nconsidered reduction in the size of the models, through compression techniques\nlike pruning, quantization, Huffman encoding etc. However, efficient\ninferencing using the compressed models has received little attention,\nspecially with the Huffman encoding in place. In this paper, we propose\nefficient parallel algorithms for inferencing of single image and batches,\nunder various memory constraints. Our experimental results show that our\napproach of using variable batch size for inferencing achieves 15-25\\%\nperformance improvement in the inference throughput for AlexNet, while\nmaintaining memory and latency constraints.\n",
+      "similarity": 0.050545295280264795,
+      "distance": 18.78423500061035,
+      "rank": 66,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_82360",
+      "title": "Dynamic Probabilistic Pruning: A general framework for\n  hardware-constrained pruning at different granularities",
+      "abstract": "  Unstructured neural network pruning algorithms have achieved impressive\ncompression rates. However, the resulting - typically irregular - sparse\nmatrices hamper efficient hardware implementations, leading to additional\nmemory usage and complex control logic that diminishes the benefits of\nunstructured pruning. This has spurred structured coarse-grained pruning\nsolutions that prune entire filters or even layers, enabling efficient\nimplementation at the expense of reduced flexibility. Here we propose a\nflexible new pruning mechanism that facilitates pruning at different\ngranularities (weights, kernels, filters/feature maps), while retaining\nefficient memory organization (e.g. pruning exactly k-out-of-n weights for\nevery output neuron, or pruning exactly k-out-of-n kernels for every feature\nmap). We refer to this algorithm as Dynamic Probabilistic Pruning (DPP). DPP\nleverages the Gumbel-softmax relaxation for differentiable k-out-of-n sampling,\nfacilitating end-to-end optimization. We show that DPP achieves competitive\ncompression rates and classification accuracy when pruning common deep learning\nmodels trained on different benchmark datasets for image classification.\nRelevantly, the non-magnitude-based nature of DPP allows for joint optimization\nof pruning and weight quantization in order to even further compress the\nnetwork, which we show as well. Finally, we propose novel information theoretic\nmetrics that show the confidence and pruning diversity of pruning masks within\na layer.\n",
+      "bm25_score": 28.12336515464184,
+      "rank": 67,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_24444",
+      "title": "Progressive Weight Pruning of Deep Neural Networks using ADMM",
+      "abstract": "  Deep neural networks (DNNs) although achieving human-level performance in\nmany domains, have very large model size that hinders their broader\napplications on edge computing devices. Extensive research work have been\nconducted on DNN model compression or pruning. However, most of the previous\nwork took heuristic approaches. This work proposes a progressive weight pruning\napproach based on ADMM (Alternating Direction Method of Multipliers), a\npowerful technique to deal with non-convex optimization problems with\npotentially combinatorial constraints. Motivated by dynamic programming, the\nproposed method reaches extremely high pruning rate by using partial prunings\nwith moderate pruning rates. Therefore, it resolves the accuracy degradation\nand long convergence time problems when pursuing extremely high pruning ratios.\nIt achieves up to 34 times pruning rate for ImageNet dataset and 167 times\npruning rate for MNIST dataset, significantly higher than those reached by the\nliterature work. Under the same number of epochs, the proposed method also\nachieves faster convergence and higher compression rates. The codes and pruned\nDNN models are released in the link bit.ly/2zxdlss\n",
+      "bm25_score": 27.547454668562175,
+      "rank": 68,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_22219",
+      "title": "Binarized Convolutional Neural Networks for Efficient Inference on GPUs",
+      "abstract": "  Convolutional neural networks have recently achieved significant\nbreakthroughs in various image classification tasks. However, they are\ncomputationally expensive,which can make their feasible mplementation on\nembedded and low-power devices difficult. In this paper convolutional neural\nnetwork binarization is implemented on GPU-based platforms for real-time\ninference on resource constrained devices. In binarized networks, all weights\nand intermediate computations between layers are quantized to +1 and -1,\nallowing multiplications and additions to be replaced with bit-wise operations\nbetween 32-bit words. This representation completely eliminates the need for\nfloating point multiplications and additions and decreases both the\ncomputational load and the memory footprint compared to a full-precision\nnetwork implemented in floating point, making it well-suited for\nresource-constrained environments. We compare the performance of our\nimplementation with an equivalent floating point implementation on one desktop\nand two embedded GPU platforms. Our implementation achieves a maximum speed up\nof 7. 4X with only 4.4% loss in accuracy compared to a reference\nimplementation.\n",
+      "similarity": 0.050187165173924096,
+      "distance": 18.925413131713867,
+      "rank": 69,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_32244",
+      "title": "ResNet Can Be Pruned 60x: Introducing Network Purification and Unused\n  Path Removal (P-RM) after Weight Pruning",
+      "abstract": "  The state-of-art DNN structures involve high computation and great demand for\nmemory storage which pose intensive challenge on DNN framework resources. To\nmitigate the challenges, weight pruning techniques has been studied. However,\nhigh accuracy solution for extreme structured pruning that combines different\ntypes of structured sparsity still waiting for unraveling due to the extremely\nreduced weights in DNN networks. In this paper, we propose a DNN framework\nwhich combines two different types of structured weight pruning (filter and\ncolumn prune) by incorporating alternating direction method of multipliers\n(ADMM) algorithm for better prune performance. We are the first to find\nnon-optimality of ADMM process and unused weights in a structured pruned model,\nand further design an optimization framework which contains the first proposed\nNetwork Purification and Unused Path Removal algorithms which are dedicated to\npost-processing an structured pruned model after ADMM steps. Some high lights\nshows we achieve 232x compression on LeNet-5, 60x compression on ResNet-18\nCIFAR-10 and over 5x compression on AlexNet. We share our models at anonymous\nlink http://bit.ly/2VJ5ktv.\n",
+      "bm25_score": 27.472074546744015,
+      "rank": 70,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_63702",
+      "title": "Compression-aware Continual Learning using Singular Value Decomposition",
+      "abstract": "  We propose a compression based continual task learning method that can\ndynamically grow a neural network. Inspired from the recent model compression\ntechniques, we employ compression-aware training and perform low-rank weight\napproximations using singular value decomposition (SVD) to achieve network\ncompaction. By encouraging the network to learn low-rank weight filters, our\nmethod achieves compressed representations with minimal performance degradation\nwithout the need for costly fine-tuning. Specifically, we decompose the weight\nfilters using SVD and train the network on incremental tasks in its factorized\nform. Such a factorization allows us to directly impose sparsity-inducing\nregularizers over the singular values and allows us to use fewer number of\nparameters for each task. We further introduce a novel shared representational\nspace based learning between tasks. This promotes the incoming tasks to only\nlearn residual task-specific information on top of the previously learnt weight\nfilters and greatly helps in learning under fixed capacity constraints. Our\nmethod significantly outperforms prior continual learning approaches on three\nbenchmark datasets, demonstrating accuracy improvements of 10.3%, 12.3%, 15.6%\non 20-split CIFAR-100, miniImageNet and a 5-sequence dataset, respectively,\nover state-of-the-art. Further, our method yields compressed models that have\n~3.64x, 2.88x, 5.91x fewer number of parameters respectively, on the above\nmentioned datasets in comparison to baseline individual task models. Our source\ncode is available at https://github.com/pavanteja295/CACL.\n",
+      "similarity": 0.05013025751077065,
+      "distance": 18.94803237915039,
+      "rank": 71,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_67456",
+      "title": "Tensor Reordering for CNN Compression",
+      "abstract": "  We show how parameter redundancy in Convolutional Neural Network (CNN)\nfilters can be effectively reduced by pruning in spectral domain. Specifically,\nthe representation extracted via Discrete Cosine Transform (DCT) is more\nconducive for pruning than the original space. By relying on a combination of\nweight tensor reshaping and reordering we achieve high levels of layer\ncompression with just minor accuracy loss. Our approach is applied to compress\npretrained CNNs and we show that minor additional fine-tuning allows our method\nto recover the original model performance after a significant parameter\nreduction. We validate our approach on ResNet-50 and MobileNet-V2 architectures\nfor ImageNet classification task.\n",
+      "bm25_score": 27.45530890604857,
+      "rank": 72,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_104198",
+      "title": "Power-of-Two Quantization for Low Bitwidth and Hardware Compliant Neural\n  Networks",
+      "abstract": "  Deploying Deep Neural Networks in low-power embedded devices for real\ntime-constrained applications requires optimization of memory and computational\ncomplexity of the networks, usually by quantizing the weights. Most of the\nexisting works employ linear quantization which causes considerable degradation\nin accuracy for weight bit widths lower than 8. Since the distribution of\nweights is usually non-uniform (with most weights concentrated around zero),\nother methods, such as logarithmic quantization, are more suitable as they are\nable to preserve the shape of the weight distribution more precise. Moreover,\nusing base-2 logarithmic representation allows optimizing the multiplication by\nreplacing it with bit shifting. In this paper, we explore non-linear\nquantization techniques for exploiting lower bit precision and identify\nfavorable hardware implementation options. We developed the Quantization Aware\nTraining (QAT) algorithm that allowed training of low bit width Power-of-Two\n(PoT) networks and achieved accuracies on par with state-of-the-art floating\npoint models for different tasks. We explored PoT weight encoding techniques\nand investigated hardware designs of MAC units for three different quantization\nschemes - uniform, PoT and Additive-PoT (APoT) - to show the increased\nefficiency when using the proposed approach. Eventually, the experiments showed\nthat for low bit width precision, non-uniform quantization performs better than\nuniform, and at the same time, PoT quantization vastly reduces the\ncomputational complexity of the neural network.\n",
+      "similarity": 0.04998040014215617,
+      "distance": 19.007843017578125,
+      "rank": 73,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_97965",
+      "title": "Modeling Image Quantization Tradeoffs for Optimal Compression",
+      "abstract": "  All Lossy compression algorithms employ similar compression schemes --\nfrequency domain transform followed by quantization and lossless encoding\nschemes. They target tradeoffs by quantizating high frequency data to increase\ncompression rates which come at the cost of higher image distortion. We propose\na new method of optimizing quantization tables using Deep Learning and a\nminimax loss function that more accurately measures the tradeoffs between rate\nand distortion parameters (RD) than previous methods. We design a convolutional\nneural network (CNN) that learns a mapping between image blocks and\nquantization tables in an unsupervised manner. By processing images across all\nchannels at once, we can achieve stronger performance by also measuring\ntradeoffs in information loss between different channels. We initially target\noptimization on JPEG images but feel that this can be expanded to any lossy\ncompressor.\n",
+      "similarity": 0.049935647925337306,
+      "distance": 19.025774002075195,
+      "rank": 74,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_12110",
+      "title": "Soft Weight-Sharing for Neural Network Compression",
+      "abstract": "  The success of deep learning in numerous application domains created the de-\nsire to run and train them on mobile devices. This however, conflicts with\ntheir computationally, memory and energy intense nature, leading to a growing\ninterest in compression. Recent work by Han et al. (2015a) propose a pipeline\nthat involves retraining, pruning and quantization of neural network weights,\nobtaining state-of-the-art compression rates. In this paper, we show that\ncompetitive compression rates can be achieved by using a version of soft\nweight-sharing (Nowlan & Hinton, 1992). Our method achieves both quantization\nand pruning in one simple (re-)training procedure. This point of view also\nexposes the relation between compression and the minimum description length\n(MDL) principle.\n",
+      "bm25_score": 27.2502345784902,
+      "rank": 75,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_23816",
+      "title": "Minimal Random Code Learning: Getting Bits Back from Compressed Model\n  Parameters",
+      "abstract": "  While deep neural networks are a highly successful model class, their large\nmemory footprint puts considerable strain on energy consumption, communication\nbandwidth, and storage requirements. Consequently, model size reduction has\nbecome an utmost goal in deep learning. A typical approach is to train a set of\ndeterministic weights, while applying certain techniques such as pruning and\nquantization, in order that the empirical weight distribution becomes amenable\nto Shannon-style coding schemes. However, as shown in this paper, relaxing\nweight determinism and using a full variational distribution over weights\nallows for more efficient coding schemes and consequently higher compression\nrates. In particular, following the classical bits-back argument, we encode the\nnetwork weights using a random sample, requiring only a number of bits\ncorresponding to the Kullback-Leibler divergence between the sampled\nvariational distribution and the encoding distribution. By imposing a\nconstraint on the Kullback-Leibler divergence, we are able to explicitly\ncontrol the compression rate, while optimizing the expected loss on the\ntraining set. The employed encoding scheme can be shown to be close to the\noptimal information-theoretical lower bound, with respect to the employed\nvariational family. Our method sets new state-of-the-art in neural network\ncompression, as it strictly dominates previous approaches in a Pareto sense: On\nthe benchmarks LeNet-5/MNIST and VGG-16/CIFAR-10, our approach yields the best\ntest performance for a fixed memory budget, and vice versa, it achieves the\nhighest compression rates for a fixed test performance.\n",
+      "similarity": 0.049854502916502876,
+      "distance": 19.058368682861328,
+      "rank": 76,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_51583",
+      "title": "DP-Net: Dynamic Programming Guided Deep Neural Network Compression",
+      "abstract": "  In this work, we propose an effective scheme (called DP-Net) for compressing\nthe deep neural networks (DNNs). It includes a novel dynamic programming (DP)\nbased algorithm to obtain the optimal solution of weight quantization and an\noptimization process to train a clustering-friendly DNN. Experiments showed\nthat the DP-Net allows larger compression than the state-of-the-art\ncounterparts while preserving accuracy. The largest 77X compression ratio on\nWide ResNet is achieved by combining DP-Net with other compression techniques.\nFurthermore, the DP-Net is extended for compressing a robust DNN model with\nnegligible accuracy loss. At last, a custom accelerator is designed on FPGA to\nspeed up the inference computation with DP-Net.\n",
+      "bm25_score": 26.84119426744435,
+      "rank": 77,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_33165",
+      "title": "DeepCABAC: Context-adaptive binary arithmetic coding for deep neural\n  network compression",
+      "abstract": "  We present DeepCABAC, a novel context-adaptive binary arithmetic coder for\ncompressing deep neural networks. It quantizes each weight parameter by\nminimizing a weighted rate-distortion function, which implicitly takes the\nimpact of quantization on to the accuracy of the network into account.\nSubsequently, it compresses the quantized values into a bitstream\nrepresentation with minimal redundancies. We show that DeepCABAC is able to\nreach very high compression ratios across a wide set of different network\narchitectures and datasets. For instance, we are able to compress by x63.6 the\nVGG16 ImageNet model with no loss of accuracy, thus being able to represent the\nentire network with merely 8.7MB.\n",
+      "bm25_score": 26.802925115683074,
+      "rank": 78,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_18015",
+      "title": "Loss-aware Weight Quantization of Deep Networks",
+      "abstract": "  The huge size of deep networks hinders their use in small computing devices.\nIn this paper, we consider compressing the network by weight quantization. We\nextend a recently proposed loss-aware weight binarization scheme to\nternarization, with possibly different scaling parameters for the positive and\nnegative weights, and m-bit (where m > 2) quantization. Experiments on\nfeedforward and recurrent neural networks show that the proposed scheme\noutperforms state-of-the-art weight quantization algorithms, and is as accurate\n(or even more accurate) than the full-precision network.\n",
+      "similarity": 0.0497429210303804,
+      "distance": 19.103363037109375,
+      "rank": 79,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_49343",
+      "title": "Gradient $\\ell_1$ Regularization for Quantization Robustness",
+      "abstract": "  We analyze the effect of quantizing weights and activations of neural\nnetworks on their loss and derive a simple regularization scheme that improves\nrobustness against post-training quantization. By training quantization-ready\nnetworks, our approach enables storing a single set of weights that can be\nquantized on-demand to different bit-widths as energy and memory requirements\nof the application change. Unlike quantization-aware training using the\nstraight-through estimator that only targets a specific bit-width and requires\naccess to training data and pipeline, our regularization-based method paves the\nway for \"on the fly'' post-training quantization to various bit-widths. We show\nthat by modeling quantization as a $\\ell_\\infty$-bounded perturbation, the\nfirst-order term in the loss expansion can be regularized using the\n$\\ell_1$-norm of gradients. We experimentally validate the effectiveness of our\nregularization scheme on different architectures on CIFAR-10 and ImageNet\ndatasets.\n",
+      "similarity": 0.04969665201073199,
+      "distance": 19.122079849243164,
+      "rank": 80,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_67596",
+      "title": "MARS: Multi-macro Architecture SRAM CIM-Based Accelerator with\n  Co-designed Compressed Neural Networks",
+      "abstract": "  Convolutional neural networks (CNNs) play a key role in deep learning\napplications. However, the large storage overheads and the substantial\ncomputation cost of CNNs are problematic in hardware accelerators.\nComputing-in-memory (CIM) architecture has demonstrated great potential to\neffectively compute large-scale matrix-vector multiplication. However, the\nintensive multiply and accumulation (MAC) operations executed at the crossbar\narray and the limited capacity of CIM macros remain bottlenecks for further\nimprovement of energy efficiency and throughput. To reduce computation costs,\nnetwork pruning and quantization are two widely studied compression methods to\nshrink the model size. However, most of the model compression algorithms can\nonly be implemented in digital-based CNN accelerators. For implementation in a\nstatic random access memory (SRAM) CIM-based accelerator, the model compression\nalgorithm must consider the hardware limitations of CIM macros, such as the\nnumber of word lines and bit lines that can be turned on at the same time, as\nwell as how to map the weight to the SRAM CIM macro. In this study, a software\nand hardware co-design approach is proposed to design an SRAM CIM-based CNN\naccelerator and an SRAM CIM-aware model compression algorithm. To lessen the\nhigh-precision MAC required by batch normalization (BN), a quantization\nalgorithm that can fuse BN into the weights is proposed. Furthermore, to reduce\nthe number of network parameters, a sparsity algorithm that considers a CIM\narchitecture is proposed. Last, MARS, a CIM-based CNN accelerator that can\nutilize multiple SRAM CIM macros as processing units and support a sparsity\nneural network, is proposed.\n",
+      "bm25_score": 26.5551154529112,
+      "rank": 81,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_24984",
+      "title": "DeepTwist: Learning Model Compression via Occasional Weight Distortion",
+      "abstract": "  Model compression has been introduced to reduce the required hardware\nresources while maintaining the model accuracy. Lots of techniques for model\ncompression, such as pruning, quantization, and low-rank approximation, have\nbeen suggested along with different inference implementation characteristics.\nAdopting model compression is, however, still challenging because the design\ncomplexity of model compression is rapidly increasing due to additional\nhyper-parameters and computation overhead in order to achieve a high\ncompression ratio. In this paper, we propose a simple and efficient model\ncompression framework called DeepTwist which distorts weights in an occasional\nmanner without modifying the underlying training algorithms. The ideas of\ndesigning weight distortion functions are intuitive and straightforward given\nformats of compressed weights. We show that our proposed framework improves\ncompression rate significantly for pruning, quantization, and low-rank\napproximation techniques while the efforts of additional retraining and/or\nhyper-parameter search are highly reduced. Regularization effects of DeepTwist\nare also reported.\n",
+      "similarity": 0.049616901059761014,
+      "distance": 19.154422760009766,
+      "rank": 82,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_14200",
+      "title": "Model compression as constrained optimization, with application to\n  neural nets. Part I: general framework",
+      "abstract": "  Compressing neural nets is an active research problem, given the large size\nof state-of-the-art nets for tasks such as object recognition, and the\ncomputational limits imposed by mobile devices. We give a general formulation\nof model compression as constrained optimization. This includes many types of\ncompression: quantization, low-rank decomposition, pruning, lossless\ncompression and others. Then, we give a general algorithm to optimize this\nnonconvex problem based on the augmented Lagrangian and alternating\noptimization. This results in a \"learning-compression\" algorithm, which\nalternates a learning step of the uncompressed model, independent of the\ncompression type, with a compression step of the model parameters, independent\nof the learning task. This simple, efficient algorithm is guaranteed to find\nthe best compressed model for the task in a local sense under standard\nassumptions.\n  We present separately in several companion papers the development of this\ngeneral framework into specific algorithms for model compression based on\nquantization, pruning and other variations, including experimental results on\ncompressing neural nets and other models.\n",
+      "similarity": 0.049611201279038786,
+      "distance": 19.15673828125,
+      "rank": 83,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_17777",
+      "title": "Systematic Weight Pruning of DNNs using Alternating Direction Method of\n  Multipliers",
+      "abstract": "  We present a systematic weight pruning framework of deep neural networks\n(DNNs) using the alternating direction method of multipliers (ADMM). We first\nformulate the weight pruning problem of DNNs as a constrained nonconvex\noptimization problem, and then adopt the ADMM framework for systematic weight\npruning. We show that ADMM is highly suitable for weight pruning due to the\ncomputational efficiency it offers. We achieve a much higher compression ratio\ncompared with prior work while maintaining the same test accuracy, together\nwith a faster convergence rate. Our models are released at\nhttps://github.com/KaiqiZhang/admm-pruning\n",
+      "bm25_score": 26.40791495000999,
+      "rank": 84,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_86031",
+      "title": "Exact Backpropagation in Binary Weighted Networks with Group Weight\n  Transformations",
+      "abstract": "  Quantization based model compression serves as high performing and fast\napproach for inference that yields models which are highly compressed when\ncompared to their full-precision floating point counterparts. The most extreme\nquantization is a 1-bit representation of parameters such that they have only\ntwo possible values, typically -1(0) or +1, enabling efficient implementation\nof the ubiquitous dot product using only additions. The main contribution of\nthis work is the introduction of a method to smooth the combinatorial problem\nof determining a binary vector of weights to minimize the expected loss for a\ngiven objective by means of empirical risk minimization with backpropagation.\nThis is achieved by approximating a multivariate binary state over the weights\nutilizing a deterministic and differentiable transformation of real-valued,\ncontinuous parameters. The proposed method adds little overhead in training,\ncan be readily applied without any substantial modifications to the original\narchitecture, does not introduce additional saturating nonlinearities or\nauxiliary losses, and does not prohibit applying other methods for binarizing\nthe activations. Contrary to common assertions made in the literature, it is\ndemonstrated that binary weighted networks can train well with the same\nstandard optimization techniques and similar hyperparameter settings as their\nfull-precision counterparts, specifically momentum SGD with large learning\nrates and $L_2$ regularization. To conclude experiments demonstrate the method\nperforms remarkably well across a number of inductive image classification\ntasks with various architectures compared to their full-precision counterparts.\nThe source code is publicly available at\nhttps://bitbucket.org/YanivShu/binary_weighted_networks_public.\n",
+      "similarity": 0.04959757688107822,
+      "distance": 19.162275314331055,
+      "rank": 85,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_86340",
+      "title": "$S^3$: Sign-Sparse-Shift Reparametrization for Effective Training of\n  Low-bit Shift Networks",
+      "abstract": "  Shift neural networks reduce computation complexity by removing expensive\nmultiplication operations and quantizing continuous weights into low-bit\ndiscrete values, which are fast and energy efficient compared to conventional\nneural networks. However, existing shift networks are sensitive to the weight\ninitialization, and also yield a degraded performance caused by vanishing\ngradient and weight sign freezing problem. To address these issues, we propose\nS low-bit re-parameterization, a novel technique for training low-bit shift\nnetworks. Our method decomposes a discrete parameter in a sign-sparse-shift\n3-fold manner. In this way, it efficiently learns a low-bit network with a\nweight dynamics similar to full-precision networks and insensitive to weight\ninitialization. Our proposed training method pushes the boundaries of shift\nneural networks and shows 3-bit shift networks out-performs their\nfull-precision counterparts in terms of top-1 accuracy on ImageNet.\n",
+      "bm25_score": 26.3737519058846,
+      "rank": 86,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_111662",
+      "title": "A Theoretical Understanding of Neural Network Compression from Sparse\n  Linear Approximation",
+      "abstract": "  The goal of model compression is to reduce the size of a large neural network\nwhile retaining a comparable performance. As a result, computation and memory\ncosts in resource-limited applications may be significantly reduced by dropping\nredundant weights, neurons, or layers. There have been many model compression\nalgorithms proposed that provide impressive empirical success. However, a\ntheoretical understanding of model compression is still limited. One problem is\nunderstanding if a network is more compressible than another of the same\nstructure. Another problem is quantifying how much one can prune a network with\ntheoretically guaranteed accuracy degradation. In this work, we propose to use\nthe sparsity-sensitive $\\ell_q$-norm ($0<q<1$) to characterize compressibility\nand provide a relationship between soft sparsity of the weights in the network\nand the degree of compression with a controlled accuracy degradation bound. We\nalso develop adaptive algorithms for pruning each neuron in the network\ninformed by our theory. Numerical studies demonstrate the promising performance\nof the proposed methods compared with standard pruning algorithms.\n",
+      "similarity": 0.04954747556307558,
+      "distance": 19.182662963867188,
+      "rank": 87,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_113798",
+      "title": "A Theoretical Understanding of Neural Network Compression from Sparse Linear Approximation",
+      "abstract": "The goal of model compression is to reduce the size of a large neural network\nwhile retaining a comparable performance. As a result, computation and memory\ncosts in resource-limited applications may be significantly reduced by dropping\nredundant weights, neurons, or layers. There have been many model compression\nalgorithms proposed that provide impressive empirical success. However, a\ntheoretical understanding of model compression is still limited. One problem is\nunderstanding if a network is more compressible than another of the same\nstructure. Another problem is quantifying how much one can prune a network with\ntheoretically guaranteed accuracy degradation. In this work, we propose to use\nthe sparsity-sensitive $\\ell_q$-norm ($0<q<1$) to characterize compressibility\nand provide a relationship between soft sparsity of the weights in the network\nand the degree of compression with a controlled accuracy degradation bound. We\nalso develop adaptive algorithms for pruning each neuron in the network\ninformed by our theory. Numerical studies demonstrate the promising performance\nof the proposed methods compared with standard pruning algorithms.",
+      "similarity": 0.04954747556307558,
+      "distance": 19.182662963867188,
+      "rank": 88,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_62926",
+      "title": "Utilizing Explainable AI for Quantization and Pruning of Deep Neural\n  Networks",
+      "abstract": "  For many applications, utilizing DNNs (Deep Neural Networks) requires their\nimplementation on a target architecture in an optimized manner concerning\nenergy consumption, memory requirement, throughput, etc. DNN compression is\nused to reduce the memory footprint and complexity of a DNN before its\ndeployment on hardware. Recent efforts to understand and explain AI (Artificial\nIntelligence) methods have led to a new research area, termed as explainable\nAI. Explainable AI methods allow us to understand better the inner working of\nDNNs, such as the importance of different neurons and features. The concepts\nfrom explainable AI provide an opportunity to improve DNN compression methods\nsuch as quantization and pruning in several ways that have not been\nsufficiently explored so far. In this paper, we utilize explainable AI methods:\nmainly DeepLIFT method. We use these methods for (1) pruning of DNNs; this\nincludes structured and unstructured pruning of \\ac{CNN} filters pruning as\nwell as pruning weights of fully connected layers, (2) non-uniform quantization\nof DNN weights using clustering algorithm; this is also referred to as Weight\nSharing, and (3) integer-based mixed-precision quantization; this is where each\nlayer of a DNN may use a different number of integer bits. We use typical image\nclassification datasets with common deep learning image classification models\nfor evaluation. In all these three cases, we demonstrate significant\nimprovements as well as new insights and opportunities from the use of\nexplainable AI in DNN compression.\n",
+      "bm25_score": 26.16025683385528,
+      "rank": 89,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_110962",
+      "title": "Combinatorial optimization for low bit-width neural networks",
+      "abstract": "  Low-bit width neural networks have been extensively explored for deployment\non edge devices to reduce computational resources. Existing approaches have\nfocused on gradient-based optimization in a two-stage train-and-compress\nsetting or as a combined optimization where gradients are quantized during\ntraining. Such schemes require high-performance hardware during the training\nphase and usually store an equivalent number of full-precision weights apart\nfrom the quantized weights. In this paper, we explore methods of direct\ncombinatorial optimization in the problem of risk minimization with binary\nweights, which can be made equivalent to a non-monotone submodular maximization\nunder certain conditions. We employ an approximation algorithm for the cases\nwith single and multilayer neural networks. For linear models, it has\n$\\mathcal{O}(nd)$ time complexity where $n$ is the sample size and $d$ is the\ndata dimension. We show that a combination of greedy coordinate descent and\nthis novel approach can attain competitive accuracy on binary classification\ntasks.\n",
+      "similarity": 0.04938228812789844,
+      "distance": 19.25017547607422,
+      "rank": 90,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_80386",
+      "title": "Spatio-Temporal Pruning and Quantization for Low-latency Spiking Neural\n  Networks",
+      "abstract": "  Spiking Neural Networks (SNNs) are a promising alternative to traditional\ndeep learning methods since they perform event-driven information processing.\nHowever, a major drawback of SNNs is high inference latency. The efficiency of\nSNNs could be enhanced using compression methods such as pruning and\nquantization. Notably, SNNs, unlike their non-spiking counterparts, consist of\na temporal dimension, the compression of which can lead to latency reduction.\nIn this paper, we propose spatial and temporal pruning of SNNs. First,\nstructured spatial pruning is performed by determining the layer-wise\nsignificant dimensions using principal component analysis of the average\naccumulated membrane potential of the neurons. This step leads to 10-14X model\ncompression. Additionally, it enables inference with lower latency and\ndecreases the spike count per inference. To further reduce latency, temporal\npruning is performed by gradually reducing the timesteps while training. The\nnetworks are trained using surrogate gradient descent based backpropagation and\nwe validate the results on CIFAR10 and CIFAR100, using VGG architectures. The\nspatiotemporally pruned SNNs achieve 89.04% and 66.4% accuracy on CIFAR10 and\nCIFAR100, respectively, while performing inference with 3-30X reduced latency\ncompared to state-of-the-art SNNs. Moreover, they require 8-14X lesser compute\nenergy compared to their unpruned standard deep learning counterparts. The\nenergy numbers are obtained by multiplying the number of operations with energy\nper operation. These SNNs also provide 1-4% higher robustness against Gaussian\nnoise corrupted inputs. Furthermore, we perform weight quantization and find\nthat performance remains reasonably stable up to 5-bit quantization.\n",
+      "bm25_score": 26.022948803025354,
+      "rank": 91,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_114485",
+      "title": "Combinatorial optimization for low bit-width neural networks",
+      "abstract": "Low-bit width neural networks have been extensively explored for deployment\non edge devices to reduce computational resources. Existing approaches have\nfocused on gradient-based optimization in a two-stage train-and-compress\nsetting or as a combined optimization where gradients are quantized during\ntraining. Such schemes require high-performance hardware during the training\nphase and usually store an equivalent number of full-precision weights apart\nfrom the quantized weights. In this paper, we explore methods of direct\ncombinatorial optimization in the problem of risk minimization with binary\nweights, which can be made equivalent to a non-monotone submodular maximization\nunder certain conditions. We employ an approximation algorithm for the cases\nwith single and multilayer neural networks. For linear models, it has\n$\\mathcal{O}(nd)$ time complexity where $n$ is the sample size and $d$ is the\ndata dimension. We show that a combination of greedy coordinate descent and\nthis novel approach can attain competitive accuracy on binary classification\ntasks.",
+      "similarity": 0.04938228812789844,
+      "distance": 19.25017547607422,
+      "rank": 92,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_105031",
+      "title": "Overcoming Oscillations in Quantization-Aware Training",
+      "abstract": "  When training neural networks with simulated quantization, we observe that\nquantized weights can, rather unexpectedly, oscillate between two grid-points.\nThe importance of this effect and its impact on quantization-aware training are\nnot well-understood or investigated in literature. In this paper, we delve\ndeeper into the phenomenon of weight oscillations and show that it can lead to\na significant accuracy degradation due to wrongly estimated batch-normalization\nstatistics during inference and increased noise during training. These effects\nare particularly pronounced in low-bit ($\\leq$ 4-bits) quantization of\nefficient networks with depth-wise separable layers, such as MobileNets and\nEfficientNets. In our analysis we investigate several previously proposed\nquantization-aware training (QAT) algorithms and show that most of these are\nunable to overcome oscillations. Finally, we propose two novel QAT algorithms\nto overcome oscillations during training: oscillation dampening and iterative\nweight freezing. We demonstrate that our algorithms achieve state-of-the-art\naccuracy for low-bit (3 & 4 bits) weight and activation quantization of\nefficient architectures, such as MobileNetV2, MobileNetV3, and EfficentNet-lite\non ImageNet.\n",
+      "bm25_score": 25.936987597661002,
+      "rank": 93,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_43103",
+      "title": "Comprehensive SNN Compression Using ADMM Optimization and Activity\n  Regularization",
+      "abstract": "  As well known, the huge memory and compute costs of both artificial neural\nnetworks (ANNs) and spiking neural networks (SNNs) greatly hinder their\ndeployment on edge devices with high efficiency. Model compression has been\nproposed as a promising technique to improve the running efficiency via\nparameter and operation reduction. Whereas, this technique is mainly practiced\nin ANNs rather than SNNs. It is interesting to answer how much an SNN model can\nbe compressed without compromising its functionality, where two challenges\nshould be addressed: i) the accuracy of SNNs is usually sensitive to model\ncompression, which requires an accurate compression methodology; ii) the\ncomputation of SNNs is event-driven rather than static, which produces an extra\ncompression dimension on dynamic spikes. To this end, we realize a\ncomprehensive SNN compression through three steps. First, we formulate the\nconnection pruning and weight quantization as a constrained optimization\nproblem. Second, we combine spatio-temporal backpropagation (STBP) and\nalternating direction method of multipliers (ADMM) to solve the problem with\nminimum accuracy loss. Third, we further propose activity regularization to\nreduce the spike events for fewer active operations. These methods can be\napplied in either a single way for moderate compression or a joint way for\naggressive compression. We define several quantitative metrics to evaluation\nthe compression performance for SNNs. Our methodology is validated in pattern\nrecognition tasks over MNIST, N-MNIST, CIFAR10, and CIFAR100 datasets, where\nextensive comparisons, analyses, and insights are provided. To our best\nknowledge, this is the first work that studies SNN compression in a\ncomprehensive manner by exploiting all compressible components and achieves\nbetter results.\n",
+      "bm25_score": 25.919621127219628,
+      "rank": 94,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_88543",
+      "title": "Preventing Catastrophic Forgetting and Distribution Mismatch in\n  Knowledge Distillation via Synthetic Data",
+      "abstract": "  With the increasing popularity of deep learning on edge devices, compressing\nlarge neural networks to meet the hardware requirements of resource-constrained\ndevices became a significant research direction. Numerous compression\nmethodologies are currently being used to reduce the memory sizes and energy\nconsumption of neural networks. Knowledge distillation (KD) is among such\nmethodologies and it functions by using data samples to transfer the knowledge\ncaptured by a large model (teacher) to a smaller one(student). However, due to\nvarious reasons, the original training data might not be accessible at the\ncompression stage. Therefore, data-free model compression is an ongoing\nresearch problem that has been addressed by various works. In this paper, we\npoint out that catastrophic forgetting is a problem that can potentially be\nobserved in existing data-free distillation methods. Moreover, the sample\ngeneration strategies in some of these methods could result in a mismatch\nbetween the synthetic and real data distributions. To prevent such problems, we\npropose a data-free KD framework that maintains a dynamic collection of\ngenerated samples over time. Additionally, we add the constraint of matching\nthe real data distribution in sample generation strategies that target maximum\ninformation gain. Our experiments demonstrate that we can improve the accuracy\nof the student models obtained via KD when compared with state-of-the-art\napproaches on the SVHN, Fashion MNIST and CIFAR100 datasets.\n",
+      "similarity": 0.04911700260074064,
+      "distance": 19.359548568725586,
+      "rank": 95,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_39857",
+      "title": "DASNet: Dynamic Activation Sparsity for Neural Network Efficiency\n  Improvement",
+      "abstract": "  To improve the execution speed and efficiency of neural networks in embedded\nsystems, it is crucial to decrease the model size and computational complexity.\nIn addition to conventional compression techniques, e.g., weight pruning and\nquantization, removing unimportant activations can reduce the amount of data\ncommunication and the computation cost. Unlike weight parameters, the pattern\nof activations is directly related to input data and thereby changes\ndynamically. To regulate the dynamic activation sparsity (DAS), in this work,\nwe propose a generic low-cost approach based on winners-take-all (WTA) dropout\ntechnique. The network enhanced by the proposed WTA dropout, namely\n\\textit{DASNet}, features structured activation sparsity with an improved\nsparsity level. Compared to the static feature map pruning methods, DASNets\nprovide better computation cost reduction. The WTA technique can be easily\napplied in deep neural networks without incurring additional training\nvariables. More importantly, DASNet can be seamlessly integrated with other\ncompression techniques, such as weight pruning and quantization, without\ncompromising on accuracy. Our experiments on various networks and datasets\npresent significant run-time speedups with negligible accuracy loss.\n",
+      "bm25_score": 25.68025916951915,
+      "rank": 96,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_20082",
+      "title": "Deploy Large-Scale Deep Neural Networks in Resource Constrained IoT\n  Devices with Local Quantization Region",
+      "abstract": "  Implementing large-scale deep neural networks with high computational\ncomplexity on low-cost IoT devices may inevitably be constrained by limited\ncomputation resource, making the devices hard to respond in real-time. This\ndisjunction makes the state-of-art deep learning algorithms, i.e. CNN\n(Convolutional Neural Networks), incompatible with IoT world. We present a\nlow-bit (range from 8-bit to 1-bit) scheme with our local quantization region\nalgorithm. We use models in Caffe model zoo as our example tasks to evaluate\nthe effect of our low precision data representation scheme. With the available\nof local quantization region, we find implementations on top of those schemes\ncould greatly retain the model accuracy, besides the reduction of computational\ncomplexity. For example, our 8-bit scheme has no drops on top-1 and top-5\naccuracy with 2x speedup on Intel Edison IoT platform. Implementations based on\nour 4-bit, 2-bit or 1-bit scheme are also applicable to IoT devices with\nadvances of low computational complexity. For example, the drop on our task is\nonly 0.7% when using 2-bit scheme, a scheme which could largely save\ntransistors. Making low-bit scheme usable here opens a new door for further\noptimization on commodity IoT controller, i.e. extra speed-up could be achieved\nby replacing multiply-accumulate operations with the proposed table look-up\noperations. The whole study offers a new approach to relief the challenge of\nbring advanced deep learning algorithm to resource constrained low-cost IoT\ndevice.\n",
+      "bm25_score": 25.671594458582124,
+      "rank": 97,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_27113",
+      "title": "Entropy-Constrained Training of Deep Neural Networks",
+      "abstract": "  We propose a general framework for neural network compression that is\nmotivated by the Minimum Description Length (MDL) principle. For that we first\nderive an expression for the entropy of a neural network, which measures its\ncomplexity explicitly in terms of its bit-size. Then, we formalize the problem\nof neural network compression as an entropy-constrained optimization objective.\nThis objective generalizes many of the compression techniques proposed in the\nliterature, in that pruning or reducing the cardinality of the weight elements\nof the network can be seen special cases of entropy-minimization techniques.\nFurthermore, we derive a continuous relaxation of the objective, which allows\nus to minimize it using gradient based optimization techniques. Finally, we\nshow that we can reach state-of-the-art compression results on different\nnetwork architectures and data sets, e.g. achieving x71 compression gains on a\nVGG-like architecture.\n",
+      "bm25_score": 25.6498511972355,
+      "rank": 98,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_78878",
+      "title": "Tight Compression: Compressing CNN Through Fine-Grained Pruning and\n  Weight Permutation for Efficient Implementation",
+      "abstract": "  The unstructured sparsity after pruning poses a challenge to the efficient\nimplementation of deep learning models in existing regular architectures like\nsystolic arrays. On the other hand, coarse-grained structured pruning is\nsuitable for implementation in regular architectures but tends to have higher\naccuracy loss than unstructured pruning when the pruned models are of the same\nsize. In this work, we propose a model compression method based on a novel\nweight permutation scheme to fully exploit the fine-grained weight sparsity in\nthe hardware design. Through permutation, the optimal arrangement of the weight\nmatrix is obtained, and the sparse weight matrix is further compressed to a\nsmall and dense format to make full use of the hardware resources. Two pruning\ngranularities are explored. In addition to the unstructured weight pruning, we\nalso propose a more fine-grained subword-level pruning to further improve the\ncompression performance. Compared to the state-of-the-art works, the matrix\ncompression rate is significantly improved from 5.88x to 14.13x. As a result,\nthe throughput and energy efficiency are improved by 2.75 and 1.86 times,\nrespectively.\n",
+      "bm25_score": 25.503715197681025,
+      "rank": 99,
+      "hybrid_score": 0.008620689655172414
+    },
+    {
+      "id": "arxiv_17891",
+      "title": "DeepThin: A Self-Compressing Library for Deep Neural Networks",
+      "abstract": "  As the industry deploys increasingly large and complex neural networks to\nmobile devices, more pressure is put on the memory and compute resources of\nthose devices. Deep compression, or compression of deep neural network weight\nmatrices, is a technique to stretch resources for such scenarios. Existing\ncompression methods cannot effectively compress models smaller than 1-2% of\ntheir original size. We develop a new compression technique, DeepThin, building\non existing research in the area of low rank factorization. We identify and\nbreak artificial constraints imposed by low rank approximations by combining\nrank factorization with a reshaping process that adds nonlinearity to the\napproximation function. We deploy DeepThin as a plug-gable library integrated\nwith TensorFlow that enables users to seamlessly compress models at different\ngranularities. We evaluate DeepThin on two state-of-the-art acoustic models,\nTFKaldi and DeepSpeech, comparing it to previous compression work (Pruning,\nHashNet, and Rank Factorization), empirical limit study approaches, and\nhand-tuned models. For TFKaldi, our DeepThin networks show better word error\nrates (WER) than competing methods at practically all tested compression rates,\nachieving an average of 60% relative improvement over rank factorization, 57%\nover pruning, 23% over hand-tuned same-size networks, and 6% over the\ncomputationally expensive HashedNets. For DeepSpeech, DeepThin-compressed\nnetworks achieve better test loss than all other compression methods, reaching\na 28% better result than rank factorization, 27% better than pruning, 20%\nbetter than hand-tuned same-size networks, and 12% better than HashedNets.\nDeepThin also provide inference performance benefits ranging from 2X to 14X\nspeedups, depending on the compression ratio and platform cache sizes.\n",
+      "similarity": 0.048793426259188644,
+      "distance": 19.494564056396484,
+      "rank": 100,
+      "hybrid_score": 0.008547008547008548
+    }
+  ]
+}

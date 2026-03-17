@@ -1,0 +1,806 @@
+{
+  "topic": "neural network optimization algorithms",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_39352",
+      "title": "A scalable constructive algorithm for the optimization of neural network\n  architectures",
+      "abstract": "  We propose a new scalable method to optimize the architecture of an\nartificial neural network. The proposed algorithm, called Greedy Search for\nNeural Network Architecture, aims to determine a neural network with minimal\nnumber of layers that is at least as performant as neural networks of the same\nstructure identified by other hyperparameter search algorithms in terms of\naccuracy and computational cost. Numerical results performed on benchmark\ndatasets show that, for these datasets, our method outperforms state-of-the-art\nhyperparameter optimization algorithms in terms of attainable predictive\nperformance by the selected neural network architecture, and time-to-solution\nfor the hyperparameter optimization to complete.\n",
+      "similarity": 0.033956142400670665,
+      "distance": 28.449752807617188,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_25255",
+      "title": "Deep Genetic Network",
+      "abstract": "  Optimizing a neural network's performance is a tedious and time taking\nprocess, this iterative process does not have any defined solution which can\nwork for all the problems. Optimization can be roughly categorized into -\nArchitecture and Hyperparameter optimization. Many algorithms have been devised\nto address this problem. In this paper we introduce a neural network\narchitecture (Deep Genetic Network) which will optimize its parameters during\ntraining based on its fitness. Deep Genetic Net uses genetic algorithms along\nwith deep neural networks to address the hyperparameter optimization problem,\nthis approach uses ideas like mating and mutation which are key to genetic\nalgorithms which help the neural net architecture to learn to optimize its\nhyperparameters by itself rather than depending on a person to explicitly set\nthe values. Using genetic algorithms for this problem proved to work\nexceptionally well when given enough time to train the network. The proposed\narchitecture is found to work well in optimizing hyperparameters in affine,\nconvolutional and recurrent layers proving to be a good choice for conventional\nsupervised learning tasks.\n",
+      "similarity": 0.03244460435056025,
+      "distance": 29.821765899658203,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_16786",
+      "title": "Nonparametric Neural Networks",
+      "abstract": "  Automatically determining the optimal size of a neural network for a given\ntask without prior information currently requires an expensive global search\nand training many networks from scratch. In this paper, we address the problem\nof automatically finding a good network size during a single training cycle. We\nintroduce *nonparametric neural networks*, a non-probabilistic framework for\nconducting optimization over all possible network sizes and prove its soundness\nwhen network growth is limited via an L_p penalty. We train networks under this\nframework by continuously adding new units while eliminating redundant units\nvia an L_2 penalty. We employ a novel optimization algorithm, which we term\n*adaptive radial-angular gradient descent* or *AdaRad*, and obtain promising\nresults.\n",
+      "similarity": 0.030530768270823606,
+      "distance": 31.753843307495117,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_89898",
+      "title": "Self-adaptive deep neural network: Numerical approximation to functions\n  and PDEs",
+      "abstract": "  Designing an optimal deep neural network for a given task is important and\nchallenging in many machine learning applications. To address this issue, we\nintroduce a self-adaptive algorithm: the adaptive network enhancement (ANE)\nmethod, written as loops of the form train, estimate and enhance. Starting with\na small two-layer neural network (NN), the step train is to solve the\noptimization problem at the current NN; the step estimate is to compute a\nposteriori estimator/indicators using the solution at the current NN; the step\nenhance is to add new neurons to the current NN.\n  Novel network enhancement strategies based on the computed\nestimator/indicators are developed in this paper to determine how many new\nneurons and when a new layer should be added to the current NN. The ANE method\nprovides a natural process for obtaining a good initialization in training the\ncurrent NN; in addition, we introduce an advanced procedure on how to\ninitialize newly added neurons for a better approximation. We demonstrate that\nthe ANE method can automatically design a nearly minimal NN for learning\nfunctions exhibiting sharp transitional layers as well as discontinuous\nsolutions of hyperbolic partial differential equations.\n",
+      "similarity": 0.030439307375241996,
+      "distance": 31.852258682250977,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_56589",
+      "title": "Frank-Wolfe optimization for deep networks",
+      "abstract": "  Deep neural networks is today one of the most popular choices in\nclassification, regression and function approximation. However, the training of\nsuch deep networks is far from trivial as there are often millions of\nparameters to tune. Typically, one use some optimization method that hopefully\nconverges towards some minimum. The most popular and successful methods are\nbased on gradient descent. In this paper, another optimization method,\nFrank-Wolfe optimization, is applied to a small deep network and compared to\ngradient descent. Although the optimization does converge, it does so slowly\nand not close to the speed of gradient descent. Further, in a stochastic\nsetting, the optimization becomes very unstable and does not seem to converge\nunless one uses a line search approach.\n",
+      "similarity": 0.030331969395192837,
+      "distance": 31.968515396118164,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_15408",
+      "title": "Porcupine Neural Networks: (Almost) All Local Optima are Global",
+      "abstract": "  Neural networks have been used prominently in several machine learning and\nstatistics applications. In general, the underlying optimization of neural\nnetworks is non-convex which makes their performance analysis challenging. In\nthis paper, we take a novel approach to this problem by asking whether one can\nconstrain neural network weights to make its optimization landscape have good\ntheoretical properties while at the same time, be a good approximation for the\nunconstrained one. For two-layer neural networks, we provide affirmative\nanswers to these questions by introducing Porcupine Neural Networks (PNNs)\nwhose weight vectors are constrained to lie over a finite set of lines. We show\nthat most local optima of PNN optimizations are global while we have a\ncharacterization of regions where bad local optimizers may exist. Moreover, our\ntheoretical and empirical results suggest that an unconstrained neural network\ncan be approximated using a polynomially-large PNN.\n",
+      "similarity": 0.030316322767345145,
+      "distance": 31.985530853271484,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_37147",
+      "title": "Lookahead Optimizer: k steps forward, 1 step back",
+      "abstract": "  The vast majority of successful deep neural networks are trained using\nvariants of stochastic gradient descent (SGD) algorithms. Recent attempts to\nimprove SGD can be broadly categorized into two approaches: (1) adaptive\nlearning rate schemes, such as AdaGrad and Adam, and (2) accelerated schemes,\nsuch as heavy-ball and Nesterov momentum. In this paper, we propose a new\noptimization algorithm, Lookahead, that is orthogonal to these previous\napproaches and iteratively updates two sets of weights. Intuitively, the\nalgorithm chooses a search direction by looking ahead at the sequence of fast\nweights generated by another optimizer. We show that Lookahead improves the\nlearning stability and lowers the variance of its inner optimizer with\nnegligible computation and memory cost. We empirically demonstrate Lookahead\ncan significantly improve the performance of SGD and Adam, even with their\ndefault hyperparameter settings on ImageNet, CIFAR-10/100, neural machine\ntranslation, and Penn Treebank.\n",
+      "similarity": 0.030313854737401308,
+      "distance": 31.988216400146484,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_111531",
+      "title": "Training Neural Networks using SAT solvers",
+      "abstract": "  We propose an algorithm to explore the global optimization method, using SAT\nsolvers, for training a neural net. Deep Neural Networks have achieved great\nfeats in tasks like-image recognition, speech recognition, etc. Much of their\nsuccess can be attributed to the gradient-based optimisation methods, which\nscale well to huge datasets while still giving solutions, better than any other\nexisting methods. However, there exist learning problems like the parity\nfunction and the Fast Fourier Transform, where a neural network using\ngradient-based optimisation algorithm can not capture the underlying structure\nof the learning task properly. Thus, exploring global optimisation methods is\nof utmost interest as the gradient-based methods get stuck in local optima. In\nthe experiments, we demonstrate the effectiveness of our algorithm against the\nADAM optimiser in certain tasks like parity learning. However, in the case of\nimage classification on the MNIST Dataset, the performance of our algorithm was\nless than satisfactory. We further discuss the role of the size of the training\ndataset and the hyper-parameter settings in keeping things scalable for a SAT\nsolver.\n",
+      "similarity": 0.030290827487160336,
+      "distance": 32.0132942199707,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_113929",
+      "title": "Training Neural Networks using SAT solvers",
+      "abstract": "We propose an algorithm to explore the global optimization method, using SAT\nsolvers, for training a neural net. Deep Neural Networks have achieved great\nfeats in tasks like-image recognition, speech recognition, etc. Much of their\nsuccess can be attributed to the gradient-based optimisation methods, which\nscale well to huge datasets while still giving solutions, better than any other\nexisting methods. However, there exist learning problems like the parity\nfunction and the Fast Fourier Transform, where a neural network using\ngradient-based optimisation algorithm can not capture the underlying structure\nof the learning task properly. Thus, exploring global optimisation methods is\nof utmost interest as the gradient-based methods get stuck in local optima. In\nthe experiments, we demonstrate the effectiveness of our algorithm against the\nADAM optimiser in certain tasks like parity learning. However, in the case of\nimage classification on the MNIST Dataset, the performance of our algorithm was\nless than satisfactory. We further discuss the role of the size of the training\ndataset and the hyper-parameter settings in keeping things scalable for a SAT\nsolver.",
+      "similarity": 0.030290827487160336,
+      "distance": 32.0132942199707,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_63133",
+      "title": "Channel-Directed Gradients for Optimization of Convolutional Neural\n  Networks",
+      "abstract": "  We introduce optimization methods for convolutional neural networks that can\nbe used to improve existing gradient-based optimization in terms of\ngeneralization error. The method requires only simple processing of existing\nstochastic gradients, can be used in conjunction with any optimizer, and has\nonly a linear overhead (in the number of parameters) compared to computation of\nthe stochastic gradient. The method works by computing the gradient of the loss\nfunction with respect to output-channel directed re-weighted L2 or Sobolev\nmetrics, which has the effect of smoothing components of the gradient across a\ncertain direction of the parameter tensor. We show that defining the gradients\nalong the output channel direction leads to a performance boost, while other\ndirections can be detrimental. We present the continuum theory of such\ngradients, its discretization, and application to deep networks. Experiments on\nbenchmark datasets, several networks and baseline optimizers show that\noptimizers can be improved in generalization error by simply computing the\nstochastic gradient with respect to output-channel directed metrics.\n",
+      "similarity": 0.030281082801915025,
+      "distance": 32.02391815185547,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_14349",
+      "title": "Block-Normalized Gradient Method: An Empirical Study for Training Deep\n  Neural Network",
+      "abstract": "  In this paper, we propose a generic and simple strategy for utilizing\nstochastic gradient information in optimization. The technique essentially\ncontains two consecutive steps in each iteration: 1) computing and normalizing\neach block (layer) of the mini-batch stochastic gradient; 2) selecting\nappropriate step size to update the decision variable (parameter) towards the\nnegative of the block-normalized gradient. We conduct extensive empirical\nstudies on various non-convex neural network optimization problems, including\nmulti-layer perceptron, convolution neural networks and recurrent neural\nnetworks. The results indicate the block-normalized gradient can help\naccelerate the training of neural networks. In particular, we observe that the\nnormalized gradient methods having constant step size with occasionally decay,\nsuch as SGD with momentum, have better performance in the deep convolution\nneural networks, while those with adaptive step sizes, such as Adam, perform\nbetter in recurrent neural networks. Besides, we also observe this line of\nmethods can lead to solutions with better generalization properties, which is\nconfirmed by the performance improvement over strong baselines.\n",
+      "similarity": 0.029878750929066347,
+      "distance": 32.46860122680664,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_25820",
+      "title": "Deep Frank-Wolfe For Neural Network Optimization",
+      "abstract": "  Learning a deep neural network requires solving a challenging optimization\nproblem: it is a high-dimensional, non-convex and non-smooth minimization\nproblem with a large number of terms. The current practice in neural network\noptimization is to rely on the stochastic gradient descent (SGD) algorithm or\nits adaptive variants. However, SGD requires a hand-designed schedule for the\nlearning rate. In addition, its adaptive variants tend to produce solutions\nthat generalize less well on unseen data than SGD with a hand-designed\nschedule. We present an optimization method that offers empirically the best of\nboth worlds: our algorithm yields good generalization performance while\nrequiring only one hyper-parameter. Our approach is based on a composite\nproximal framework, which exploits the compositional nature of deep neural\nnetworks and can leverage powerful convex optimization algorithms by design.\nSpecifically, we employ the Frank-Wolfe (FW) algorithm for SVM, which computes\nan optimal step-size in closed-form at each time-step. We further show that the\ndescent direction is given by a simple backward pass in the network, yielding\nthe same computational cost per iteration as SGD. We present experiments on the\nCIFAR and SNLI data sets, where we demonstrate the significant superiority of\nour method over Adam, Adagrad, as well as the recently proposed BPGrad and\nAMSGrad. Furthermore, we compare our algorithm to SGD with a hand-designed\nlearning rate schedule, and show that it provides similar generalization while\nconverging faster. The code is publicly available at\nhttps://github.com/oval-group/dfw.\n",
+      "similarity": 0.029877565850967087,
+      "distance": 32.46992874145508,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_62999",
+      "title": "Optimization of Graph Neural Networks with Natural Gradient Descent",
+      "abstract": "  In this work, we propose to employ information-geometric tools to optimize a\ngraph neural network architecture such as the graph convolutional networks.\nMore specifically, we develop optimization algorithms for the graph-based\nsemi-supervised learning by employing the natural gradient information in the\noptimization process. This allows us to efficiently exploit the geometry of the\nunderlying statistical model or parameter space for optimization and inference.\nTo the best of our knowledge, this is the first work that has utilized the\nnatural gradient for the optimization of graph neural networks that can be\nextended to other semi-supervised problems. Efficient computations algorithms\nare developed and extensive numerical studies are conducted to demonstrate the\nsuperior performance of our algorithms over existing algorithms such as ADAM\nand SGD.\n",
+      "similarity": 0.02985667556559849,
+      "distance": 32.49334716796875,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_57041",
+      "title": "The Hidden Convex Optimization Landscape of Two-Layer ReLU Neural\n  Networks: an Exact Characterization of the Optimal Solutions",
+      "abstract": "  We prove that finding all globally optimal two-layer ReLU neural networks can\nbe performed by solving a convex optimization program with cone constraints.\nOur analysis is novel, characterizes all optimal solutions, and does not\nleverage duality-based analysis which was recently used to lift neural network\ntraining into convex spaces. Given the set of solutions of our convex\noptimization program, we show how to construct exactly the entire set of\noptimal neural networks. We provide a detailed characterization of this optimal\nset and its invariant transformations. As additional consequences of our convex\nperspective, (i) we establish that Clarke stationary points found by stochastic\ngradient descent correspond to the global optimum of a subsampled convex\nproblem (ii) we provide a polynomial-time algorithm for checking if a neural\nnetwork is a global minimum of the training loss (iii) we provide an explicit\nconstruction of a continuous path between any neural network and the global\nminimum of its sublevel set and (iv) characterize the minimal size of the\nhidden layer so that the neural network optimization landscape has no spurious\nvalleys. Overall, we provide a rich framework for studying the landscape of\nneural network training loss through convexity.\n",
+      "similarity": 0.02968190213998788,
+      "distance": 32.6905632019043,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_85459",
+      "title": "Proxy Convexity: A Unified Framework for the Analysis of Neural Networks\n  Trained by Gradient Descent",
+      "abstract": "  Although the optimization objectives for learning neural networks are highly\nnon-convex, gradient-based methods have been wildly successful at learning\nneural networks in practice. This juxtaposition has led to a number of recent\nstudies on provable guarantees for neural networks trained by gradient descent.\nUnfortunately, the techniques in these works are often highly specific to the\nproblem studied in each setting, relying on different assumptions on the\ndistribution, optimization parameters, and network architectures, making it\ndifficult to generalize across different settings. In this work, we propose a\nunified non-convex optimization framework for the analysis of neural network\ntraining. We introduce the notions of proxy convexity and proxy\nPolyak-Lojasiewicz (PL) inequalities, which are satisfied if the original\nobjective function induces a proxy objective function that is implicitly\nminimized when using gradient methods. We show that stochastic gradient descent\n(SGD) on objectives satisfying proxy convexity or the proxy PL inequality leads\nto efficient guarantees for proxy objective functions. We further show that\nmany existing guarantees for neural networks trained by gradient descent can be\nunified through proxy convexity and proxy PL inequalities.\n",
+      "similarity": 0.029435781254631904,
+      "distance": 32.972259521484375,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_102997",
+      "title": "Towards Tailored Models on Private AIoT Devices: Federated Direct Neural\n  Architecture Search",
+      "abstract": "  Neural networks often encounter various stringent resource constraints while\ndeploying on edge devices. To tackle these problems with less human efforts,\nautomated machine learning becomes popular in finding various neural\narchitectures that fit diverse Artificial Intelligence of Things (AIoT)\nscenarios. Recently, to prevent the leakage of private information while enable\nautomated machine intelligence, there is an emerging trend to integrate\nfederated learning and neural architecture search (NAS). Although promising as\nit may seem, the coupling of difficulties from both tenets makes the algorithm\ndevelopment quite challenging. In particular, how to efficiently search the\noptimal neural architecture directly from massive non-independent and\nidentically distributed (non-IID) data among AIoT devices in a federated manner\nis a hard nut to crack. In this paper, to tackle this challenge, by leveraging\nthe advances in ProxylessNAS, we propose a Federated Direct Neural Architecture\nSearch (FDNAS) framework that allows for hardware-friendly NAS from non- IID\ndata across devices. To further adapt to both various data distributions and\ndifferent types of devices with heterogeneous embedded hardware platforms,\ninspired by meta-learning, a Cluster Federated Direct Neural Architecture\nSearch (CFDNAS) framework is proposed to achieve device-aware NAS, in the sense\nthat each device can learn a tailored deep learning model for its particular\ndata distribution and hardware constraint. Extensive experiments on non-IID\ndatasets have shown the state-of-the-art accuracy-efficiency trade-offs\nachieved by the proposed solution in the presence of both data and device\nheterogeneity.\n",
+      "similarity": 0.02937255141434621,
+      "distance": 33.04539108276367,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_46733",
+      "title": "Lossless Compression of Deep Neural Networks",
+      "abstract": "  Deep neural networks have been successful in many predictive modeling tasks,\nsuch as image and language recognition, where large neural networks are often\nused to obtain good accuracy. Consequently, it is challenging to deploy these\nnetworks under limited computational resources, such as in mobile devices. In\nthis work, we introduce an algorithm that removes units and layers of a neural\nnetwork while not changing the output that is produced, which thus implies a\nlossless compression. This algorithm, which we denote as LEO (Lossless\nExpressiveness Optimization), relies on Mixed-Integer Linear Programming (MILP)\nto identify Rectified Linear Units (ReLUs) with linear behavior over the input\ndomain. By using L1 regularization to induce such behavior, we can benefit from\ntraining over a larger architecture than we would later use in the environment\nwhere the trained neural network is deployed.\n",
+      "similarity": 0.029352670073587703,
+      "distance": 33.068450927734375,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_45795",
+      "title": "Adaptive Bayesian Reticulum",
+      "abstract": "  Neural Networks and Decision Trees: two popular techniques for supervised\nlearning that are seemingly disconnected in their formulation and optimization\nmethod, have recently been combined in a single construct. The connection\npivots on assembling an artificial Neural Network with nodes that allow for a\ngate-like function to mimic a tree split, optimized using the standard approach\nof recursively applying the chain rule to update its parameters. Yet two main\nchallenges have impeded wide use of this hybrid approach: (a) the inability of\nglobal gradient ascent techniques to optimize hierarchical parameters (as\nintroduced by the gate function); and (b) the construction of the tree\nstructure, which has relied on standard decision tree algorithms to learn the\nnetwork topology or incrementally (and heuristically) searching the space at\nrandom. Here we propose a probabilistic construct that exploits the idea of a\nnode's unexplained potential (the total error channeled through the node) in\norder to decide where to expand further, mimicking the standard tree\nconstruction in a Neural Network setting, alongside a modified gradient ascent\nthat first locally optimizes an expanded node before a global optimization. The\nprobabilistic approach allows us to evaluate each new split as a ratio of\nlikelihoods that balances the statistical improvement in explaining the\nevidence against the additional model complexity --- thus providing a natural\nstopping condition. The result is a novel classification and regression\ntechnique that leverages the strength of both: a tree-structure that grows\nnaturally and is simple to interpret with the plasticity of Neural Networks\nthat allow for soft margins and slanted boundaries.\n",
+      "similarity": 0.029259366699634203,
+      "distance": 33.17708969116211,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_11397",
+      "title": "Neural Combinatorial Optimization with Reinforcement Learning",
+      "abstract": "  This paper presents a framework to tackle combinatorial optimization problems\nusing neural networks and reinforcement learning. We focus on the traveling\nsalesman problem (TSP) and train a recurrent network that, given a set of city\ncoordinates, predicts a distribution over different city permutations. Using\nnegative tour length as the reward signal, we optimize the parameters of the\nrecurrent network using a policy gradient method. We compare learning the\nnetwork parameters on a set of training graphs against learning them on\nindividual test graphs. Despite the computational expense, without much\nengineering and heuristic designing, Neural Combinatorial Optimization achieves\nclose to optimal results on 2D Euclidean graphs with up to 100 nodes. Applied\nto the KnapSack, another NP-hard problem, the same method obtains optimal\nsolutions for instances with up to 200 items.\n",
+      "similarity": 0.029255131566847635,
+      "distance": 33.182037353515625,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_17194",
+      "title": "Deep learning for determining a near-optimal topological design without\n  any iteration",
+      "abstract": "  In this study, we propose a novel deep learning-based method to predict an\noptimized structure for a given boundary condition and optimization setting\nwithout using any iterative scheme. For this purpose, first, using open-source\ntopology optimization code, datasets of the optimized structures paired with\nthe corresponding information on boundary conditions and optimization settings\nare generated at low (32 x 32) and high (128 x 128) resolutions. To construct\nthe artificial neural network for the proposed method, a convolutional neural\nnetwork (CNN)-based encoder and decoder network is trained using the training\ndataset generated at low resolution. Then, as a two-stage refinement, the\nconditional generative adversarial network (cGAN) is trained with the optimized\nstructures paired at both low and high resolutions, and is connected to the\ntrained CNN-based encoder and decoder network. The performance evaluation\nresults of the integrated network demonstrate that the proposed method can\ndetermine a near-optimal structure in terms of pixel values and compliance with\nnegligible computational time.\n",
+      "similarity": 0.029191761131430186,
+      "distance": 33.25624084472656,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_78690",
+      "title": "CDiNN -Convex Difference Neural Networks",
+      "abstract": "  Neural networks with ReLU activation function have been shown to be universal\nfunction approximators and learn function mapping as non-smooth functions.\nRecently, there is considerable interest in the use of neural networks in\napplications such as optimal control. It is well-known that optimization\ninvolving non-convex, non-smooth functions are computationally intensive and\nhave limited convergence guarantees. Moreover, the choice of optimization\nhyper-parameters used in gradient descent/ascent significantly affect the\nquality of the obtained solutions. A new neural network architecture called the\nInput Convex Neural Networks (ICNNs) learn the output as a convex function of\ninputs thereby allowing the use of efficient convex optimization methods. Use\nof ICNNs for determining the input for minimizing output has two major\nproblems: learning of a non-convex function as a convex mapping could result in\nsignificant function approximation error, and we also note that the existing\nrepresentations cannot capture simple dynamic structures like linear time delay\nsystems. We attempt to address the above problems by introduction of a new\nneural network architecture, which we call the CDiNN, which learns the function\nas a difference of polyhedral convex functions from data. We also discuss that,\nin some cases, the optimal input can be obtained from CDiNN through difference\nof convex optimization with convergence guarantees and that at each iteration,\nthe problem is reduced to a linear programming problem.\n",
+      "similarity": 0.029171659476427112,
+      "distance": 33.27984619140625,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_38990",
+      "title": "Partitioned integrators for thermodynamic parameterization of neural\n  networks",
+      "abstract": "  Traditionally, neural networks are parameterized using optimization\nprocedures such as stochastic gradient descent, RMSProp and ADAM. These\nprocedures tend to drive the parameters of the network toward a local minimum.\nIn this article, we employ alternative \"sampling\" algorithms (referred to here\nas \"thermodynamic parameterization methods\") which rely on discretized\nstochastic differential equations for a defined target distribution on\nparameter space. We show that the thermodynamic perspective already improves\nneural network training. Moreover, by partitioning the parameters based on\nnatural layer structure we obtain schemes with very rapid convergence for data\nsets with complicated loss landscapes.\n  We describe easy-to-implement hybrid partitioned numerical algorithms, based\non discretized stochastic differential equations, which are adapted to\nfeed-forward neural networks, including a multi-layer Langevin algorithm,\nAdLaLa (combining the adaptive Langevin and Langevin algorithms) and LOL\n(combining Langevin and Overdamped Langevin); we examine the convergence of\nthese methods using numerical studies and compare their performance among\nthemselves and in relation to standard alternatives such as stochastic gradient\ndescent and ADAM. We present evidence that thermodynamic parameterization\nmethods can be (i) faster, (ii) more accurate, and (iii) more robust than\nstandard algorithms used within machine learning frameworks.\n",
+      "similarity": 0.029079549891732632,
+      "distance": 33.388427734375,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_41415",
+      "title": "Probabilistic Rollouts for Learning Curve Extrapolation Across\n  Hyperparameter Settings",
+      "abstract": "  We propose probabilistic models that can extrapolate learning curves of\niterative machine learning algorithms, such as stochastic gradient descent for\ntraining deep networks, based on training data with variable-length learning\ncurves. We study instantiations of this framework based on random forests and\nBayesian recurrent neural networks. Our experiments show that these models\nyield better predictions than state-of-the-art models from the hyperparameter\noptimization literature when extrapolating the performance of neural networks\ntrained with different hyperparameter settings.\n",
+      "similarity": 0.029051837799372936,
+      "distance": 33.42123031616211,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_20850",
+      "title": "Scalable Neural Network Compression and Pruning Using Hard Clustering\n  and L1 Regularization",
+      "abstract": "  We propose a simple and easy to implement neural network compression\nalgorithm that achieves results competitive with more complicated\nstate-of-the-art methods. The key idea is to modify the original optimization\nproblem by adding K independent Gaussian priors (corresponding to the k-means\nobjective) over the network parameters to achieve parameter quantization, as\nwell as an L1 penalty to achieve pruning. Unlike many existing\nquantization-based methods, our method uses hard clustering assignments of\nnetwork parameters, which adds minimal change or overhead to standard network\ntraining. We also demonstrate experimentally that tying neural network\nparameters provides less gain in generalization performance than changing\nnetwork architecture and connectivity patterns entirely.\n",
+      "similarity": 0.02902293489867758,
+      "distance": 33.455509185791016,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_39435",
+      "title": "Distributed creation of Machine learning agents for Blockchain analysis",
+      "abstract": "  Creating efficient deep neural networks involves repetitive manual\noptimization of the topology and the hyperparameters. This human intervention\nsignificantly inhibits the process. Recent publications propose various Neural\nArchitecture Search (NAS) algorithms that automate this work. We have applied a\ncustomized NAS algorithm with network morphism and Bayesian optimization to the\nproblem of cryptocurrency predictions, where it achieved results on par with\nour best manually designed models. This is consistent with the findings of\nother teams, while several known experiments suggest that given enough\ncomputing power, NAS algorithms can surpass state-of-the-art neural network\nmodels designed by humans. In this paper, we propose a blockchain network\nprotocol that incentivises independent computing nodes to run NAS algorithms\nand compete in finding better neural network models for a particular task. If\nimplemented, such network can be an autonomous and self-improving source of\nmachine learning models, significantly boosting and democratizing the access to\nAI capabilities for many industries.\n",
+      "similarity": 0.028974960374743293,
+      "distance": 33.51255798339844,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_10927",
+      "title": "Globally Optimal Training of Generalized Polynomial Neural Networks with\n  Nonlinear Spectral Methods",
+      "abstract": "  The optimization problem behind neural networks is highly non-convex.\nTraining with stochastic gradient descent and variants requires careful\nparameter tuning and provides no guarantee to achieve the global optimum. In\ncontrast we show under quite weak assumptions on the data that a particular\nclass of feedforward neural networks can be trained globally optimal with a\nlinear convergence rate with our nonlinear spectral method. Up to our knowledge\nthis is the first practically feasible method which achieves such a guarantee.\nWhile the method can in principle be applied to deep networks, we restrict\nourselves for simplicity in this paper to one and two hidden layer networks.\nOur experiments confirm that these models are rich enough to achieve good\nperformance on a series of real-world datasets.\n",
+      "similarity": 0.028915966722106293,
+      "distance": 33.582969665527344,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_11210",
+      "title": "Net-Trim: Convex Pruning of Deep Neural Networks with Performance\n  Guarantee",
+      "abstract": "  We introduce and analyze a new technique for model reduction for deep neural\nnetworks. While large networks are theoretically capable of learning\narbitrarily complex models, overfitting and model redundancy negatively affects\nthe prediction accuracy and model variance. Our Net-Trim algorithm prunes\n(sparsifies) a trained network layer-wise, removing connections at each layer\nby solving a convex optimization program. This program seeks a sparse set of\nweights at each layer that keeps the layer inputs and outputs consistent with\nthe originally trained model. The algorithms and associated analysis are\napplicable to neural networks operating with the rectified linear unit (ReLU)\nas the nonlinear activation. We present both parallel and cascade versions of\nthe algorithm. While the latter can achieve slightly simpler models with the\nsame generalization performance, the former can be computed in a distributed\nmanner. In both cases, Net-Trim significantly reduces the number of connections\nin the network, while also providing enough regularization to slightly reduce\nthe generalization error. We also provide a mathematical analysis of the\nconsistency between the initial network and the retrained model. To analyze the\nmodel sample complexity, we derive the general sufficient conditions for the\nrecovery of a sparse transform matrix. For a single layer taking independent\nGaussian random vectors of length $N$ as inputs, we show that if the network\nresponse can be described using a maximum number of $s$ non-zero weights per\nnode, these weights can be learned from $\\mathcal{O}(s\\log N)$ samples.\n",
+      "similarity": 0.028874201976003298,
+      "distance": 33.632991790771484,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_47124",
+      "title": "Channel Assignment in Uplink Wireless Communication using Machine\n  Learning Approach",
+      "abstract": "  This letter investigates a channel assignment problem in uplink wireless\ncommunication systems. Our goal is to maximize the sum rate of all users\nsubject to integer channel assignment constraints. A convex optimization based\nalgorithm is provided to obtain the optimal channel assignment, where the\nclosed-form solution is obtained in each step. Due to high computational\ncomplexity in the convex optimization based algorithm, machine learning\napproaches are employed to obtain computational efficient solutions. More\nspecifically, the data are generated by using convex optimization based\nalgorithm and the original problem is converted to a regression problem which\nis addressed by the integration of convolutional neural networks (CNNs),\nfeed-forward neural networks (FNNs), random forest and gated recurrent unit\nnetworks (GRUs). The results demonstrate that the machine learning method\nlargely reduces the computation time with slightly compromising of prediction\naccuracy.\n",
+      "similarity": 0.02886522017570364,
+      "distance": 33.643768310546875,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_61483",
+      "title": "A Comparison of Optimization Algorithms for Deep Learning",
+      "abstract": "  In recent years, we have witnessed the rise of deep learning. Deep neural\nnetworks have proved their success in many areas. However, the optimization of\nthese networks has become more difficult as neural networks going deeper and\ndatasets becoming bigger. Therefore, more advanced optimization algorithms have\nbeen proposed over the past years. In this study, widely used optimization\nalgorithms for deep learning are examined in detail. To this end, these\nalgorithms called adaptive gradient methods are implemented for both supervised\nand unsupervised tasks. The behaviour of the algorithms during training and\nresults on four image datasets, namely, MNIST, CIFAR-10, Kaggle Flowers and\nLabeled Faces in the Wild are compared by pointing out their differences\nagainst basic optimization algorithms.\n",
+      "similarity": 0.02883610990598872,
+      "distance": 33.678741455078125,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_49876",
+      "title": "An Outer-approximation Guided Optimization Approach for Constrained\n  Neural Network Inverse Problems",
+      "abstract": "  This paper discusses an outer-approximation guided optimization method for\nconstrained neural network inverse problems with rectified linear units. The\nconstrained neural network inverse problems refer to an optimization problem to\nfind the best set of input values of a given trained neural network in order to\nproduce a predefined desired output in presence of constraints on input values.\nThis paper analyzes the characteristics of optimal solutions of neural network\ninverse problems with rectified activation units and proposes an\nouter-approximation algorithm by exploiting their characteristics. The proposed\nouter-approximation guided optimization comprises primal and dual phases. The\nprimal phase incorporates neighbor curvatures with neighbor\nouter-approximations to expedite the process. The dual phase identifies and\nutilizes the structure of local convex regions to improve the convergence to a\nlocal optimal solution. At last, computation experiments demonstrate the\nsuperiority of the proposed algorithm compared to a projected gradient method.\n",
+      "similarity": 0.028822619352729097,
+      "distance": 33.69497299194336,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_39250",
+      "title": "Random Error Sampling-based Recurrent Neural Network Architecture\n  Optimization",
+      "abstract": "  Recurrent neural networks are good at solving prediction problems. However,\nfinding a network that suits a problem is quite hard because their performance\nis strongly affected by their architecture configuration. Automatic\narchitecture optimization methods help to find the most suitable design, but\nthey are not extensively adopted because of their high computational cost. In\nthis work, we introduce the Random Error Sampling-based Neuroevolution (RESN),\nan evolutionary algorithm that uses the mean absolute error random sampling, a\ntraining-free approach to predict the expected performance of an artificial\nneural network, to optimize the architecture of a network. We empirically\nvalidate our proposal on three prediction problems, and compare our technique\nto training-based architecture optimization techniques and to neuroevolutionary\napproaches. Our findings show that we can achieve state-of-the-art error\nperformance and that we reduce by half the time needed to perform the\noptimization.\n",
+      "similarity": 0.02881306471299761,
+      "distance": 33.706478118896484,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_14576",
+      "title": "The duality structure gradient descent algorithm: analysis and\n  applications to neural networks",
+      "abstract": "  The training of deep neural networks is typically carried out using some form\nof gradient descent, often with great success. However, existing non-asymptotic\nanalyses of first-order optimization algorithms typically employ a gradient\nsmoothness assumption that is too strong to be applicable in the case of deep\nneural networks. To address this, we propose an algorithm named duality\nstructure gradient descent (DSGD) that is amenable to non-asymptotic\nperformance analysis, under mild assumptions on the training set and network\narchitecture. The algorithm can be viewed as a form of layer-wise coordinate\ndescent, where at each iteration the algorithm chooses one layer of the network\nto update. The decision of what layer to update is done in a greedy fashion,\nbased on a rigorous lower bound on the improvement of the objective function\nfor each choice of layer. In the analysis, we bound the time required to reach\napproximate stationary points, in both the deterministic and stochastic\nsettings. The convergence is measured in terms of a parameter-dependent family\nof norms that is derived from the network architecture and designed to confirm\na smoothness-like property on the gradient of the training loss function. We\nempirically demonstrate the effectiveness of DSGD in several neural network\ntraining scenarios.\n",
+      "similarity": 0.0288111330128848,
+      "distance": 33.708805084228516,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_9969",
+      "title": "Network Trimming: A Data-Driven Neuron Pruning Approach towards\n  Efficient Deep Architectures",
+      "abstract": "  State-of-the-art neural networks are getting deeper and wider. While their\nperformance increases with the increasing number of layers and neurons, it is\ncrucial to design an efficient deep architecture in order to reduce\ncomputational and memory costs. Designing an efficient neural network, however,\nis labor intensive requiring many experiments, and fine-tunings. In this paper,\nwe introduce network trimming which iteratively optimizes the network by\npruning unimportant neurons based on analysis of their outputs on a large\ndataset. Our algorithm is inspired by an observation that the outputs of a\nsignificant portion of neurons in a large network are mostly zero, regardless\nof what inputs the network received. These zero activation neurons are\nredundant, and can be removed without affecting the overall accuracy of the\nnetwork. After pruning the zero activation neurons, we retrain the network\nusing the weights before pruning as initialization. We alternate the pruning\nand retraining to further reduce zero activations in a network. Our experiments\non the LeNet and VGG-16 show that we can achieve high compression ratio of\nparameters without losing or even achieving higher accuracy than the original\nnetwork.\n",
+      "similarity": 0.02877622343462379,
+      "distance": 33.750911712646484,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_71313",
+      "title": "The Implicit Bias for Adaptive Optimization Algorithms on Homogeneous\n  Neural Networks",
+      "abstract": "  Despite their overwhelming capacity to overfit, deep neural networks trained\nby specific optimization algorithms tend to generalize well to unseen data.\nRecently, researchers explained it by investigating the implicit regularization\neffect of optimization algorithms. A remarkable progress is the work (Lyu&Li,\n2019), which proves gradient descent (GD) maximizes the margin of homogeneous\ndeep neural networks. Except GD, adaptive algorithms such as AdaGrad, RMSProp\nand Adam are popular owing to their rapid training process. However,\ntheoretical guarantee for the generalization of adaptive optimization\nalgorithms is still lacking. In this paper, we study the implicit\nregularization of adaptive optimization algorithms when they are optimizing the\nlogistic loss on homogeneous deep neural networks. We prove that adaptive\nalgorithms that adopt exponential moving average strategy in conditioner (such\nas Adam and RMSProp) can maximize the margin of the neural network, while\nAdaGrad that directly sums historical squared gradients in conditioner can not.\nIt indicates superiority on generalization of exponential moving average\nstrategy in the design of the conditioner. Technically, we provide a unified\nframework to analyze convergent direction of adaptive optimization algorithms\nby constructing novel adaptive gradient flow and surrogate margin. Our\nexperiments can well support the theoretical findings on convergent direction\nof adaptive optimization algorithms.\n",
+      "similarity": 0.02877057969407992,
+      "distance": 33.757728576660156,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_24296",
+      "title": "Automatic Configuration of Deep Neural Networks with EGO",
+      "abstract": "  Designing the architecture for an artificial neural network is a cumbersome\ntask because of the numerous parameters to configure, including activation\nfunctions, layer types, and hyper-parameters. With the large number of\nparameters for most networks nowadays, it is intractable to find a good\nconfiguration for a given task by hand. In this paper an Efficient Global\nOptimization (EGO) algorithm is adapted to automatically optimize and configure\nconvolutional neural network architectures. A configurable neural network\narchitecture based solely on convolutional layers is proposed for the\noptimization. Without using any knowledge on the target problem and not using\nany data augmentation techniques, it is shown that on several image\nclassification tasks this approach is able to find competitive network\narchitectures in terms of prediction accuracy, compared to the best\nhand-crafted ones in literature. In addition, a very small training budget (200\nevaluations and 10 epochs in training) is spent on each optimized architectures\nin contrast to the usual long training time of hand-crafted networks. Moreover,\ninstead of the standard sequential evaluation in EGO, several candidate\narchitectures are proposed and evaluated in parallel, which saves the execution\noverheads significantly and leads to an efficient automation for deep neural\nnetwork design.\n",
+      "similarity": 0.028762637362155074,
+      "distance": 33.76732635498047,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_60517",
+      "title": "Optimizing Memory Placement using Evolutionary Graph Reinforcement\n  Learning",
+      "abstract": "  For deep neural network accelerators, memory movement is both energetically\nexpensive and can bound computation. Therefore, optimal mapping of tensors to\nmemory hierarchies is critical to performance. The growing complexity of neural\nnetworks calls for automated memory mapping instead of manual heuristic\napproaches; yet the search space of neural network computational graphs have\npreviously been prohibitively large. We introduce Evolutionary Graph\nReinforcement Learning (EGRL), a method designed for large search spaces, that\ncombines graph neural networks, reinforcement learning, and evolutionary\nsearch. A set of fast, stateless policies guide the evolutionary search to\nimprove its sample-efficiency. We train and validate our approach directly on\nthe Intel NNP-I chip for inference. EGRL outperforms policy-gradient,\nevolutionary search and dynamic programming baselines on BERT, ResNet-101 and\nResNet-50. We additionally achieve 28-78\\% speed-up compared to the native\nNNP-I compiler on all three workloads.\n",
+      "similarity": 0.028702128265263444,
+      "distance": 33.84062194824219,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_42031",
+      "title": "A Fast Saddle-Point Dynamical System Approach to Robust Deep Learning",
+      "abstract": "  Recent focus on robustness to adversarial attacks for deep neural networks\nproduced a large variety of algorithms for training robust models. Most of the\neffective algorithms involve solving the min-max optimization problem for\ntraining robust models (min step) under worst-case attacks (max step). However,\nthey often suffer from high computational cost from running several inner\nmaximization iterations (to find an optimal attack) inside every outer\nminimization iteration. Therefore, it becomes difficult to readily apply such\nalgorithms for moderate to large size real world data sets. To alleviate this,\nwe explore the effectiveness of iterative descent-ascent algorithms where the\nmaximization and minimization steps are executed in an alternate fashion to\nsimultaneously obtain the worst-case attack and the corresponding robust model.\nSpecifically, we propose a novel discrete-time dynamical system-based algorithm\nthat aims to find the saddle point of a min-max optimization problem in the\npresence of uncertainties. Under the assumptions that the cost function is\nconvex and uncertainties enter concavely in the robust learning problem, we\nanalytically show that our algorithm converges asymptotically to the robust\noptimal solution under a general adversarial budget constraints as induced by\n$\\ell_p$ norm, for $1\\leq p\\leq \\infty$. Based on our proposed analysis, we\ndevise a fast robust training algorithm for deep neural networks. Although such\ntraining involves highly non-convex robust optimization problems, empirical\nresults show that the algorithm can achieve significant robustness compared to\nother state-of-the-art robust models on benchmark data sets.\n",
+      "similarity": 0.028660561748934513,
+      "distance": 33.891151428222656,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_32172",
+      "title": "New optimization algorithms for neural network training using operator\n  splitting techniques",
+      "abstract": "  In the following paper we present a new type of optimization algorithms\nadapted for neural network training. These algorithms are based upon sequential\noperator splitting technique for some associated dynamical systems.\nFurthermore, we investigate through numerical simulations the empirical rate of\nconvergence of these iterative schemes toward a local minimum of the loss\nfunction, with some suitable choices of the underlying hyper-parameters. We\nvalidate the convergence of these optimizers using the results of the accuracy\nand of the loss function on the MNIST, MNIST-Fashion and CIFAR 10\nclassification datasets.\n",
+      "similarity": 0.02862908902152238,
+      "distance": 33.929508209228516,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_33328",
+      "title": "DEEP-BO for Hyperparameter Optimization of Deep Networks",
+      "abstract": "  The performance of deep neural networks (DNN) is very sensitive to the\nparticular choice of hyper-parameters. To make it worse, the shape of the\nlearning curve can be significantly affected when a technique like batchnorm is\nused. As a result, hyperparameter optimization of deep networks can be much\nmore challenging than traditional machine learning models. In this work, we\nstart from well known Bayesian Optimization solutions and provide enhancement\nstrategies specifically designed for hyperparameter optimization of deep\nnetworks. The resulting algorithm is named as DEEP-BO (Diversified,\nEarly-termination-Enabled, and Parallel Bayesian Optimization). When evaluated\nover six DNN benchmarks, DEEP-BO easily outperforms or shows comparable\nperformance with some of the well-known solutions including GP-Hedge,\nHyperband, BOHB, Median Stopping Rule, and Learning Curve Extrapolation. The\ncode used is made publicly available at https://github.com/snu-adsl/DEEP-BO.\n",
+      "similarity": 0.028571671468503083,
+      "distance": 33.99970245361328,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_13726",
+      "title": "Hyperparameter Optimization: A Spectral Approach",
+      "abstract": "  We give a simple, fast algorithm for hyperparameter optimization inspired by\ntechniques from the analysis of Boolean functions. We focus on the\nhigh-dimensional regime where the canonical example is training a neural\nnetwork with a large number of hyperparameters. The algorithm --- an iterative\napplication of compressed sensing techniques for orthogonal polynomials ---\nrequires only uniform sampling of the hyperparameters and is thus easily\nparallelizable.\n  Experiments for training deep neural networks on Cifar-10 show that compared\nto state-of-the-art tools (e.g., Hyperband and Spearmint), our algorithm finds\nsignificantly improved solutions, in some cases better than what is attainable\nby hand-tuning. In terms of overall running time (i.e., time required to sample\nvarious settings of hyperparameters plus additional computation time), we are\nat least an order of magnitude faster than Hyperband and Bayesian Optimization.\nWe also outperform Random Search 8x.\n  Additionally, our method comes with provable guarantees and yields the first\nimprovements on the sample complexity of learning decision trees in over two\ndecades. In particular, we obtain the first quasi-polynomial time algorithm for\nlearning noisy decision trees with polynomial sample complexity.\n",
+      "similarity": 0.02854452061693291,
+      "distance": 34.03299331665039,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_9679",
+      "title": "The Parallel Knowledge Gradient Method for Batch Bayesian Optimization",
+      "abstract": "  In many applications of black-box optimization, one can evaluate multiple\npoints simultaneously, e.g. when evaluating the performances of several\ndifferent neural network architectures in a parallel computing environment. In\nthis paper, we develop a novel batch Bayesian optimization algorithm --- the\nparallel knowledge gradient method. By construction, this method provides the\none-step Bayes-optimal batch of points to sample. We provide an efficient\nstrategy for computing this Bayes-optimal batch of points, and we demonstrate\nthat the parallel knowledge gradient method finds global optima significantly\nfaster than previous batch Bayesian optimization algorithms on both synthetic\ntest functions and when tuning hyperparameters of practical machine learning\nalgorithms, especially when function evaluations are noisy.\n",
+      "similarity": 0.028539032633658323,
+      "distance": 34.039730072021484,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_12374",
+      "title": "Learning to Optimize Neural Nets",
+      "abstract": "  Learning to Optimize is a recently proposed framework for learning\noptimization algorithms using reinforcement learning. In this paper, we explore\nlearning an optimization algorithm for training shallow neural nets. Such\nhigh-dimensional stochastic optimization problems present interesting\nchallenges for existing reinforcement learning algorithms. We develop an\nextension that is suited to learning optimization algorithms in this setting\nand demonstrate that the learned optimization algorithm consistently\noutperforms other known optimization algorithms even on unseen tasks and is\nrobust to changes in stochasticity of gradients and the neural net\narchitecture. More specifically, we show that an optimization algorithm trained\nwith the proposed method on the problem of training a neural net on MNIST\ngeneralizes to the problems of training neural nets on the Toronto Faces\nDataset, CIFAR-10 and CIFAR-100.\n",
+      "similarity": 0.028480041405919573,
+      "distance": 34.112308502197266,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_61420",
+      "title": "Universality of Gradient Descent Neural Network Training",
+      "abstract": "  It has been observed that design choices of neural networks are often crucial\nfor their successful optimization. In this article, we therefore discuss the\nquestion if it is always possible to redesign a neural network so that it\ntrains well with gradient descent. This yields the following universality\nresult: If, for a given network, there is any algorithm that can find good\nnetwork weights for a classification task, then there exists an extension of\nthis network that reproduces these weights and the corresponding forward output\nby mere gradient descent training. The construction is not intended for\npractical computations, but it provides some orientation on the possibilities\nof meta-learning and related approaches.\n",
+      "similarity": 0.02841894263719514,
+      "distance": 34.18779754638672,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_44046",
+      "title": "General Regression Neural Networks, Radial Basis Function Neural\n  Networks, Support Vector Machines, and Feedforward Neural Networks",
+      "abstract": "  The aim of this project is to develop a code to discover the optimal sigma\nvalue that maximum the F1 score and the optimal sigma value that maximizes the\naccuracy and to find out if they are the same. Four algorithms which can be\nused to solve this problem are: Genetic Regression Neural Networks (GRNNs),\nRadial Based Function (RBF) Neural Networks (RBFNNs), Support Vector Machines\n(SVMs) and Feedforward Neural Network (FFNNs).\n",
+      "similarity": 0.028410608199262683,
+      "distance": 34.1981201171875,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_32884",
+      "title": "Automatic Model Selection for Neural Networks",
+      "abstract": "  Neural networks and deep learning are changing the way that artificial\nintelligence is being done. Efficiently choosing a suitable network\narchitecture and fine-tune its hyper-parameters for a specific dataset is a\ntime-consuming task given the staggering number of possible alternatives. In\nthis paper, we address the problem of model selection by means of a fully\nautomated framework for efficiently selecting a neural network model for a\ngiven task: classification or regression. The algorithm, named Automatic Model\nSelection, is a modified micro-genetic algorithm that automatically and\nefficiently finds the most suitable neural network model for a given dataset.\nThe main contributions of this method are a simple list based encoding for\nneural networks as genotypes in an evolutionary algorithm, new crossover, and\nmutation operators, the introduction of a fitness function that considers both,\nthe accuracy of the model and its complexity and a method to measure the\nsimilarity between two neural networks. AMS is evaluated on two different\ndatasets. By comparing some models obtained with AMS to state-of-the-art models\nfor each dataset we show that AMS can automatically find efficient neural\nnetwork models. Furthermore, AMS is computationally efficient and can make use\nof distributed computing paradigms to further boost its performance.\n",
+      "similarity": 0.0283998601154351,
+      "distance": 34.21144104003906,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_4452",
+      "title": "A Comparison of First-order Algorithms for Machine Learning",
+      "abstract": "  Using an optimization algorithm to solve a machine learning problem is one of\nmainstreams in the field of science. In this work, we demonstrate a\ncomprehensive comparison of some state-of-the-art first-order optimization\nalgorithms for convex optimization problems in machine learning. We concentrate\non several smooth and non-smooth machine learning problems with a loss function\nplus a regularizer. The overall experimental results show the superiority of\nprimal-dual algorithms in solving a machine learning problem from the\nperspectives of the ease to construct, running time and accuracy.\n",
+      "similarity": 0.028390685129536075,
+      "distance": 34.22282028198242,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_38277",
+      "title": "Experimental performance of graph neural networks on random instances of\n  max-cut",
+      "abstract": "  This note explores the applicability of unsupervised machine learning\ntechniques towards hard optimization problems on random inputs. In particular\nwe consider Graph Neural Networks (GNNs) -- a class of neural networks designed\nto learn functions on graphs -- and we apply them to the max-cut problem on\nrandom regular graphs. We focus on the max-cut problem on random regular graphs\nbecause it is a fundamental problem that has been widely studied. In\nparticular, even though there is no known explicit solution to compare the\noutput of our algorithm to, we can leverage the known asymptotics of the\noptimal max-cut value in order to evaluate the performance of the GNNs.\n  In order to put the performance of the GNNs in context, we compare it with\nthe classical semidefinite relaxation approach by Goemans and Williamson~(SDP),\nand with extremal optimization, which is a local optimization heuristic from\nthe statistical physics literature. The numerical results we obtain indicate\nthat, surprisingly, Graph Neural Networks attain comparable performance to the\nGoemans and Williamson SDP. We also observe that extremal optimization\nconsistently outperforms the other two methods. Furthermore, the performances\nof the three methods present similar patterns, that is, for sparser, and for\nlarger graphs, the size of the found cuts are closer to the asymptotic optimal\nmax-cut value.\n",
+      "similarity": 0.02836887107706023,
+      "distance": 34.24990463256836,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_29165",
+      "title": "An Algorithm Unrolling Approach to Deep Image Deblurring",
+      "abstract": "  While neural networks have achieved vastly enhanced performance over\ntraditional iterative methods in many cases, they are generally empirically\ndesigned and the underlying structures are difficult to interpret. The\nalgorithm unrolling approach has helped connect iterative algorithms to neural\nnetwork architectures. However, such connections have not been made yet for\nblind image deblurring. In this paper, we propose a neural network architecture\nthat advances this idea. We first present an iterative algorithm that may be\nconsidered a generalization of the traditional total-variation regularization\nmethod on the gradient domain, and subsequently unroll the half-quadratic\nsplitting algorithm to construct a neural network. Our proposed deep network\nachieves significant practical performance gains while enjoying\ninterpretability at the same time. Experimental results show that our approach\noutperforms many state-of-the-art methods.\n",
+      "similarity": 0.028343746641435127,
+      "distance": 34.281150817871094,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_114839",
+      "title": "Star algorithm for NN ensembling",
+      "abstract": "Neural network ensembling is a common and robust way to increase model\nefficiency. In this paper, we propose a new neural network ensemble algorithm\nbased on Audibert's empirical star algorithm. We provide optimal theoretical\nminimax bound on the excess squared risk. Additionally, we empirically study\nthis algorithm on regression and classification tasks and compare it to most\npopular ensembling methods.",
+      "similarity": 0.028333474742747455,
+      "distance": 34.293941497802734,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_110621",
+      "title": "Star algorithm for NN ensembling",
+      "abstract": "  Neural network ensembling is a common and robust way to increase model\nefficiency. In this paper, we propose a new neural network ensemble algorithm\nbased on Audibert's empirical star algorithm. We provide optimal theoretical\nminimax bound on the excess squared risk. Additionally, we empirically study\nthis algorithm on regression and classification tasks and compare it to most\npopular ensembling methods.\n",
+      "similarity": 0.028333474742747455,
+      "distance": 34.293941497802734,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_524",
+      "title": "An optimized recursive learning algorithm for three-layer feedforward\n  neural networks for mimo nonlinear system identifications",
+      "abstract": "  Back-propagation with gradient method is the most popular learning algorithm\nfor feed-forward neural networks. However, it is critical to determine a proper\nfixed learning rate for the algorithm. In this paper, an optimized recursive\nalgorithm is presented for online learning based on matrix operation and\noptimization methods analytically, which can avoid the trouble to select a\nproper learning rate for the gradient method. The proof of weak convergence of\nthe proposed algorithm also is given. Although this approach is proposed for\nthree-layer, feed-forward neural networks, it could be extended to multiple\nlayer feed-forward neural networks. The effectiveness of the proposed\nalgorithms applied to the identification of behavior of a two-input and\ntwo-output non-linear dynamic system is demonstrated by simulation experiments.\n",
+      "similarity": 0.028327841075175046,
+      "distance": 34.300960540771484,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_106322",
+      "title": "Distributed Statistical Min-Max Learning in the Presence of Byzantine\n  Agents",
+      "abstract": "  Recent years have witnessed a growing interest in the topic of min-max\noptimization, owing to its relevance in the context of generative adversarial\nnetworks (GANs), robust control and optimization, and reinforcement learning.\nMotivated by this line of work, we consider a multi-agent min-max learning\nproblem, and focus on the emerging challenge of contending with worst-case\nByzantine adversarial agents in such a setup. By drawing on recent results from\nrobust statistics, we design a robust distributed variant of the extra-gradient\nalgorithm - a popular algorithmic approach for min-max optimization. Our main\ncontribution is to provide a crisp analysis of the proposed robust\nextra-gradient algorithm for smooth convex-concave and smooth strongly\nconvex-strongly concave functions. Specifically, we establish statistical rates\nof convergence to approximate saddle points. Our rates are near-optimal, and\nreveal both the effect of adversarial corruption and the benefit of\ncollaboration among the non-faulty agents. Notably, this is the first paper to\nprovide formal theoretical guarantees for large-scale distributed min-max\nlearning in the presence of adversarial agents.\n",
+      "similarity": 0.02827540867610568,
+      "distance": 34.36642074584961,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_108874",
+      "title": "Optimizing the optimizer for data driven deep neural networks and\n  physics informed neural networks",
+      "abstract": "  We investigate the role of the optimizer in determining the quality of the\nmodel fit for neural networks with a small to medium number of parameters. We\nstudy the performance of Adam, an algorithm for first-order gradient-based\noptimization that uses adaptive momentum, the Levenberg and Marquardt (LM)\nalgorithm a second order method, Broyden,Fletcher,Goldfarb and Shanno algorithm\n(BFGS) a second order method and LBFGS, a low memory version of BFGS. Using\nthese optimizers we fit the function y = sinc(10x) using a neural network with\na few parameters. This function has a variable amplitude and a constant\nfrequency. We observe that the higher amplitude components of the function are\nfitted first and the Adam, BFGS and LBFGS struggle to fit the lower amplitude\ncomponents of the function. We also solve the Burgers equation using a physics\ninformed neural network(PINN) with the BFGS and LM optimizers. For our example\nproblems with a small to medium number of weights, we find that the LM\nalgorithm is able to rapidly converge to machine precision offering significant\nbenefits over other optimizers. We further investigated the Adam optimizer with\na range of models and found that Adam optimiser requires much deeper models\nwith large numbers of hidden units containing up to 26x more parameters, in\norder to achieve a model fit close that achieved by the LM optimizer. The LM\noptimizer results illustrate that it may be possible build models with far\nfewer parameters. We have implemented all our methods in Keras and TensorFlow\n2.\n",
+      "similarity": 0.028266271242510858,
+      "distance": 34.37785339355469,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_116552",
+      "title": "Optimizing the optimizer for data driven deep neural networks and physics informed neural networks",
+      "abstract": "We investigate the role of the optimizer in determining the quality of the\nmodel fit for neural networks with a small to medium number of parameters. We\nstudy the performance of Adam, an algorithm for first-order gradient-based\noptimization that uses adaptive momentum, the Levenberg and Marquardt (LM)\nalgorithm a second order method, Broyden,Fletcher,Goldfarb and Shanno algorithm\n(BFGS) a second order method and LBFGS, a low memory version of BFGS. Using\nthese optimizers we fit the function y = sinc(10x) using a neural network with\na few parameters. This function has a variable amplitude and a constant\nfrequency. We observe that the higher amplitude components of the function are\nfitted first and the Adam, BFGS and LBFGS struggle to fit the lower amplitude\ncomponents of the function. We also solve the Burgers equation using a physics\ninformed neural network(PINN) with the BFGS and LM optimizers. For our example\nproblems with a small to medium number of weights, we find that the LM\nalgorithm is able to rapidly converge to machine precision offering significant\nbenefits over other optimizers. We further investigated the Adam optimizer with\na range of models and found that Adam optimiser requires much deeper models\nwith large numbers of hidden units containing up to 26x more parameters, in\norder to achieve a model fit close that achieved by the LM optimizer. The LM\noptimizer results illustrate that it may be possible build models with far\nfewer parameters. We have implemented all our methods in Keras and TensorFlow\n2.",
+      "similarity": 0.028266271242510858,
+      "distance": 34.37785339355469,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_16870",
+      "title": "Block-diagonal Hessian-free Optimization for Training Neural Networks",
+      "abstract": "  Second-order methods for neural network optimization have several advantages\nover methods based on first-order gradient descent, including better scaling to\nlarge mini-batch sizes and fewer updates needed for convergence. But they are\nrarely applied to deep learning in practice because of high computational cost\nand the need for model-dependent algorithmic variations. We introduce a variant\nof the Hessian-free method that leverages a block-diagonal approximation of the\ngeneralized Gauss-Newton matrix. Our method computes the curvature\napproximation matrix only for pairs of parameters from the same layer or block\nof the neural network and performs conjugate gradient updates independently for\neach block. Experiments on deep autoencoders, deep convolutional networks, and\nmultilayer LSTMs demonstrate better convergence and generalization compared to\nthe original Hessian-free approach and the Adam method.\n",
+      "similarity": 0.028261404624497437,
+      "distance": 34.38394546508789,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_87675",
+      "title": "Learned Optimizers for Analytic Continuation",
+      "abstract": "  Traditional maximum entropy and sparsity-based algorithms for analytic\ncontinuation often suffer from the ill-posed kernel matrix or demand tremendous\ncomputation time for parameter tuning. Here we propose a neural network method\nby convex optimization and replace the ill-posed inverse problem by a sequence\nof well-conditioned surrogate problems. After training, the learned optimizers\nare able to give a solution of high quality with low time cost and achieve\nhigher parameter efficiency than heuristic fully-connected networks. The output\ncan also be used as a neural default model to improve the maximum entropy for\nbetter performance. Our methods may be easily extended to other\nhigh-dimensional inverse problems via large-scale pretraining.\n",
+      "similarity": 0.028199479822522622,
+      "distance": 34.461647033691406,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_22642",
+      "title": "Neural Architecture Optimization",
+      "abstract": "  Automatic neural architecture design has shown its potential in discovering\npowerful neural network architectures. Existing methods, no matter based on\nreinforcement learning or evolutionary algorithms (EA), conduct architecture\nsearch in a discrete space, which is highly inefficient. In this paper, we\npropose a simple and efficient method to automatic neural architecture design\nbased on continuous optimization. We call this new approach neural architecture\noptimization (NAO). There are three key components in our proposed approach:\n(1) An encoder embeds/maps neural network architectures into a continuous\nspace. (2) A predictor takes the continuous representation of a network as\ninput and predicts its accuracy. (3) A decoder maps a continuous representation\nof a network back to its architecture. The performance predictor and the\nencoder enable us to perform gradient based optimization in the continuous\nspace to find the embedding of a new architecture with potentially better\naccuracy. Such a better embedding is then decoded to a network by the decoder.\nExperiments show that the architecture discovered by our method is very\ncompetitive for image classification task on CIFAR-10 and language modeling\ntask on PTB, outperforming or on par with the best results of previous\narchitecture search methods with a significantly reduction of computational\nresources. Specifically we obtain 1.93% test set error rate for CIFAR-10 image\nclassification task and 56.0 test set perplexity of PTB language modeling task.\nFurthermore, combined with the recent proposed weight sharing mechanism, we\ndiscover powerful architecture on CIFAR-10 (with error rate 2.93%) and on PTB\n(with test set perplexity 56.6), with very limited computational resources\n(less than 10 GPU hours) for both tasks.\n",
+      "similarity": 0.02819287443338715,
+      "distance": 34.46995544433594,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_10312",
+      "title": "Optimizing Recurrent Neural Networks Architectures under Time\n  Constraints",
+      "abstract": "  Recurrent neural network (RNN)'s architecture is a key factor influencing its\nperformance. We propose algorithms to optimize hidden sizes under running time\nconstraint. We convert the discrete optimization into a subset selection\nproblem. By novel transformations, the objective function becomes submodular\nand constraint becomes supermodular. A greedy algorithm with bounds is\nsuggested to solve the transformed problem. And we show how transformations\ninfluence the bounds. To speed up optimization, surrogate functions are\nproposed which balance exploration and exploitation. Experiments show that our\nalgorithms can find more accurate models or faster models than manually tuned\nstate-of-the-art and random search. We also compare popular RNN architectures\nusing our algorithms.\n",
+      "similarity": 0.028190397452299714,
+      "distance": 34.47307205200195,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_13939",
+      "title": "Stochastic Training of Neural Networks via Successive Convex\n  Approximations",
+      "abstract": "  This paper proposes a new family of algorithms for training neural networks\n(NNs). These are based on recent developments in the field of non-convex\noptimization, going under the general name of successive convex approximation\n(SCA) techniques. The basic idea is to iteratively replace the original\n(non-convex, highly dimensional) learning problem with a sequence of (strongly\nconvex) approximations, which are both accurate and simple to optimize.\nDifferently from similar ideas (e.g., quasi-Newton algorithms), the\napproximations can be constructed using only first-order information of the\nneural network function, in a stochastic fashion, while exploiting the overall\nstructure of the learning problem for a faster convergence. We discuss several\nuse cases, based on different choices for the loss function (e.g., squared loss\nand cross-entropy loss), and for the regularization of the NN's weights. We\nexperiment on several medium-sized benchmark problems, and on a large-scale\ndataset involving simulated physical data. The results show how the algorithm\noutperforms state-of-the-art techniques, providing faster convergence to a\nbetter minimum. Additionally, we show how the algorithm can be easily\nparallelized over multiple computational units without hindering its\nperformance. In particular, each computational unit can optimize a tailored\nsurrogate function defined on a randomly assigned subset of the input\nvariables, whose dimension can be selected depending entirely on the available\ncomputational power.\n",
+      "similarity": 0.028181781434666653,
+      "distance": 34.483917236328125,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_102948",
+      "title": "Learning Neural Networks under Input-Output Specifications",
+      "abstract": "  In this paper, we examine an important problem of learning neural networks\nthat certifiably meet certain specifications on input-output behaviors. Our\nstrategy is to find an inner approximation of the set of admissible policy\nparameters, which is convex in a transformed space. To this end, we address the\nkey technical challenge of convexifying the verification condition for neural\nnetworks, which is derived by abstracting the nonlinear specifications and\nactivation functions with quadratic constraints. In particular, we propose a\nreparametrization scheme of the original neural network based on loop\ntransformation, which leads to a convex condition that can be enforced during\nlearning. This theoretical construction is validated in an experiment that\nspecifies reachable sets for different regions of inputs.\n",
+      "similarity": 0.028131683976570808,
+      "distance": 34.5471076965332,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_34157",
+      "title": "Data-driven Algorithm Selection and Parameter Tuning: Two Case studies\n  in Optimization and Signal Processing",
+      "abstract": "  Machine learning algorithms typically rely on optimization subroutines and\nare well-known to provide very effective outcomes for many types of problems.\nHere, we flip the reliance and ask the reverse question: can machine learning\nalgorithms lead to more effective outcomes for optimization problems? Our goal\nis to train machine learning methods to automatically improve the performance\nof optimization and signal processing algorithms. As a proof of concept, we use\nour approach to improve two popular data processing subroutines in data\nscience: stochastic gradient descent and greedy methods in compressed sensing.\nWe provide experimental results that demonstrate the answer is ``yes'', machine\nlearning algorithms do lead to more effective outcomes for optimization\nproblems, and show the future potential for this research direction.\n",
+      "similarity": 0.02811999957521363,
+      "distance": 34.5618782043457,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_97939",
+      "title": "Optimizing over an ensemble of neural networks",
+      "abstract": "  We study optimization problems where the objective function is modeled\nthrough feedforward neural networks with rectified linear unit (ReLU)\nactivation. Recent literature has explored the use of a single neural network\nto model either uncertain or complex elements within an objective function.\nHowever, it is well known that ensembles of neural networks produce more stable\npredictions and have better generalizability than models with single neural\nnetworks, which motivates the investigation of ensembles of neural networks\nrather than single neural networks in decision-making pipelines. We study how\nto incorporate a neural network ensemble as the objective function of an\noptimization model and explore computational approaches for the ensuing\nproblem. We present a mixed-integer linear program based on existing popular\nbig-M formulations for optimizing over a single neural network. We develop a\ntwo-phase approach for our model that combines preprocessing procedures to\ntighten bounds for critical neurons in the neural networks with a Lagrangian\nrelaxation-based branch-and-bound approach. Experimental evaluations of our\nsolution methods suggest that using ensembles of neural networks yields more\nstable and higher quality solutions, compared to single neural networks, and\nthat our optimization algorithm outperforms (the adaption of) a\nstate-of-the-art approach in terms of computational time and optimality gaps.\n",
+      "similarity": 0.02811658541111057,
+      "distance": 34.56619644165039,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_93117",
+      "title": "Gradient Descent on Infinitely Wide Neural Networks: Global Convergence\n  and Generalization",
+      "abstract": "  Many supervised machine learning methods are naturally cast as optimization\nproblems. For prediction models which are linear in their parameters, this\noften leads to convex problems for which many mathematical guarantees exist.\nModels which are non-linear in their parameters such as neural networks lead to\nnon-convex optimization problems for which guarantees are harder to obtain. In\nthis review paper, we consider two-layer neural networks with homogeneous\nactivation functions where the number of hidden neurons tends to infinity, and\nshow how qualitative convergence guarantees may be derived.\n",
+      "similarity": 0.02809245657143304,
+      "distance": 34.596744537353516,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_76135",
+      "title": "Convergence rates for gradient descent in the training of\n  overparameterized artificial neural networks with biases",
+      "abstract": "  In recent years, artificial neural networks have developed into a powerful\ntool for dealing with a multitude of problems for which classical solution\napproaches reach their limits. However, it is still unclear why randomly\ninitialized gradient descent optimization algorithms, such as the well-known\nbatch gradient descent, are able to achieve zero training loss in many\nsituations even though the objective function is non-convex and non-smooth. One\nof the most promising approaches to solving this problem in the field of\nsupervised learning is the analysis of gradient descent optimization in the\nso-called overparameterized regime. In this article we provide a further\ncontribution to this area of research by considering overparameterized\nfully-connected rectified artificial neural networks with biases. Specifically,\nwe show that for a fixed number of training data the mean squared error using\nbatch gradient descent optimization applied to such a randomly initialized\nartificial neural network converges to zero at a linear convergence rate as\nlong as the width of the artificial neural network is large enough, the\nlearning rate is small enough, and the training input data are pairwise\nlinearly independent.\n",
+      "similarity": 0.028088832389677687,
+      "distance": 34.60133743286133,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_45013",
+      "title": "Learning Rate Dropout",
+      "abstract": "  The performance of a deep neural network is highly dependent on its training,\nand finding better local optimal solutions is the goal of many optimization\nalgorithms. However, existing optimization algorithms show a preference for\ndescent paths that converge slowly and do not seek to avoid bad local optima.\nIn this work, we propose Learning Rate Dropout (LRD), a simple gradient descent\ntechnique for training related to coordinate descent. LRD empirically aids the\noptimizer to actively explore in the parameter space by randomly setting some\nlearning rates to zero; at each iteration, only parameters whose learning rate\nis not 0 are updated. As the learning rate of different parameters is dropped,\nthe optimizer will sample a new loss descent path for the current update. The\nuncertainty of the descent path helps the model avoid saddle points and bad\nlocal minima. Experiments show that LRD is surprisingly effective in\naccelerating training while preventing overfitting.\n",
+      "similarity": 0.028084468959978796,
+      "distance": 34.606868743896484,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_76783",
+      "title": "Differentiable Neural Architecture Learning for Efficient Neural Network\n  Design",
+      "abstract": "  Automated neural network design has received ever-increasing attention with\nthe evolution of deep convolutional neural networks (CNNs), especially\ninvolving their deployment on embedded and mobile platforms. One of the biggest\nproblems that neural architecture search (NAS) confronts is that a large number\nof candidate neural architectures are required to train, using, for instance,\nreinforcement learning and evolutionary optimisation algorithms, at a vast\ncomputation cost. Even recent differentiable neural architecture search (DNAS)\nsamples a small number of candidate neural architectures based on the\nprobability distribution of learned architecture parameters to select the final\nneural architecture. To address this computational complexity issue, we\nintroduce a novel \\emph{architecture parameterisation} based on scaled sigmoid\nfunction, and propose a general \\emph{Differentiable Neural Architecture\nLearning} (DNAL) method to optimize the neural architecture without the need to\nevaluate candidate neural networks. Specifically, for stochastic supernets as\nwell as conventional CNNs, we build a new channel-wise module layer with the\narchitecture components controlled by a scaled sigmoid function. We train these\nneural network models from scratch. The network optimization is decoupled into\nthe weight optimization and the architecture optimization. We address the\nnon-convex optimization problem of neural architecture by the continuous scaled\nsigmoid method with convergence guarantees. Extensive experiments demonstrate\nour DNAL method delivers superior performance in terms of neural architecture\nsearch cost. The optimal networks learned by DNAL surpass those produced by the\nstate-of-the-art methods on the benchmark CIFAR-10 and ImageNet-1K dataset in\naccuracy, model size and computational complexity.\n",
+      "similarity": 0.0280817101665509,
+      "distance": 34.61036682128906,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_36898",
+      "title": "Controlling Model Complexity in Probabilistic Model-Based Dynamic\n  Optimization of Neural Network Structures",
+      "abstract": "  A method of simultaneously optimizing both the structure of neural networks\nand the connection weights in a single training loop can reduce the enormous\ncomputational cost of neural architecture search. We focus on the probabilistic\nmodel-based dynamic neural network structure optimization that considers the\nprobability distribution of structure parameters and simultaneously optimizes\nboth the distribution parameters and connection weights based on gradient\nmethods. Since the existing algorithm searches for the structures that only\nminimize the training loss, this method might find overly complicated\nstructures. In this paper, we propose the introduction of a penalty term to\ncontrol the model complexity of obtained structures. We formulate a penalty\nterm using the number of weights or units and derive its analytical natural\ngradient. The proposed method minimizes the objective function injected the\npenalty term based on the stochastic gradient descent. We apply the proposed\nmethod in the unit selection of a fully-connected neural network and the\nconnection selection of a convolutional neural network. The experimental\nresults show that the proposed method can control model complexity while\nmaintaining performance.\n",
+      "similarity": 0.027997756283325195,
+      "distance": 34.71714782714844,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_29363",
+      "title": "LipschitzLR: Using theoretically computed adaptive learning rates for\n  fast convergence",
+      "abstract": "  Optimizing deep neural networks is largely thought to be an empirical\nprocess, requiring manual tuning of several hyper-parameters, such as learning\nrate, weight decay, and dropout rate. Arguably, the learning rate is the most\nimportant of these to tune, and this has gained more attention in recent works.\nIn this paper, we propose a novel method to compute the learning rate for\ntraining deep neural networks with stochastic gradient descent. We first derive\na theoretical framework to compute learning rates dynamically based on the\nLipschitz constant of the loss function. We then extend this framework to other\ncommonly used optimization algorithms, such as gradient descent with momentum\nand Adam. We run an extensive set of experiments that demonstrate the efficacy\nof our approach on popular architectures and datasets, and show that commonly\nused learning rates are an order of magnitude smaller than the ideal value.\n",
+      "similarity": 0.027993980115329508,
+      "distance": 34.72196578979492,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_11050",
+      "title": "Comparing learning algorithms in neural network for diagnosing\n  cardiovascular disease",
+      "abstract": "  Today data mining techniques are exploited in medical science for diagnosing,\novercoming and treating diseases. Neural network is one of the techniques which\nare widely used for diagnosis in medical field. In this article efficiency of\nnine algorithms, which are basis of neural network learning in diagnosing\ncardiovascular diseases, will be assessed. Algorithms are assessed in terms of\naccuracy, sensitivity, transparency, AROC and convergence rate by means of 10\nfold cross validation. The results suggest that in training phase, Lonberg-M\nalgorithm has the best efficiency in terms of all metrics, algorithm OSS has\nmaximum accuracy in testing phase, algorithm SCG has the maximum transparency\nand algorithm CGB has the maximum sensitivity.\n",
+      "similarity": 0.027982084224638888,
+      "distance": 34.737152099609375,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_4759",
+      "title": "Exponentially Increasing the Capacity-to-Computation Ratio for\n  Conditional Computation in Deep Learning",
+      "abstract": "  Many state-of-the-art results obtained with deep networks are achieved with\nthe largest models that could be trained, and if more computation power was\navailable, we might be able to exploit much larger datasets in order to improve\ngeneralization ability. Whereas in learning algorithms such as decision trees\nthe ratio of capacity (e.g., the number of parameters) to computation is very\nfavorable (up to exponentially more parameters than computation), the ratio is\nessentially 1 for deep neural networks. Conditional computation has been\nproposed as a way to increase the capacity of a deep neural network without\nincreasing the amount of computation required, by activating some parameters\nand computation \"on-demand\", on a per-example basis. In this note, we propose a\nnovel parametrization of weight matrices in neural networks which has the\npotential to increase up to exponentially the ratio of the number of parameters\nto computation. The proposed approach is based on turning on some parameters\n(weight matrices) when specific bit patterns of hidden unit activations are\nobtained. In order to better control for the overfitting that might result, we\npropose a parametrization that is tree-structured, where each node of the tree\ncorresponds to a prefix of a sequence of sign bits, or gating units, associated\nwith hidden units.\n",
+      "similarity": 0.027952712077596756,
+      "distance": 34.77470397949219,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_52759",
+      "title": "Backprojection for Training Feedforward Neural Networks in the Input and\n  Feature Spaces",
+      "abstract": "  After the tremendous development of neural networks trained by\nbackpropagation, it is a good time to develop other algorithms for training\nneural networks to gain more insights into networks. In this paper, we propose\na new algorithm for training feedforward neural networks which is fairly faster\nthan backpropagation. This method is based on projection and reconstruction\nwhere, at every layer, the projected data and reconstructed labels are forced\nto be similar and the weights are tuned accordingly layer by layer. The\nproposed algorithm can be used for both input and feature spaces, named as\nbackprojection and kernel backprojection, respectively. This algorithm gives an\ninsight to networks with a projection-based perspective. The experiments on\nsynthetic datasets show the effectiveness of the proposed method.\n",
+      "similarity": 0.02795164505300538,
+      "distance": 34.77606964111328,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_4315",
+      "title": "Missing Data Prediction and Classification: The Use of Auto-Associative\n  Neural Networks and Optimization Algorithms",
+      "abstract": "  This paper presents methods which are aimed at finding approximations to\nmissing data in a dataset by using optimization algorithms to optimize the\nnetwork parameters after which prediction and classification tasks can be\nperformed. The optimization methods that are considered are genetic algorithm\n(GA), simulated annealing (SA), particle swarm optimization (PSO), random\nforest (RF) and negative selection (NS) and these methods are individually used\nin combination with auto-associative neural networks (AANN) for missing data\nestimation and the results obtained are compared. The methods suggested use the\noptimization algorithms to minimize an error function derived from training the\nauto-associative neural network during which the interrelationships between the\ninputs and the outputs are obtained and stored in the weights connecting the\ndifferent layers of the network. The error function is expressed as the square\nof the difference between the actual observations and predicted values from an\nauto-associative neural network. In the event of missing data, all the values\nof the actual observations are not known hence, the error function is\ndecomposed to depend on the known and unknown variable values. Multi-layer\nperceptron (MLP) neural network is employed to train the neural networks using\nthe scaled conjugate gradient (SCG) method. Prediction accuracy is determined\nby mean squared error (MSE), root mean squared error (RMSE), mean absolute\nerror (MAE), and correlation coefficient (r) computations. Accuracy in\nclassification is obtained by plotting ROC curves and calculating the areas\nunder these. Analysis of results depicts that the approach using RF with AANN\nproduces the most accurate predictions and classifications while on the other\nend of the scale is the approach which entails using NS with AANN.\n",
+      "similarity": 0.027945575292795632,
+      "distance": 34.78384017944336,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_99579",
+      "title": "Neural Capacitance: A New Perspective of Neural Network Selection via\n  Edge Dynamics",
+      "abstract": "  Efficient model selection for identifying a suitable pre-trained neural\nnetwork to a downstream task is a fundamental yet challenging task in deep\nlearning. Current practice requires expensive computational costs in model\ntraining for performance prediction. In this paper, we propose a novel\nframework for neural network selection by analyzing the governing dynamics over\nsynaptic connections (edges) during training. Our framework is built on the\nfact that back-propagation during neural network training is equivalent to the\ndynamical evolution of synaptic connections. Therefore, a converged neural\nnetwork is associated with an equilibrium state of a networked system composed\nof those edges. To this end, we construct a network mapping $\\phi$, converting\na neural network $G_A$ to a directed line graph $G_B$ that is defined on those\nedges in $G_A$. Next, we derive a neural capacitance metric $\\beta_{\\rm eff}$\nas a predictive measure universally capturing the generalization capability of\n$G_A$ on the downstream task using only a handful of early training results. We\ncarried out extensive experiments using 17 popular pre-trained ImageNet models\nand five benchmark datasets, including CIFAR10, CIFAR100, SVHN, Fashion MNIST\nand Birds, to evaluate the fine-tuning performance of our framework. Our neural\ncapacitance metric is shown to be a powerful indicator for model selection\nbased only on early training results and is more efficient than\nstate-of-the-art methods.\n",
+      "similarity": 0.027914591215716524,
+      "distance": 34.82355880737305,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_48041",
+      "title": "Neural Networks in Evolutionary Dynamic Constrained Optimization:\n  Computational Cost and Benefits",
+      "abstract": "  Neural networks (NN) have been recently applied together with evolutionary\nalgorithms (EAs) to solve dynamic optimization problems. The applied NN\nestimates the position of the next optimum based on the previous time best\nsolutions. After detecting a change, the predicted solution can be employed to\nmove the EA's population to a promising region of the solution space in order\nto accelerate convergence and improve accuracy in tracking the optimum. While\nprevious works show improvement of the results, they neglect the overhead\ncreated by NN. In this work, we reflect the time spent on training NN in the\noptimization time and compare the results with a baseline EA. We explore if by\nconsidering the generated overhead, NN is still able to improve the results,\nand under which condition is able to do so.\n  The main difficulties to train the NN are: 1) to get enough samples to\ngeneralize predictions for new data, and 2) to obtain reliable samples. As NN\nneeds to collect data at each time step, if the time horizon is short, we will\nnot be able to collect enough samples to train the NN. To alleviate this, we\npropose to consider more individuals on each change to speed up sample\ncollection in shorter time steps. In environments with a high frequency of\nchanges, the solutions produced by EA are likely to be far from the real\noptimum. Using unreliable train data for the NN will, in consequence, produce\nunreliable predictions. Also, as the time spent for NN stays fixed regardless\nof the frequency, a higher frequency of change will mean a higher produced\noverhead by the NN in proportion to the EA. In general, after considering the\ngenerated overhead, we conclude that NN is not suitable in environments with a\nhigh frequency of changes and/or short time horizons. However, it can be\npromising for the low frequency of changes, and especially for the environments\nthat changes have a pattern.\n",
+      "similarity": 0.027886710239651415,
+      "distance": 34.859375,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_10231",
+      "title": "Mollifying Networks",
+      "abstract": "  The optimization of deep neural networks can be more challenging than\ntraditional convex optimization problems due to the highly non-convex nature of\nthe loss function, e.g. it can involve pathological landscapes such as\nsaddle-surfaces that can be difficult to escape for algorithms based on simple\ngradient descent. In this paper, we attack the problem of optimization of\nhighly non-convex neural networks by starting with a smoothed -- or\n\\textit{mollified} -- objective function that gradually has a more non-convex\nenergy landscape during the training. Our proposition is inspired by the recent\nstudies in continuation methods: similar to curriculum methods, we begin\nlearning an easier (possibly convex) objective function and let it evolve\nduring the training, until it eventually goes back to being the original,\ndifficult to optimize, objective function. The complexity of the mollified\nnetworks is controlled by a single hyperparameter which is annealed during the\ntraining. We show improvements on various difficult optimization tasks and\nestablish a relationship with recent works on continuation methods for neural\nnetworks and mollifiers.\n",
+      "similarity": 0.027878800640690028,
+      "distance": 34.86954879760742,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_72886",
+      "title": "Neural Spectrahedra and Semidefinite Lifts: Global Convex Optimization\n  of Polynomial Activation Neural Networks in Fully Polynomial-Time",
+      "abstract": "  The training of two-layer neural networks with nonlinear activation functions\nis an important non-convex optimization problem with numerous applications and\npromising performance in layerwise deep learning. In this paper, we develop\nexact convex optimization formulations for two-layer neural networks with\nsecond degree polynomial activations based on semidefinite programming.\nRemarkably, we show that semidefinite lifting is always exact and therefore\ncomputational complexity for global optimization is polynomial in the input\ndimension and sample size for all input data. The developed convex formulations\nare proven to achieve the same global optimal solution set as their non-convex\ncounterparts. More specifically, the globally optimal two-layer neural network\nwith polynomial activations can be found by solving a semidefinite program\n(SDP) and decomposing the solution using a procedure we call Neural\nDecomposition. Moreover, the choice of regularizers plays a crucial role in the\ncomputational tractability of neural network training. We show that the\nstandard weight decay regularization formulation is NP-hard, whereas other\nsimple convex penalties render the problem tractable in polynomial time via\nconvex programming. We extend the results beyond the fully connected\narchitecture to different neural network architectures including networks with\nvector outputs and convolutional architectures with pooling. We provide\nextensive numerical simulations showing that the standard backpropagation\napproach often fails to achieve the global optimum of the training loss. The\nproposed approach is significantly faster to obtain better test accuracy\ncompared to the standard backpropagation procedure.\n",
+      "similarity": 0.02787649414888611,
+      "distance": 34.87251663208008,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_53496",
+      "title": "How to Train your DNN: The Network Operator Edition",
+      "abstract": "  Deep Neural Nets have hit quite a crest, But physical networks are where they\nmust rest, And here we put them all to the test, To see which network\noptimization is best.\n",
+      "similarity": 0.02783610946876253,
+      "distance": 34.924560546875,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_67718",
+      "title": "Delta-STN: Efficient Bilevel Optimization for Neural Networks using\n  Structured Response Jacobians",
+      "abstract": "  Hyperparameter optimization of neural networks can be elegantly formulated as\na bilevel optimization problem. While research on bilevel optimization of\nneural networks has been dominated by implicit differentiation and unrolling,\nhypernetworks such as Self-Tuning Networks (STNs) have recently gained traction\ndue to their ability to amortize the optimization of the inner objective. In\nthis paper, we diagnose several subtle pathologies in the training of STNs.\nBased on these observations, we propose the $\\Delta$-STN, an improved\nhypernetwork architecture which stabilizes training and optimizes\nhyperparameters much more efficiently than STNs. The key idea is to focus on\naccurately approximating the best-response Jacobian rather than the full\nbest-response function; we achieve this by reparameterizing the hypernetwork\nand linearizing the network around the current parameters. We demonstrate\nempirically that our $\\Delta$-STN can tune regularization hyperparameters (e.g.\nweight decay, dropout, number of cutout holes) with higher accuracy, faster\nconvergence, and improved stability compared to existing approaches.\n",
+      "similarity": 0.02782256660799542,
+      "distance": 34.942047119140625,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_70237",
+      "title": "A Backward SDE Method for Uncertainty Quantification in Deep Learning",
+      "abstract": "  We develop a probabilistic machine learning method, which formulates a class\nof stochastic neural networks by a stochastic optimal control problem. An\nefficient stochastic gradient descent algorithm is introduced under the\nstochastic maximum principle framework. Numerical experiments for applications\nof stochastic neural networks are carried out to validate the effectiveness of\nour methodology.\n",
+      "similarity": 0.027802335979962768,
+      "distance": 34.96820068359375,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_51668",
+      "title": "Steepest Descent Neural Architecture Optimization: Escaping Local\n  Optimum with Signed Neural Splitting",
+      "abstract": "  Developing efficient and principled neural architecture optimization methods\nis a critical challenge of modern deep learning. Recently, Liu et al.[19]\nproposed a splitting steepest descent (S2D) method that jointly optimizes the\nneural parameters and architectures based on progressively growing network\nstructures by splitting neurons into multiple copies in a steepest descent\nfashion. However, S2D suffers from a local optimality issue when all the\nneurons become \"splitting stable\", a concept akin to local stability in\nparametric optimization. In this work, we develop a significant and surprising\nextension of the splitting descent framework that addresses the local\noptimality issue. The idea is to observe that the original S2D is unnecessarily\nrestricted to splitting neurons into positive weighted copies. By simply\nallowing both positive and negative weights during splitting, we can eliminate\nthe appearance of splitting stability in S2D and hence escape the local optima\nto obtain better performance. By incorporating signed splittings, we\nsignificantly extend the optimization power of splitting steepest descent both\ntheoretically and empirically. We verify our method on various challenging\nbenchmarks such as CIFAR-100, ImageNet and ModelNet40, on which we outperform\nS2D and other advanced methods on learning accurate and energy-efficient neural\nnetworks.\n",
+      "similarity": 0.027788607968235776,
+      "distance": 34.98596954345703,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_91732",
+      "title": "Optimization Networks for Integrated Machine Learning",
+      "abstract": "  Optimization networks are a new methodology for holistically solving\ninterrelated problems that have been developed with combinatorial optimization\nproblems in mind. In this contribution we revisit the core principles of\noptimization networks and demonstrate their suitability for solving machine\nlearning problems. We use feature selection in combination with linear model\ncreation as a benchmark application and compare the results of optimization\nnetworks to ordinary least squares with optional elastic net regularization.\nBased on this example we justify the advantages of optimization networks by\nadapting the network to solve other machine learning problems. Finally,\noptimization analysis is presented, where optimal input values of a system have\nto be found to achieve desired output values. Optimization analysis can be\ndivided into three subproblems: model creation to describe the system, model\nselection to choose the most appropriate one and parameter optimization to\nobtain the input values. Therefore, optimization networks are an obvious choice\nfor handling optimization analysis tasks.\n",
+      "similarity": 0.027781224972877844,
+      "distance": 34.99553298950195,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_75661",
+      "title": "Training Aware Sigmoidal Optimizer",
+      "abstract": "  Proper optimization of deep neural networks is an open research question\nsince an optimal procedure to change the learning rate throughout training is\nstill unknown. Manually defining a learning rate schedule involves troublesome\ntime-consuming try and error procedures to determine hyperparameters such as\nlearning rate decay epochs and learning rate decay rates. Although adaptive\nlearning rate optimizers automatize this process, recent studies suggest they\nmay produce overffiting and reduce performance when compared to fine-tuned\nlearning rate schedules. Considering that deep neural networks loss functions\npresent landscapes with much more saddle points than local minima, we proposed\nthe Training Aware Sigmoidal Optimizer (TASO), which consists of a two-phases\nautomated learning rate schedule. The first phase uses a high learning rate to\nfast traverse the numerous saddle point, while the second phase uses low\nlearning rate to slowly approach the center of the local minimum previously\nfound. We compared the proposed approach with commonly used adaptive learning\nrate schedules such as Adam, RMSProp, and Adagrad. Our experiments showed that\nTASO outperformed all competing methods in both optimal (i.e., performing\nhyperparameter validation) and suboptimal (i.e., using default hyperparameters)\nscenarios.\n",
+      "similarity": 0.027751940774743092,
+      "distance": 35.03351593017578,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_14791",
+      "title": "General Backpropagation Algorithm for Training Second-order Neural\n  Networks",
+      "abstract": "  The artificial neural network is a popular framework in machine learning. To\nempower individual neurons, we recently suggested that the current type of\nneurons could be upgraded to 2nd order counterparts, in which the linear\noperation between inputs to a neuron and the associated weights is replaced\nwith a nonlinear quadratic operation. A single 2nd order neurons already has a\nstrong nonlinear modeling ability, such as implementing basic fuzzy logic\noperations. In this paper, we develop a general backpropagation (BP) algorithm\nto train the network consisting of 2nd-order neurons. The numerical studies are\nperformed to verify of the generalized BP algorithm.\n",
+      "similarity": 0.027739697797037693,
+      "distance": 35.04941940307617,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_108710",
+      "title": "Fast Conditional Network Compression Using Bayesian HyperNetworks",
+      "abstract": "  We introduce a conditional compression problem and propose a fast framework\nfor tackling it. The problem is how to quickly compress a pretrained large\nneural network into optimal smaller networks given target contexts, e.g. a\ncontext involving only a subset of classes or a context where only limited\ncompute resource is available. To solve this, we propose an efficient Bayesian\nframework to compress a given large network into much smaller size tailored to\nmeet each contextual requirement. We employ a hypernetwork to parameterize the\nposterior distribution of weights given conditional inputs and minimize a\nvariational objective of this Bayesian neural network. To further reduce the\nnetwork sizes, we propose a new input-output group sparsity factorization of\nweights to encourage more sparseness in the generated weights. Our methods can\nquickly generate compressed networks with significantly smaller sizes than\nbaseline methods.\n",
+      "similarity": 0.027720050583509053,
+      "distance": 35.07497024536133,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_116724",
+      "title": "Fast Conditional Network Compression Using Bayesian HyperNetworks",
+      "abstract": "We introduce a conditional compression problem and propose a fast framework\nfor tackling it. The problem is how to quickly compress a pretrained large\nneural network into optimal smaller networks given target contexts, e.g. a\ncontext involving only a subset of classes or a context where only limited\ncompute resource is available. To solve this, we propose an efficient Bayesian\nframework to compress a given large network into much smaller size tailored to\nmeet each contextual requirement. We employ a hypernetwork to parameterize the\nposterior distribution of weights given conditional inputs and minimize a\nvariational objective of this Bayesian neural network. To further reduce the\nnetwork sizes, we propose a new input-output group sparsity factorization of\nweights to encourage more sparseness in the generated weights. Our methods can\nquickly generate compressed networks with significantly smaller sizes than\nbaseline methods.",
+      "similarity": 0.027720050583509053,
+      "distance": 35.07497024536133,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_13013",
+      "title": "Introspection: Accelerating Neural Network Training By Learning Weight\n  Evolution",
+      "abstract": "  Neural Networks are function approximators that have achieved\nstate-of-the-art accuracy in numerous machine learning tasks. In spite of their\ngreat success in terms of accuracy, their large training time makes it\ndifficult to use them for various tasks. In this paper, we explore the idea of\nlearning weight evolution pattern from a simple network for accelerating\ntraining of novel neural networks. We use a neural network to learn the\ntraining pattern from MNIST classification and utilize it to accelerate\ntraining of neural networks used for CIFAR-10 and ImageNet classification. Our\nmethod has a low memory footprint and is computationally efficient. This method\ncan also be used with other optimizers to give faster convergence. The results\nindicate a general trend in the weight evolution during training of neural\nnetworks.\n",
+      "similarity": 0.027719133142648684,
+      "distance": 35.07616424560547,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_50962",
+      "title": "Learning to be Global Optimizer",
+      "abstract": "  The advancement of artificial intelligence has cast a new light on the\ndevelopment of optimization algorithm. This paper proposes to learn a two-phase\n(including a minimization phase and an escaping phase) global optimization\nalgorithm for smooth non-convex functions. For the minimization phase, a\nmodel-driven deep learning method is developed to learn the update rule of\ndescent direction, which is formalized as a nonlinear combination of historical\ninformation, for convex functions. We prove that the resultant algorithm with\nthe proposed adaptive direction guarantees convergence for convex functions.\nEmpirical study shows that the learned algorithm significantly outperforms some\nwell-known classical optimization algorithms, such as gradient descent,\nconjugate descent and BFGS, and performs well on ill-posed functions. The\nescaping phase from local optimum is modeled as a Markov decision process with\na fixed escaping policy. We further propose to learn an optimal escaping policy\nby reinforcement learning. The effectiveness of the escaping policies is\nverified by optimizing synthesized functions and training a deep neural network\nfor CIFAR image classification. The learned two-phase global optimization\nalgorithm demonstrates a promising global search capability on some benchmark\nfunctions and machine learning tasks.\n",
+      "similarity": 0.027707821077472588,
+      "distance": 35.09089279174805,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_47970",
+      "title": "Safe Predictors for Enforcing Input-Output Specifications",
+      "abstract": "  We present an approach for designing correct-by-construction neural networks\n(and other machine learning models) that are guaranteed to be consistent with a\ncollection of input-output specifications before, during, and after algorithm\ntraining. Our method involves designing a constrained predictor for each set of\ncompatible constraints, and combining them safely via a convex combination of\ntheir predictions. We demonstrate our approach on synthetic datasets and an\naircraft collision avoidance problem.\n",
+      "similarity": 0.02769770634708815,
+      "distance": 35.10407257080078,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_91789",
+      "title": "Learning through atypical \"phase transitions\" in overparameterized\n  neural networks",
+      "abstract": "  Current deep neural networks are highly overparameterized (up to billions of\nconnection weights) and nonlinear. Yet they can fit data almost perfectly\nthrough variants of gradient descent algorithms and achieve unexpected levels\nof prediction accuracy without overfitting. These are formidable results that\ndefy predictions of statistical learning and pose conceptual challenges for\nnon-convex optimization. In this paper, we use methods from statistical physics\nof disordered systems to analytically study the computational fallout of\noverparameterization in non-convex binary neural network models, trained on\ndata generated from a structurally simpler but \"hidden\" network. As the number\nof connection weights increases, we follow the changes of the geometrical\nstructure of different minima of the error loss function and relate them to\nlearning and generalization performance. A first transition happens at the\nso-called interpolation point, when solutions begin to exist (perfect fitting\nbecomes possible). This transition reflects the properties of typical\nsolutions, which however are in sharp minima and hard to sample. After a gap, a\nsecond transition occurs, with the discontinuous appearance of a different kind\nof \"atypical\" structures: wide regions of the weight space that are\nparticularly solution-dense and have good generalization properties. The two\nkinds of solutions coexist, with the typical ones being exponentially more\nnumerous, but empirically we find that efficient algorithms sample the\natypical, rare ones. This suggests that the atypical phase transition is the\nrelevant one for learning. The results of numerical tests with realistic\nnetworks on observables suggested by the theory are consistent with this\nscenario.\n",
+      "similarity": 0.027692588854151316,
+      "distance": 35.11074447631836,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_30947",
+      "title": "Large Batch Optimization for Deep Learning: Training BERT in 76 minutes",
+      "abstract": "  Training large deep neural networks on massive datasets is computationally\nvery challenging. There has been recent surge in interest in using large batch\nstochastic optimization methods to tackle this issue. The most prominent\nalgorithm in this line of research is LARS, which by employing layerwise\nadaptive learning rates trains ResNet on ImageNet in a few minutes. However,\nLARS performs poorly for attention models like BERT, indicating that its\nperformance gains are not consistent across tasks. In this paper, we first\nstudy a principled layerwise adaptation strategy to accelerate training of deep\nneural networks using large mini-batches. Using this strategy, we develop a new\nlayerwise adaptive large batch optimization technique called LAMB; we then\nprovide convergence analysis of LAMB as well as LARS, showing convergence to a\nstationary point in general nonconvex settings. Our empirical results\ndemonstrate the superior performance of LAMB across various tasks such as BERT\nand ResNet-50 training with very little hyperparameter tuning. In particular,\nfor BERT training, our optimizer enables use of very large batch sizes of 32868\nwithout any degradation of performance. By increasing the batch size to the\nmemory limit of a TPUv3 Pod, BERT training time can be reduced from 3 days to\njust 76 minutes (Table 1). The LAMB implementation is available at\nhttps://github.com/tensorflow/addons/blob/master/tensorflow_addons/optimizers/lamb.py\n",
+      "similarity": 0.027667237051536963,
+      "distance": 35.14383316040039,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_69827",
+      "title": "A Population-based Hybrid Approach to Hyperparameter Optimization for\n  Neural Networks",
+      "abstract": "  In recent years, large amounts of data have been generated, and computer\npower has kept growing. This scenario has led to a resurgence in the interest\nin artificial neural networks. One of the main challenges in training effective\nneural network models is finding the right combination of hyperparameters to be\nused. Indeed, the choice of an adequate approach to search the hyperparameter\nspace directly influences the accuracy of the resulting neural network model.\nCommon approaches for hyperparameter optimization are Grid Search, Random\nSearch, and Bayesian Optimization. There are also population-based methods such\nas CMA-ES. In this paper, we present HBRKGA, a new population-based approach\nfor hyperparameter optimization. HBRKGA is a hybrid approach that combines the\nBiased Random Key Genetic Algorithm with a Random Walk technique to search the\nhyperparameter space efficiently. Several computational experiments on eight\ndifferent datasets were performed to assess the effectiveness of the proposed\napproach. Results showed that HBRKGA could find hyperparameter configurations\nthat outperformed (in terms of predictive quality) the baseline methods in six\nout of eight datasets while showing a reasonable execution time.\n",
+      "similarity": 0.0276590341178803,
+      "distance": 35.1545524597168,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_35992",
+      "title": "Evolving Robust Neural Architectures to Defend from Adversarial Attacks",
+      "abstract": "  Neural networks are prone to misclassify slightly modified input images.\nRecently, many defences have been proposed, but none have improved the\nrobustness of neural networks consistently. Here, we propose to use adversarial\nattacks as a function evaluation to search for neural architectures that can\nresist such attacks automatically. Experiments on neural architecture search\nalgorithms from the literature show that although accurate, they are not able\nto find robust architectures. A significant reason for this lies in their\nlimited search space. By creating a novel neural architecture search with\noptions for dense layers to connect with convolution layers and vice-versa as\nwell as the addition of concatenation layers in the search, we were able to\nevolve an architecture that is inherently accurate on adversarial samples.\nInterestingly, this inherent robustness of the evolved architecture rivals\nstate-of-the-art defences such as adversarial training while being trained only\non the non-adversarial samples. Moreover, the evolved architecture makes use of\nsome peculiar traits which might be useful for developing even more robust\nones. Thus, the results here confirm that more robust architectures exist as\nwell as opens up a new realm of feasibilities for the development and\nexploration of neural networks.\n  Code available at http://bit.ly/RobustArchitectureSearch.\n",
+      "similarity": 0.027655477133571575,
+      "distance": 35.159202575683594,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_49578",
+      "title": "Second-order Conditional Gradient Sliding",
+      "abstract": "  Constrained second-order convex optimization algorithms are the method of\nchoice when a high accuracy solution to a problem is needed, due to their local\nquadratic convergence. These algorithms require the solution of a constrained\nquadratic subproblem at every iteration. We present the \\emph{Second-Order\nConditional Gradient Sliding} (SOCGS) algorithm, which uses a projection-free\nalgorithm to solve the constrained quadratic subproblems inexactly. When the\nfeasible region is a polytope the algorithm converges quadratically in primal\ngap after a finite number of linearly convergent iterations. Once in the\nquadratic regime the SOCGS algorithm requires $\\mathcal{O}(\\log(\\log\n1/\\varepsilon))$ first-order and Hessian oracle calls and $\\mathcal{O}(\\log\n(1/\\varepsilon) \\log(\\log1/\\varepsilon))$ linear minimization oracle calls to\nachieve an $\\varepsilon$-optimal solution. This algorithm is useful when the\nfeasible region can only be accessed efficiently through a linear optimization\noracle, and computing first-order information of the function, although\npossible, is costly.\n",
+      "similarity": 0.02764771272298499,
+      "distance": 35.16935729980469,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_26825",
+      "title": "Proximal Mean-field for Neural Network Quantization",
+      "abstract": "  Compressing large Neural Networks (NN) by quantizing the parameters, while\nmaintaining the performance is highly desirable due to reduced memory and time\ncomplexity. In this work, we cast NN quantization as a discrete labelling\nproblem, and by examining relaxations, we design an efficient iterative\noptimization procedure that involves stochastic gradient descent followed by a\nprojection. We prove that our simple projected gradient descent approach is, in\nfact, equivalent to a proximal version of the well-known mean-field method.\nThese findings would allow the decades-old and theoretically grounded research\non MRF optimization to be used to design better network quantization schemes.\nOur experiments on standard classification datasets (MNIST, CIFAR10/100,\nTinyImageNet) with convolutional and residual architectures show that our\nalgorithm obtains fully-quantized networks with accuracies very close to the\nfloating-point reference networks.\n",
+      "similarity": 0.027647158705600326,
+      "distance": 35.170082092285156,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_10546",
+      "title": "Input Convex Neural Networks",
+      "abstract": "  This paper presents the input convex neural network architecture. These are\nscalar-valued (potentially deep) neural networks with constraints on the\nnetwork parameters such that the output of the network is a convex function of\n(some of) the inputs. The networks allow for efficient inference via\noptimization over some inputs to the network given others, and can be applied\nto settings including structured prediction, data imputation, reinforcement\nlearning, and others. In this paper we lay the basic groundwork for these\nmodels, proposing methods for inference, optimization and learning, and analyze\ntheir representational power. We show that many existing neural network\narchitectures can be made input-convex with a minor modification, and develop\nspecialized optimization algorithms tailored to this setting. Finally, we\nhighlight the performance of the methods on multi-label prediction, image\ncompletion, and reinforcement learning problems, where we show improvement over\nthe existing state of the art in many cases.\n",
+      "similarity": 0.027642940154169203,
+      "distance": 35.175601959228516,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_56995",
+      "title": "OpEvo: An Evolutionary Method for Tensor Operator Optimization",
+      "abstract": "  Training and inference efficiency of deep neural networks highly rely on the\nperformance of tensor operators on hardware platforms. Manually optimizing\ntensor operators has limitations in terms of supporting new operators or\nhardware platforms. Therefore, automatically optimizing device code\nconfigurations of tensor operators is getting increasingly attractive. However,\ncurrent methods for tensor operator optimization usually suffer from poor\nsample-efficiency due to the combinatorial search space. In this work, we\npropose a novel evolutionary method, OpEvo, which efficiently explores the\nsearch spaces of tensor operators by introducing a topology-aware mutation\noperation based on q-random walk to leverage the topological structures over\nthe search spaces. Our comprehensive experiment results show that compared with\nstate-of-the-art (SOTA) methods OpEvo can find the best configuration with the\nlowest variance and least efforts in the number of trials and wall-clock time.\nAll code of this work is available online.\n",
+      "similarity": 0.027642243502790542,
+      "distance": 35.176513671875,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_91377",
+      "title": "DEBOSH: Deep Bayesian Shape Optimization",
+      "abstract": "  Shape optimization is at the heart of many industrial applications, such as\naerodynamics, heat transfer, and structural analysis. It has recently been\nshown that Graph Neural Networks (GNNs) can predict the performance of a shape\nquickly and accurately and be used to optimize more effectively than\ntraditional techniques that rely on response-surfaces obtained by Kriging.\n  However, GNNs suffer from the fact that they do not evaluate their own\naccuracy, which is something Bayesian Optimization methods require. Therefore,\nestimating confidence in generated predictions is necessary to go beyond\nstraight deterministic optimization, which is less effective.\n  In this paper, we demonstrate that we can use Ensembles-based technique to\novercome this limitation and outperform the state-of-the-art. Our experiments\non diverse aerodynamics and structural analysis tasks prove that adding\nuncertainty to shape optimization significantly improves the quality of\nresulting shapes and reduces the time required for the optimization.\n",
+      "similarity": 0.027603725888043718,
+      "distance": 35.226993560791016,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_6818",
+      "title": "Beating the Perils of Non-Convexity: Guaranteed Training of Neural\n  Networks using Tensor Methods",
+      "abstract": "  Training neural networks is a challenging non-convex optimization problem,\nand backpropagation or gradient descent can get stuck in spurious local optima.\nWe propose a novel algorithm based on tensor decomposition for guaranteed\ntraining of two-layer neural networks. We provide risk bounds for our proposed\nmethod, with a polynomial sample complexity in the relevant parameters, such as\ninput dimension and number of neurons. While learning arbitrary target\nfunctions is NP-hard, we provide transparent conditions on the function and the\ninput for learnability. Our training method is based on tensor decomposition,\nwhich provably converges to the global optimum, under a set of mild\nnon-degeneracy conditions. It consists of simple embarrassingly parallel linear\nand multi-linear operations, and is competitive with standard stochastic\ngradient descent (SGD), in terms of computational complexity. Thus, we propose\na computationally efficient method with guaranteed risk bounds for training\nneural networks with one hidden layer.\n",
+      "similarity": 0.027598186889745274,
+      "distance": 35.2342643737793,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_72189",
+      "title": "Stochastic Gradient Variance Reduction by Solving a Filtering Problem",
+      "abstract": "  Deep neural networks (DNN) are typically optimized using stochastic gradient\ndescent (SGD). However, the estimation of the gradient using stochastic samples\ntends to be noisy and unreliable, resulting in large gradient variance and bad\nconvergence. In this paper, we propose \\textbf{Filter Gradient Decent}~(FGD),\nan efficient stochastic optimization algorithm that makes the consistent\nestimation of the local gradient by solving an adaptive filtering problem with\ndifferent design of filters. Our method reduces variance in stochastic gradient\ndescent by incorporating the historical states to enhance the current\nestimation. It is able to correct noisy gradient direction as well as to\naccelerate the convergence of learning. We demonstrate the effectiveness of the\nproposed Filter Gradient Descent on numerical optimization and training neural\nnetworks, where it achieves superior and robust performance compared with\ntraditional momentum-based methods. To the best of our knowledge, we are the\nfirst to provide a practical solution that integrates filtering into gradient\nestimation by making the analogy between gradient estimation and filtering\nproblems in signal processing. (The code is provided in\nhttps://github.com/Adamdad/Filter-Gradient-Decent)\n",
+      "similarity": 0.02759013809172281,
+      "distance": 35.244834899902344,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_47939",
+      "title": "Bayesian Neural Architecture Search using A Training-Free Performance\n  Metric",
+      "abstract": "  Recurrent neural networks (RNNs) are a powerful approach for time series\nprediction. However, their performance is strongly affected by their\narchitecture and hyperparameter settings. The architecture optimization of RNNs\nis a time-consuming task, where the search space is typically a mixture of\nreal, integer and categorical values. To allow for shrinking and expanding the\nsize of the network, the representation of architectures often has a variable\nlength. In this paper, we propose to tackle the architecture optimization\nproblem with a variant of the Bayesian Optimization (BO) algorithm. To reduce\nthe evaluation time of candidate architectures the Mean Absolute Error Random\nSampling (MRS), a training-free method to estimate the network performance, is\nadopted as the objective function for BO. Also, we propose three fixed-length\nencoding schemes to cope with the variable-length architecture representation.\nThe result is a new perspective on accurate and efficient design of RNNs, that\nwe validate on three problems. Our findings show that 1) the BO algorithm can\nexplore different network architectures using the proposed encoding schemes and\nsuccessfully designs well-performing architectures, and 2) the optimization\ntime is significantly reduced by using MRS, without compromising the\nperformance as compared to the architectures obtained from the actual training\nprocedure.\n",
+      "similarity": 0.027582392908106178,
+      "distance": 35.25501251220703,
+      "rank": 100
+    }
+  ]
+}

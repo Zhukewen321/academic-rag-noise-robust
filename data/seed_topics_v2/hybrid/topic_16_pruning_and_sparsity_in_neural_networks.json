@@ -1,0 +1,877 @@
+{
+  "topic": "pruning and sparsity in neural networks",
+  "method": "hybrid",
+  "papers": [
+    {
+      "id": "arxiv_56390",
+      "title": "Weight Pruning via Adaptive Sparsity Loss",
+      "abstract": "  Pruning neural networks has regained interest in recent years as a means to\ncompress state-of-the-art deep neural networks and enable their deployment on\nresource-constrained devices. In this paper, we propose a robust compressive\nlearning framework that efficiently prunes network parameters during training\nwith minimal computational overhead. We incorporate fast mechanisms to prune\nindividual layers and build upon these to automatically prune the entire\nnetwork under a user-defined budget constraint. Key to our end-to-end network\npruning approach is the formulation of an intuitive and easy-to-implement\nadaptive sparsity loss that is used to explicitly control sparsity during\ntraining, enabling efficient budget-aware optimization. Extensive experiments\ndemonstrate the effectiveness of the proposed framework for image\nclassification on the CIFAR and ImageNet datasets using different\narchitectures, including AlexNet, ResNets and Wide ResNets.\n",
+      "similarity": 0.06483940193774447,
+      "distance": 14.422720909118652,
+      "rank": 1,
+      "hybrid_score": 0.032018442622950824
+    },
+    {
+      "id": "arxiv_13543",
+      "title": "Exploring the Regularity of Sparse Structure in Convolutional Neural\n  Networks",
+      "abstract": "  Sparsity helps reduce the computational complexity of deep neural networks by\nskipping zeros. Taking advantage of sparsity is listed as a high priority in\nnext generation DNN accelerators such as TPU. The structure of sparsity, i.e.,\nthe granularity of pruning, affects the efficiency of hardware accelerator\ndesign as well as the prediction accuracy. Coarse-grained pruning creates\nregular sparsity patterns, making it more amenable for hardware acceleration\nbut more challenging to maintain the same accuracy. In this paper we\nquantitatively measure the trade-off between sparsity regularity and prediction\naccuracy, providing insights in how to maintain accuracy while having more a\nmore structured sparsity pattern. Our experimental results show that\ncoarse-grained pruning can achieve a sparsity ratio similar to unstructured\npruning without loss of accuracy. Moreover, due to the index saving effect,\ncoarse-grained pruning is able to obtain a better compression ratio than\nfine-grained sparsity at the same accuracy threshold. Based on the recent\nsparse convolutional neural network accelerator (SCNN), our experiments further\ndemonstrate that coarse-grained sparsity saves about 2x the memory references\ncompared to fine-grained sparsity. Since memory reference is more than two\norders of magnitude more expensive than arithmetic operations, the regularity\nof sparse structure leads to more efficient hardware design.\n",
+      "similarity": 0.06008329456517946,
+      "distance": 15.643561363220215,
+      "rank": 2,
+      "hybrid_score": 0.03177805800756621
+    },
+    {
+      "id": "arxiv_86171",
+      "title": "Connectivity Matters: Neural Network Pruning Through the Lens of\n  Effective Sparsity",
+      "abstract": "  Neural network pruning is a fruitful area of research with surging interest\nin high sparsity regimes. Benchmarking in this domain heavily relies on\nfaithful representation of the sparsity of subnetworks, which has been\ntraditionally computed as the fraction of removed connections (direct\nsparsity). This definition, however, fails to recognize unpruned parameters\nthat detached from input or output layers of underlying subnetworks,\npotentially underestimating actual effective sparsity: the fraction of\ninactivated connections. While this effect might be negligible for moderately\npruned networks (up to 10-100 compression rates), we find that it plays an\nincreasing role for thinner subnetworks, greatly distorting comparison between\ndifferent pruning algorithms. For example, we show that effective compression\nof a randomly pruned LeNet-300-100 can be orders of magnitude larger than its\ndirect counterpart, while no discrepancy is ever observed when using SynFlow\nfor pruning [Tanaka et al., 2020]. In this work, we adopt the lens of effective\nsparsity to reevaluate several recent pruning algorithms on common benchmark\narchitectures (e.g., LeNet-300-100, VGG-19, ResNet-18) and discover that their\nabsolute and relative performance changes dramatically in this new and more\nappropriate framework. To aim for effective, rather than direct, sparsity, we\ndevelop a low-cost extension to most pruning algorithms. Further, equipped with\neffective sparsity as a reference frame, we partially reconfirm that random\npruning with appropriate sparsity allocation across layers performs as well or\nbetter than more sophisticated algorithms for pruning at initialization [Su et\nal., 2020]. In response to this observation, using a simple analogy of pressure\ndistribution in coupled cylinders from physics, we design novel layerwise\nsparsity quotas that outperform all existing baselines in the context of random\npruning.\n",
+      "similarity": 0.06296152300000571,
+      "distance": 14.882716178894043,
+      "rank": 3,
+      "hybrid_score": 0.03128054740957967
+    },
+    {
+      "id": "arxiv_113496",
+      "title": "Can pruning improve certified robustness of neural networks?",
+      "abstract": "With the rapid development of deep learning, the sizes of neural networks\nbecome larger and larger so that the training and inference often overwhelm the\nhardware resources. Given the fact that neural networks are often\nover-parameterized, one effective way to reduce such computational overhead is\nneural network pruning, by removing redundant parameters from trained neural\nnetworks. It has been recently observed that pruning can not only reduce\ncomputational overhead but also can improve empirical robustness of deep neural\nnetworks (NNs), potentially owing to removing spurious correlations while\npreserving the predictive accuracies. This paper for the first time\ndemonstrates that pruning can generally improve certified robustness for\nReLU-based NNs under the complete verification setting. Using the popular\nBranch-and-Bound (BaB) framework, we find that pruning can enhance the\nestimated bound tightness of certified robustness verification, by alleviating\nlinear relaxation and sub-domain split problems. We empirically verify our\nfindings with off-the-shelf pruning methods and further present a new\nstability-based pruning method tailored for reducing neuron instability, that\noutperforms existing pruning methods in enhancing certified robustness. Our\nexperiments show that by appropriately pruning an NN, its certified accuracy\ncan be boosted up to 8.2% under standard training, and up to 24.5% under\nadversarial training on the CIFAR10 dataset. We additionally observe the\nexistence of certified lottery tickets that can match both standard and\ncertified robust accuracies of the original dense models across different\ndatasets. Our findings offer a new angle to study the intriguing interaction\nbetween sparsity and robustness, i.e. interpreting the interaction of sparsity\nand certified robustness via neuron stability. Codes are available at:\nhttps://github.com/VITA-Group/CertifiedPruning.",
+      "similarity": 0.05899219823542567,
+      "distance": 15.951394081115723,
+      "rank": 4,
+      "hybrid_score": 0.027912386121341344
+    },
+    {
+      "id": "arxiv_111974",
+      "title": "Can pruning improve certified robustness of neural networks?",
+      "abstract": "  With the rapid development of deep learning, the sizes of neural networks\nbecome larger and larger so that the training and inference often overwhelm the\nhardware resources. Given the fact that neural networks are often\nover-parameterized, one effective way to reduce such computational overhead is\nneural network pruning, by removing redundant parameters from trained neural\nnetworks. It has been recently observed that pruning can not only reduce\ncomputational overhead but also can improve empirical robustness of deep neural\nnetworks (NNs), potentially owing to removing spurious correlations while\npreserving the predictive accuracies. This paper for the first time\ndemonstrates that pruning can generally improve certified robustness for\nReLU-based NNs under the complete verification setting. Using the popular\nBranch-and-Bound (BaB) framework, we find that pruning can enhance the\nestimated bound tightness of certified robustness verification, by alleviating\nlinear relaxation and sub-domain split problems. We empirically verify our\nfindings with off-the-shelf pruning methods and further present a new\nstability-based pruning method tailored for reducing neuron instability, that\noutperforms existing pruning methods in enhancing certified robustness. Our\nexperiments show that by appropriately pruning an NN, its certified accuracy\ncan be boosted up to 8.2% under standard training, and up to 24.5% under\nadversarial training on the CIFAR10 dataset. We additionally observe the\nexistence of certified lottery tickets that can match both standard and\ncertified robust accuracies of the original dense models across different\ndatasets. Our findings offer a new angle to study the intriguing interaction\nbetween sparsity and robustness, i.e. interpreting the interaction of sparsity\nand certified robustness via neuron stability. Codes are available at:\nhttps://github.com/VITA-Group/CertifiedPruning.\n",
+      "similarity": 0.05899219823542567,
+      "distance": 15.951394081115723,
+      "rank": 5,
+      "hybrid_score": 0.02786377708978328
+    },
+    {
+      "id": "arxiv_18115",
+      "title": "Attention-Based Guided Structured Sparsity of Deep Neural Networks",
+      "abstract": "  Network pruning is aimed at imposing sparsity in a neural network\narchitecture by increasing the portion of zero-valued weights for reducing its\nsize regarding energy-efficiency consideration and increasing evaluation speed.\nIn most of the conducted research efforts, the sparsity is enforced for network\npruning without any attention to the internal network characteristics such as\nunbalanced outputs of the neurons or more specifically the distribution of the\nweights and outputs of the neurons. That may cause severe accuracy drop due to\nuncontrolled sparsity. In this work, we propose an attention mechanism that\nsimultaneously controls the sparsity intensity and supervised network pruning\nby keeping important information bottlenecks of the network to be active. On\nCIFAR-10, the proposed method outperforms the best baseline method by 6% and\nreduced the accuracy drop by 2.6x at the same level of sparsity.\n",
+      "similarity": 0.05609065004271353,
+      "distance": 16.828283309936523,
+      "rank": 6,
+      "hybrid_score": 0.026992753623188405
+    },
+    {
+      "id": "arxiv_63276",
+      "title": "SparseRT: Accelerating Unstructured Sparsity on GPUs for Deep Learning\n  Inference",
+      "abstract": "  In recent years, there has been a flurry of research in deep neural network\npruning and compression. Early approaches prune weights individually. However,\nit is difficult to take advantage of the resulting unstructured sparsity\npatterns on modern hardware like GPUs. As a result, pruning strategies which\nimpose sparsity structures in the weights have become more popular.\nHowever,these structured pruning approaches typically lead to higher losses in\naccuracy than unstructured pruning. In this paper, we present SparseRT, a code\ngenerator that leverage unstructured sparsity to accelerate sparse linear\nalgebra operations in deep learning inference on GPUs. For 1x1 convolutions and\nfully connected layers, we demonstrate geometric mean of speedups of 3.4x over\nthe equivalent dense computation at 90% sparsity and 5.4x at 95% sparsity when\nevaluated on hundreds of test cases in deep learning. For sparse 3x3\nconvolutions, we show speedups of over 5x on use cases in ResNet-50.\n",
+      "similarity": 0.05979361549692563,
+      "distance": 15.724193572998047,
+      "rank": 7,
+      "hybrid_score": 0.026515151515151516
+    },
+    {
+      "id": "arxiv_101577",
+      "title": "Membership Inference Attacks and Defenses in Neural Network Pruning",
+      "abstract": "  Neural network pruning has been an essential technique to reduce the\ncomputation and memory requirements for using deep neural networks for\nresource-constrained devices. Most existing research focuses primarily on\nbalancing the sparsity and accuracy of a pruned neural network by strategically\nremoving insignificant parameters and retraining the pruned model. Such efforts\non reusing training samples pose serious privacy risks due to increased\nmemorization, which, however, has not been investigated yet.\n  In this paper, we conduct the first analysis of privacy risks in neural\nnetwork pruning. Specifically, we investigate the impacts of neural network\npruning on training data privacy, i.e., membership inference attacks. We first\nexplore the impact of neural network pruning on prediction divergence, where\nthe pruning process disproportionately affects the pruned model's behavior for\nmembers and non-members. Meanwhile, the influence of divergence even varies\namong different classes in a fine-grained manner. Enlighten by such divergence,\nwe proposed a self-attention membership inference attack against the pruned\nneural networks. Extensive experiments are conducted to rigorously evaluate the\nprivacy impacts of different pruning approaches, sparsity levels, and adversary\nknowledge. The proposed attack shows the higher attack performance on the\npruned models when compared with eight existing membership inference attacks.\nIn addition, we propose a new defense mechanism to protect the pruning process\nby mitigating the prediction divergence based on KL-divergence distance, whose\neffectiveness has been experimentally demonstrated to effectively mitigate the\nprivacy risks while maintaining the sparsity and accuracy of the pruned models.\n",
+      "similarity": 0.05738186485807322,
+      "distance": 16.427108764648438,
+      "rank": 8,
+      "hybrid_score": 0.02649122807017544
+    },
+    {
+      "id": "arxiv_66628",
+      "title": "Layer-adaptive sparsity for the Magnitude-based Pruning",
+      "abstract": "  Recent discoveries on neural network pruning reveal that, with a carefully\nchosen layerwise sparsity, a simple magnitude-based pruning achieves\nstate-of-the-art tradeoff between sparsity and performance. However, without a\nclear consensus on \"how to choose,\" the layerwise sparsities are mostly\nselected algorithm-by-algorithm, often resorting to handcrafted heuristics or\nan extensive hyperparameter search. To fill this gap, we propose a novel\nimportance score for global pruning, coined layer-adaptive magnitude-based\npruning (LAMP) score; the score is a rescaled version of weight magnitude that\nincorporates the model-level $\\ell_2$ distortion incurred by pruning, and does\nnot require any hyperparameter tuning or heavy computation. Under various image\nclassification setups, LAMP consistently outperforms popular existing schemes\nfor layerwise sparsity selection. Furthermore, we observe that LAMP continues\nto outperform baselines even in weight-rewinding setups, while the\nconnectivity-oriented layerwise sparsity (the strongest baseline overall)\nperforms worse than a simple global magnitude-based pruning in this case. Code:\nhttps://github.com/jaeho-lee/layer-adaptive-sparsity\n",
+      "similarity": 0.05837392768993839,
+      "distance": 16.130935668945312,
+      "rank": 9,
+      "hybrid_score": 0.025937081659973226
+    },
+    {
+      "id": "arxiv_47549",
+      "title": "An Image Enhancing Pattern-based Sparsity for Real-time Inference on\n  Mobile Devices",
+      "abstract": "  Weight pruning has been widely acknowledged as a straightforward and\neffective method to eliminate redundancy in Deep Neural Networks (DNN), thereby\nachieving acceleration on various platforms. However, most of the pruning\ntechniques are essentially trade-offs between model accuracy and regularity\nwhich lead to impaired inference accuracy and limited on-device acceleration\nperformance. To solve the problem, we introduce a new sparsity dimension,\nnamely pattern-based sparsity that comprises pattern and connectivity sparsity,\nand becoming both highly accurate and hardware friendly. With carefully\ndesigned patterns, the proposed pruning unprecedentedly and consistently\nachieves accuracy enhancement and better feature extraction ability on\ndifferent DNN structures and datasets, and our pattern-aware pruning framework\nalso achieves pattern library extraction, pattern selection, pattern and\nconnectivity pruning and weight training simultaneously. Our approach on the\nnew pattern-based sparsity naturally fits into compiler optimization for highly\nefficient DNN execution on mobile platforms. To the best of our knowledge, it\nis the first time that mobile devices achieve real-time inference for the\nlarge-scale DNN models thanks to the unique spatial property of pattern-based\nsparsity and the help of the code generation capability of compilers.\n",
+      "similarity": 0.05432035423939506,
+      "distance": 17.409305572509766,
+      "rank": 10,
+      "hybrid_score": 0.025849212924606464
+    },
+    {
+      "id": "arxiv_42554",
+      "title": "Cross-Channel Intragroup Sparsity Neural Network",
+      "abstract": "  Modern deep neural networks rely on overparameterization to achieve\nstate-of-the-art generalization. But overparameterized models are\ncomputationally expensive. Network pruning is often employed to obtain less\ndemanding models for deployment. Fine-grained pruning removes individual\nweights in parameter tensors and can achieve a high model compression ratio\nwith little accuracy degradation. However, it introduces irregularity into the\ncomputing dataflow and often does not yield improved model inference efficiency\nin practice. Coarse-grained model pruning, while realizing satisfactory\ninference speedup through removal of network weights in groups, e.g. an entire\nfilter, often lead to significant accuracy degradation. This work introduces\nthe cross-channel intragroup (CCI) sparsity structure, which can prevent the\ninference inefficiency of fine-grained pruning while maintaining outstanding\nmodel performance. We then present a novel training algorithm designed to\nperform well under the constraint imposed by the CCI-Sparsity. Through a series\nof comparative experiments we show that our proposed CCI-Sparsity structure and\nthe corresponding pruning algorithm outperform prior art in inference\nefficiency by a substantial margin given suited hardware acceleration in the\nfuture.\n",
+      "similarity": 0.057985870058466095,
+      "distance": 16.245580673217773,
+      "rank": 11,
+      "hybrid_score": 0.024934585193166076
+    },
+    {
+      "id": "arxiv_8170",
+      "title": "Structured Pruning of Deep Convolutional Neural Networks",
+      "abstract": "  Real time application of deep learning algorithms is often hindered by high\ncomputational complexity and frequent memory accesses. Network pruning is a\npromising technique to solve this problem. However, pruning usually results in\nirregular network connections that not only demand extra representation efforts\nbut also do not fit well on parallel computation. We introduce structured\nsparsity at various scales for convolutional neural networks, which are channel\nwise, kernel wise and intra kernel strided sparsity. This structured sparsity\nis very advantageous for direct computational resource savings on embedded\ncomputers, parallel computing environments and hardware based systems. To\ndecide the importance of network connections and paths, the proposed method\nuses a particle filtering approach. The importance weight of each particle is\nassigned by computing the misclassification rate with corresponding\nconnectivity pattern. The pruned network is re-trained to compensate for the\nlosses due to pruning. While implementing convolutions as matrix products, we\nparticularly show that intra kernel strided sparsity with a simple constraint\ncan significantly reduce the size of kernel and feature map matrices. The\npruned network is finally fixed point optimized with reduced word length\nprecision. This results in significant reduction in the total storage size\nproviding advantages for on-chip memory based implementations of deep neural\nnetworks.\n",
+      "similarity": 0.0585729959907358,
+      "distance": 16.07271385192871,
+      "rank": 12,
+      "hybrid_score": 0.024501173708920188
+    },
+    {
+      "id": "arxiv_38037",
+      "title": "Group Pruning using a Bounded-Lp norm for Group Gating and\n  Regularization",
+      "abstract": "  Deep neural networks achieve state-of-the-art results on several tasks while\nincreasing in complexity. It has been shown that neural networks can be pruned\nduring training by imposing sparsity inducing regularizers. In this paper, we\ninvestigate two techniques for group-wise pruning during training in order to\nimprove network efficiency. We propose a gating factor after every\nconvolutional layer to induce channel level sparsity, encouraging insignificant\nchannels to become exactly zero. Further, we introduce and analyse a bounded\nvariant of the L1 regularizer, which interpolates between L1 and L0-norms to\nretain performance of the network at higher pruning rates. To underline\neffectiveness of the proposed methods,we show that the number of parameters of\nResNet-164, DenseNet-40 and MobileNetV2 can be reduced down by 30%, 69% and 75%\non CIFAR100 respectively without a significant drop in accuracy. We achieve\nstate-of-the-art pruning results for ResNet-50 with higher accuracy on\nImageNet. Furthermore, we show that the light weight MobileNetV2 can further be\ncompressed on ImageNet without a significant drop in performance.\n",
+      "similarity": 0.05877252405126947,
+      "distance": 16.014753341674805,
+      "rank": 13,
+      "hybrid_score": 0.023752012882447666
+    },
+    {
+      "id": "arxiv_39611",
+      "title": "PCONV: The Missing but Desirable Sparsity in DNN Weight Pruning for\n  Real-time Execution on Mobile Devices",
+      "abstract": "  Model compression techniques on Deep Neural Network (DNN) have been widely\nacknowledged as an effective way to achieve acceleration on a variety of\nplatforms, and DNN weight pruning is a straightforward and effective method.\nThere are currently two mainstreams of pruning methods representing two\nextremes of pruning regularity: non-structured, fine-grained pruning can\nachieve high sparsity and accuracy, but is not hardware friendly; structured,\ncoarse-grained pruning exploits hardware-efficient structures in pruning, but\nsuffers from accuracy drop when the pruning rate is high. In this paper, we\nintroduce PCONV, comprising a new sparsity dimension, -- fine-grained pruning\npatterns inside the coarse-grained structures. PCONV comprises two types of\nsparsities, Sparse Convolution Patterns (SCP) which is generated from\nintra-convolution kernel pruning and connectivity sparsity generated from\ninter-convolution kernel pruning. Essentially, SCP enhances accuracy due to its\nspecial vision properties, and connectivity sparsity increases pruning rate\nwhile maintaining balanced workload on filter computation. To deploy PCONV, we\ndevelop a novel compiler-assisted DNN inference framework and execute PCONV\nmodels in real-time without accuracy compromise, which cannot be achieved in\nprior work. Our experimental results show that, PCONV outperforms three\nstate-of-art end-to-end DNN frameworks, TensorFlow-Lite, TVM, and Alibaba\nMobile Neural Network with speedup up to 39.2x, 11.4x, and 6.3x, respectively,\nwith no accuracy loss. Mobile devices can achieve real-time inference on\nlarge-scale DNNs.\n",
+      "similarity": 0.051865427354984686,
+      "distance": 18.28066635131836,
+      "rank": 14,
+      "hybrid_score": 0.023414503612523417
+    },
+    {
+      "id": "arxiv_48808",
+      "title": "Network Pruning via Annealing and Direct Sparsity Control",
+      "abstract": "  Artificial neural networks (ANNs) especially deep convolutional networks are\nvery popular these days and have been proved to successfully offer quite\nreliable solutions to many vision problems. However, the use of deep neural\nnetworks is widely impeded by their intensive computational and memory cost. In\nthis paper, we propose a novel efficient network pruning method that is\nsuitable for both non-structured and structured channel-level pruning. Our\nproposed method tightens a sparsity constraint by gradually removing network\nparameters or filter channels based on a criterion and a schedule. The\nattractive fact that the network size keeps dropping throughout the iterations\nmakes it suitable for the pruning of any untrained or pre-trained network.\nBecause our method uses a $L_0$ constraint instead of the $L_1$ penalty, it\ndoes not introduce any bias in the training parameters or filter channels.\nFurthermore, the $L_0$ constraint makes it easy to directly specify the desired\nsparsity level during the network pruning process. Finally, experimental\nvalidation on extensive synthetic and real vision datasets show that the\nproposed method obtains better or competitive performance compared to other\nstates of art network pruning methods.\n",
+      "similarity": 0.04910524413488919,
+      "distance": 19.364423751831055,
+      "rank": 15,
+      "hybrid_score": 0.022677311118824484
+    },
+    {
+      "id": "arxiv_80988",
+      "title": "Encoding Weights of Irregular Sparsity for Fixed-to-Fixed Model\n  Compression",
+      "abstract": "  Even though fine-grained pruning techniques achieve a high compression ratio,\nconventional sparsity representations (such as CSR) associated with irregular\nsparsity degrade parallelism significantly. Practical pruning methods, thus,\nusually lower pruning rates (by structured pruning) to improve parallelism. In\nthis paper, we study fixed-to-fixed (lossless) encoding architecture/algorithm\nto support fine-grained pruning methods such that sparse neural networks can be\nstored in a highly regular structure. We first estimate the maximum compression\nratio of encoding-based compression using entropy. Then, as an effort to push\nthe compression ratio to the theoretical maximum (by entropy), we propose a\nsequential fixed-to-fixed encoding scheme. We demonstrate that our proposed\ncompression scheme achieves almost the maximum compression ratio for the\nTransformer and ResNet-50 pruned by various fine-grained pruning methods.\n",
+      "similarity": 0.04810737246070208,
+      "distance": 19.786834716796875,
+      "rank": 16,
+      "hybrid_score": 0.022675736961451247
+    },
+    {
+      "id": "arxiv_97647",
+      "title": "i-SpaSP: Structured Neural Pruning via Sparse Signal Recovery",
+      "abstract": "  We propose a novel, structured pruning algorithm for neural networks -- the\niterative, Sparse Structured Pruning algorithm, dubbed as i-SpaSP. Inspired by\nideas from sparse signal recovery, i-SpaSP operates by iteratively identifying\na larger set of important parameter groups (e.g., filters or neurons) within a\nnetwork that contribute most to the residual between pruned and dense network\noutput, then thresholding these groups based on a smaller, pre-defined pruning\nratio. For both two-layer and multi-layer network architectures with ReLU\nactivations, we show the error induced by pruning with i-SpaSP decays\npolynomially, where the degree of this polynomial becomes arbitrarily large\nbased on the sparsity of the dense network's hidden representations. In our\nexperiments, i-SpaSP is evaluated across a variety of datasets (i.e., MNIST,\nImageNet, and XNLI) and architectures (i.e., feed forward networks, ResNet34,\nMobileNetV2, and BERT), where it is shown to discover high-performing\nsub-networks and improve upon the pruning efficiency of provable baseline\nmethodologies by several orders of magnitude. Put simply, i-SpaSP is easy to\nimplement with automatic differentiation, achieves strong empirical results,\ncomes with theoretical convergence guarantees, and is efficient, thus\ndistinguishing itself as one of the few computationally efficient, practical,\nand provable pruning algorithms.\n",
+      "similarity": 0.05771301521575783,
+      "distance": 16.32711410522461,
+      "rank": 17,
+      "hybrid_score": 0.022604422604422605
+    },
+    {
+      "id": "arxiv_83288",
+      "title": "Feature Flow Regularization: Improving Structured Sparsity in Deep\n  Neural Networks",
+      "abstract": "  Pruning is a model compression method that removes redundant parameters in\ndeep neural networks (DNNs) while maintaining accuracy. Most available filter\npruning methods require complex treatments such as iterative pruning, features\nstatistics/ranking, or additional optimization designs in the training process.\nIn this paper, we propose a simple and effective regularization strategy from a\nnew perspective of evolution of features, which we call feature flow\nregularization (FFR), for improving structured sparsity and filter pruning in\nDNNs. Specifically, FFR imposes controls on the gradient and curvature of\nfeature flow along the neural network, which implicitly increases the sparsity\nof the parameters. The principle behind FFR is that coherent and smooth\nevolution of features will lead to an efficient network that avoids redundant\nparameters. The high structured sparsity obtained from FFR enables us to prune\nfilters effectively. Experiments with VGGNets, ResNets on CIFAR-10/100, and\nTiny ImageNet datasets demonstrate that FFR can significantly improve both\nunstructured and structured sparsity. Our pruning results in terms of reduction\nof parameters and FLOPs are comparable to or even better than those of\nstate-of-the-art pruning methods.\n",
+      "similarity": 0.04773804534316683,
+      "distance": 19.94765281677246,
+      "rank": 18,
+      "hybrid_score": 0.02249845900965687
+    },
+    {
+      "id": "arxiv_101923",
+      "title": "Deadwooding: Robust Global Pruning for Deep Neural Networks",
+      "abstract": "  The ability of Deep Neural Networks to approximate highly complex functions\nis key to their success. This benefit, however, comes at the expense of a large\nmodel size, which challenges its deployment in resource-constrained\nenvironments. Pruning is an effective technique used to limit this issue, but\noften comes at the cost of reduced accuracy and adversarial robustness. This\npaper addresses these shortcomings and introduces Deadwooding, a novel global\npruning technique that exploits a Lagrangian Dual method to encourage model\nsparsity while retaining accuracy and ensuring robustness. The resulting model\nis shown to significantly outperform the state-of-the-art studies in measures\nof robustness and accuracy.\n",
+      "similarity": 0.05200790006477577,
+      "distance": 18.227848052978516,
+      "rank": 19,
+      "hybrid_score": 0.021831988609397245
+    },
+    {
+      "id": "arxiv_87629",
+      "title": "Experiments on Properties of Hidden Structures of Sparse Neural Networks",
+      "abstract": "  Sparsity in the structure of Neural Networks can lead to less energy\nconsumption, less memory usage, faster computation times on convenient\nhardware, and automated machine learning. If sparsity gives rise to certain\nkinds of structure, it can explain automatically obtained features during\nlearning.\n  We provide insights into experiments in which we show how sparsity can be\nachieved through prior initialization, pruning, and during learning, and answer\nquestions on the relationship between the structure of Neural Networks and\ntheir performance. This includes the first work of inducing priors from network\ntheory into Recurrent Neural Networks and an architectural performance\nprediction during a Neural Architecture Search. Within our experiments, we show\nhow magnitude class blinded pruning achieves 97.5% on MNIST with 80%\ncompression and re-training, which is 0.5 points more than without compression,\nthat magnitude class uniform pruning is significantly inferior to it and how a\ngenetic search enhanced with performance prediction achieves 82.4% on CIFAR10.\nFurther, performance prediction for Recurrent Networks learning the Reber\ngrammar shows an $R^2$ of up to 0.81 given only structural information.\n",
+      "similarity": 0.049762571197793426,
+      "distance": 19.09542465209961,
+      "rank": 20,
+      "hybrid_score": 0.020903361344537817
+    },
+    {
+      "id": "arxiv_100868",
+      "title": "SPDY: Accurate Pruning with Speedup Guarantees",
+      "abstract": "  The recent focus on the efficiency of deep neural networks (DNNs) has led to\nsignificant work on model compression approaches, of which weight pruning is\none of the most popular. At the same time, there is rapidly-growing\ncomputational support for efficiently executing the unstructured-sparse models\nobtained via pruning. Yet, most existing pruning methods minimize just the\nnumber of remaining weights, i.e. the size of the model, rather than optimizing\nfor inference time. We address this gap by introducing SPDY, a new compression\nmethod which automatically determines layer-wise sparsity targets achieving a\ndesired inference speedup on a given system, while minimizing accuracy loss.\nSPDY is composed of two new techniques: the first is an efficient dynamic\nprogramming algorithm for solving the speedup-constrained layer-wise\ncompression problem assuming a set of given layer-wise sensitivity scores; the\nsecond is a local search procedure for determining accurate layer-wise\nsensitivity scores. Experiments across popular vision and language models show\nthat SPDY guarantees speedups while recovering higher accuracy relative to\nexisting strategies, both for one-shot and gradual pruning scenarios, and is\ncompatible with most existing pruning approaches. We also extend our approach\nto the recently-proposed task of pruning with very little data, where we\nachieve the best known accuracy recovery when pruning to the GPU-supported 2:4\nsparsity pattern.\n",
+      "similarity": 0.052259380314956944,
+      "distance": 18.13532066345215,
+      "rank": 21,
+      "hybrid_score": 0.020730397422126744
+    },
+    {
+      "id": "arxiv_101438",
+      "title": "The Unreasonable Effectiveness of Random Pruning: Return of the Most\n  Naive Baseline for Sparse Training",
+      "abstract": "  Random pruning is arguably the most naive way to attain sparsity in neural\nnetworks, but has been deemed uncompetitive by either post-training pruning or\nsparse training. In this paper, we focus on sparse training and highlight a\nperhaps counter-intuitive finding, that random pruning at initialization can be\nquite powerful for the sparse training of modern neural networks. Without any\ndelicate pruning criteria or carefully pursued sparsity structures, we\nempirically demonstrate that sparsely training a randomly pruned network from\nscratch can match the performance of its dense equivalent. There are two key\nfactors that contribute to this revival: (i) the network sizes matter: as the\noriginal dense networks grow wider and deeper, the performance of training a\nrandomly pruned sparse network will quickly grow to matching that of its dense\nequivalent, even at high sparsity ratios; (ii) appropriate layer-wise sparsity\nratios can be pre-chosen for sparse training, which shows to be another\nimportant performance booster. Simple as it looks, a randomly pruned subnetwork\nof Wide ResNet-50 can be sparsely trained to outperforming a dense Wide\nResNet-50, on ImageNet. We also observed such randomly pruned networks\noutperform dense counterparts in other favorable aspects, such as\nout-of-distribution detection, uncertainty estimation, and adversarial\nrobustness. Overall, our results strongly suggest there is larger-than-expected\nroom for sparse training at scale, and the benefits of sparsity might be more\nuniversal beyond carefully designed pruning. Our source code can be found at\nhttps://github.com/VITA-Group/Random_Pruning.\n",
+      "similarity": 0.04925051642363365,
+      "distance": 19.30435562133789,
+      "rank": 22,
+      "hybrid_score": 0.02063301282051282
+    },
+    {
+      "id": "arxiv_10945",
+      "title": "Compact Deep Convolutional Neural Networks With Coarse Pruning",
+      "abstract": "  The learning capability of a neural network improves with increasing depth at\nhigher computational costs. Wider layers with dense kernel connectivity\npatterns furhter increase this cost and may hinder real-time inference. We\npropose feature map and kernel level pruning for reducing the computational\ncomplexity of a deep convolutional neural network. Pruning feature maps reduces\nthe width of a layer and hence does not need any sparse representation.\nFurther, kernel pruning converts the dense connectivity pattern into a sparse\none. Due to coarse nature, these pruning granularities can be exploited by GPUs\nand VLSI based implementations. We propose a simple and generic strategy to\nchoose the least adversarial pruning masks for both granularities. The pruned\nnetworks are retrained which compensates the loss in accuracy. We obtain the\nbest pruning ratios when we prune a network with both granularities.\nExperiments with the CIFAR-10 dataset show that more than 85% sparsity can be\ninduced in the convolution layers with less than 1% increase in the\nmissclassification rate of the baseline network.\n",
+      "similarity": 0.049985341556045074,
+      "distance": 19.0058650970459,
+      "rank": 23,
+      "hybrid_score": 0.02018990504747626
+    },
+    {
+      "id": "arxiv_44206",
+      "title": "DARB: A Density-Aware Regular-Block Pruning for Deep Neural Networks",
+      "abstract": "  The rapidly growing parameter volume of deep neural networks (DNNs) hinders\nthe artificial intelligence applications on resource constrained devices, such\nas mobile and wearable devices. Neural network pruning, as one of the\nmainstream model compression techniques, is under extensive study to reduce the\nnumber of parameters and computations. In contrast to irregular pruning that\nincurs high index storage and decoding overhead, structured pruning techniques\nhave been proposed as the promising solutions. However, prior studies on\nstructured pruning tackle the problem mainly from the perspective of\nfacilitating hardware implementation, without analyzing the characteristics of\nsparse neural networks. The neglect on the study of sparse neural networks\ncauses inefficient trade-off between regularity and pruning ratio.\nConsequently, the potential of structurally pruning neural networks is not\nsufficiently mined.\n  In this work, we examine the structural characteristics of the irregularly\npruned weight matrices, such as the diverse redundancy of different rows, the\nsensitivity of different rows to pruning, and the positional characteristics of\nretained weights. By leveraging the gained insights as a guidance, we first\npropose the novel block-max weight masking (BMWM) method, which can effectively\nretain the salient weights while imposing high regularity to the weight matrix.\nAs a further optimization, we propose a density-adaptive regular-block (DARB)\npruning that outperforms prior structured pruning work with high pruning ratio\nand decoding efficiency. Our experimental results show that DARB can achieve\n13$\\times$ to 25$\\times$ pruning ratio, which are 2.8$\\times$ to 4.3$\\times$\nimprovements than the state-of-the-art counterparts on multiple neural network\nmodels and tasks. Moreover, DARB can achieve 14.3$\\times$ decoding efficiency\nthan block pruning with higher pruning ratio.\n",
+      "similarity": 0.05655905313468709,
+      "distance": 16.680635452270508,
+      "rank": 24,
+      "hybrid_score": 0.019230769230769232
+    },
+    {
+      "id": "arxiv_29922",
+      "title": "Stabilizing the Lottery Ticket Hypothesis",
+      "abstract": "  Pruning is a well-established technique for removing unnecessary structure\nfrom neural networks after training to improve the performance of inference.\nSeveral recent results have explored the possibility of pruning at\ninitialization time to provide similar benefits during training. In particular,\nthe \"lottery ticket hypothesis\" conjectures that typical neural networks\ncontain small subnetworks that can train to similar accuracy in a commensurate\nnumber of steps. The evidence for this claim is that a procedure based on\niterative magnitude pruning (IMP) reliably finds such subnetworks retroactively\non small vision tasks. However, IMP fails on deeper networks, and proposed\nmethods to prune before training or train pruned networks encounter similar\nscaling limitations. In this paper, we argue that these efforts have struggled\non deeper networks because they have focused on pruning precisely at\ninitialization. We modify IMP to search for subnetworks that could have been\nobtained by pruning early in training (0.1% to 7% through) rather than at\niteration 0. With this change, it finds small subnetworks of deeper networks\n(e.g., 80% sparsity on Resnet-50) that can complete the training process to\nmatch the accuracy of the original network on more challenging tasks (e.g.,\nImageNet). In situations where IMP fails at iteration 0, the accuracy benefits\nof delaying pruning accrue rapidly over the earliest iterations of training. To\nexplain these behaviors, we study subnetwork \"stability,\" finding that - as\naccuracy improves in this fashion - IMP subnetworks train to parameters closer\nto those of the full network and do so with improved consistency in the face of\ngradient noise. These results offer new insights into the opportunity to prune\nlarge-scale networks early in training and the behaviors underlying the lottery\nticket hypothesis\n",
+      "similarity": 0.05213914618727123,
+      "distance": 18.179447174072266,
+      "rank": 25,
+      "hybrid_score": 0.01868112947658402
+    },
+    {
+      "id": "arxiv_63075",
+      "title": "HALO: Learning to Prune Neural Networks with Shrinkage",
+      "abstract": "  Deep neural networks achieve state-of-the-art performance in a variety of\ntasks by extracting a rich set of features from unstructured data, however this\nperformance is closely tied to model size. Modern techniques for inducing\nsparsity and reducing model size are (1) network pruning, (2) training with a\nsparsity inducing penalty, and (3) training a binary mask jointly with the\nweights of the network. We study different sparsity inducing penalties from the\nperspective of Bayesian hierarchical models and present a novel penalty called\nHierarchical Adaptive Lasso (HALO) which learns to adaptively sparsify weights\nof a given network via trainable parameters. When used to train\nover-parametrized networks, our penalty yields small subnetworks with high\naccuracy without fine-tuning. Empirically, on image recognition tasks, we find\nthat HALO is able to learn highly sparse network (only 5% of the parameters)\nwith significant gains in performance over state-of-the-art magnitude pruning\nmethods at the same level of sparsity. Code is available at\nhttps://github.com/skyler120/sparsity-halo.\n",
+      "similarity": 0.052392528652413936,
+      "distance": 18.08669090270996,
+      "rank": 26,
+      "hybrid_score": 0.01856518817204301
+    },
+    {
+      "id": "arxiv_63782",
+      "title": "FlipOut: Uncovering Redundant Weights via Sign Flipping",
+      "abstract": "  Modern neural networks, although achieving state-of-the-art results on many\ntasks, tend to have a large number of parameters, which increases training time\nand resource usage. This problem can be alleviated by pruning. Existing\nmethods, however, often require extensive parameter tuning or multiple cycles\nof pruning and retraining to convergence in order to obtain a favorable\naccuracy-sparsity trade-off. To address these issues, we propose a novel\npruning method which uses the oscillations around $0$ (i.e. sign flips) that a\nweight has undergone during training in order to determine its saliency. Our\nmethod can perform pruning before the network has converged, requires little\ntuning effort due to having good default values for its hyperparameters, and\ncan directly target the level of sparsity desired by the user. Our experiments,\nperformed on a variety of object classification architectures, show that it is\ncompetitive with existing methods and achieves state-of-the-art performance for\nlevels of sparsity of $99.6\\%$ and above for most of the architectures tested.\nFor reproducibility, we release our code publicly at\nhttps://github.com/AndreiXYZ/flipout.\n",
+      "similarity": 0.05363734595151024,
+      "distance": 17.643726348876953,
+      "rank": 27,
+      "hybrid_score": 0.018260188087774295
+    },
+    {
+      "id": "arxiv_37497",
+      "title": "Learning Instance-wise Sparsity for Accelerating Deep Models",
+      "abstract": "  Exploring deep convolutional neural networks of high efficiency and low\nmemory usage is very essential for a wide variety of machine learning tasks.\nMost of existing approaches used to accelerate deep models by manipulating\nparameters or filters without data, e.g., pruning and decomposition. In\ncontrast, we study this problem from a different perspective by respecting the\ndifference between data. An instance-wise feature pruning is developed by\nidentifying informative features for different instances. Specifically, by\ninvestigating a feature decay regularization, we expect intermediate feature\nmaps of each instance in deep neural networks to be sparse while preserving the\noverall network performance. During online inference, subtle features of input\nimages extracted by intermediate layers of a well-trained neural network can be\neliminated to accelerate the subsequent calculations. We further take\ncoefficient of variation as a measure to select the layers that are appropriate\nfor acceleration. Extensive experiments conducted on benchmark datasets and\nnetworks demonstrate the effectiveness of the proposed method.\n",
+      "similarity": 0.051174417788607436,
+      "distance": 18.541013717651367,
+      "rank": 28,
+      "hybrid_score": 0.01730769230769231
+    },
+    {
+      "id": "arxiv_34312",
+      "title": "Multi-Objective Pruning for CNNs Using Genetic Algorithm",
+      "abstract": "  In this work, we propose a heuristic genetic algorithm (GA) for pruning\nconvolutional neural networks (CNNs) according to the multi-objective trade-off\namong error, computation and sparsity. In our experiments, we apply our\napproach to prune pre-trained LeNet across the MNIST dataset, which reduces\n95.42% parameter size and achieves 16$\\times$ speedups of convolutional layer\ncomputation with tiny accuracy loss by laying emphasis on sparsity and\ncomputation, respectively. Our empirical study suggests that GA is an\nalternative pruning approach for obtaining a competitive compression\nperformance. Additionally, compared with state-of-the-art approaches, GA is\ncapable of automatically pruning CNNs based on the multi-objective importance\nby a pre-defined fitness function.\n",
+      "similarity": 0.047861964505200215,
+      "distance": 19.893417358398438,
+      "rank": 29,
+      "hybrid_score": 0.017174245584758725
+    },
+    {
+      "id": "arxiv_72923",
+      "title": "BRDS: An FPGA-based LSTM Accelerator with Row-Balanced Dual-Ratio\n  Sparsification",
+      "abstract": "  In this paper, first, a hardware-friendly pruning algorithm for reducing\nenergy consumption and improving the speed of Long Short-Term Memory (LSTM)\nneural network accelerators is presented. Next, an FPGA-based platform for\nefficient execution of the pruned networks based on the proposed algorithm is\nintroduced. By considering the sensitivity of two weight matrices of the LSTM\nmodels in pruning, different sparsity ratios (i.e., dual-ratio sparsity) are\napplied to these weight matrices. To reduce memory accesses, a row-wise\nsparsity pattern is adopted. The proposed hardware architecture makes use of\ncomputation overlapping and pipelining to achieve low-power and high-speed. The\neffectiveness of the proposed pruning algorithm and accelerator is assessed\nunder some benchmarks for natural language processing, binary sentiment\nclassification, and speech recognition. Results show that, e.g., compared to a\nrecently published work in this field, the proposed accelerator could provide\nup to 272% higher effective GOPS/W and the perplexity error is reduced by up to\n1.4% for the PTB dataset.\n",
+      "similarity": 0.050812933471719286,
+      "distance": 18.680028915405273,
+      "rank": 30,
+      "hybrid_score": 0.016842847075405214
+    },
+    {
+      "id": "arxiv_45345",
+      "title": "The Search for Sparse, Robust Neural Networks",
+      "abstract": "  Recent work on deep neural network pruning has shown there exist sparse\nsubnetworks that achieve equal or improved accuracy, training time, and loss\nusing fewer network parameters when compared to their dense counterparts.\nOrthogonal to pruning literature, deep neural networks are known to be\nsusceptible to adversarial examples, which may pose risks in security- or\nsafety-critical applications. Intuition suggests that there is an inherent\ntrade-off between sparsity and robustness such that these characteristics could\nnot co-exist. We perform an extensive empirical evaluation and analysis testing\nthe Lottery Ticket Hypothesis with adversarial training and show this approach\nenables us to find sparse, robust neural networks. Code for reproducing\nexperiments is available here:\nhttps://github.com/justincosentino/robust-sparse-networks.\n",
+      "similarity": 0.047724961026302214,
+      "distance": 19.95339584350586,
+      "rank": 31,
+      "hybrid_score": 0.016230104023060535
+    },
+    {
+      "id": "arxiv_82047",
+      "title": "A Probabilistic Approach to Neural Network Pruning",
+      "abstract": "  Neural network pruning techniques reduce the number of parameters without\ncompromising predicting ability of a network. Many algorithms have been\ndeveloped for pruning both over-parameterized fully-connected networks (FCNs)\nand convolutional neural networks (CNNs), but analytical studies of\ncapabilities and compression ratios of such pruned sub-networks are lacking. We\ntheoretically study the performance of two pruning techniques (random and\nmagnitude-based) on FCNs and CNNs. Given a target network {whose weights are\nindependently sampled from appropriate distributions}, we provide a universal\napproach to bound the gap between a pruned and the target network in a\nprobabilistic sense. The results establish that there exist pruned networks\nwith expressive power within any specified bound from the target network.\n",
+      "similarity": 0.06243603152359372,
+      "distance": 15.016392707824707,
+      "rank": 32,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_39539",
+      "title": "Differentiable Mask for Pruning Convolutional and Recurrent Networks",
+      "abstract": "  Pruning is one of the most effective model reduction techniques. Deep\nnetworks require massive computation and such models need to be compressed to\nbring them on edge devices. Most existing pruning techniques are focused on\nvision-based models like convolutional networks, while text-based models are\nstill evolving. The emergence of multi-modal multi-task learning calls for a\ngeneral method that works on vision and text architectures simultaneously. We\nintroduce a \\emph{differentiable mask}, that induces sparsity on various\ngranularity to fill this gap. We apply our method successfully to prune\nweights, filters, subnetwork of a convolutional architecture, as well as nodes\nof a recurrent network.\n",
+      "similarity": 0.048948914015058645,
+      "distance": 19.429462432861328,
+      "rank": 33,
+      "hybrid_score": 0.01576366908707255
+    },
+    {
+      "id": "arxiv_27070",
+      "title": "Channel-wise pruning of neural networks with tapering resource\n  constraint",
+      "abstract": "  Neural network pruning is an important step in design process of efficient\nneural networks for edge devices with limited computational power. Pruning is a\nform of knowledge transfer from the weights of the original network to a\nsmaller target subnetwork. We propose a new method for compute-constrained\nstructured channel-wise pruning of convolutional neural networks. The method\niteratively fine-tunes the network, while gradually tapering the computation\nresources available to the pruned network via a holonomic constraint in the\nmethod of Lagrangian multipliers framework. An explicit and adaptive automatic\ncontrol over the rate of tapering is provided. The trainable parameters of our\npruning method are separate from the weights of the neural network, which\nallows us to avoid the interference with the neural network solver (e.g. avoid\nthe direct dependence of pruning speed on neural network learning rates). Our\nmethod combines the `rigoristic' approach by the direct application of\nconstrained optimization, avoiding the pitfalls of ADMM-based methods, like\ntheir need to define the target amount of resources for each pruning run, and\ndirect dependence of pruning speed and priority of pruning on the relative\nscale of weights between layers. For VGG-16 @ ILSVRC-2012, we achieve reduction\nof 15.47 -> 3.87 GMAC with only 1% top-1 accuracy reduction (68.4% -> 67.4%).\nFor AlexNet @ ILSVRC-2012, we achieve 0.724 -> 0.411 GMAC with 1% top-1\naccuracy reduction (56.8% -> 55.8%).\n",
+      "similarity": 0.06240330717722302,
+      "distance": 15.024791717529297,
+      "rank": 34,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_40595",
+      "title": "Global Sparse Momentum SGD for Pruning Very Deep Neural Networks",
+      "abstract": "  Deep Neural Network (DNN) is powerful but computationally expensive and\nmemory intensive, thus impeding its practical usage on resource-constrained\nfront-end devices. DNN pruning is an approach for deep model compression, which\naims at eliminating some parameters with tolerable performance degradation. In\nthis paper, we propose a novel momentum-SGD-based optimization method to reduce\nthe network complexity by on-the-fly pruning. Concretely, given a global\ncompression ratio, we categorize all the parameters into two parts at each\ntraining iteration which are updated using different rules. In this way, we\ngradually zero out the redundant parameters, as we update them using only the\nordinary weight decay but no gradients derived from the objective function. As\na departure from prior methods that require heavy human works to tune the\nlayer-wise sparsity ratios, prune by solving complicated non-differentiable\nproblems or finetune the model after pruning, our method is characterized by 1)\nglobal compression that automatically finds the appropriate per-layer sparsity\nratios; 2) end-to-end training; 3) no need for a time-consuming re-training\nprocess after pruning; and 4) superior capability to find better winning\ntickets which have won the initialization lottery.\n",
+      "similarity": 0.049543402166503284,
+      "distance": 19.184322357177734,
+      "rank": 35,
+      "hybrid_score": 0.015592767867977187
+    },
+    {
+      "id": "arxiv_68511",
+      "title": "DAIS: Automatic Channel Pruning via Differentiable Annealing Indicator\n  Search",
+      "abstract": "  The convolutional neural network has achieved great success in fulfilling\ncomputer vision tasks despite large computation overhead against efficient\ndeployment. Structured (channel) pruning is usually applied to reduce the model\nredundancy while preserving the network structure, such that the pruned network\ncan be easily deployed in practice. However, existing structured pruning\nmethods require hand-crafted rules which may lead to tremendous pruning space.\nIn this paper, we introduce Differentiable Annealing Indicator Search (DAIS)\nthat leverages the strength of neural architecture search in the channel\npruning and automatically searches for the effective pruned model with given\nconstraints on computation overhead. Specifically, DAIS relaxes the binarized\nchannel indicators to be continuous and then jointly learns both indicators and\nmodel parameters via bi-level optimization. To bridge the non-negligible\ndiscrepancy between the continuous model and the target binarized model, DAIS\nproposes an annealing-based procedure to steer the indicator convergence\ntowards binarized states. Moreover, DAIS designs various regularizations based\non a priori structural knowledge to control the pruning sparsity and to improve\nmodel performance. Experimental results show that DAIS outperforms\nstate-of-the-art pruning methods on CIFAR-10, CIFAR-100, and ImageNet.\n",
+      "similarity": 0.049656591663260176,
+      "distance": 19.13831329345703,
+      "rank": 36,
+      "hybrid_score": 0.015563732882910056
+    },
+    {
+      "id": "arxiv_65775",
+      "title": "RANP: Resource Aware Neuron Pruning at Initialization for 3D CNNs",
+      "abstract": "  Although 3D Convolutional Neural Networks (CNNs) are essential for most\nlearning based applications involving dense 3D data, their applicability is\nlimited due to excessive memory and computational requirements. Compressing\nsuch networks by pruning therefore becomes highly desirable. However, pruning\n3D CNNs is largely unexplored possibly because of the complex nature of typical\npruning algorithms that embeds pruning into an iterative optimization paradigm.\nIn this work, we introduce a Resource Aware Neuron Pruning (RANP) algorithm\nthat prunes 3D CNNs at initialization to high sparsity levels. Specifically,\nthe core idea is to obtain an importance score for each neuron based on their\nsensitivity to the loss function. This neuron importance is then reweighted\naccording to the neuron resource consumption related to FLOPs or memory. We\ndemonstrate the effectiveness of our pruning method on 3D semantic segmentation\nwith widely used 3D-UNets on ShapeNet and BraTS'18 as well as on video\nclassification with MobileNetV2 and I3D on UCF101 dataset. In these\nexperiments, our RANP leads to roughly 50-95 reduction in FLOPs and 35-80\nreduction in memory with negligible loss in accuracy compared to the unpruned\nnetworks. This significantly reduces the computational resources required to\ntrain 3D CNNs. The pruned network obtained by our algorithm can also be easily\nscaled up and transferred to another dataset for training.\n",
+      "similarity": 0.04835391411436299,
+      "distance": 19.680849075317383,
+      "rank": 37,
+      "hybrid_score": 0.015445614865664575
+    },
+    {
+      "id": "arxiv_60884",
+      "title": "RT3D: Achieving Real-Time Execution of 3D Convolutional Neural Networks\n  on Mobile Devices",
+      "abstract": "  Mobile devices are becoming an important carrier for deep learning tasks, as\nthey are being equipped with powerful, high-end mobile CPUs and GPUs. However,\nit is still a challenging task to execute 3D Convolutional Neural Networks\n(CNNs) targeting for real-time performance, besides high inference accuracy.\nThe reason is more complex model structure and higher model dimensionality\noverwhelm the available computation/storage resources on mobile devices. A\nnatural way may be turning to deep learning weight pruning techniques. However,\nthe direct generalization of existing 2D CNN weight pruning methods to 3D CNNs\nis not ideal for fully exploiting mobile parallelism while achieving high\ninference accuracy.\n  This paper proposes RT3D, a model compression and mobile acceleration\nframework for 3D CNNs, seamlessly integrating neural network weight pruning and\ncompiler code generation techniques. We propose and investigate two structured\nsparsity schemes i.e., the vanilla structured sparsity and kernel group\nstructured (KGS) sparsity that are mobile acceleration friendly. The vanilla\nsparsity removes whole kernel groups, while KGS sparsity is a more fine-grained\nstructured sparsity that enjoys higher flexibility while exploiting full\non-device parallelism. We propose a reweighted regularization pruning algorithm\nto achieve the proposed sparsity schemes. The inference time speedup due to\nsparsity is approaching the pruning rate of the whole model FLOPs (floating\npoint operations). RT3D demonstrates up to 29.1$\\times$ speedup in end-to-end\ninference time comparing with current mobile frameworks supporting 3D CNNs,\nwith moderate 1%-1.5% accuracy loss. The end-to-end inference time for 16 video\nframes could be within 150 ms, when executing representative C3D and R(2+1)D\nmodels on a cellphone. For the first time, real-time execution of 3D CNNs is\nachieved on off-the-shelf mobiles.\n",
+      "bm25_score": 19.715616908414507,
+      "rank": 38,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_52085",
+      "title": "DHP: Differentiable Meta Pruning via HyperNetworks",
+      "abstract": "  Network pruning has been the driving force for the acceleration of neural\nnetworks and the alleviation of model storage/transmission burden. With the\nadvent of AutoML and neural architecture search (NAS), pruning has become\ntopical with automatic mechanism and searching based architecture optimization.\nYet, current automatic designs rely on either reinforcement learning or\nevolutionary algorithm. Due to the non-differentiability of those algorithms,\nthe pruning algorithm needs a long searching stage before reaching the\nconvergence.\n  To circumvent this problem, this paper introduces a differentiable pruning\nmethod via hypernetworks for automatic network pruning. The specifically\ndesigned hypernetworks take latent vectors as input and generate the weight\nparameters of the backbone network. The latent vectors control the output\nchannels of the convolutional layers in the backbone network and act as a\nhandle for the pruning of the layers. By enforcing $\\ell_1$ sparsity\nregularization to the latent vectors and utilizing proximal gradient solver,\nsparse latent vectors can be obtained. Passing the sparsified latent vectors\nthrough the hypernetworks, the corresponding slices of the generated weight\nparameters can be removed, achieving the effect of network pruning. The latent\nvectors of all the layers are pruned together, resulting in an automatic layer\nconfiguration. Extensive experiments are conducted on various networks for\nimage classification, single image super-resolution, and denoising. And the\nexperimental results validate the proposed method.\n",
+      "similarity": 0.04757640189123021,
+      "distance": 20.018823623657227,
+      "rank": 39,
+      "hybrid_score": 0.015021929824561403
+    },
+    {
+      "id": "arxiv_39857",
+      "title": "DASNet: Dynamic Activation Sparsity for Neural Network Efficiency\n  Improvement",
+      "abstract": "  To improve the execution speed and efficiency of neural networks in embedded\nsystems, it is crucial to decrease the model size and computational complexity.\nIn addition to conventional compression techniques, e.g., weight pruning and\nquantization, removing unimportant activations can reduce the amount of data\ncommunication and the computation cost. Unlike weight parameters, the pattern\nof activations is directly related to input data and thereby changes\ndynamically. To regulate the dynamic activation sparsity (DAS), in this work,\nwe propose a generic low-cost approach based on winners-take-all (WTA) dropout\ntechnique. The network enhanced by the proposed WTA dropout, namely\n\\textit{DASNet}, features structured activation sparsity with an improved\nsparsity level. Compared to the static feature map pruning methods, DASNets\nprovide better computation cost reduction. The WTA technique can be easily\napplied in deep neural networks without incurring additional training\nvariables. More importantly, DASNet can be seamlessly integrated with other\ncompression techniques, such as weight pruning and quantization, without\ncompromising on accuracy. Our experiments on various networks and datasets\npresent significant run-time speedups with negligible accuracy loss.\n",
+      "bm25_score": 19.58887080785442,
+      "rank": 40,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_114957",
+      "title": "ViNNPruner: Visual Interactive Pruning for Deep Learning",
+      "abstract": "Neural networks grow vastly in size to tackle more sophisticated tasks. In\nmany cases, such large networks are not deployable on particular hardware and\nneed to be reduced in size. Pruning techniques help to shrink deep neural\nnetworks to smaller sizes by only decreasing their performance as little as\npossible. However, such pruning algorithms are often hard to understand by\napplying them and do not include domain knowledge which can potentially be bad\nfor user goals. We propose ViNNPruner, a visual interactive pruning application\nthat implements state-of-the-art pruning algorithms and the option for users to\ndo manual pruning based on their knowledge. We show how the application\nfacilitates gaining insights into automatic pruning algorithms and\nsemi-automatically pruning oversized networks to make them more efficient using\ninteractive visualizations.",
+      "similarity": 0.049262617668517854,
+      "distance": 19.299367904663086,
+      "rank": 41,
+      "hybrid_score": 0.01443001443001443
+    },
+    {
+      "id": "arxiv_110509",
+      "title": "ViNNPruner: Visual Interactive Pruning for Deep Learning",
+      "abstract": "  Neural networks grow vastly in size to tackle more sophisticated tasks. In\nmany cases, such large networks are not deployable on particular hardware and\nneed to be reduced in size. Pruning techniques help to shrink deep neural\nnetworks to smaller sizes by only decreasing their performance as little as\npossible. However, such pruning algorithms are often hard to understand by\napplying them and do not include domain knowledge which can potentially be bad\nfor user goals. We propose ViNNPruner, a visual interactive pruning application\nthat implements state-of-the-art pruning algorithms and the option for users to\ndo manual pruning based on their knowledge. We show how the application\nfacilitates gaining insights into automatic pruning algorithms and\nsemi-automatically pruning oversized networks to make them more efficient using\ninteractive visualizations.\n",
+      "similarity": 0.049262617668517854,
+      "distance": 19.299367904663086,
+      "rank": 42,
+      "hybrid_score": 0.014409963460449798
+    },
+    {
+      "id": "arxiv_49457",
+      "title": "Knapsack Pruning with Inner Distillation",
+      "abstract": "  Neural network pruning reduces the computational cost of an\nover-parameterized network to improve its efficiency. Popular methods vary from\n$\\ell_1$-norm sparsification to Neural Architecture Search (NAS). In this work,\nwe propose a novel pruning method that optimizes the final accuracy of the\npruned network and distills knowledge from the over-parameterized parent\nnetwork's inner layers. To enable this approach, we formulate the network\npruning as a Knapsack Problem which optimizes the trade-off between the\nimportance of neurons and their associated computational cost. Then we prune\nthe network channels while maintaining the high-level structure of the network.\nThe pruned network is fine-tuned under the supervision of the parent network\nusing its inner network knowledge, a technique we refer to as the Inner\nKnowledge Distillation. Our method leads to state-of-the-art pruning results on\nImageNet, CIFAR-10 and CIFAR-100 using ResNet backbones. To prune complex\nnetwork structures such as convolutions with skip-links and depth-wise\nconvolutions, we propose a block grouping approach to cope with these\nstructures. Through this we produce compact architectures with the same FLOPs\nas EfficientNet-B0 and MobileNetV3 but with higher accuracy, by $1\\%$ and\n$0.3\\%$ respectively on ImageNet, and faster runtime on GPU.\n",
+      "similarity": 0.058608857909336294,
+      "distance": 16.062267303466797,
+      "rank": 43,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_101185",
+      "title": "Cyclical Pruning for Sparse Neural Networks",
+      "abstract": "  Current methods for pruning neural network weights iteratively apply\nmagnitude-based pruning on the model weights and re-train the resulting model\nto recover lost accuracy. In this work, we show that such strategies do not\nallow for the recovery of erroneously pruned weights. To enable weight\nrecovery, we propose a simple strategy called \\textit{cyclical pruning} which\nrequires the pruning schedule to be periodic and allows for weights pruned\nerroneously in one cycle to recover in subsequent ones. Experimental results on\nboth linear models and large-scale deep neural networks show that cyclical\npruning outperforms existing pruning algorithms, especially at high sparsity\nratios. Our approach is easy to tune and can be readily incorporated into\nexisting pruning pipelines to boost performance.\n",
+      "bm25_score": 19.242475925949243,
+      "rank": 44,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_32754",
+      "title": "Implicit Filter Sparsification In Convolutional Neural Networks",
+      "abstract": "  We show implicit filter level sparsity manifests in convolutional neural\nnetworks (CNNs) which employ Batch Normalization and ReLU activation, and are\ntrained with adaptive gradient descent techniques and L2 regularization or\nweight decay. Through an extensive empirical study (Mehta et al., 2019) we\nhypothesize the mechanism behind the sparsification process, and find\nsurprising links to certain filter sparsification heuristics proposed in\nliterature. Emergence of, and the subsequent pruning of selective features is\nobserved to be one of the contributing mechanisms, leading to feature sparsity\nat par or better than certain explicit sparsification / pruning approaches. In\nthis workshop article we summarize our findings, and point out corollaries of\nselective-featurepenalization which could also be employed as heuristics for\nfilter pruning\n",
+      "bm25_score": 19.084356933324592,
+      "rank": 45,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_99060",
+      "title": "Single-Shot Pruning for Offline Reinforcement Learning",
+      "abstract": "  Deep Reinforcement Learning (RL) is a powerful framework for solving complex\nreal-world problems. Large neural networks employed in the framework are\ntraditionally associated with better generalization capabilities, but their\nincreased size entails the drawbacks of extensive training duration,\nsubstantial hardware resources, and longer inference times. One way to tackle\nthis problem is to prune neural networks leaving only the necessary parameters.\nState-of-the-art concurrent pruning techniques for imposing sparsity perform\ndemonstrably well in applications where data distributions are fixed. However,\nthey have not yet been substantially explored in the context of RL. We close\nthe gap between RL and single-shot pruning techniques and present a general\npruning approach to the Offline RL. We leverage a fixed dataset to prune neural\nnetworks before the start of RL training. We then run experiments varying the\nnetwork sparsity level and evaluating the validity of pruning at initialization\ntechniques in continuous control tasks. Our results show that with 95% of the\nnetwork weights pruned, Offline-RL algorithms can still retain performance in\nthe majority of our experiments. To the best of our knowledge, no prior work\nutilizing pruning in RL retained performance at such high levels of sparsity.\n  Moreover, pruning at initialization techniques can be easily integrated into\nany existing Offline-RL algorithms without changing the learning objective.\n",
+      "bm25_score": 19.02783398207616,
+      "rank": 46,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_49324",
+      "title": "Picking Winning Tickets Before Training by Preserving Gradient Flow",
+      "abstract": "  Overparameterization has been shown to benefit both the optimization and\ngeneralization of neural networks, but large networks are resource hungry at\nboth training and test time. Network pruning can reduce test-time resource\nrequirements, but is typically applied to trained networks and therefore cannot\navoid the expensive training process. We aim to prune networks at\ninitialization, thereby saving resources at training time as well.\nSpecifically, we argue that efficient training requires preserving the gradient\nflow through the network. This leads to a simple but effective pruning\ncriterion we term Gradient Signal Preservation (GraSP). We empirically\ninvestigate the effectiveness of the proposed method with extensive experiments\non CIFAR-10, CIFAR-100, Tiny-ImageNet and ImageNet, using VGGNet and ResNet\narchitectures. Our method can prune 80% of the weights of a VGG-16 network on\nImageNet at initialization, with only a 1.6% drop in top-1 accuracy. Moreover,\nour method achieves significantly better performance than the baseline at\nextreme sparsity levels.\n",
+      "similarity": 0.048305260114531144,
+      "distance": 19.701679229736328,
+      "rank": 47,
+      "hybrid_score": 0.013615523549298384
+    },
+    {
+      "id": "arxiv_48538",
+      "title": "Activation Density driven Energy-Efficient Pruning in Training",
+      "abstract": "  Neural network pruning with suitable retraining can yield networks with\nconsiderably fewer parameters than the original with comparable degrees of\naccuracy. Typical pruning methods require large, fully trained networks as a\nstarting point from which they perform a time-intensive iterative pruning and\nretraining procedure to regain the original accuracy. We propose a novel\npruning method that prunes a network real-time during training, reducing the\noverall training time to achieve an efficient compressed network. We introduce\nan activation density based analysis to identify the optimal relative sizing or\ncompression for each layer of the network. Our method is architecture agnostic,\nallowing it to be employed on a wide variety of systems. For VGG-19 and\nResNet18 on CIFAR-10, CIFAR-100, and TinyImageNet, we obtain exceedingly sparse\nnetworks (up to $200 \\times$ reduction in parameters and over $60 \\times$\nreduction in inference compute operations in the best case) with accuracy\ncomparable to the baseline network. By reducing the network size periodically\nduring training, we achieve total training times that are shorter than those of\npreviously proposed pruning methods. Furthermore, training compressed networks\nat different epochs with our proposed method yields considerable reduction in\ntraining compute complexity ($1.6\\times$ to $3.2\\times$ lower) at near\niso-accuracy as compared to a baseline network trained entirely from scratch.\n",
+      "similarity": 0.057478694134868294,
+      "distance": 16.397750854492188,
+      "rank": 48,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_75442",
+      "title": "Dense for the Price of Sparse: Improved Performance of Sparsely\n  Initialized Networks via a Subspace Offset",
+      "abstract": "  That neural networks may be pruned to high sparsities and retain high\naccuracy is well established. Recent research efforts focus on pruning\nimmediately after initialization so as to allow the computational savings\nafforded by sparsity to extend to the training process. In this work, we\nintroduce a new `DCT plus Sparse' layer architecture, which maintains\ninformation propagation and trainability even with as little as 0.01% trainable\nkernel parameters remaining. We show that standard training of networks built\nwith these layers, and pruned at initialization, achieves state-of-the-art\naccuracy for extreme sparsities on a variety of benchmark network architectures\nand datasets. Moreover, these results are achieved using only simple heuristics\nto determine the locations of the trainable parameters in the network, and thus\nwithout having to initially store or compute with the full, unpruned network,\nas is required by competing prune-at-initialization algorithms. Switching from\nstandard sparse layers to DCT plus Sparse layers does not increase the storage\nfootprint of a network and incurs only a small additional computational\noverhead.\n",
+      "similarity": 0.05711565962471005,
+      "distance": 16.508333206176758,
+      "rank": 49,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_58467",
+      "title": "Rapid Structural Pruning of Neural Networks with Set-based Task-Adaptive\n  Meta-Pruning",
+      "abstract": "  As deep neural networks are growing in size and being increasingly deployed\nto more resource-limited devices, there has been a recent surge of interest in\nnetwork pruning methods, which aim to remove less important weights or\nactivations of a given network. A common limitation of most existing pruning\ntechniques, is that they require pre-training of the network at least once\nbefore pruning, and thus we can benefit from reduction in memory and\ncomputation only at the inference time. However, reducing the training cost of\nneural networks with rapid structural pruning may be beneficial either to\nminimize monetary cost with cloud computing or to enable on-device learning on\na resource-limited device. Recently introduced random-weight pruning approaches\ncan eliminate the needs of pretraining, but they often obtain suboptimal\nperformance over conventional pruning techniques and also does not allow for\nfaster training since they perform unstructured pruning. To overcome their\nlimitations, we propose Set-based Task-Adaptive Meta Pruning (STAMP), which\ntask-adaptively prunes a network pretrained on a large reference dataset by\ngenerating a pruning mask on it as a function of the target dataset. To ensure\nmaximum performance improvements on the target task, we meta-learn the mask\ngenerator over different subsets of the reference dataset, such that it can\ngeneralize well to any unseen datasets within a few gradient steps of training.\nWe validate STAMP against recent advanced pruning methods on benchmark\ndatasets, on which it not only obtains significantly improved compression rates\nover the baselines at similar accuracy, but also orders of magnitude faster\ntraining speed.\n",
+      "similarity": 0.05631141580858621,
+      "distance": 16.75838851928711,
+      "rank": 50,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_74262",
+      "title": "Sparsity in Deep Learning: Pruning and growth for efficient inference\n  and training in neural networks",
+      "abstract": "  The growing energy and performance costs of deep learning have driven the\ncommunity to reduce the size of neural networks by selectively pruning\ncomponents. Similarly to their biological counterparts, sparse networks\ngeneralize just as well, if not better than, the original dense networks.\nSparsity can reduce the memory footprint of regular networks to fit mobile\ndevices, as well as shorten training time for ever growing networks. In this\npaper, we survey prior work on sparsity in deep learning and provide an\nextensive tutorial of sparsification for both inference and training. We\ndescribe approaches to remove and add elements of neural networks, different\ntraining strategies to achieve model sparsity, and mechanisms to exploit\nsparsity in practice. Our work distills ideas from more than 300 research\npapers and provides guidance to practitioners who wish to utilize sparsity\ntoday, as well as to researchers whose goal is to push the frontier forward. We\ninclude the necessary background on mathematical methods in sparsification,\ndescribe phenomena such as early structure adaptation, the intricate relations\nbetween sparsity and the training process, and show techniques for achieving\nacceleration on real hardware. We also define a metric of pruned parameter\nefficiency that could serve as a baseline for comparison of different sparse\nnetworks. We close by speculating on how sparsity can improve future workloads\nand outline major open problems in the field.\n",
+      "bm25_score": 18.44518954824596,
+      "rank": 51,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_11867",
+      "title": "The Incredible Shrinking Neural Network: New Perspectives on Learning\n  Representations Through The Lens of Pruning",
+      "abstract": "  How much can pruning algorithms teach us about the fundamentals of learning\nrepresentations in neural networks? And how much can these fundamentals help\nwhile devising new pruning techniques? A lot, it turns out. Neural network\npruning has become a topic of great interest in recent years, and many\ndifferent techniques have been proposed to address this problem. The decision\nof what to prune and when to prune necessarily forces us to confront our\nassumptions about how neural networks actually learn to represent patterns in\ndata. In this work, we set out to test several long-held hypotheses about\nneural network learning representations, approaches to pruning and the\nrelevance of one in the context of the other. To accomplish this, we argue in\nfavor of pruning whole neurons as opposed to the traditional method of pruning\nweights from optimally trained networks. We first review the historical\nliterature, point out some common assumptions it makes, and propose methods to\ndemonstrate the inherent flaws in these assumptions. We then propose our novel\napproach to pruning and set about analyzing the quality of the decisions it\nmakes. Our analysis led us to question the validity of many widely-held\nassumptions behind pruning algorithms and the trade-offs we often make in the\ninterest of reducing computational complexity. We discovered that there is a\nstraightforward way, however expensive, to serially prune 40-70% of the neurons\nin a trained network with minimal effect on the learning representation and\nwithout any re-training. It is to be noted here that the motivation behind this\nwork is not to propose an algorithm that would outperform all existing methods,\nbut to shed light on what some inherent flaws in these methods can teach us\nabout learning representations and how this can lead us to superior pruning\ntechniques.\n",
+      "similarity": 0.055602265968810266,
+      "distance": 16.984878540039062,
+      "rank": 52,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_56943",
+      "title": "Pruning neural networks without any data by iteratively conserving\n  synaptic flow",
+      "abstract": "  Pruning the parameters of deep neural networks has generated intense interest\ndue to potential savings in time, memory and energy both during training and at\ntest time. Recent works have identified, through an expensive sequence of\ntraining and pruning cycles, the existence of winning lottery tickets or sparse\ntrainable subnetworks at initialization. This raises a foundational question:\ncan we identify highly sparse trainable subnetworks at initialization, without\never training, or indeed without ever looking at the data? We provide an\naffirmative answer to this question through theory driven algorithm design. We\nfirst mathematically formulate and experimentally verify a conservation law\nthat explains why existing gradient-based pruning algorithms at initialization\nsuffer from layer-collapse, the premature pruning of an entire layer rendering\na network untrainable. This theory also elucidates how layer-collapse can be\nentirely avoided, motivating a novel pruning algorithm Iterative Synaptic Flow\nPruning (SynFlow). This algorithm can be interpreted as preserving the total\nflow of synaptic strengths through the network at initialization subject to a\nsparsity constraint. Notably, this algorithm makes no reference to the training\ndata and consistently competes with or outperforms existing state-of-the-art\npruning algorithms at initialization over a range of models (VGG and ResNet),\ndatasets (CIFAR-10/100 and Tiny ImageNet), and sparsity constraints (up to\n99.99 percent). Thus our data-agnostic pruning algorithm challenges the\nexisting paradigm that, at initialization, data must be used to quantify which\nsynapses are important.\n",
+      "bm25_score": 18.288636507971948,
+      "rank": 53,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_56830",
+      "title": "A Framework for Neural Network Pruning Using Gibbs Distributions",
+      "abstract": "  Modern deep neural networks are often too large to use in many practical\nscenarios. Neural network pruning is an important technique for reducing the\nsize of such models and accelerating inference. Gibbs pruning is a novel\nframework for expressing and designing neural network pruning methods.\nCombining approaches from statistical physics and stochastic regularization\nmethods, it can train and prune a network simultaneously in such a way that the\nlearned weights and pruning mask are well-adapted for each other. It can be\nused for structured or unstructured pruning and we propose a number of specific\nmethods for each. We compare our proposed methods to a number of contemporary\nneural network pruning methods and find that Gibbs pruning outperforms them. In\nparticular, we achieve a new state-of-the-art result for pruning ResNet-56 with\nthe CIFAR-10 dataset.\n",
+      "similarity": 0.05553465911287628,
+      "distance": 17.006772994995117,
+      "rank": 54,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_99040",
+      "title": "Speedup deep learning models on GPU by taking advantage of efficient\n  unstructured pruning and bit-width reduction",
+      "abstract": "  This work is focused on the pruning of some convolutional neural networks\n(CNNs) and improving theirs efficiency on graphic processing units (GPU) by\nusing a direct sparse algorithm. The Nvidia deep neural network (cuDnn) library\nis the most effective implementations of deep learning (DL) algorithms for\nGPUs. GPUs are the most commonly used accelerators for deep learning\ncomputations. One of the most common techniques for improving the efficiency of\nCNN models is weight pruning and quantization. There are two main types of\npruning: structural and non-structural. The first enables much easier\nacceleration on many type of accelerators, but with this type it is difficult\nto achieve a sparsity level and accuracy as high as that obtained with the\nsecond type. Non-structural pruning with retraining can generate a weight\ntensors up to 90% or more of sparsity in some deep CNN models. In this article\nthe pruning algorithm is presented which makes it possible to achieve high\nsparsity levels without accuracy drop. In the next stage the linear and\nnon-linear quantization is adapted for further time and footprint reduction.\nThis paper is an extended of previously published paper concerning effective\npruning techniques and present real models pruned with high sparsities and\nreduced precision which can achieve better performance than the CuDnn library.\n",
+      "bm25_score": 18.269466203968317,
+      "rank": 55,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_98474",
+      "title": "Load-balanced Gather-scatter Patterns for Sparse Deep Neural Networks",
+      "abstract": "  Deep neural networks (DNNs) have been proven to be effective in solving many\nreal-life problems, but its high computation cost prohibits those models from\nbeing deployed to edge devices. Pruning, as a method to introduce zeros to\nmodel weights, has shown to be an effective method to provide good trade-offs\nbetween model accuracy and computation efficiency, and is a widely-used method\nto generate compressed models. However, the granularity of pruning makes\nimportant trade-offs. At the same sparsity level, a coarse-grained structured\nsparse pattern is more efficient on conventional hardware but results in worse\naccuracy, while a fine-grained unstructured sparse pattern can achieve better\naccuracy but is inefficient on existing hardware.\n  On the other hand, some modern processors are equipped with fast on-chip\nscratchpad memories and gather/scatter engines that perform indirect load and\nstore operations on such memories. In this work, we propose a set of novel\nsparse patterns, named gather-scatter (GS) patterns, to utilize the scratchpad\nmemories and gather/scatter engines to speed up neural network inferences.\nCorrespondingly, we present a compact sparse format. The proposed set of sparse\npatterns, along with a novel pruning methodology, address the load imbalance\nissue and result in models with quality close to unstructured sparse models and\ncomputation efficiency close to structured sparse models. Our experiments show\nthat GS patterns consistently make better trade-offs between accuracy and\ncomputation efficiency compared to conventional structured sparse patterns. GS\npatterns can reduce the runtime of the DNN components by two to three times at\nthe same accuracy levels. This is confirmed on three different deep learning\ntasks and popular models, namely, GNMT for machine translation, ResNet50 for\nimage recognition, and Japser for acoustic speech recognition.\n",
+      "similarity": 0.05511834946884691,
+      "distance": 17.142778396606445,
+      "rank": 56,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_18382",
+      "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+      "abstract": "  Neural network pruning techniques can reduce the parameter counts of trained\nnetworks by over 90%, decreasing storage requirements and improving\ncomputational performance of inference without compromising accuracy. However,\ncontemporary experience is that the sparse architectures produced by pruning\nare difficult to train from the start, which would similarly improve training\nperformance.\n  We find that a standard pruning technique naturally uncovers subnetworks\nwhose initializations made them capable of training effectively. Based on these\nresults, we articulate the \"lottery ticket hypothesis:\" dense,\nrandomly-initialized, feed-forward networks contain subnetworks (\"winning\ntickets\") that - when trained in isolation - reach test accuracy comparable to\nthe original network in a similar number of iterations. The winning tickets we\nfind have won the initialization lottery: their connections have initial\nweights that make training particularly effective.\n  We present an algorithm to identify winning tickets and a series of\nexperiments that support the lottery ticket hypothesis and the importance of\nthese fortuitous initializations. We consistently find winning tickets that are\nless than 10-20% of the size of several fully-connected and convolutional\nfeed-forward architectures for MNIST and CIFAR10. Above this size, the winning\ntickets that we find learn faster than the original network and reach higher\ntest accuracy.\n",
+      "similarity": 0.05487445571729976,
+      "distance": 17.22341537475586,
+      "rank": 57,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_52435",
+      "title": "DSA: More Efficient Budgeted Pruning via Differentiable Sparsity\n  Allocation",
+      "abstract": "  Budgeted pruning is the problem of pruning under resource constraints. In\nbudgeted pruning, how to distribute the resources across layers (i.e., sparsity\nallocation) is the key problem. Traditional methods solve it by discretely\nsearching for the layer-wise pruning ratios, which lacks efficiency. In this\npaper, we propose Differentiable Sparsity Allocation (DSA), an efficient\nend-to-end budgeted pruning flow. Utilizing a novel differentiable pruning\nprocess, DSA finds the layer-wise pruning ratios with gradient-based\noptimization. It allocates sparsity in continuous space, which is more\nefficient than methods based on discrete evaluation and search. Furthermore,\nDSA could work in a pruning-from-scratch manner, whereas traditional budgeted\npruning methods are applied to pre-trained models. Experimental results on\nCIFAR-10 and ImageNet show that DSA could achieve superior performance than\ncurrent iterative budgeted pruning methods, and shorten the time cost of the\noverall pruning process by at least 1.5x in the meantime.\n",
+      "bm25_score": 18.13417889614849,
+      "rank": 58,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_27714",
+      "title": "How Compact?: Assessing Compactness of Representations through\n  Layer-Wise Pruning",
+      "abstract": "  Various forms of representations may arise in the many layers embedded in\ndeep neural networks (DNNs). Of these, where can we find the most compact\nrepresentation? We propose to use a pruning framework to answer this question:\nHow compact can each layer be compressed, without losing performance? Most of\nthe existing DNN compression methods do not consider the relative\ncompressibility of the individual layers. They uniformly apply a single target\nsparsity to all layers or adapt layer sparsity using heuristics and additional\ntraining. We propose a principled method that automatically determines the\nsparsity of individual layers derived from the importance of each layer. To do\nthis, we consider a metric to measure the importance of each layer based on the\nlayer-wise capacity. Given the trained model and the total target sparsity, we\nfirst evaluate the importance of each layer from the model. From the evaluated\nimportance, we compute the layer-wise sparsity of each layer. The proposed\nmethod can be applied to any DNN architecture and can be combined with any\npruning method that takes the total target sparsity as a parameter. To validate\nthe proposed method, we carried out an image classification task with two types\nof DNN architectures on two benchmark datasets and used three pruning methods\nfor compression. In case of VGG-16 model with weight pruning on the ImageNet\ndataset, we achieved up to 75% (17.5% on average) better top-5 accuracy than\nthe baseline under the same total target sparsity. Furthermore, we analyzed\nwhere the maximum compression can occur in the network. This kind of analysis\ncan help us identify the most compact representation within a deep neural\nnetwork.\n",
+      "bm25_score": 17.988511898031575,
+      "rank": 59,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_55610",
+      "title": "PruneNet: Channel Pruning via Global Importance",
+      "abstract": "  Channel pruning is one of the predominant approaches for accelerating deep\nneural networks. Most existing pruning methods either train from scratch with a\nsparsity inducing term such as group lasso, or prune redundant channels in a\npretrained network and then fine tune the network. Both strategies suffer from\nsome limitations: the use of group lasso is computationally expensive,\ndifficult to converge and often suffers from worse behavior due to the\nregularization bias. The methods that start with a pretrained network either\nprune channels uniformly across the layers or prune channels based on the basic\nstatistics of the network parameters. These approaches either ignore the fact\nthat some CNN layers are more redundant than others or fail to adequately\nidentify the level of redundancy in different layers. In this work, we\ninvestigate a simple-yet-effective method for pruning channels based on a\ncomputationally light-weight yet effective data driven optimization step that\ndiscovers the necessary width per layer. Experiments conducted on ILSVRC-$12$\nconfirm effectiveness of our approach. With non-uniform pruning across the\nlayers on ResNet-$50$, we are able to match the FLOP reduction of\nstate-of-the-art channel pruning results while achieving a $0.98\\%$ higher\naccuracy. Further, we show that our pruned ResNet-$50$ network outperforms\nResNet-$34$ and ResNet-$18$ networks, and that our pruned ResNet-$101$\noutperforms ResNet-$50$.\n",
+      "similarity": 0.05389007242588584,
+      "distance": 17.556293487548828,
+      "rank": 60,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_76886",
+      "title": "Lost in Pruning: The Effects of Pruning Neural Networks beyond Test\n  Accuracy",
+      "abstract": "  Neural network pruning is a popular technique used to reduce the inference\ncosts of modern, potentially overparameterized, networks. Starting from a\npre-trained network, the process is as follows: remove redundant parameters,\nretrain, and repeat while maintaining the same test accuracy. The result is a\nmodel that is a fraction of the size of the original with comparable predictive\nperformance (test accuracy). Here, we reassess and evaluate whether the use of\ntest accuracy alone in the terminating condition is sufficient to ensure that\nthe resulting model performs well across a wide spectrum of \"harder\" metrics\nsuch as generalization to out-of-distribution data and resilience to noise.\nAcross evaluations on varying architectures and data sets, we find that pruned\nnetworks effectively approximate the unpruned model, however, the prune ratio\nat which pruned networks achieve commensurate performance varies significantly\nacross tasks. These results call into question the extent of \\emph{genuine}\noverparameterization in deep learning and raise concerns about the\npracticability of deploying pruned networks, specifically in the context of\nsafety-critical systems, unless they are widely evaluated beyond test accuracy\nto reliably predict their performance. Our code is available at\nhttps://github.com/lucaslie/torchprune.\n",
+      "similarity": 0.05365632251841504,
+      "distance": 17.63713264465332,
+      "rank": 61,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_80492",
+      "title": "Sifting out the features by pruning: Are convolutional networks the\n  winning lottery ticket of fully connected ones?",
+      "abstract": "  Pruning methods can considerably reduce the size of artificial neural\nnetworks without harming their performance. In some cases, they can even\nuncover sub-networks that, when trained in isolation, match or surpass the test\naccuracy of their dense counterparts. Here we study the inductive bias that\npruning imprints in such \"winning lottery tickets\". Focusing on visual tasks,\nwe analyze the architecture resulting from iterative magnitude pruning of a\nsimple fully connected network (FCN). We show that the surviving node\nconnectivity is local in input space, and organized in patterns reminiscent of\nthe ones found in convolutional networks (CNN). We investigate the role played\nby data and tasks in shaping the architecture of pruned sub-networks. Our\nresults show that the winning lottery tickets of FCNs display the key features\nof CNNs. The ability of such automatic network-simplifying procedure to recover\nthe key features \"hand-crafted\" in the design of CNNs suggests interesting\napplications to other datasets and tasks, in order to discover new and\nefficient architectural inductive biases.\n",
+      "similarity": 0.05339600998527222,
+      "distance": 17.727991104125977,
+      "rank": 62,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_82360",
+      "title": "Dynamic Probabilistic Pruning: A general framework for\n  hardware-constrained pruning at different granularities",
+      "abstract": "  Unstructured neural network pruning algorithms have achieved impressive\ncompression rates. However, the resulting - typically irregular - sparse\nmatrices hamper efficient hardware implementations, leading to additional\nmemory usage and complex control logic that diminishes the benefits of\nunstructured pruning. This has spurred structured coarse-grained pruning\nsolutions that prune entire filters or even layers, enabling efficient\nimplementation at the expense of reduced flexibility. Here we propose a\nflexible new pruning mechanism that facilitates pruning at different\ngranularities (weights, kernels, filters/feature maps), while retaining\nefficient memory organization (e.g. pruning exactly k-out-of-n weights for\nevery output neuron, or pruning exactly k-out-of-n kernels for every feature\nmap). We refer to this algorithm as Dynamic Probabilistic Pruning (DPP). DPP\nleverages the Gumbel-softmax relaxation for differentiable k-out-of-n sampling,\nfacilitating end-to-end optimization. We show that DPP achieves competitive\ncompression rates and classification accuracy when pruning common deep learning\nmodels trained on different benchmark datasets for image classification.\nRelevantly, the non-magnitude-based nature of DPP allows for joint optimization\nof pruning and weight quantization in order to even further compress the\nnetwork, which we show as well. Finally, we propose novel information theoretic\nmetrics that show the confidence and pruning diversity of pruning masks within\na layer.\n",
+      "similarity": 0.05299199360887577,
+      "distance": 17.87077522277832,
+      "rank": 63,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_80716",
+      "title": "Post-training deep neural network pruning via layer-wise calibration",
+      "abstract": "  We present a post-training weight pruning method for deep neural networks\nthat achieves accuracy levels tolerable for the production setting and that is\nsufficiently fast to be run on commodity hardware such as desktop CPUs or edge\ndevices. We propose a data-free extension of the approach for computer vision\nmodels based on automatically-generated synthetic fractal images. We obtain\nstate-of-the-art results for data-free neural network pruning, with ~1.5% top@1\naccuracy drop for a ResNet50 on ImageNet at 50% sparsity rate. When using real\ndata, we are able to get a ResNet50 model on ImageNet with 65% sparsity rate in\n8-bit precision in a post-training setting with a ~1% top@1 accuracy drop. We\nrelease the code as a part of the OpenVINO(TM) Post-Training Optimization tool.\n",
+      "bm25_score": 17.476470404458826,
+      "rank": 64,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_65802",
+      "title": "Comprehensive Online Network Pruning via Learnable Scaling Factors",
+      "abstract": "  One of the major challenges in deploying deep neural network architectures is\ntheir size which has an adverse effect on their inference time and memory\nrequirements. Deep CNNs can either be pruned width-wise by removing filters\nbased on their importance or depth-wise by removing layers and blocks. Width\nwise pruning (filter pruning) is commonly performed via learnable gates or\nswitches and sparsity regularizers whereas pruning of layers has so far been\nperformed arbitrarily by manually designing a smaller network usually referred\nto as a student network. We propose a comprehensive pruning strategy that can\nperform both width-wise as well as depth-wise pruning. This is achieved by\nintroducing gates at different granularities (neuron, filter, layer, block)\nwhich are then controlled via an objective function that simultaneously\nperforms pruning at different granularity during each forward pass. Our\napproach is applicable to wide-variety of architectures without any constraints\non spatial dimensions or connection type (sequential, residual, parallel or\ninception). Our method has resulted in a compression ratio of 70% to 90%\nwithout noticeable loss in accuracy when evaluated on benchmark datasets.\n",
+      "similarity": 0.052679252972406714,
+      "distance": 17.982805252075195,
+      "rank": 65,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_55511",
+      "title": "Dynamic Sparsity Neural Networks for Automatic Speech Recognition",
+      "abstract": "  In automatic speech recognition (ASR), model pruning is a widely adopted\ntechnique that reduces model size and latency to deploy neural network models\non edge devices with resource constraints. However, multiple models with\ndifferent sparsity levels usually need to be separately trained and deployed to\nheterogeneous target hardware with different resource specifications and for\napplications that have various latency requirements. In this paper, we present\nDynamic Sparsity Neural Networks (DSNN) that, once trained, can instantly\nswitch to any predefined sparsity configuration at run-time. We demonstrate the\neffectiveness and flexibility of DSNN using experiments on internal production\ndatasets with Google Voice Search data, and show that the performance of a DSNN\nmodel is on par with that of individually trained single sparsity networks. Our\ntrained DSNN model, therefore, can greatly ease the training process and\nsimplify deployment in diverse scenarios with resource constraints.\n",
+      "bm25_score": 17.43685842641765,
+      "rank": 66,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_23797",
+      "title": "Training Behavior of Sparse Neural Network Topologies",
+      "abstract": "  Improvements in the performance of deep neural networks have often come\nthrough the design of larger and more complex networks. As a result, fast\nmemory is a significant limiting factor in our ability to improve network\nperformance. One approach to overcoming this limit is the design of sparse\nneural networks, which can be both very large and efficiently trained. In this\npaper we experiment training on sparse neural network topologies. We test\npruning-based topologies, which are derived from an initially dense network\nwhose connections are pruned, as well as RadiX-Nets, a class of network\ntopologies with proven connectivity and sparsity properties. Results show that\nsparse networks obtain accuracies comparable to dense networks, but extreme\nlevels of sparsity cause instability in training, which merits further study.\n",
+      "similarity": 0.05262250343514477,
+      "distance": 18.003276824951172,
+      "rank": 67,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_27657",
+      "title": "Spatial-Winograd Pruning Enabling Sparse Winograd Convolution",
+      "abstract": "  Deep convolutional neural networks (CNNs) are deployed in various\napplications but demand immense computational requirements. Pruning techniques\nand Winograd convolution are two typical methods to reduce the CNN computation.\nHowever, they cannot be directly combined because Winograd transformation fills\nin the sparsity resulting from pruning. Li et al. (2017) propose sparse\nWinograd convolution in which weights are directly pruned in the Winograd\ndomain, but this technique is not very practical because Winograd-domain\nretraining requires low learning rates and hence significantly longer training\ntime. Besides, Liu et al. (2018) move the ReLU function into the Winograd\ndomain, which can help increase the weight sparsity but requires changes in the\nnetwork structure. To achieve a high Winograd-domain weight sparsity without\nchanging network structures, we propose a new pruning method, spatial-Winograd\npruning. As the first step, spatial-domain weights are pruned in a structured\nway, which efficiently transfers the spatial-domain sparsity into the Winograd\ndomain and avoids Winograd-domain retraining. For the next step, we also\nperform pruning and retraining directly in the Winograd domain but propose to\nuse an importance factor matrix to adjust weight importance and weight\ngradients. This adjustment makes it possible to effectively retrain the pruned\nWinograd-domain network without changing the network structure. For the three\nmodels on the datasets of CIFAR10, CIFAR-100, and ImageNet, our proposed method\ncan achieve the Winograd domain sparsities of 63%, 50%, and 74%, respectively.\n",
+      "bm25_score": 17.365794798772473,
+      "rank": 68,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_105017",
+      "title": "Optimal Fine-Grained N:M sparsity for Activations and Neural Gradients",
+      "abstract": "  In deep learning, fine-grained N:M sparsity reduces the data footprint and\nbandwidth of a General Matrix multiply (GEMM) by x2, and doubles throughput by\nskipping computation of zero values. So far, it was only used to prune weights.\nWe examine how this method can be used also for activations and their gradients\n(i.e., \"neural gradients\"). To this end, we first establish a tensor-level\noptimality criteria. Previous works aimed to minimize the mean-square-error\n(MSE) of each pruned block. We show that while minimization of the MSE works\nfine for pruning the activations, it catastrophically fails for the neural\ngradients. Instead, we show that optimal pruning of the neural gradients\nrequires an unbiased minimum-variance pruning mask. We design such specialized\nmasks, and find that in most cases, 1:2 sparsity is sufficient for training,\nand 2:4 sparsity is usually enough when this is not the case. Further, we\nsuggest combining several such methods together in order to potentially speed\nup training even more. A reference implementation is supplied in\nhttps://github.com/brianchmiel/Act-and-Grad-structured-sparsity.\n",
+      "bm25_score": 17.353980750929846,
+      "rank": 69,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_50576",
+      "title": "Privacy-preserving Learning via Deep Net Pruning",
+      "abstract": "  This paper attempts to answer the question whether neural network pruning can\nbe used as a tool to achieve differential privacy without losing much data\nutility. As a first step towards understanding the relationship between neural\nnetwork pruning and differential privacy, this paper proves that pruning a\ngiven layer of the neural network is equivalent to adding a certain amount of\ndifferentially private noise to its hidden-layer activations. The paper also\npresents experimental results to show the practical implications of the\ntheoretical finding and the key parameter values in a simple practical setting.\nThese results show that neural network pruning can be a more effective\nalternative to adding differentially private noise for neural networks.\n",
+      "similarity": 0.05238831431070069,
+      "distance": 18.088226318359375,
+      "rank": 70,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_84564",
+      "title": "Algorithm to Compilation Co-design: An Integrated View of Neural Network\n  Sparsity",
+      "abstract": "  Reducing computation cost, inference latency, and memory footprint of neural\nnetworks are frequently cited as research motivations for pruning and sparsity.\nHowever, operationalizing those benefits and understanding the end-to-end\neffect of algorithm design and regularization on the runtime execution is not\noften examined in depth.\n  Here we apply structured and unstructured pruning to attention weights of\ntransformer blocks of the BERT language model, while also expanding block\nsparse representation (BSR) operations in the TVM compiler. Integration of BSR\noperations enables the TVM runtime execution to leverage structured pattern\nsparsity induced by model regularization.\n  This integrated view of pruning algorithms enables us to study relationships\nbetween modeling decisions and their direct impact on sparsity-enhanced\nexecution. Our main findings are: 1) we validate that performance benefits of\nstructured sparsity block regularization must be enabled by the BSR\naugmentations to TVM, with 4x speedup relative to vanilla PyTorch and 2.2x\nspeedup relative to standard TVM compilation (without expanded BSR support). 2)\nfor BERT attention weights, the end-to-end optimal block sparsity shape in this\nCPU inference context is not a square block (as in \\cite{gray2017gpu}) but\nrather a linear 32x1 block 3) the relationship between performance and block\nsize / shape is is suggestive of how model regularization parameters interact\nwith task scheduler optimizations resulting in the observed end-to-end\nperformance.\n",
+      "bm25_score": 17.26207573970692,
+      "rank": 71,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_58336",
+      "title": "Paying more attention to snapshots of Iterative Pruning: Improving Model\n  Compression via Ensemble Distillation",
+      "abstract": "  Network pruning is one of the most dominant methods for reducing the heavy\ninference cost of deep neural networks. Existing methods often iteratively\nprune networks to attain high compression ratio without incurring significant\nloss in performance. However, we argue that conventional methods for retraining\npruned networks (i.e., using small, fixed learning rate) are inadequate as they\ncompletely ignore the benefits from snapshots of iterative pruning. In this\nwork, we show that strong ensembles can be constructed from snapshots of\niterative pruning, which achieve competitive performance and vary in network\nstructure. Furthermore, we present simple, general and effective pipeline that\ngenerates strong ensembles of networks during pruning with large learning rate\nrestarting, and utilizes knowledge distillation with those ensembles to improve\nthe predictive power of compact models. In standard image classification\nbenchmarks such as CIFAR and Tiny-Imagenet, we advance state-of-the-art pruning\nratio of structured pruning by integrating simple l1-norm filters pruning into\nour pipeline. Specifically, we reduce 75-80% of total parameters and 65-70%\nMACs of numerous variants of ResNet architectures while having comparable or\nbetter performance than that of original networks. Code associate with this\npaper is made publicly available at https://github.com/lehduong/kesi.\n",
+      "similarity": 0.0520980658485735,
+      "distance": 18.194570541381836,
+      "rank": 72,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_80942",
+      "title": "Effective Sparsification of Neural Networks with Global Sparsity\n  Constraint",
+      "abstract": "  Weight pruning is an effective technique to reduce the model size and\ninference time for deep neural networks in real-world deployments. However,\nsince magnitudes and relative importance of weights are very different for\ndifferent layers of a neural network, existing methods rely on either manual\ntuning or handcrafted heuristic rules to find appropriate pruning rates\nindividually for each layer. This approach generally leads to suboptimal\nperformance. In this paper, by directly working on the probability space, we\npropose an effective network sparsification method called {\\it probabilistic\nmasking} (ProbMask), which solves a natural sparsification formulation under\nglobal sparsity constraint. The key idea is to use probability as a global\ncriterion for all layers to measure the weight importance. An appealing feature\nof ProbMask is that the amounts of weight redundancy can be learned\nautomatically via our constraint and thus we avoid the problem of tuning\npruning rates individually for different layers in a network. Extensive\nexperimental results on CIFAR-10/100 and ImageNet demonstrate that our method\nis highly effective, and can outperform previous state-of-the-art methods by a\nsignificant margin, especially in the high pruning rate situation. Notably, the\ngap of Top-1 accuracy between our ProbMask and existing methods can be up to\n10\\%. As a by-product, we show ProbMask is also highly effective in identifying\nsupermasks, which are subnetworks with high performance in a randomly weighted\ndense neural network.\n",
+      "bm25_score": 17.2020123162137,
+      "rank": 73,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_49789",
+      "title": "Gradual Channel Pruning while Training using Feature Relevance Scores\n  for Convolutional Neural Networks",
+      "abstract": "  The enormous inference cost of deep neural networks can be scaled down by\nnetwork compression. Pruning is one of the predominant approaches used for deep\nnetwork compression. However, existing pruning techniques have one or more of\nthe following limitations: 1) Additional energy cost on top of the compute\nheavy training stage due to pruning and fine-tuning stages, 2) Layer-wise\npruning based on the statistics of a particular, ignoring the effect of error\npropagation in the network, 3) Lack of an efficient estimate for determining\nthe important channels globally, 4) Unstructured pruning requires specialized\nhardware for effective use. To address all the above issues, we present a\nsimple-yet-effective gradual channel pruning while training methodology using a\nnovel data-driven metric referred to as feature relevance score. The proposed\ntechnique gets rid of the additional retraining cycles by pruning the least\nimportant channels in a structured fashion at fixed intervals during the actual\ntraining phase. Feature relevance scores help in efficiently evaluating the\ncontribution of each channel towards the discriminative power of the network.\nWe demonstrate the effectiveness of the proposed methodology on architectures\nsuch as VGG and ResNet using datasets such as CIFAR-10, CIFAR-100 and ImageNet,\nand successfully achieve significant model compression while trading off less\nthan $1\\%$ accuracy. Notably on CIFAR-10 dataset trained on ResNet-110, our\napproach achieves $2.4\\times$ compression and a $56\\%$ reduction in FLOPs with\nan accuracy drop of $0.01\\%$ compared to the unpruned network.\n",
+      "similarity": 0.05197147698824196,
+      "distance": 18.241323471069336,
+      "rank": 74,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_101266",
+      "title": "PRUNIX: Non-Ideality Aware Convolutional Neural Network Pruning for\n  Memristive Accelerators",
+      "abstract": "  In this work, PRUNIX, a framework for training and pruning convolutional\nneural networks is proposed for deployment on memristor crossbar based\naccelerators. PRUNIX takes into account the numerous non-ideal effects of\nmemristor crossbars including weight quantization, state-drift, aging and\nstuck-at-faults. PRUNIX utilises a novel Group Sawtooth Regularization intended\nto improve non-ideality tolerance as well as sparsity, and a novel Adaptive\nPruning Algorithm (APA) intended to minimise accuracy loss by considering the\nsensitivity of different layers of a CNN to pruning. We compare our\nregularization and pruning methods with other standards on multiple CNN\narchitectures, and observe an improvement of 13% test accuracy when\nquantization and other non-ideal effects are accounted for with an overall\nsparsity of 85%, which is similar to other methods\n",
+      "bm25_score": 17.07846445770642,
+      "rank": 75,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_35273",
+      "title": "Towards Compact and Robust Deep Neural Networks",
+      "abstract": "  Deep neural networks have achieved impressive performance in many\napplications but their large number of parameters lead to significant\ncomputational and storage overheads. Several recent works attempt to mitigate\nthese overheads by designing compact networks using pruning of connections.\nHowever, we observe that most of the existing strategies to design compact\nnetworks fail to preserve network robustness against adversarial examples. In\nthis work, we rigorously study the extension of network pruning strategies to\npreserve both benign accuracy and robustness of a network. Starting with a\nformal definition of the pruning procedure, including pre-training, weights\npruning, and fine-tuning, we propose a new pruning method that can create\ncompact networks while preserving both benign accuracy and robustness. Our\nmethod is based on two main insights: (1) we ensure that the training\nobjectives of the pre-training and fine-tuning steps match the training\nobjective of the desired robust model (e.g., adversarial robustness/verifiable\nrobustness), and (2) we keep the pruning strategy agnostic to pre-training and\nfine-tuning objectives. We evaluate our method on four different networks on\nthe CIFAR-10 dataset and measure benign accuracy, empirical robust accuracy,\nand verifiable robust accuracy. We demonstrate that our pruning method can\npreserve on average 93\\% benign accuracy, 92.5\\% empirical robust accuracy, and\n85.0\\% verifiable robust accuracy while compressing the tested network by\n10$\\times$.\n",
+      "similarity": 0.051967788550985355,
+      "distance": 18.24268913269043,
+      "rank": 76,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_26303",
+      "title": "On Implicit Filter Level Sparsity in Convolutional Neural Networks",
+      "abstract": "  We investigate filter level sparsity that emerges in convolutional neural\nnetworks (CNNs) which employ Batch Normalization and ReLU activation, and are\ntrained with adaptive gradient descent techniques and L2 regularization or\nweight decay. We conduct an extensive experimental study casting our initial\nfindings into hypotheses and conclusions about the mechanisms underlying the\nemergent filter level sparsity. This study allows new insight into the\nperformance gap obeserved between adapative and non-adaptive gradient descent\nmethods in practice. Further, analysis of the effect of training strategies and\nhyperparameters on the sparsity leads to practical suggestions in designing CNN\ntraining strategies enabling us to explore the tradeoffs between feature\nselectivity, network capacity, and generalization performance. Lastly, we show\nthat the implicit sparsity can be harnessed for neural network speedup at par\nor better than explicit sparsification / pruning approaches, with no\nmodifications to the typical training pipeline required.\n",
+      "bm25_score": 16.94820991090495,
+      "rank": 77,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_15401",
+      "title": "To prune, or not to prune: exploring the efficacy of pruning for model\n  compression",
+      "abstract": "  Model pruning seeks to induce sparsity in a deep neural network's various\nconnection matrices, thereby reducing the number of nonzero-valued parameters\nin the model. Recent reports (Han et al., 2015; Narang et al., 2017) prune deep\nnetworks at the cost of only a marginal loss in accuracy and achieve a sizable\nreduction in model size. This hints at the possibility that the baseline models\nin these experiments are perhaps severely over-parameterized at the outset and\na viable alternative for model compression might be to simply reduce the number\nof hidden units while maintaining the model's dense connection structure,\nexposing a similar trade-off in model size and accuracy. We investigate these\ntwo distinct paths for model compression within the context of energy-efficient\ninference in resource-constrained environments and propose a new gradual\npruning technique that is simple and straightforward to apply across a variety\nof models/datasets with minimal tuning and can be seamlessly incorporated\nwithin the training process. We compare the accuracy of large, but pruned\nmodels (large-sparse) and their smaller, but dense (small-dense) counterparts\nwith identical memory footprint. Across a broad range of neural network\narchitectures (deep CNNs, stacked LSTM, and seq2seq LSTM models), we find\nlarge-sparse models to consistently outperform small-dense models and achieve\nup to 10x reduction in number of non-zero parameters with minimal loss in\naccuracy.\n",
+      "similarity": 0.05170865358156948,
+      "distance": 18.339122772216797,
+      "rank": 78,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_18145",
+      "title": "Escoin: Efficient Sparse Convolutional Neural Network Inference on GPUs",
+      "abstract": "  Deep neural networks have achieved remarkable accuracy in many artificial\nintelligence applications, e.g. computer vision, at the cost of a large number\nof parameters and high computational complexity. Weight pruning can compress\nDNN models by removing redundant parameters in the networks, but it brings\nsparsity in the weight matrix, and therefore makes the computation inefficient\non GPUs. Although pruning can remove more than 80% of the weights, it actually\nhurts inference performance (speed) when running models on GPUs.\n  Two major problems cause this unsatisfactory performance on GPUs. First,\nlowering convolution onto matrix multiplication reduces data reuse\nopportunities and wastes memory bandwidth. Second, the sparsity brought by\npruning makes the computation irregular, which leads to inefficiency when\nrunning on massively parallel GPUs. To overcome these two limitations, we\npropose Escort, an efficient sparse convolutional neural networks on GPUs.\nInstead of using the lowering method, we choose to compute the sparse\nconvolutions directly. We then orchestrate the parallelism and locality for the\ndirect sparse convolution kernel, and apply customized optimization techniques\nto further improve performance. Evaluation on NVIDIA GPUs show that Escort can\nimprove sparse convolution speed by 2.63x and 3.07x, and inference speed by\n1.43x and 1.69x, compared to CUBLAS and CUSPARSE respectively.\n",
+      "bm25_score": 16.845192056604827,
+      "rank": 79,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_24008",
+      "title": "SNIP: Single-shot Network Pruning based on Connection Sensitivity",
+      "abstract": "  Pruning large neural networks while maintaining their performance is often\ndesirable due to the reduced space and time complexity. In existing methods,\npruning is done within an iterative optimization procedure with either\nheuristically designed pruning schedules or additional hyperparameters,\nundermining their utility. In this work, we present a new approach that prunes\na given network once at initialization prior to training. To achieve this, we\nintroduce a saliency criterion based on connection sensitivity that identifies\nstructurally important connections in the network for the given task. This\neliminates the need for both pretraining and the complex pruning schedule while\nmaking it robust to architecture variations. After pruning, the sparse network\nis trained in the standard way. Our method obtains extremely sparse networks\nwith virtually the same accuracy as the reference network on the MNIST,\nCIFAR-10, and Tiny-ImageNet classification tasks and is broadly applicable to\nvarious architectures including convolutional, residual and recurrent networks.\nUnlike existing methods, our approach enables us to demonstrate that the\nretained connections are indeed relevant to the given task.\n",
+      "similarity": 0.051571754792972976,
+      "distance": 18.390459060668945,
+      "rank": 80,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_29569",
+      "title": "The State of Sparsity in Deep Neural Networks",
+      "abstract": "  We rigorously evaluate three state-of-the-art techniques for inducing\nsparsity in deep neural networks on two large-scale learning tasks: Transformer\ntrained on WMT 2014 English-to-German, and ResNet-50 trained on ImageNet.\nAcross thousands of experiments, we demonstrate that complex techniques\n(Molchanov et al., 2017; Louizos et al., 2017b) shown to yield high compression\nrates on smaller datasets perform inconsistently, and that simple magnitude\npruning approaches achieve comparable or better results. Additionally, we\nreplicate the experiments performed by (Frankle & Carbin, 2018) and (Liu et\nal., 2018) at scale and show that unstructured sparse architectures learned\nthrough pruning cannot be trained from scratch to the same test set performance\nas a model trained with joint sparsification and optimization. Together, these\nresults highlight the need for large-scale benchmarks in the field of model\ncompression. We open-source our code, top performing model checkpoints, and\nresults of all hyperparameter configurations to establish rigorous baselines\nfor future work on compression and sparsification.\n",
+      "bm25_score": 16.797149445517583,
+      "rank": 81,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_31190",
+      "title": "C2S2: Cost-aware Channel Sparse Selection for Progressive Network\n  Pruning",
+      "abstract": "  This paper describes a channel-selection approach for simplifying deep neural\nnetworks. Specifically, we propose a new type of generic network layer, called\npruning layer, to seamlessly augment a given pre-trained model for compression.\nEach pruning layer, comprising $1 \\times 1$ depth-wise kernels, is represented\nwith a dual format: one is real-valued and the other is binary. The former\nenables a two-phase optimization process of network pruning to operate with an\nend-to-end differentiable network, and the latter yields the mask information\nfor channel selection. Our method progressively performs the pruning task\nlayer-wise, and achieves channel selection according to a sparsity criterion to\nfavor pruning more channels. We also develop a cost-aware mechanism to prevent\nthe compression from sacrificing the expected network performance. Our results\nfor compressing several benchmark deep networks on image classification and\nsemantic segmentation are comparable to those by state-of-the-art.\n",
+      "bm25_score": 16.782216196752916,
+      "rank": 82,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_111832",
+      "title": "Zeroth-Order Topological Insights into Iterative Magnitude Pruning",
+      "abstract": "  Modern-day neural networks are famously large, yet also highly redundant and\ncompressible; there exist numerous pruning strategies in the deep learning\nliterature that yield over 90% sparser sub-networks of fully-trained, dense\narchitectures while still maintaining their original accuracies. Amongst these\nmany methods though -- thanks to its conceptual simplicity, ease of\nimplementation, and efficacy -- Iterative Magnitude Pruning (IMP) dominates in\npractice and is the de facto baseline to beat in the pruning community.\nHowever, theoretical explanations as to why a simplistic method such as IMP\nworks at all are few and limited. In this work, we leverage the notion of\npersistent homology to gain insights into the workings of IMP and show that it\ninherently encourages retention of those weights which preserve topological\ninformation in a trained network. Subsequently, we also provide bounds on how\nmuch different networks can be pruned while perfectly preserving their zeroth\norder topological features, and present a modified version of IMP to do the\nsame.\n",
+      "similarity": 0.05093747798820046,
+      "distance": 18.63191032409668,
+      "rank": 83,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_52908",
+      "title": "A Unified DNN Weight Compression Framework Using Reweighted Optimization\n  Methods",
+      "abstract": "  To address the large model size and intensive computation requirement of deep\nneural networks (DNNs), weight pruning techniques have been proposed and\ngenerally fall into two categories, i.e., static regularization-based pruning\nand dynamic regularization-based pruning. However, the former method currently\nsuffers either complex workloads or accuracy degradation, while the latter one\ntakes a long time to tune the parameters to achieve the desired pruning rate\nwithout accuracy loss. In this paper, we propose a unified DNN weight pruning\nframework with dynamically updated regularization terms bounded by the\ndesignated constraint, which can generate both non-structured sparsity and\ndifferent kinds of structured sparsity. We also extend our method to an\nintegrated framework for the combination of different DNN compression tasks.\n",
+      "bm25_score": 16.747710684554885,
+      "rank": 84,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_113632",
+      "title": "Zeroth-Order Topological Insights into Iterative Magnitude Pruning",
+      "abstract": "Modern-day neural networks are famously large, yet also highly redundant and\ncompressible; there exist numerous pruning strategies in the deep learning\nliterature that yield over 90% sparser sub-networks of fully-trained, dense\narchitectures while still maintaining their original accuracies. Amongst these\nmany methods though -- thanks to its conceptual simplicity, ease of\nimplementation, and efficacy -- Iterative Magnitude Pruning (IMP) dominates in\npractice and is the de facto baseline to beat in the pruning community.\nHowever, theoretical explanations as to why a simplistic method such as IMP\nworks at all are few and limited. In this work, we leverage the notion of\npersistent homology to gain insights into the workings of IMP and show that it\ninherently encourages retention of those weights which preserve topological\ninformation in a trained network. Subsequently, we also provide bounds on how\nmuch different networks can be pruned while perfectly preserving their zeroth\norder topological features, and present a modified version of IMP to do the\nsame.",
+      "similarity": 0.05093747798820046,
+      "distance": 18.63191032409668,
+      "rank": 85,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_89201",
+      "title": "GRIM: A General, Real-Time Deep Learning Inference Framework for Mobile\n  Devices based on Fine-Grained Structured Weight Sparsity",
+      "abstract": "  It is appealing but challenging to achieve real-time deep neural network\n(DNN) inference on mobile devices because even the powerful modern mobile\ndevices are considered as ``resource-constrained'' when executing large-scale\nDNNs. It necessitates the sparse model inference via weight pruning, i.e., DNN\nweight sparsity, and it is desirable to design a new DNN weight sparsity scheme\nthat can facilitate real-time inference on mobile devices while preserving a\nhigh sparse model accuracy. This paper designs a novel mobile inference\nacceleration framework GRIM that is General to both convolutional neural\nnetworks (CNNs) and recurrent neural networks (RNNs) and that achieves\nReal-time execution and high accuracy, leveraging fine-grained structured\nsparse model Inference and compiler optimizations for Mobiles. We start by\nproposing a new fine-grained structured sparsity scheme through the Block-based\nColumn-Row (BCR) pruning. Based on this new fine-grained structured sparsity,\nour GRIM framework consists of two parts: (a) the compiler optimization and\ncode generation for real-time mobile inference; and (b) the BCR pruning\noptimizations for determining pruning hyperparameters and performing weight\npruning. We compare GRIM with Alibaba MNN, TVM, TensorFlow-Lite, a sparse\nimplementation based on CSR, PatDNN, and ESE (a representative FPGA inference\nacceleration framework for RNNs), and achieve up to 14.08x speedup.\n",
+      "bm25_score": 16.477730496692583,
+      "rank": 86,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_47241",
+      "title": "Quantisation and Pruning for Neural Network Compression and\n  Regularisation",
+      "abstract": "  Deep neural networks are typically too computationally expensive to run in\nreal-time on consumer-grade hardware and low-powered devices. In this paper, we\ninvestigate reducing the computational and memory requirements of neural\nnetworks through network pruning and quantisation. We examine their efficacy on\nlarge networks like AlexNet compared to recent compact architectures:\nShuffleNet and MobileNet. Our results show that pruning and quantisation\ncompresses these networks to less than half their original size and improves\ntheir efficiency, particularly on MobileNet with a 7x speedup. We also\ndemonstrate that pruning, in addition to reducing the number of parameters in a\nnetwork, can aid in the correction of overfitting.\n",
+      "similarity": 0.05088207152515683,
+      "distance": 18.653287887573242,
+      "rank": 87,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_35134",
+      "title": "Parameterized Structured Pruning for Deep Neural Networks",
+      "abstract": "  As a result of the growing size of Deep Neural Networks (DNNs), the gap to\nhardware capabilities in terms of memory and compute increases. To effectively\ncompress DNNs, quantization and connection pruning are usually considered.\nHowever, unconstrained pruning usually leads to unstructured parallelism, which\nmaps poorly to massively parallel processors, and substantially reduces the\nefficiency of general-purpose processors. Similar applies to quantization,\nwhich often requires dedicated hardware. We propose Parameterized Structured\nPruning (PSP), a novel method to dynamically learn the shape of DNNs through\nstructured sparsity. PSP parameterizes structures (e.g. channel- or layer-wise)\nin a weight tensor and leverages weight decay to learn a clear distinction\nbetween important and unimportant structures. As a result, PSP maintains\nprediction performance, creates a substantial amount of sparsity that is\nstructured and, thus, easy and efficient to map to a variety of massively\nparallel processors, which are mandatory for utmost compute power and energy\nefficiency. PSP is experimentally validated on the popular CIFAR10/100 and\nILSVRC2012 datasets using ResNet and DenseNet architectures, respectively.\n",
+      "bm25_score": 16.46394358704842,
+      "rank": 88,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_25788",
+      "title": "RePr: Improved Training of Convolutional Filters",
+      "abstract": "  A well-trained Convolutional Neural Network can easily be pruned without\nsignificant loss of performance. This is because of unnecessary overlap in the\nfeatures captured by the network's filters. Innovations in network architecture\nsuch as skip/dense connections and Inception units have mitigated this problem\nto some extent, but these improvements come with increased computation and\nmemory requirements at run-time. We attempt to address this problem from\nanother angle - not by changing the network structure but by altering the\ntraining method. We show that by temporarily pruning and then restoring a\nsubset of the model's filters, and repeating this process cyclically, overlap\nin the learned features is reduced, producing improved generalization. We show\nthat the existing model-pruning criteria are not optimal for selecting filters\nto prune in this context and introduce inter-filter orthogonality as the\nranking criteria to determine under-expressive filters. Our method is\napplicable both to vanilla convolutional networks and more complex modern\narchitectures, and improves the performance across a variety of tasks,\nespecially when applied to smaller networks.\n",
+      "similarity": 0.05087363371620266,
+      "distance": 18.65654754638672,
+      "rank": 89,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_77382",
+      "title": "Recent Advances on Neural Network Pruning at Initialization",
+      "abstract": "  Neural network pruning typically removes connections or neurons from a\npretrained converged model; while a new pruning paradigm, pruning at\ninitialization (PaI), attempts to prune a randomly initialized network. This\npaper offers the first survey concentrated on this emerging pruning fashion. We\nfirst introduce a generic formulation of neural network pruning, followed by\nthe major classic pruning topics. Then, as the main body of this paper, a\nthorough and structured literature review of PaI methods is presented,\nconsisting of two major tracks (sparse training and sparse selection). Finally,\nwe summarize the surge of PaI compared to PaT and discuss the open problems.\nApart from the dedicated literature review, this paper also offers a code base\nfor easy sanity-checking and benchmarking of different PaI methods.\n",
+      "similarity": 0.05083026935714865,
+      "distance": 18.673316955566406,
+      "rank": 90,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_61615",
+      "title": "Growing Efficient Deep Networks by Structured Continuous Sparsification",
+      "abstract": "  We develop an approach to training deep networks while dynamically adjusting\ntheir architecture, driven by a principled combination of accuracy and sparsity\nobjectives. Unlike conventional pruning approaches, our method adopts a gradual\ncontinuous relaxation of discrete network structure optimization and then\nsamples sparse subnetworks, enabling efficient deep networks to be trained in a\ngrowing and pruning manner. Extensive experiments across CIFAR-10, ImageNet,\nPASCAL VOC, and Penn Treebank, with convolutional models for image\nclassification and semantic segmentation, and recurrent models for language\nmodeling, show that our training scheme yields efficient networks that are\nsmaller and more accurate than those produced by competing pruning methods.\n",
+      "bm25_score": 16.452406637255482,
+      "rank": 91,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_32832",
+      "title": "Network Pruning for Low-Rank Binary Indexing",
+      "abstract": "  Pruning is an efficient model compression technique to remove redundancy in\nthe connectivity of deep neural networks (DNNs). Computations using sparse\nmatrices obtained by pruning parameters, however, exhibit vastly different\nparallelism depending on the index representation scheme. As a result,\nfine-grained pruning has not gained much attention due to its irregular index\nform leading to large memory footprint and low parallelism for convolutions and\nmatrix multiplications. In this paper, we propose a new network pruning\ntechnique that generates a low-rank binary index matrix to compress index data\nwhile decompressing index data is performed by simple binary matrix\nmultiplication. This proposed compression method finds a particular\nfine-grained pruning mask that can be decomposed into two binary matrices. We\nalso propose a tile-based factorization technique that not only lowers memory\nrequirements but also enhances compression ratio. Various DNN models can be\npruned with much fewer indexes compared to previous sparse matrix formats while\nmaintaining the same pruning rate.\n",
+      "similarity": 0.05069284874127926,
+      "distance": 18.726648330688477,
+      "rank": 92,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_60087",
+      "title": "Learning to Prune Deep Neural Networks via Reinforcement Learning",
+      "abstract": "  This paper proposes PuRL - a deep reinforcement learning (RL) based algorithm\nfor pruning neural networks. Unlike current RL based model compression\napproaches where feedback is given only at the end of each episode to the\nagent, PuRL provides rewards at every pruning step. This enables PuRL to\nachieve sparsity and accuracy comparable to current state-of-the-art methods,\nwhile having a much shorter training cycle. PuRL achieves more than 80%\nsparsity on the ResNet-50 model while retaining a Top-1 accuracy of 75.37% on\nthe ImageNet dataset. Through our experiments we show that PuRL is also able to\nsparsify already efficient architectures like MobileNet-V2. In addition to\nperformance characterisation experiments, we also provide a discussion and\nanalysis of the various RL design choices that went into the tuning of the\nMarkov Decision Process underlying PuRL. Lastly, we point out that PuRL is\nsimple to use and can be easily adapted for various architectures.\n",
+      "bm25_score": 16.23266170134598,
+      "rank": 93,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_34892",
+      "title": "The Generalization-Stability Tradeoff In Neural Network Pruning",
+      "abstract": "  Pruning neural network parameters is often viewed as a means to compress\nmodels, but pruning has also been motivated by the desire to prevent\noverfitting. This motivation is particularly relevant given the perhaps\nsurprising observation that a wide variety of pruning approaches increase test\naccuracy despite sometimes massive reductions in parameter counts. To better\nunderstand this phenomenon, we analyze the behavior of pruning over the course\nof training, finding that pruning's benefit to generalization increases with\npruning's instability (defined as the drop in test accuracy immediately\nfollowing pruning). We demonstrate that this \"generalization-stability\ntradeoff\" is present across a wide variety of pruning settings and propose a\nmechanism for its cause: pruning regularizes similarly to noise injection.\nSupporting this, we find less pruning stability leads to more model flatness\nand the benefits of pruning do not depend on permanent parameter removal. These\nresults explain the compatibility of pruning-based generalization improvements\nand the high generalization recently observed in overparameterized networks.\n",
+      "similarity": 0.050195506542463374,
+      "distance": 18.922101974487305,
+      "rank": 94,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_48591",
+      "title": "Soft Threshold Weight Reparameterization for Learnable Sparsity",
+      "abstract": "  Sparsity in Deep Neural Networks (DNNs) is studied extensively with the focus\nof maximizing prediction accuracy given an overall parameter budget. Existing\nmethods rely on uniform or heuristic non-uniform sparsity budgets which have\nsub-optimal layer-wise parameter allocation resulting in a) lower prediction\naccuracy or b) higher inference cost (FLOPs). This work proposes Soft Threshold\nReparameterization (STR), a novel use of the soft-threshold operator on DNN\nweights. STR smoothly induces sparsity while learning pruning thresholds\nthereby obtaining a non-uniform sparsity budget. Our method achieves\nstate-of-the-art accuracy for unstructured sparsity in CNNs (ResNet50 and\nMobileNetV1 on ImageNet-1K), and, additionally, learns non-uniform budgets that\nempirically reduce the FLOPs by up to 50%. Notably, STR boosts the accuracy\nover existing results by up to 10% in the ultra sparse (99%) regime and can\nalso be used to induce low-rank (structured sparsity) in RNNs. In short, STR is\na simple mechanism which learns effective sparsity budgets that contrast with\npopular heuristics. Code, pretrained models and sparsity budgets are at\nhttps://github.com/RAIVNLab/STR.\n",
+      "bm25_score": 16.193054239808134,
+      "rank": 95,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_55908",
+      "title": "A Feature-map Discriminant Perspective for Pruning Deep Neural Networks",
+      "abstract": "  Network pruning has become the de facto tool to accelerate deep neural\nnetworks for mobile and edge applications. Recently, feature-map discriminant\nbased channel pruning has shown promising results, as it aligns well with the\nCNN objective of differentiating multiple classes and offers better\ninterpretability of the pruning decision. However, existing discriminant-based\nmethods are challenged by computation inefficiency, as there is a lack of\ntheoretical guidance on quantifying the feature-map discriminant power. In this\npaper, we present a new mathematical formulation to accurately and efficiently\nquantify the feature-map discriminativeness, which gives rise to a novel\ncriterion,Discriminant Information(DI). We analyze the theoretical property of\nDI, specifically the non-decreasing property, that makes DI a valid selection\ncriterion. DI-based pruning removes channels with minimum influence to DI\nvalue, as they contain little information regarding to the discriminant power.\nThe versatility of DI criterion also enables an intra-layer mixed precision\nquantization to further compress the network. Moreover, we propose a DI-based\ngreedy pruning algorithm and structure distillation technique to automatically\ndecide the pruned structure that satisfies certain resource budget, which is a\ncommon requirement in reality. Extensive experiments demonstratethe\neffectiveness of our method: our pruned ResNet50 on ImageNet achieves 44% FLOPs\nreduction without any Top-1 accuracy loss compared to unpruned model\n",
+      "similarity": 0.05014127961217324,
+      "distance": 18.943647384643555,
+      "rank": 96,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_27291",
+      "title": "Dynamic Runtime Feature Map Pruning",
+      "abstract": "  High bandwidth requirements are an obstacle for accelerating the training and\ninference of deep neural networks. Most previous research focuses on reducing\nthe size of kernel maps for inference. We analyze parameter sparsity of six\npopular convolutional neural networks - AlexNet, MobileNet, ResNet-50,\nSqueezeNet, TinyNet, and VGG16. Of the networks considered, those using ReLU\n(AlexNet, SqueezeNet, VGG16) contain a high percentage of 0-valued parameters\nand can be statically pruned. Networks with Non-ReLU activation functions in\nsome cases may not contain any 0-valued parameters (ResNet-50, TinyNet). We\nalso investigate runtime feature map usage and find that input feature maps\ncomprise the majority of bandwidth requirements when depth-wise convolution and\npoint-wise convolutions used. We introduce dynamic runtime pruning of feature\nmaps and show that 10% of dynamic feature map execution can be removed without\nloss of accuracy. We then extend dynamic pruning to allow for values within an\nepsilon of zero and show a further 5% reduction of feature map loading with a\n1% loss of accuracy in top-1.\n",
+      "bm25_score": 16.182551546118425,
+      "rank": 97,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_68540",
+      "title": "Channel Planting for Deep Neural Networks using Knowledge Distillation",
+      "abstract": "  In recent years, deeper and wider neural networks have shown excellent\nperformance in computer vision tasks, while their enormous amount of parameters\nresults in increased computational cost and overfitting. Several methods have\nbeen proposed to compress the size of the networks without reducing network\nperformance. Network pruning can reduce redundant and unnecessary parameters\nfrom a network. Knowledge distillation can transfer the knowledge of deeper and\nwider networks to smaller networks. The performance of the smaller network\nobtained by these methods is bounded by the predefined network. Neural\narchitecture search has been proposed, which can search automatically the\narchitecture of the networks to break the structure limitation. Also, there is\na dynamic configuration method to train networks incrementally as sub-networks.\nIn this paper, we present a novel incremental training algorithm for deep\nneural networks called planting. Our planting can search the optimal network\narchitecture with smaller number of parameters for improving the network\nperformance by augmenting channels incrementally to layers of the initial\nnetworks while keeping the earlier trained parameters fixed. Also, we propose\nusing the knowledge distillation method for training the channels planted. By\ntransferring the knowledge of deeper and wider networks, we can grow the\nnetworks effectively and efficiently. We evaluate the effectiveness of the\nproposed method on different datasets such as CIFAR-10/100 and STL-10. For the\nSTL-10 dataset, we show that we are able to achieve comparable performance with\nonly 7% parameters compared to the larger network and reduce the overfitting\ncaused by a small amount of the data.\n",
+      "similarity": 0.05013758266483287,
+      "distance": 18.945117950439453,
+      "rank": 98,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_64819",
+      "title": "Pruning Convolutional Filters using Batch Bridgeout",
+      "abstract": "  State-of-the-art computer vision models are rapidly increasing in capacity,\nwhere the number of parameters far exceeds the number required to fit the\ntraining set. This results in better optimization and generalization\nperformance. However, the huge size of contemporary models results in large\ninference costs and limits their use on resource-limited devices. In order to\nreduce inference costs, convolutional filters in trained neural networks could\nbe pruned to reduce the run-time memory and computational requirements during\ninference. However, severe post-training pruning results in degraded\nperformance if the training algorithm results in dense weight vectors. We\npropose the use of Batch Bridgeout, a sparsity inducing stochastic\nregularization scheme, to train neural networks so that they could be pruned\nefficiently with minimal degradation in performance. We evaluate the proposed\nmethod on common computer vision models VGGNet, ResNet, and Wide-ResNet on the\nCIFAR image classification task. For all the networks, experimental results\nshow that Batch Bridgeout trained networks achieve higher accuracy across a\nwide range of pruning intensities compared to Dropout and weight decay\nregularization.\n",
+      "bm25_score": 16.07429946039131,
+      "rank": 99,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_77878",
+      "title": "Toward Compact Deep Neural Networks via Energy-Aware Pruning",
+      "abstract": "  Despite the remarkable performance, modern deep neural networks are\ninevitably accompanied by a significant amount of computational cost for\nlearning and deployment, which may be incompatible with their usage on edge\ndevices. Recent efforts to reduce these overheads involve pruning and\ndecomposing the parameters of various layers without performance deterioration.\nInspired by several decomposition studies, in this paper, we propose a novel\nenergy-aware pruning method that quantifies the importance of each filter in\nthe network using nuclear-norm (NN). Proposed energy-aware pruning leads to\nstate-of-the-art performance for Top-1 accuracy, FLOPs, and parameter reduction\nacross a wide range of scenarios with multiple network architectures on\nCIFAR-10 and ImageNet after fine-grained classification tasks. On toy\nexperiment, without fine-tuning, we can visually observe that NN has a minute\nchange in decision boundaries across classes and outperforms the previous\npopular criteria. We achieve competitive results with 40.4/49.8% of FLOPs and\n45.9/52.9% of parameter reduction with 94.13/94.61% in the Top-1 accuracy with\nResNet-56/110 on CIFAR-10, respectively. In addition, our observations are\nconsistent for a variety of different pruning setting in terms of data size as\nwell as data quality which can be emphasized in the stability of the\nacceleration and compression with negligible accuracy loss.\n",
+      "similarity": 0.04992287629384194,
+      "distance": 19.03089714050293,
+      "rank": 100,
+      "hybrid_score": 0.008620689655172414
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "topic": "time series forecasting with deep learning",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_63406",
+      "title": "Pay Attention to Evolution: Time Series Forecasting with Deep\n  Graph-Evolution Learning",
+      "abstract": "  Time-series forecasting is one of the most active research topics in\nartificial intelligence. Applications in real-world time series should consider\ntwo factors for achieving reliable predictions: modeling dynamic dependencies\namong multiple variables and adjusting the model's intrinsic hyperparameters. A\nstill open gap in that literature is that statistical and ensemble learning\napproaches systematically present lower predictive performance than deep\nlearning methods. They generally disregard the data sequence aspect entangled\nwith multivariate data represented in more than one time series. Conversely,\nthis work presents a novel neural network architecture for time-series\nforecasting that combines the power of graph evolution with deep recurrent\nlearning on distinct data distributions; we named our method Recurrent Graph\nEvolution Neural Network (ReGENN). The idea is to infer multiple multivariate\nrelationships between co-occurring time-series by assuming that the temporal\ndata depends not only on inner variables and intra-temporal relationships\n(i.e., observations from itself) but also on outer variables and inter-temporal\nrelationships (i.e., observations from other-selves). An extensive set of\nexperiments was conducted comparing ReGENN with dozens of ensemble methods and\nclassical statistical ones, showing sound improvement of up to 64.87% over the\ncompeting algorithms. Furthermore, we present an analysis of the intermediate\nweights arising from ReGENN, showing that by looking at inter and\nintra-temporal relationships simultaneously, time-series forecasting is majorly\nimproved if paying attention to how multiple multivariate data synchronously\nevolve.\n",
+      "similarity": 0.042946785396808546,
+      "distance": 22.284629821777344,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_71777",
+      "title": "Series Saliency: Temporal Interpretation for Multivariate Time Series\n  Forecasting",
+      "abstract": "  Time series forecasting is an important yet challenging task. Though deep\nlearning methods have recently been developed to give superior forecasting\nresults, it is crucial to improve the interpretability of time series models.\nPrevious interpretation methods, including the methods for general neural\nnetworks and attention-based methods, mainly consider the interpretation in the\nfeature dimension while ignoring the crucial temporal dimension. In this paper,\nwe present the series saliency framework for temporal interpretation for\nmultivariate time series forecasting, which considers the forecasting\ninterpretation in both feature and temporal dimensions. By extracting the\n\"series images\" from the sliding windows of the time series, we apply the\nsaliency map segmentation following the smallest destroying region principle.\nThe series saliency framework can be employed to any well-defined deep learning\nmodels and works as a data augmentation to get more accurate forecasts.\nExperimental results on several real datasets demonstrate that our framework\ngenerates temporal interpretations for the time series forecasting task while\nproduces accurate time series forecast.\n",
+      "similarity": 0.04071224373238017,
+      "distance": 23.56263542175293,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_18738",
+      "title": "MOrdReD: Memory-based Ordinal Regression Deep Neural Networks for Time\n  Series Forecasting",
+      "abstract": "  Time series forecasting is ubiquitous in the modern world. Applications range\nfrom health care to astronomy, and include climate modelling, financial trading\nand monitoring of critical engineering equipment. To offer value over this\nrange of activities, models must not only provide accurate forecasts, but also\nquantify and adjust their uncertainty over time. In this work, we directly\ntackle this task with a novel, fully end-to-end deep learning method for time\nseries forecasting. By recasting time series forecasting as an ordinal\nregression task, we develop a principled methodology to assess long-term\npredictive uncertainty and describe rich multimodal, non-Gaussian behaviour,\nwhich arises regularly in applied settings.\n  Notably, our framework is a wholly general-purpose approach that requires\nlittle to no user intervention to be used. We showcase this key feature in a\nlarge-scale benchmark test with 45 datasets drawn from both, a wide range of\nreal-world application domains, as well as a comprehensive list of synthetic\nmaps. This wide comparison encompasses state-of-the-art methods in both the\nMachine Learning and Statistics modelling literature, such as the Gaussian\nProcess. We find that our approach does not only provide excellent predictive\nforecasts, shadowing true future values, but also allows us to infer valuable\ninformation, such as the predictive distribution of the occurrence of critical\nevents of interest, accurately and reliably even over long time horizons.\n",
+      "similarity": 0.04006418363402919,
+      "distance": 23.959949493408203,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_107199",
+      "title": "An Interpretable Probabilistic Autoregressive Neural Network Model for\n  Time Series Forecasting",
+      "abstract": "  Forecasting time series data presents an emerging field of data science that\nhas its application ranging from stock price and exchange rate prediction to\nthe early prediction of epidemics. Numerous statistical and machine learning\nmethods have been proposed in the last five decades with the demand for\ngenerating high-quality and reliable forecasts. However, in real-life\nprediction problems, situations exist in which a model based on one of the\nabove paradigms is preferable, and therefore, hybrid solutions are needed to\nbridge the gap between classical forecasting methods and scalable neural\nnetwork models. We introduce an interpretable probabilistic autoregressive\nneural network model for an explainable, scalable, and \"white box-like\"\nframework that can handle a wide variety of irregular time series data (e.g.,\nnonlinearity and nonstationarity). Sufficient conditions for asymptotic\nstationarity and geometric ergodicity are obtained by considering the\nasymptotic behavior of the associated Markov chain. During computational\nexperiments, PARNN outperforms standard statistical, machine learning, and deep\nlearning models on a diverse collection of real-world datasets coming from\neconomics, finance, and epidemiology, to mention a few. Furthermore, the\nproposed PARNN model improves forecast accuracy significantly for 10 out of 12\ndatasets compared to state-of-the-art models for short to long-term forecasts.\n",
+      "similarity": 0.039694964885467976,
+      "distance": 24.19211196899414,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_72840",
+      "title": "Do We Really Need Deep Learning Models for Time Series Forecasting?",
+      "abstract": "  Time series forecasting is a crucial task in machine learning, as it has a\nwide range of applications including but not limited to forecasting electricity\nconsumption, traffic, and air quality. Traditional forecasting models rely on\nrolling averages, vector auto-regression and auto-regressive integrated moving\naverages. On the other hand, deep learning and matrix factorization models have\nbeen recently proposed to tackle the same problem with more competitive\nperformance. However, one major drawback of such models is that they tend to be\noverly complex in comparison to traditional techniques. In this paper, we\nreport the results of prominent deep learning models with respect to a\nwell-known machine learning baseline, a Gradient Boosting Regression Tree\n(GBRT) model. Similar to the deep neural network (DNN) models, we transform the\ntime series forecasting task into a window-based regression problem.\nFurthermore, we feature-engineered the input and output structure of the GBRT\nmodel, such that, for each training window, the target values are concatenated\nwith external features, and then flattened to form one input instance for a\nmulti-output GBRT model. We conducted a comparative study on nine datasets for\neight state-of-the-art deep-learning models that were presented at top-level\nconferences in the last years. The results demonstrate that the window-based\ninput transformation boosts the performance of a simple GBRT model to levels\nthat outperform all state-of-the-art DNN models evaluated in this paper.\n",
+      "similarity": 0.039593809419449184,
+      "distance": 24.256473541259766,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_47794",
+      "title": "A clustering approach to time series forecasting using neural networks:\n  A comparative study on distance-based vs. feature-based clustering methods",
+      "abstract": "  Time series forecasting has gained lots of attention recently; this is\nbecause many real-world phenomena can be modeled as time series. The massive\nvolume of data and recent advancements in the processing power of the computers\nenable researchers to develop more sophisticated machine learning algorithms\nsuch as neural networks to forecast the time series data. In this paper, we\npropose various neural network architectures to forecast the time series data\nusing the dynamic measurements; moreover, we introduce various architectures on\nhow to combine static and dynamic measurements for forecasting. We also\ninvestigate the importance of performing techniques such as anomaly detection\nand clustering on forecasting accuracy. Our results indicate that clustering\ncan improve the overall prediction time as well as improve the forecasting\nperformance of the neural network. Furthermore, we show that feature-based\nclustering can outperform the distance-based clustering in terms of speed and\nefficiency. Finally, our results indicate that adding more predictors to\nforecast the target variable will not necessarily improve the forecasting\naccuracy.\n",
+      "similarity": 0.03926558567874998,
+      "distance": 24.467594146728516,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_47620",
+      "title": "Deep Transformer Models for Time Series Forecasting: The Influenza\n  Prevalence Case",
+      "abstract": "  In this paper, we present a new approach to time series forecasting. Time\nseries data are prevalent in many scientific and engineering disciplines. Time\nseries forecasting is a crucial task in modeling time series data, and is an\nimportant area of machine learning. In this work we developed a novel method\nthat employs Transformer-based machine learning models to forecast time series\ndata. This approach works by leveraging self-attention mechanisms to learn\ncomplex patterns and dynamics from time series data. Moreover, it is a generic\nframework and can be applied to univariate and multivariate time series data,\nas well as time series embeddings. Using influenza-like illness (ILI)\nforecasting as a case study, we show that the forecasting results produced by\nour approach are favorably comparable to the state-of-the-art.\n",
+      "similarity": 0.038790748605335976,
+      "distance": 24.779342651367188,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_32166",
+      "title": "Curriculum Learning in Deep Neural Networks for Financial Forecasting",
+      "abstract": "  For any financial organization, computing accurate quarterly forecasts for\nvarious products is one of the most critical operations. As the granularity at\nwhich forecasts are needed increases, traditional statistical time series\nmodels may not scale well. We apply deep neural networks in the forecasting\ndomain by experimenting with techniques from Natural Language Processing\n(Encoder-Decoder LSTMs) and Computer Vision (Dilated CNNs), as well as\nincorporating transfer learning. A novel contribution of this paper is the\napplication of curriculum learning to neural network models built for time\nseries forecasting. We illustrate the performance of our models using\nMicrosoft's revenue data corresponding to Enterprise, and Small, Medium &\nCorporate products, spanning approximately 60 regions across the globe for 8\ndifferent business segments, and totaling in the order of tens of billions of\nUSD. We compare our models' performance to the ensemble model of traditional\nstatistics and machine learning techniques currently used by Microsoft Finance.\nWith this in-production model as a baseline, our experiments yield an\napproximately 30% improvement in overall accuracy on test data. We find that\nour curriculum learning LSTM-based model performs best, showing that it is\nreasonable to implement our proposed methods without overfitting on\nmedium-sized data.\n",
+      "similarity": 0.03872471562755676,
+      "distance": 24.823301315307617,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_12679",
+      "title": "Modeling Long- and Short-Term Temporal Patterns with Deep Neural\n  Networks",
+      "abstract": "  Multivariate time series forecasting is an important machine learning problem\nacross many domains, including predictions of solar plant energy output,\nelectricity consumption, and traffic jam situation. Temporal data arise in\nthese real-world applications often involves a mixture of long-term and\nshort-term patterns, for which traditional approaches such as Autoregressive\nmodels and Gaussian Process may fail. In this paper, we proposed a novel deep\nlearning framework, namely Long- and Short-term Time-series network (LSTNet),\nto address this open challenge. LSTNet uses the Convolution Neural Network\n(CNN) and the Recurrent Neural Network (RNN) to extract short-term local\ndependency patterns among variables and to discover long-term patterns for time\nseries trends. Furthermore, we leverage traditional autoregressive model to\ntackle the scale insensitive problem of the neural network model. In our\nevaluation on real-world data with complex mixtures of repetitive patterns,\nLSTNet achieved significant performance improvements over that of several\nstate-of-the-art baseline methods. All the data and experiment codes are\navailable online.\n",
+      "similarity": 0.03841471876455788,
+      "distance": 25.031688690185547,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_19622",
+      "title": "Foundations of Sequence-to-Sequence Modeling for Time Series",
+      "abstract": "  The availability of large amounts of time series data, paired with the\nperformance of deep-learning algorithms on a broad class of problems, has\nrecently led to significant interest in the use of sequence-to-sequence models\nfor time series forecasting. We provide the first theoretical analysis of this\ntime series forecasting framework. We include a comparison of\nsequence-to-sequence modeling to classical time series models, and as such our\ntheory can serve as a quantitative guide for practitioners choosing between\ndifferent modeling methodologies.\n",
+      "similarity": 0.038405919349825575,
+      "distance": 25.03765296936035,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_28124",
+      "title": "Temporal Logistic Neural Bag-of-Features for Financial Time series\n  Forecasting leveraging Limit Order Book Data",
+      "abstract": "  Time series forecasting is a crucial component of many important\napplications, ranging from forecasting the stock markets to energy load\nprediction. The high-dimensionality, velocity and variety of the data collected\nin these applications pose significant and unique challenges that must be\ncarefully addressed for each of them. In this work, a novel Temporal Logistic\nNeural Bag-of-Features approach, that can be used to tackle these challenges,\nis proposed. The proposed method can be effectively combined with deep neural\nnetworks, leading to powerful deep learning models for time series analysis.\nHowever, combining existing BoF formulations with deep feature extractors pose\nsignificant challenges: the distribution of the input features is not\nstationary, tuning the hyper-parameters of the model can be especially\ndifficult and the normalizations involved in the BoF model can cause\nsignificant instabilities during the training process. The proposed method is\ncapable of overcoming these limitations by a employing a novel adaptive scaling\nmechanism and replacing the classical Gaussian-based density estimation\ninvolved in the regular BoF model with a logistic kernel. The effectiveness of\nthe proposed approach is demonstrated using extensive experiments on a\nlarge-scale financial time series dataset that consists of more than 4 million\nlimit orders.\n",
+      "similarity": 0.03798221510712527,
+      "distance": 25.32811164855957,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_104182",
+      "title": "Monitoring Time Series With Missing Values: a Deep Probabilistic\n  Approach",
+      "abstract": "  Systems are commonly monitored for health and security through collection and\nstreaming of multivariate time series. Advances in time series forecasting due\nto adoption of multilayer recurrent neural network architectures make it\npossible to forecast in high-dimensional time series, and identify and classify\nnovelties early, based on subtle changes in the trends. However, mainstream\napproaches to multi-variate time series predictions do not handle well cases\nwhen the ongoing forecast must include uncertainty, nor they are robust to\nmissing data. We introduce a new architecture for time series monitoring based\non combination of state-of-the-art methods of forecasting in high-dimensional\ntime series with full probabilistic handling of uncertainty. We demonstrate\nadvantage of the architecture for time series forecasting and novelty\ndetection, in particular with partially missing data, and empirically evaluate\nand compare the architecture to state-of-the-art approaches on a real-world\ndata set.\n",
+      "similarity": 0.037981153006118054,
+      "distance": 25.328847885131836,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_114923",
+      "title": "VQ-AR: Vector Quantized Autoregressive Probabilistic Time Series Forecasting",
+      "abstract": "Time series models aim for accurate predictions of the future given the past,\nwhere the forecasts are used for important downstream tasks like business\ndecision making. In practice, deep learning based time series models come in\nmany forms, but at a high level learn some continuous representation of the\npast and use it to output point or probabilistic forecasts. In this paper, we\nintroduce a novel autoregressive architecture, VQ-AR, which instead learns a\n\\emph{discrete} set of representations that are used to predict the future.\nExtensive empirical comparison with other competitive deep learning models\nshows that surprisingly such a discrete set of representations gives\nstate-of-the-art or equivalent results on a wide variety of time series\ndatasets. We also highlight the shortcomings of this approach, explore its\nzero-shot generalization capabilities, and present an ablation study on the\nnumber of representations. The full source code of the method will be available\nat the time of publication with the hope that researchers can further\ninvestigate this important but overlooked inductive bias for the time series\ndomain.",
+      "similarity": 0.03795183936717207,
+      "distance": 25.349184036254883,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_110544",
+      "title": "VQ-AR: Vector Quantized Autoregressive Probabilistic Time Series\n  Forecasting",
+      "abstract": "  Time series models aim for accurate predictions of the future given the past,\nwhere the forecasts are used for important downstream tasks like business\ndecision making. In practice, deep learning based time series models come in\nmany forms, but at a high level learn some continuous representation of the\npast and use it to output point or probabilistic forecasts. In this paper, we\nintroduce a novel autoregressive architecture, VQ-AR, which instead learns a\n\\emph{discrete} set of representations that are used to predict the future.\nExtensive empirical comparison with other competitive deep learning models\nshows that surprisingly such a discrete set of representations gives\nstate-of-the-art or equivalent results on a wide variety of time series\ndatasets. We also highlight the shortcomings of this approach, explore its\nzero-shot generalization capabilities, and present an ablation study on the\nnumber of representations. The full source code of the method will be available\nat the time of publication with the hope that researchers can further\ninvestigate this important but overlooked inductive bias for the time series\ndomain.\n",
+      "similarity": 0.03795183936717207,
+      "distance": 25.349184036254883,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_95096",
+      "title": "Meta-Forecasting by combining Global Deep Representations with Local\n  Adaptation",
+      "abstract": "  While classical time series forecasting considers individual time series in\nisolation, recent advances based on deep learning showed that jointly learning\nfrom a large pool of related time series can boost the forecasting accuracy.\nHowever, the accuracy of these methods suffers greatly when modeling\nout-of-sample time series, significantly limiting their applicability compared\nto classical forecasting methods. To bridge this gap, we adopt a meta-learning\nview of the time series forecasting problem. We introduce a novel forecasting\nmethod, called Meta Global-Local Auto-Regression (Meta-GLAR), that adapts to\neach time series by learning in closed-form the mapping from the\nrepresentations produced by a recurrent neural network (RNN) to one-step-ahead\nforecasts. Crucially, the parameters ofthe RNN are learned across multiple time\nseries by backpropagating through the closed-form adaptation mechanism. In our\nextensive empirical evaluation we show that our method is competitive with the\nstate-of-the-art in out-of-sample forecasting accuracy reported in earlier\nwork.\n",
+      "similarity": 0.0376950546234909,
+      "distance": 25.52867889404297,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_101238",
+      "title": "CoST: Contrastive Learning of Disentangled Seasonal-Trend\n  Representations for Time Series Forecasting",
+      "abstract": "  Deep learning has been actively studied for time series forecasting, and the\nmainstream paradigm is based on the end-to-end training of neural network\narchitectures, ranging from classical LSTM/RNNs to more recent TCNs and\nTransformers. Motivated by the recent success of representation learning in\ncomputer vision and natural language processing, we argue that a more promising\nparadigm for time series forecasting, is to first learn disentangled feature\nrepresentations, followed by a simple regression fine-tuning step -- we justify\nsuch a paradigm from a causal perspective. Following this principle, we propose\na new time series representation learning framework for time series forecasting\nnamed CoST, which applies contrastive learning methods to learn disentangled\nseasonal-trend representations. CoST comprises both time domain and frequency\ndomain contrastive losses to learn discriminative trend and seasonal\nrepresentations, respectively. Extensive experiments on real-world datasets\nshow that CoST consistently outperforms the state-of-the-art methods by a\nconsiderable margin, achieving a 21.3% improvement in MSE on multivariate\nbenchmarks. It is also robust to various choices of backbone encoders, as well\nas downstream regressors. Code is available at\nhttps://github.com/salesforce/CoST.\n",
+      "similarity": 0.03747277747322061,
+      "distance": 25.686038970947266,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_47204",
+      "title": "For2For: Learning to forecast from forecasts",
+      "abstract": "  This paper presents a time series forecasting framework which combines\nstandard forecasting methods and a machine learning model. The inputs to the\nmachine learning model are not lagged values or regular time series features,\nbut instead forecasts produced by standard methods. The machine learning model\ncan be either a convolutional neural network model or a recurrent neural\nnetwork model. The intuition behind this approach is that forecasts of a time\nseries are themselves good features characterizing the series, especially when\nthe modelling purpose is forecasting. It can also be viewed as a weighted\nensemble method. Tested on the M4 competition dataset, this approach\noutperforms all submissions for quarterly series, and is more accurate than all\nbut the winning algorithm for monthly series.\n",
+      "similarity": 0.037316158729191654,
+      "distance": 25.79804229736328,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_78342",
+      "title": "Evaluation of deep learning models for multi-step ahead time series\n  prediction",
+      "abstract": "  Time series prediction with neural networks has been the focus of much\nresearch in the past few decades. Given the recent deep learning revolution,\nthere has been much attention in using deep learning models for time series\nprediction, and hence it is important to evaluate their strengths and\nweaknesses. In this paper, we present an evaluation study that compares the\nperformance of deep learning models for multi-step ahead time series\nprediction. The deep learning methods comprise simple recurrent neural\nnetworks, long short-term memory (LSTM) networks, bidirectional LSTM networks,\nencoder-decoder LSTM networks, and convolutional neural networks. We provide a\nfurther comparison with simple neural networks that use stochastic gradient\ndescent and adaptive moment estimation (Adam) for training. We focus on\nunivariate time series for multi-step-ahead prediction from benchmark\ntime-series datasets and provide a further comparison of the results with\nrelated methods from the literature. The results show that the bidirectional\nand encoder-decoder LSTM network provides the best performance in accuracy for\nthe given time series problems.\n",
+      "similarity": 0.0371923509267655,
+      "distance": 25.887248992919922,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_79366",
+      "title": "Boosted Embeddings for Time Series Forecasting",
+      "abstract": "  Time series forecasting is a fundamental task emerging from diverse\ndata-driven applications. Many advanced autoregressive methods such as ARIMA\nwere used to develop forecasting models. Recently, deep learning based methods\nsuch as DeepAr, NeuralProphet, Seq2Seq have been explored for time series\nforecasting problem. In this paper, we propose a novel time series forecast\nmodel, DeepGB. We formulate and implement a variant of Gradient boosting\nwherein the weak learners are DNNs whose weights are incrementally found in a\ngreedy manner over iterations. In particular, we develop a new embedding\narchitecture that improves the performance of many deep learning models on time\nseries using Gradient boosting variant. We demonstrate that our model\noutperforms existing comparable state-of-the-art models using real-world sensor\ndata and public dataset.\n",
+      "similarity": 0.03717283979415574,
+      "distance": 25.9013614654541,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_51546",
+      "title": "Drift-Adjusted And Arbitrated Ensemble Framework For Time Series\n  Forecasting",
+      "abstract": "  Time Series Forecasting is at the core of many practical applications such as\nsales forecasting for business, rainfall forecasting for agriculture and many\nothers. Though this problem has been extensively studied for years, it is still\nconsidered a challenging problem due to complex and evolving nature of time\nseries data. Typical methods proposed for time series forecasting modeled\nlinear or non-linear dependencies between data observations. However it is a\ngenerally accepted notion that no one method is universally effective for all\nkinds of time series data. Attempts have been made to use dynamic and weighted\ncombination of heterogeneous and independent forecasting models and it has been\nfound to be a promising direction to tackle this problem. This method is based\non the assumption that different forecasters have different specialization and\nvarying performance for different distribution of data and weights are\ndynamically assigned to multiple forecasters accordingly. However in many\npractical time series data-set, the distribution of data slowly evolves with\ntime. We propose to employ a re-weighting based method to adjust the assigned\nweights to various forecasters in order to account for such distribution-drift.\nAn exhaustive testing was performed against both real-world and synthesized\ntime-series. Experimental results show the competitiveness of the method in\ncomparison to state-of-the-art approaches for combining forecasters and\nhandling drift.\n",
+      "similarity": 0.0370432572415997,
+      "distance": 25.995466232299805,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_98072",
+      "title": "Optimal Latent Space Forecasting for Large Collections of Short Time\n  Series Using Temporal Matrix Factorization",
+      "abstract": "  In the context of time series forecasting, it is a common practice to\nevaluate multiple methods and choose one of these methods or an ensemble for\nproducing the best forecasts. However, choosing among different ensembles over\nmultiple methods remains a challenging task that undergoes a combinatorial\nexplosion as the number of methods increases. In the context of demand\nforecasting or revenue forecasting, this challenge is further exacerbated by a\nlarge number of time series as well as limited historical data points available\ndue to changing business context. Although deep learning forecasting methods\naim to simultaneously forecast large collections of time series, they become\nchallenging to apply in such scenarios due to the limited history available and\nmight not yield desirable results. We propose a framework for forecasting short\nhigh-dimensional time series data by combining low-rank temporal matrix\nfactorization and optimal model selection on latent time series using\ncross-validation. We demonstrate that forecasting the latent factors leads to\nsignificant performance gains as compared to directly applying different\nuni-variate models on time series. Performance has been validated on a\ntruncated version of the M4 monthly dataset which contains time series data\nfrom multiple domains showing the general applicability of the method.\nMoreover, it is amenable to incorporating the analyst view of the future owing\nto the low number of latent factors which is usually impractical when applying\nforecasting methods directly to high dimensional datasets.\n",
+      "similarity": 0.037042037634243366,
+      "distance": 25.996355056762695,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_23020",
+      "title": "A Memory-Network Based Solution for Multivariate Time-Series Forecasting",
+      "abstract": "  Multivariate time series forecasting is extensively studied throughout the\nyears with ubiquitous applications in areas such as finance, traffic,\nenvironment, etc. Still, concerns have been raised on traditional methods for\nincapable of modeling complex patterns or dependencies lying in real word data.\nTo address such concerns, various deep learning models, mainly Recurrent Neural\nNetwork (RNN) based methods, are proposed. Nevertheless, capturing extremely\nlong-term patterns while effectively incorporating information from other\nvariables remains a challenge for time-series forecasting. Furthermore,\nlack-of-explainability remains one serious drawback for deep neural network\nmodels. Inspired by Memory Network proposed for solving the question-answering\ntask, we propose a deep learning based model named Memory Time-series network\n(MTNet) for time series forecasting. MTNet consists of a large memory\ncomponent, three separate encoders, and an autoregressive component to train\njointly. Additionally, the attention mechanism designed enable MTNet to be\nhighly interpretable. We can easily tell which part of the historic data is\nreferenced the most.\n",
+      "similarity": 0.03700228998814248,
+      "distance": 26.025354385375977,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_86205",
+      "title": "EVARS-GPR: EVent-triggered Augmented Refitting of Gaussian Process\n  Regression for Seasonal Data",
+      "abstract": "  Time series forecasting is a growing domain with diverse applications.\nHowever, changes of the system behavior over time due to internal or external\ninfluences are challenging. Therefore, predictions of a previously learned\nfore-casting model might not be useful anymore. In this paper, we present\nEVent-triggered Augmented Refitting of Gaussian Process Regression for Seasonal\nData (EVARS-GPR), a novel online algorithm that is able to handle sudden shifts\nin the target variable scale of seasonal data. For this purpose, EVARS-GPR\ncom-bines online change point detection with a refitting of the prediction\nmodel using data augmentation for samples prior to a change point. Our\nexperiments on sim-ulated data show that EVARS-GPR is applicable for a wide\nrange of output scale changes. EVARS-GPR has on average a 20.8 % lower RMSE on\ndifferent real-world datasets compared to methods with a similar computational\nresource con-sumption. Furthermore, we show that our algorithm leads to a\nsix-fold reduction of the averaged runtime in relation to all comparison\npartners with a periodical refitting strategy. In summary, we present a\ncomputationally efficient online fore-casting algorithm for seasonal time\nseries with changes of the target variable scale and demonstrate its\nfunctionality on simulated as well as real-world data. All code is publicly\navailable on GitHub: https://github.com/grimmlab/evars-gpr.\n",
+      "similarity": 0.03616449475844248,
+      "distance": 26.651430130004883,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_49114",
+      "title": "Multivariate Probabilistic Time Series Forecasting via Conditioned\n  Normalizing Flows",
+      "abstract": "  Time series forecasting is often fundamental to scientific and engineering\nproblems and enables decision making. With ever increasing data set sizes, a\ntrivial solution to scale up predictions is to assume independence between\ninteracting time series. However, modeling statistical dependencies can improve\naccuracy and enable analysis of interaction effects. Deep learning methods are\nwell suited for this problem, but multivariate models often assume a simple\nparametric distribution and do not scale to high dimensions. In this work we\nmodel the multivariate temporal dynamics of time series via an autoregressive\ndeep learning model, where the data distribution is represented by a\nconditioned normalizing flow. This combination retains the power of\nautoregressive models, such as good performance in extrapolation into the\nfuture, with the flexibility of flows as a general purpose high-dimensional\ndistribution model, while remaining computationally tractable. We show that it\nimproves over the state-of-the-art for standard metrics on many real-world data\nsets with several thousand interacting time-series.\n",
+      "similarity": 0.03614808547277028,
+      "distance": 26.663982391357422,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_76786",
+      "title": "Two-Stage Framework for Seasonal Time Series Forecasting",
+      "abstract": "  Seasonal time series Forecasting remains a challenging problem due to the\nlong-term dependency from seasonality. In this paper, we propose a two-stage\nframework to forecast univariate seasonal time series. The first stage\nexplicitly learns the long-range time series structure in a time window beyond\nthe forecast horizon. By incorporating the learned long-range structure, the\nsecond stage can enhance the prediction accuracy in the forecast horizon. In\nboth stages, we integrate the auto-regressive model with neural networks to\ncapture both linear and non-linear characteristics in time series. Our\nframework achieves state-of-the-art performance on M4 Competition Hourly\ndatasets. In particular, we show that incorporating the intermediate results\ngenerated in the first stage to existing forecast models can effectively\nenhance their prediction performance.\n",
+      "similarity": 0.03610036613480928,
+      "distance": 26.700550079345703,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_103571",
+      "title": "Boosted Ensemble Learning based on Randomized NNs for Time Series\n  Forecasting",
+      "abstract": "  Time series forecasting is a challenging problem particularly when a time\nseries expresses multiple seasonality, nonlinear trend and varying variance. In\nthis work, to forecast complex time series, we propose ensemble learning which\nis based on randomized neural networks, and boosted in three ways. These\ncomprise ensemble learning based on residuals, corrected targets and opposed\nresponse. The latter two methods are employed to ensure similar forecasting\ntasks are solved by all ensemble members, which justifies the use of exactly\nthe same base models at all stages of ensembling. Unification of the tasks for\nall members simplifies ensemble learning and leads to increased forecasting\naccuracy. This was confirmed in an experimental study involving forecasting\ntime series with triple seasonality, in which we compare our three variants of\nensemble boosting. The strong points of the proposed ensembles based on RandNNs\nare extremely rapid training and pattern-based time series representation,\nwhich extracts relevant information from time series.\n",
+      "similarity": 0.03608723881839568,
+      "distance": 26.71062660217285,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_65274",
+      "title": "Few-shot Learning for Time-series Forecasting",
+      "abstract": "  Time-series forecasting is important for many applications. Forecasting\nmodels are usually trained using time-series data in a specific target task.\nHowever, sufficient data in the target task might be unavailable, which leads\nto performance degradation. In this paper, we propose a few-shot learning\nmethod that forecasts a future value of a time-series in a target task given a\nfew time-series in the target task. Our model is trained using time-series data\nin multiple training tasks that are different from target tasks. Our model uses\na few time-series to build a forecasting function based on a recurrent neural\nnetwork with an attention mechanism. With the attention mechanism, we can\nretrieve useful patterns in a small number of time-series for the current\nsituation. Our model is trained by minimizing an expected test error of\nforecasting next timestep values. We demonstrate the effectiveness of the\nproposed method using 90 time-series datasets.\n",
+      "similarity": 0.03607974390847055,
+      "distance": 26.71638298034668,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_73797",
+      "title": "Multi-Task Time Series Forecasting With Shared Attention",
+      "abstract": "  Time series forecasting is a key component in many industrial and business\ndecision processes and recurrent neural network (RNN) based models have\nachieved impressive progress on various time series forecasting tasks. However,\nmost of the existing methods focus on single-task forecasting problems by\nlearning separately based on limited supervised objectives, which often suffer\nfrom insufficient training instances. As the Transformer architecture and other\nattention-based models have demonstrated its great capability of capturing long\nterm dependency, we propose two self-attention based sharing schemes for\nmulti-task time series forecasting which can train jointly across multiple\ntasks. We augment a sequence of paralleled Transformer encoders with an\nexternal public multi-head attention function, which is updated by all data of\nall tasks. Experiments on a number of real-world multi-task time series\nforecasting tasks show that our proposed architectures can not only outperform\nthe state-of-the-art single-task forecasting baselines but also outperform the\nRNN-based multi-task forecasting method.\n",
+      "similarity": 0.03605124303309082,
+      "distance": 26.73829460144043,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_45701",
+      "title": "Towards Better Forecasting by Fusing Near and Distant Future Visions",
+      "abstract": "  Multivariate time series forecasting is an important yet challenging problem\nin machine learning. Most existing approaches only forecast the series value of\none future moment, ignoring the interactions between predictions of future\nmoments with different temporal distance. Such a deficiency probably prevents\nthe model from getting enough information about the future, thus limiting the\nforecasting accuracy. To address this problem, we propose Multi-Level Construal\nNeural Network (MLCNN), a novel multi-task deep learning framework. Inspired by\nthe Construal Level Theory of psychology, this model aims to improve the\npredictive performance by fusing forecasting information (i.e., future visions)\nof different future time. We first use the Convolution Neural Network to\nextract multi-level abstract representations of the raw data for near and\ndistant future predictions. We then model the interplay between multiple\npredictive tasks and fuse their future visions through a modified\nEncoder-Decoder architecture. Finally, we combine traditional Autoregression\nmodel with the neural network to solve the scale insensitive problem.\nExperiments on three real-world datasets show that our method achieves\nstatistically significant improvements compared to the most state-of-the-art\nbaseline methods, with average 4.59% reduction on RMSE metric and average 6.87%\nreduction on MAE metric.\n",
+      "similarity": 0.036026507540796164,
+      "distance": 26.757339477539062,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_73458",
+      "title": "Discrete Graph Structure Learning for Forecasting Multiple Time Series",
+      "abstract": "  Time series forecasting is an extensively studied subject in statistics,\neconomics, and computer science. Exploration of the correlation and causation\namong the variables in a multivariate time series shows promise in enhancing\nthe performance of a time series model. When using deep neural networks as\nforecasting models, we hypothesize that exploiting the pairwise information\namong multiple (multivariate) time series also improves their forecast. If an\nexplicit graph structure is known, graph neural networks (GNNs) have been\ndemonstrated as powerful tools to exploit the structure. In this work, we\npropose learning the structure simultaneously with the GNN if the graph is\nunknown. We cast the problem as learning a probabilistic graph model through\noptimizing the mean performance over the graph distribution. The distribution\nis parameterized by a neural network so that discrete graphs can be sampled\ndifferentiably through reparameterization. Empirical evaluations show that our\nmethod is simpler, more efficient, and better performing than a recently\nproposed bilevel learning approach for graph structure learning, as well as a\nbroad array of forecasting models, either deep or non-deep learning based, and\ngraph or non-graph based.\n",
+      "similarity": 0.03595179181577779,
+      "distance": 26.815025329589844,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_26211",
+      "title": "Multi-step Time Series Forecasting Using Ridge Polynomial Neural Network\n  with Error-Output Feedbacks",
+      "abstract": "  Time series forecasting gets much attention due to its impact on many\npractical applications. Higher-order neural network with recurrent feedback is\na powerful technique which used successfully for forecasting. It maintains fast\nlearning and the ability to learn the dynamics of the series over time. For\nthat, in this paper, we propose a novel model which is called Ridge Polynomial\nNeural Network with Error-Output Feedbacks (RPNN-EOFs) that combines the\nproperties of higher order and error-output feedbacks. The well-known\nMackey-Glass time series is used to test the forecasting capability of\nRPNN-EOFS. Simulation results showed that the proposed RPNN-EOFs provides\nbetter understanding for the Mackey-Glass time series with root mean square\nerror equal to 0.00416. This result is smaller than other models in the\nliterature. Therefore, we can conclude that the RPNN-EOFs can be applied\nsuccessfully for time series forecasting.\n",
+      "similarity": 0.0359478452911393,
+      "distance": 26.818078994750977,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_40670",
+      "title": "Machine Learning vs Statistical Methods for Time Series Forecasting:\n  Size Matters",
+      "abstract": "  Time series forecasting is one of the most active research topics. Machine\nlearning methods have been increasingly adopted to solve these predictive\ntasks. However, in a recent work, these were shown to systematically present a\nlower predictive performance relative to simple statistical methods. In this\nwork, we counter these results. We show that these are only valid under an\nextremely low sample size. Using a learning curve method, our results suggest\nthat machine learning methods improve their relative predictive performance as\nthe sample size grows. The code to reproduce the experiments is available at\nhttps://github.com/vcerqueira/MLforForecasting.\n",
+      "similarity": 0.03594186922563825,
+      "distance": 26.822704315185547,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_86365",
+      "title": "Probabilistic Time Series Forecasting with Implicit Quantile Networks",
+      "abstract": "  Here, we propose a general method for probabilistic time series forecasting.\nWe combine an autoregressive recurrent neural network to model temporal\ndynamics with Implicit Quantile Networks to learn a large class of\ndistributions over a time-series target. When compared to other probabilistic\nneural forecasting models on real- and simulated data, our approach is\nfavorable in terms of point-wise prediction accuracy as well as on estimating\nthe underlying temporal distribution.\n",
+      "similarity": 0.03591947358919664,
+      "distance": 26.840051651000977,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_22536",
+      "title": "Combining time-series and textual data for taxi demand prediction in\n  event areas: a deep learning approach",
+      "abstract": "  Accurate time-series forecasting is vital for numerous areas of application\nsuch as transportation, energy, finance, economics, etc. However, while modern\ntechniques are able to explore large sets of temporal data to build forecasting\nmodels, they typically neglect valuable information that is often available\nunder the form of unstructured text. Although this data is in a radically\ndifferent format, it often contains contextual explanations for many of the\npatterns that are observed in the temporal data. In this paper, we propose two\ndeep learning architectures that leverage word embeddings, convolutional layers\nand attention mechanisms for combining text information with time-series data.\nWe apply these approaches for the problem of taxi demand forecasting in event\nareas. Using publicly available taxi data from New York, we empirically show\nthat by fusing these two complementary cross-modal sources of information, the\nproposed models are able to significantly reduce the error in the forecasts.\n",
+      "similarity": 0.035847921200322264,
+      "distance": 26.895620346069336,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_105051",
+      "title": "Performance of Deep Learning models with transfer learning for\n  multiple-step-ahead forecasts in monthly time series",
+      "abstract": "  Deep Learning and transfer learning models are being used to generate time\nseries forecasts; however, there is scarce evidence about their performance\nprediction that it is more evident for monthly time series. The purpose of this\npaper is to compare Deep Learning models with transfer learning and without\ntransfer learning and other traditional methods used for monthly forecasts to\nanswer three questions about the suitability of Deep Learning and Transfer\nLearning to generate predictions of time series. Time series of M4 and M3\ncompetitions were used for the experiments. The results suggest that deep\nlearning models based on TCN, LSTM, and CNN with transfer learning tend to\nsurpass the performance prediction of other traditional methods. On the other\nhand, TCN and LSTM, trained directly on the target time series, got similar or\nbetter performance than traditional methods for some forecast horizons.\n",
+      "similarity": 0.035836544433205726,
+      "distance": 26.904476165771484,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_102490",
+      "title": "Multi-Objective Model Selection for Time Series Forecasting",
+      "abstract": "  Research on time series forecasting has predominantly focused on developing\nmethods that improve accuracy. However, other criteria such as training time or\nlatency are critical in many real-world applications. We therefore address the\nquestion of how to choose an appropriate forecasting model for a given dataset\namong the plethora of available forecasting methods when accuracy is only one\nof many criteria. For this, our contributions are two-fold. First, we present a\ncomprehensive benchmark, evaluating 7 classical and 6 deep learning forecasting\nmethods on 44 heterogeneous, publicly available datasets. The benchmark code is\nopen-sourced along with evaluations and forecasts for all methods. These\nevaluations enable us to answer open questions such as the amount of data\nrequired for deep learning models to outperform classical ones. Second, we\nleverage the benchmark evaluations to learn good defaults that consider\nmultiple objectives such as accuracy and latency. By learning a mapping from\nforecasting models to performance metrics, we show that our method PARETOSELECT\nis able to accurately select models from the Pareto front -- alleviating the\nneed to train or evaluate many forecasting models for model selection. To the\nbest of our knowledge, PARETOSELECT constitutes the first method to learn\ndefault models in a multi-objective setting.\n",
+      "similarity": 0.03562405387366265,
+      "distance": 27.070920944213867,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_95193",
+      "title": "DVS: Deep Visibility Series and its Application in Construction Cost\n  Index Forecasting",
+      "abstract": "  Time series forecasting is a hot spot in recent years. Visibility Graph (VG)\nalgorithm is used for time series forecasting in previous research, but the\nforecasting effect is not as good as deep learning prediction methods such as\nmethods based on Artificial Neural Network (ANN), Convolutional Neural Network\n(CNN) and Long Short-Term Memory Network (LSTM). The visibility graph generated\nfrom specific time series contains abundant network information, but the\nprevious forecasting method did not effectively use the network information to\nforecast, resulting in relatively large prediction errors. To optimize the\nforecasting method based on VG, this article proposes the Deep Visibility\nSeries (DVS) module through the bionic design of VG and the expansion of the\npast research. By applying the bionic design of biological vision to VG, DVS\nhas obtained superior forecasting accuracy. At the same time, this paper\napplies the DVS forecasting method to the construction cost index forecast,\nwhich has practical significance.\n",
+      "similarity": 0.03556810821093273,
+      "distance": 27.115074157714844,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_30003",
+      "title": "Autoregressive Convolutional Recurrent Neural Network for Univariate and\n  Multivariate Time Series Prediction",
+      "abstract": "  Time Series forecasting (univariate and multivariate) is a problem of high\ncomplexity due the different patterns that have to be detected in the input,\nranging from high to low frequencies ones. In this paper we propose a new model\nfor timeseries prediction that utilizes convolutional layers for feature\nextraction, a recurrent encoder and a linear autoregressive component. We\nmotivate the model and we test and compare it against a baseline of widely used\nexisting architectures for univariate and multivariate timeseries. The proposed\nmodel appears to outperform the baselines in almost every case of the\nmultivariate timeseries datasets, in some cases even with 50% improvement which\nshows the strengths of such a hybrid architecture in complex timeseries.\n",
+      "similarity": 0.035408703662618855,
+      "distance": 27.24164390563965,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_55452",
+      "title": "The Effectiveness of Discretization in Forecasting: An Empirical Study\n  on Neural Time Series Models",
+      "abstract": "  Time series modeling techniques based on deep learning have seen many\nadvancements in recent years, especially in data-abundant settings and with the\ncentral aim of learning global models that can extract patterns across multiple\ntime series. While the crucial importance of appropriate data pre-processing\nand scaling has often been noted in prior work, most studies focus on improving\nmodel architectures. In this paper we empirically investigate the effect of\ndata input and output transformations on the predictive performance of several\nneural forecasting architectures. In particular, we investigate the\neffectiveness of several forms of data binning, i.e. converting real-valued\ntime series into categorical ones, when combined with feed-forward, recurrent\nneural networks, and convolution-based sequence models. In many non-forecasting\napplications where these models have been very successful, the model inputs and\noutputs are categorical (e.g. words from a fixed vocabulary in natural language\nprocessing applications or quantized pixel color intensities in computer\nvision). For forecasting applications, where the time series are typically\nreal-valued, various ad-hoc data transformations have been proposed, but have\nnot been systematically compared. To remedy this, we evaluate the forecasting\naccuracy of instances of the aforementioned model classes when combined with\ndifferent types of data scaling and binning. We find that binning almost always\nimproves performance (compared to using normalized real-valued inputs), but\nthat the particular type of binning chosen is of lesser importance.\n",
+      "similarity": 0.035377642882760206,
+      "distance": 27.26643943786621,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_69546",
+      "title": "Visual Time Series Forecasting: An Image-driven Approach",
+      "abstract": "  Time series forecasting is essential for agents to make decisions.\nTraditional approaches rely on statistical methods to forecast given past\nnumeric values. In practice, end-users often rely on visualizations such as\ncharts and plots to reason about their forecasts. Inspired by practitioners, we\nre-imagine the topic by creating a novel framework to produce visual forecasts,\nsimilar to the way humans intuitively do. In this work, we leverage advances in\ndeep learning to extend the field of time series forecasting to a visual\nsetting. We capture input data as an image and train a model to produce the\nsubsequent image. This approach results in predicting distributions as opposed\nto pointwise values. We examine various synthetic and real datasets with\ndiverse degrees of complexity. Our experiments show that visual forecasting is\neffective for cyclic data but somewhat less for irregular data such as stock\nprice. Importantly, when using image-based evaluation metrics, we find the\nproposed visual forecasting method to outperform various numerical baselines,\nincluding ARIMA and a numerical variation of our method. We demonstrate the\nbenefits of incorporating vision-based approaches in forecasting tasks -- both\nfor the quality of the forecasts produced, as well as the metrics that can be\nused to evaluate them.\n",
+      "similarity": 0.0353540421188689,
+      "distance": 27.285308837890625,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_83553",
+      "title": "RECOWNs: Probabilistic Circuits for Trustworthy Time Series Forecasting",
+      "abstract": "  Time series forecasting is a relevant task that is performed in several\nreal-world scenarios such as product sales analysis and prediction of energy\ndemand. Given their accuracy performance, currently, Recurrent Neural Networks\n(RNNs) are the models of choice for this task. Despite their success in time\nseries forecasting, less attention has been paid to make the RNNs trustworthy.\nFor example, RNNs can not naturally provide an uncertainty measure to their\npredictions. This could be extremely useful in practice in several cases e.g.\nto detect when a prediction might be completely wrong due to an unusual pattern\nin the time series. Whittle Sum-Product Networks (WSPNs), prominent deep\ntractable probabilistic circuits (PCs) for time series, can assist an RNN with\nproviding meaningful probabilities as uncertainty measure. With this aim, we\npropose RECOWN, a novel architecture that employs RNNs and a discriminant\nvariant of WSPNs called Conditional WSPNs (CWSPNs). We also formulate a\nLog-Likelihood Ratio Score as better estimation of uncertainty that is tailored\nto time series and Whittle likelihoods. In our experiments, we show that\nRECOWNs are accurate and trustworthy time series predictors, able to \"know when\nthey do not know\".\n",
+      "similarity": 0.03530144338604274,
+      "distance": 27.32745361328125,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_86671",
+      "title": "Deep Autoregressive Models with Spectral Attention",
+      "abstract": "  Time series forecasting is an important problem across many domains, playing\na crucial role in multiple real-world applications. In this paper, we propose a\nforecasting architecture that combines deep autoregressive models with a\nSpectral Attention (SA) module, which merges global and local frequency domain\ninformation in the model's embedded space. By characterizing in the spectral\ndomain the embedding of the time series as occurrences of a random process, our\nmethod can identify global trends and seasonality patterns. Two spectral\nattention models, global and local to the time series, integrate this\ninformation within the forecast and perform spectral filtering to remove time\nseries's noise. The proposed architecture has a number of useful properties: it\ncan be effectively incorporated into well-know forecast architectures,\nrequiring a low number of parameters and producing interpretable results that\nimprove forecasting accuracy. We test the Spectral Attention Autoregressive\nModel (SAAM) on several well-know forecast datasets, consistently demonstrating\nthat our model compares favorably to state-of-the-art approaches.\n",
+      "similarity": 0.03529561375818565,
+      "distance": 27.33213233947754,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_44990",
+      "title": "Financial Time Series Forecasting with Deep Learning : A Systematic\n  Literature Review: 2005-2019",
+      "abstract": "  Financial time series forecasting is, without a doubt, the top choice of\ncomputational intelligence for finance researchers from both academia and\nfinancial industry due to its broad implementation areas and substantial\nimpact. Machine Learning (ML) researchers came up with various models and a\nvast number of studies have been published accordingly. As such, a significant\namount of surveys exist covering ML for financial time series forecasting\nstudies. Lately, Deep Learning (DL) models started appearing within the field,\nwith results that significantly outperform traditional ML counterparts. Even\nthough there is a growing interest in developing models for financial time\nseries forecasting research, there is a lack of review papers that were solely\nfocused on DL for finance. Hence, our motivation in this paper is to provide a\ncomprehensive literature review on DL studies for financial time series\nforecasting implementations. We not only categorized the studies according to\ntheir intended forecasting implementation areas, such as index, forex,\ncommodity forecasting, but also grouped them based on their DL model choices,\nsuch as Convolutional Neural Networks (CNNs), Deep Belief Networks (DBNs),\nLong-Short Term Memory (LSTM). We also tried to envision the future for the\nfield by highlighting the possible setbacks and opportunities, so the\ninterested researchers can benefit.\n",
+      "similarity": 0.03526913495270108,
+      "distance": 27.353403091430664,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_94237",
+      "title": "MixSeq: Connecting Macroscopic Time Series Forecasting with Microscopic\n  Time Series Data",
+      "abstract": "  Time series forecasting is widely used in business intelligence, e.g.,\nforecast stock market price, sales, and help the analysis of data trend. Most\ntime series of interest are macroscopic time series that are aggregated from\nmicroscopic data. However, instead of directly modeling the macroscopic time\nseries, rare literature studied the forecasting of macroscopic time series by\nleveraging data on the microscopic level. In this paper, we assume that the\nmicroscopic time series follow some unknown mixture probabilistic\ndistributions. We theoretically show that as we identify the ground truth\nlatent mixture components, the estimation of time series from each component\ncould be improved because of lower variance, thus benefitting the estimation of\nmacroscopic time series as well. Inspired by the power of Seq2seq and its\nvariants on the modeling of time series data, we propose Mixture of Seq2seq\n(MixSeq), an end2end mixture model to cluster microscopic time series, where\nall the components come from a family of Seq2seq models parameterized by\ndifferent parameters. Extensive experiments on both synthetic and real-world\ndata show the superiority of our approach.\n",
+      "similarity": 0.03518330296302132,
+      "distance": 27.42257308959961,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_109882",
+      "title": "Analytics of Business Time Series Using Machine Learning and Bayesian\n  Inference",
+      "abstract": "  In the survey we consider the case studies on sales time series forecasting,\nthe deep learning approach for forecasting non-stationary time series using\ntime trend correction, dynamic price and supply optimization using Q-learning,\nBitcoin price modeling, COVID-19 spread impact on stock market, using social\nnetworks signals in analytics. The use of machine learning and Bayesian\ninference in predictive analytics has been analyzed.\n",
+      "similarity": 0.03518074378209905,
+      "distance": 27.424640655517578,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_115599",
+      "title": "Analytics of Business Time Series Using Machine Learning and Bayesian Inference",
+      "abstract": "In the survey we consider the case studies on sales time series forecasting,\nthe deep learning approach for forecasting non-stationary time series using\ntime trend correction, dynamic price and supply optimization using Q-learning,\nBitcoin price modeling, COVID-19 spread impact on stock market, using social\nnetworks signals in analytics. The use of machine learning and Bayesian\ninference in predictive analytics has been analyzed.",
+      "similarity": 0.03518074378209905,
+      "distance": 27.424640655517578,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_15448",
+      "title": "Forecasting Across Time Series Databases using Recurrent Neural Networks\n  on Groups of Similar Series: A Clustering Approach",
+      "abstract": "  With the advent of Big Data, nowadays in many applications databases\ncontaining large quantities of similar time series are available. Forecasting\ntime series in these domains with traditional univariate forecasting procedures\nleaves great potentials for producing accurate forecasts untapped. Recurrent\nneural networks (RNNs), and in particular Long Short-Term Memory (LSTM)\nnetworks, have proven recently that they are able to outperform\nstate-of-the-art univariate time series forecasting methods in this context\nwhen trained across all available time series. However, if the time series\ndatabase is heterogeneous, accuracy may degenerate, so that on the way towards\nfully automatic forecasting methods in this space, a notion of similarity\nbetween the time series needs to be built into the methods. To this end, we\npresent a prediction model that can be used with different types of RNN models\non subgroups of similar time series, which are identified by time series\nclustering techniques. We assess our proposed methodology using LSTM networks,\na widely popular RNN variant. Our method achieves competitive results on\nbenchmarking datasets under competition evaluation procedures. In particular,\nin terms of mean sMAPE accuracy, it consistently outperforms the baseline LSTM\nmodel and outperforms all other methods on the CIF2016 forecasting competition\ndataset.\n",
+      "similarity": 0.03515999606209761,
+      "distance": 27.44141387939453,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_90678",
+      "title": "TS-MULE: Local Interpretable Model-Agnostic Explanations for Time Series\n  Forecast Models",
+      "abstract": "  Time series forecasting is a demanding task ranging from weather to failure\nforecasting with black-box models achieving state-of-the-art performances.\nHowever, understanding and debugging are not guaranteed. We propose TS-MULE, a\nlocal surrogate model explanation method specialized for time series extending\nthe LIME approach. Our extended LIME works with various ways to segment and\nperturb the time series data. In our extension, we present six sampling\nsegmentation approaches for time series to improve the quality of surrogate\nattributions and demonstrate their performances on three deep learning model\narchitectures and three common multivariate time series datasets.\n",
+      "similarity": 0.03515704184575006,
+      "distance": 27.443803787231445,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_50869",
+      "title": "Temporal Attribute Prediction via Joint Modeling of Multi-Relational\n  Structure Evolution",
+      "abstract": "  Time series prediction is an important problem in machine learning. Previous\nmethods for time series prediction did not involve additional information. With\na lot of dynamic knowledge graphs available, we can use this additional\ninformation to predict the time series better. Recently, there has been a focus\non the application of deep representation learning on dynamic graphs. These\nmethods predict the structure of the graph by reasoning over the interactions\nin the graph at previous time steps. In this paper, we propose a new framework\nto incorporate the information from dynamic knowledge graphs for time series\nprediction. We show that if the information contained in the graph and the time\nseries data are closely related, then this inter-dependence can be used to\npredict the time series with improved accuracy. Our framework, DArtNet, learns\na static embedding for every node in the graph as well as a dynamic embedding\nwhich is dependent on the dynamic attribute value (time-series). Then it\ncaptures the information from the neighborhood by taking a relation specific\nmean and encodes the history information using RNN. We jointly train the model\nlink prediction and attribute prediction. We evaluate our method on five\nspecially curated datasets for this problem and show a consistent improvement\nin time series prediction results. We release the data and code of model\nDArtNet for future research at https://github.com/INK-USC/DArtNet .\n",
+      "similarity": 0.03497343812308077,
+      "distance": 27.593128204345703,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_95335",
+      "title": "Learning from Multiple Time Series: A Deep Disentangled Approach to\n  Diversified Time Series Forecasting",
+      "abstract": "  Time series forecasting is a significant problem in many applications, e.g.,\nfinancial predictions and business optimization. Modern datasets can have\nmultiple correlated time series, which are often generated with global (shared)\nregularities and local (specific) dynamics. In this paper, we seek to tackle\nsuch forecasting problems with DeepDGL, a deep forecasting model that\ndisentangles dynamics into global and local temporal patterns. DeepDGL employs\nan encoder-decoder architecture, consisting of two encoders to learn global and\nlocal temporal patterns, respectively, and a decoder to make multi-step\nforecasting. Specifically, to model complicated global patterns, the vector\nquantization (VQ) module is introduced, allowing the global feature encoder to\nlearn a shared codebook among all time series. To model diversified and\nheterogenous local patterns, an adaptive parameter generation module enhanced\nby the contrastive multi-horizon coding (CMC) is proposed to generate the\nparameters of the local feature encoder for each individual time series, which\nmaximizes the mutual information between the series-specific context variable\nand the long/short-term representations of the corresponding time series. Our\nexperiments on several real-world datasets show that DeepDGL outperforms\nexisting state-of-the-art models.\n",
+      "similarity": 0.034760564639057676,
+      "distance": 27.768232345581055,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_80359",
+      "title": "Stochastic Recurrent Neural Network for Multistep Time Series\n  Forecasting",
+      "abstract": "  Time series forecasting based on deep architectures has been gaining\npopularity in recent years due to their ability to model complex non-linear\ntemporal dynamics. The recurrent neural network is one such model capable of\nhandling variable-length input and output. In this paper, we leverage recent\nadvances in deep generative models and the concept of state space models to\npropose a stochastic adaptation of the recurrent neural network for\nmultistep-ahead time series forecasting, which is trained with stochastic\ngradient variational Bayes. In our model design, the transition function of the\nrecurrent neural network, which determines the evolution of the hidden states,\nis stochastic rather than deterministic as in a regular recurrent neural\nnetwork; this is achieved by incorporating a latent random variable into the\ntransition process which captures the stochasticity of the temporal dynamics.\nOur model preserves the architectural workings of a recurrent neural network\nfor which all relevant information is encapsulated in its hidden states, and\nthis flexibility allows our model to be easily integrated into any deep\narchitecture for sequential modelling. We test our model on a wide range of\ndatasets from finance to healthcare; results show that the stochastic recurrent\nneural network consistently outperforms its deterministic counterpart.\n",
+      "similarity": 0.03460370720250774,
+      "distance": 27.898637771606445,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_81622",
+      "title": "Monash Time Series Forecasting Archive",
+      "abstract": "  Many businesses and industries nowadays rely on large quantities of time\nseries data making time series forecasting an important research area. Global\nforecasting models that are trained across sets of time series have shown a\nhuge potential in providing accurate forecasts compared with the traditional\nunivariate forecasting models that work on isolated series. However, there are\ncurrently no comprehensive time series archives for forecasting that contain\ndatasets of time series from similar sources available for the research\ncommunity to evaluate the performance of new global forecasting algorithms over\na wide variety of datasets. In this paper, we present such a comprehensive time\nseries forecasting archive containing 20 publicly available time series\ndatasets from varied domains, with different characteristics in terms of\nfrequency, series lengths, and inclusion of missing values. We also\ncharacterise the datasets, and identify similarities and differences among\nthem, by conducting a feature analysis. Furthermore, we present the performance\nof a set of standard baseline forecasting methods over all datasets across\neight error metrics, for the benefit of researchers using the archive to\nbenchmark their forecasting algorithms.\n",
+      "similarity": 0.03458105898688831,
+      "distance": 27.917564392089844,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_66720",
+      "title": "A Strong Baseline for Weekly Time Series Forecasting",
+      "abstract": "  Many businesses and industries require accurate forecasts for weekly time\nseries nowadays. The forecasting literature however does not currently provide\neasy-to-use, automatic, reproducible and accurate approaches dedicated to this\ntask. We propose a forecasting method that can be used as a strong baseline in\nthis domain, leveraging state-of-the-art forecasting techniques, forecast\ncombination, and global modelling. Our approach uses four base forecasting\nmodels specifically suitable for forecasting weekly data: a global Recurrent\nNeural Network model, Theta, Trigonometric Box-Cox ARMA Trend Seasonal (TBATS),\nand Dynamic Harmonic Regression ARIMA (DHR-ARIMA). Those are then optimally\ncombined using a lasso regression stacking approach. We evaluate the\nperformance of our method against a set of state-of-the-art weekly forecasting\nmodels on six datasets. Across four evaluation metrics, we show that our method\nconsistently outperforms the benchmark methods by a considerable margin with\nstatistical significance. In particular, our model can produce the most\naccurate forecasts, in terms of mean sMAPE, for the M4 weekly dataset.\n",
+      "similarity": 0.03435666732830267,
+      "distance": 28.10643196105957,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_24701",
+      "title": "Deep Learning with Long Short-Term Memory for Time Series Prediction",
+      "abstract": "  Time series prediction can be generalized as a process that extracts useful\ninformation from historical records and then determines future values. Learning\nlong-range dependencies that are embedded in time series is often an obstacle\nfor most algorithms, whereas Long Short-Term Memory (LSTM) solutions, as a\nspecific kind of scheme in deep learning, promise to effectively overcome the\nproblem. In this article, we first give a brief introduction to the structure\nand forward propagation mechanism of the LSTM model. Then, aiming at reducing\nthe considerable computing cost of LSTM, we put forward the Random Connectivity\nLSTM (RCLSTM) model and test it by predicting traffic and user mobility in\ntelecommunication networks. Compared to LSTM, RCLSTM is formed via stochastic\nconnectivity between neurons, which achieves a significant breakthrough in the\narchitecture formation of neural networks. In this way, the RCLSTM model\nexhibits a certain level of sparsity, which leads to an appealing decrease in\nthe computational complexity and makes the RCLSTM model become more applicable\nin latency-stringent application scenarios. In the field of telecommunication\nnetworks, the prediction of traffic series and mobility traces could directly\nbenefit from this improvement as we further demonstrate that the prediction\naccuracy of RCLSTM is comparable to that of the conventional LSTM no matter how\nwe change the number of training samples or the length of input sequences.\n",
+      "similarity": 0.03424548506740532,
+      "distance": 28.200929641723633,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_106353",
+      "title": "Few-Shot Forecasting of Time-Series with Heterogeneous Channels",
+      "abstract": "  Learning complex time series forecasting models usually requires a large\namount of data, as each model is trained from scratch for each task/data set.\nLeveraging learning experience with similar datasets is a well-established\ntechnique for classification problems called few-shot classification. However,\nexisting approaches cannot be applied to time-series forecasting because i)\nmultivariate time-series datasets have different channels and ii) forecasting\nis principally different from classification. In this paper we formalize the\nproblem of few-shot forecasting of time-series with heterogeneous channels for\nthe first time. Extending recent work on heterogeneous attributes in vector\ndata, we develop a model composed of permutation-invariant deep set-blocks\nwhich incorporate a temporal embedding. We assemble the first meta-dataset of\n40 multivariate time-series datasets and show through experiments that our\nmodel provides a good generalization, outperforming baselines carried over from\nsimpler scenarios that either fail to learn across tasks or miss temporal\ninformation.\n",
+      "similarity": 0.0342451763849839,
+      "distance": 28.20119285583496,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_74232",
+      "title": "Learning Interpretable Deep State Space Model for Probabilistic Time\n  Series Forecasting",
+      "abstract": "  Probabilistic time series forecasting involves estimating the distribution of\nfuture based on its history, which is essential for risk management in\ndownstream decision-making. We propose a deep state space model for\nprobabilistic time series forecasting whereby the non-linear emission model and\ntransition model are parameterized by networks and the dependency is modeled by\nrecurrent neural nets. We take the automatic relevance determination (ARD) view\nand devise a network to exploit the exogenous variables in addition to time\nseries. In particular, our ARD network can incorporate the uncertainty of the\nexogenous variables and eventually helps identify useful exogenous variables\nand suppress those irrelevant for forecasting. The distribution of multi-step\nahead forecasts are approximated by Monte Carlo simulation. We show in\nexperiments that our model produces accurate and sharp probabilistic forecasts.\nThe estimated uncertainty of our forecasting also realistically increases over\ntime, in a spontaneous manner.\n",
+      "similarity": 0.034242532680879394,
+      "distance": 28.203447341918945,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_76216",
+      "title": "AutoAI-TS: AutoAI for Time Series Forecasting",
+      "abstract": "  A large number of time series forecasting models including traditional\nstatistical models, machine learning models and more recently deep learning\nhave been proposed in the literature. However, choosing the right model along\nwith good parameter values that performs well on a given data is still\nchallenging. Automatically providing a good set of models to users for a given\ndataset saves both time and effort from using trial-and-error approaches with a\nwide variety of available models along with parameter optimization. We present\nAutoAI for Time Series Forecasting (AutoAI-TS) that provides users with a zero\nconfiguration (zero-conf ) system to efficiently train, optimize and choose\nbest forecasting model among various classes of models for the given dataset.\nWith its flexible zero-conf design, AutoAI-TS automatically performs all the\ndata preparation, model creation, parameter optimization, training and model\nselection for users and provides a trained model that is ready to use. For\ngiven data, AutoAI-TS utilizes a wide variety of models including classical\nstatistical models, Machine Learning (ML) models, statistical-ML hybrid models\nand deep learning models along with various transformations to create\nforecasting pipelines. It then evaluates and ranks pipelines using the proposed\nT-Daub mechanism to choose the best pipeline. The paper describe in detail all\nthe technical aspects of AutoAI-TS along with extensive benchmarking on a\nvariety of real world data sets for various use-cases. Benchmark results show\nthat AutoAI-TS, with no manual configuration from the user, automatically\ntrains and selects pipelines that on average outperform existing\nstate-of-the-art time series forecasting toolkits.\n",
+      "similarity": 0.03420910561140046,
+      "distance": 28.231983184814453,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_13736",
+      "title": "Financial Series Prediction: Comparison Between Precision of Time Series\n  Models and Machine Learning Methods",
+      "abstract": "  Precise financial series predicting has long been a difficult problem because\nof unstableness and many noises within the series. Although Traditional time\nseries models like ARIMA and GARCH have been researched and proved to be\neffective in predicting, their performances are still far from satisfying.\nMachine Learning, as an emerging research field in recent years, has brought\nabout many incredible improvements in tasks such as regressing and classifying,\nand it's also promising to exploit the methodology in financial time series\npredicting. In this paper, the predicting precision of financial time series\nbetween traditional time series models and mainstream machine learning models\nincluding some state-of-the-art ones of deep learning are compared through\nexperiment using real stock index data from history. The result shows that\nmachine learning as a modern method far surpasses traditional models in\nprecision.\n",
+      "similarity": 0.03418250183564823,
+      "distance": 28.25473403930664,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_69746",
+      "title": "Two-Step Meta-Learning for Time-Series Forecasting Ensemble",
+      "abstract": "  Amounts of historical data collected increase and business intelligence\napplicability with automatic forecasting of time series are in high demand.\nWhile no single time series modeling method is universal to all types of\ndynamics, forecasting using an ensemble of several methods is often seen as a\ncompromise. Instead of fixing ensemble diversity and size, we propose to\npredict these aspects adaptively using meta-learning. Meta-learning here\nconsiders two separate random forest regression models, built on 390\ntime-series features, to rank 22 univariate forecasting methods and recommend\nensemble size. The forecasting ensemble is consequently formed from methods\nranked as the best, and forecasts are pooled using either simple or weighted\naverage (with a weight corresponding to reciprocal rank). The proposed approach\nwas tested on 12561 micro-economic time-series (expanded to 38633 for various\nforecasting horizons) of M4 competition where meta-learning outperformed Theta\nand Comb benchmarks by relative forecasting errors for all data types and\nhorizons. Best overall results were achieved by weighted pooling with a\nsymmetric mean absolute percentage error of 9.21% versus 11.05% obtained using\nthe Theta method.\n",
+      "similarity": 0.034129253820962546,
+      "distance": 28.300376892089844,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_91220",
+      "title": "Long-Range Transformers for Dynamic Spatiotemporal Forecasting",
+      "abstract": "  Multivariate Time Series Forecasting focuses on the prediction of future\nvalues based on historical context. State-of-the-art sequence-to-sequence\nmodels rely on neural attention between timesteps, which allows for temporal\nlearning but fails to consider distinct spatial relationships between\nvariables. In contrast, methods based on graph neural networks explicitly model\nvariable relationships. However, these methods often rely on predefined graphs\nand perform separate spatial and temporal updates without establishing direct\nconnections between each variable at every timestep. This paper addresses these\nproblems by translating multivariate forecasting into a spatiotemporal sequence\nformulation where each Transformer input token represents the value of a single\nvariable at a given time. Long-Range Transformers can then learn interactions\nbetween space, time, and value information jointly along this extended\nsequence. Our method, which we call Spacetimeformer, achieves competitive\nresults on benchmarks from traffic forecasting to electricity demand and\nweather prediction while learning fully-connected spatiotemporal relationships\npurely from data.\n",
+      "similarity": 0.03408474038769468,
+      "distance": 28.338642120361328,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_85966",
+      "title": "MegazordNet: combining statistical and machine learning standpoints for\n  time series forecasting",
+      "abstract": "  Forecasting financial time series is considered to be a difficult task due to\nthe chaotic feature of the series. Statistical approaches have shown solid\nresults in some specific problems such as predicting market direction and\nsingle-price of stocks; however, with the recent advances in deep learning and\nbig data techniques, new promising options have arises to tackle financial time\nseries forecasting. Moreover, recent literature has shown that employing a\ncombination of statistics and machine learning may improve accuracy in the\nforecasts in comparison to single solutions. Taking into consideration the\nmentioned aspects, in this work, we proposed the MegazordNet, a framework that\nexplores statistical features within a financial series combined with a\nstructured deep learning model for time series forecasting. We evaluated our\napproach predicting the closing price of stocks in the S&P 500 using different\nmetrics, and we were able to beat single statistical and machine learning\nmethods.\n",
+      "similarity": 0.03406464074333437,
+      "distance": 28.355953216552734,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_53490",
+      "title": "Deep Learning for Time Series Forecasting: Tutorial and Literature\n  Survey",
+      "abstract": "  Deep learning based forecasting methods have become the methods of choice in\nmany applications of time series prediction or forecasting often outperforming\nother approaches. Consequently, over the last years, these methods are now\nubiquitous in large-scale industrial forecasting applications and have\nconsistently ranked among the best entries in forecasting competitions (e.g.,\nM4 and M5). This practical success has further increased the academic interest\nto understand and improve deep forecasting methods. In this article we provide\nan introduction and overview of the field: We present important building blocks\nfor deep forecasting in some depth; using these building blocks, we then survey\nthe breadth of the recent deep forecasting literature.\n",
+      "similarity": 0.03404290244105469,
+      "distance": 28.374698638916016,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_12984",
+      "title": "DeepAR: Probabilistic Forecasting with Autoregressive Recurrent Networks",
+      "abstract": "  Probabilistic forecasting, i.e. estimating the probability distribution of a\ntime series' future given its past, is a key enabler for optimizing business\nprocesses. In retail businesses, for example, forecasting demand is crucial for\nhaving the right inventory available at the right time at the right place. In\nthis paper we propose DeepAR, a methodology for producing accurate\nprobabilistic forecasts, based on training an auto regressive recurrent network\nmodel on a large number of related time series. We demonstrate how by applying\ndeep learning techniques to forecasting, one can overcome many of the\nchallenges faced by widely-used classical approaches to the problem. We show\nthrough extensive empirical evaluation on several real-world forecasting data\nsets accuracy improvements of around 15% compared to state-of-the-art methods.\n",
+      "similarity": 0.03400998072745271,
+      "distance": 28.403133392333984,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_39506",
+      "title": "LSTM-MSNet: Leveraging Forecasts on Sets of Related Time Series with\n  Multiple Seasonal Patterns",
+      "abstract": "  Generating forecasts for time series with multiple seasonal cycles is an\nimportant use-case for many industries nowadays. Accounting for the\nmulti-seasonal patterns becomes necessary to generate more accurate and\nmeaningful forecasts in these contexts. In this paper, we propose Long\nShort-Term Memory Multi-Seasonal Net (LSTM-MSNet), a decomposition based,\nunified prediction framework to forecast time series with multiple seasonal\npatterns. The current state of the art in this space are typically univariate\nmethods, in which the model parameters of each time series are estimated\nindependently. Consequently, these models are unable to include key patterns\nand structures that may be shared by a collection of time series. In contrast,\nLSTM-MSNet is a globally trained Long Short-Term Memory network (LSTM), where a\nsingle prediction model is built across all the available time series to\nexploit the cross series knowledge in a group of related time series.\nFurthermore, our methodology combines a series of state-of-the-art\nmultiseasonal decomposition techniques to supplement the LSTM learning\nprocedure. In our experiments, we are able to show that on datasets from\ndisparate data sources, like e.g. the popular M4 forecasting competition, a\ndecomposition step is beneficial, whereas in the common real-world situation of\nhomogeneous series from a single application, exogenous seasonal variables or\nno seasonal preprocessing at all are better choices. All options are readily\nincluded in the framework and allow us to achieve competitive results for both\ncases, outperforming many state-of-the-art multi-seasonal forecasting methods.\n",
+      "similarity": 0.033820242875283145,
+      "distance": 28.568090438842773,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_84676",
+      "title": "Time Series is a Special Sequence: Forecasting with Sample Convolution\n  and Interaction",
+      "abstract": "  Time series is a special type of sequence data, a set of observations\ncollected at even time intervals and ordered chronologically. Existing deep\nlearning techniques use generic sequence models (e.g., recurrent neural\nnetwork, Transformer model, or temporal convolutional network) for time series\nanalysis, which ignore some of its unique properties. In particular, three\ncomponents characterize time series: trend, seasonality, and irregular\ncomponents, and the former two components enable us to perform forecasting with\nreasonable accuracy. Other types of sequence data do not have such\ncharacteristics. Motivated by the above, in this paper, we propose a novel\nneural network architecture that conducts sample convolution and interaction\nfor temporal modeling and apply it for the time series forecasting problem,\nnamely \\textbf{SCINet}. Compared to conventional dilated causal convolution\narchitectures, the proposed downsample-convolve-interact architecture enables\nmulti-resolution analysis besides expanding the receptive field of the\nconvolution operation, which facilitates extracting temporal relation features\nwith enhanced predictability. Experimental results show that SCINet achieves\nsignificant prediction accuracy improvement over existing solutions across\nvarious real-world time series forecasting datasets.\n",
+      "similarity": 0.033669219797671804,
+      "distance": 28.70071792602539,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_5951",
+      "title": "Temporal Embedding in Convolutional Neural Networks for Robust Learning\n  of Abstract Snippets",
+      "abstract": "  The prediction of periodical time-series remains challenging due to various\ntypes of data distortions and misalignments. Here, we propose a novel model\ncalled Temporal embedding-enhanced convolutional neural Network (TeNet) to\nlearn repeatedly-occurring-yet-hidden structural elements in periodical\ntime-series, called abstract snippets, for predicting future changes. Our model\nuses convolutional neural networks and embeds a time-series with its potential\nneighbors in the temporal domain for aligning it to the dominant patterns in\nthe dataset. The model is robust to distortions and misalignments in the\ntemporal domain and demonstrates strong prediction power for periodical\ntime-series.\n  We conduct extensive experiments and discover that the proposed model shows\nsignificant and consistent advantages over existing methods on a variety of\ndata modalities ranging from human mobility to household power consumption\nrecords. Empirical results indicate that the model is robust to various factors\nsuch as number of samples, variance of data, numerical ranges of data etc. The\nexperiments also verify that the intuition behind the model can be generalized\nto multiple data types and applications and promises significant improvement in\nprediction performances across the datasets studied.\n",
+      "similarity": 0.033549493514554656,
+      "distance": 28.80670928955078,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_64573",
+      "title": "Explainable boosted linear regression for time series forecasting",
+      "abstract": "  Time series forecasting involves collecting and analyzing past observations\nto develop a model to extrapolate such observations into the future.\nForecasting of future events is important in many fields to support decision\nmaking as it contributes to reducing the future uncertainty. We propose\nexplainable boosted linear regression (EBLR) algorithm for time series\nforecasting, which is an iterative method that starts with a base model, and\nexplains the model's errors through regression trees. At each iteration, the\npath leading to highest error is added as a new variable to the base model. In\nthis regard, our approach can be considered as an improvement over general time\nseries models since it enables incorporating nonlinear features by residuals\nexplanation. More importantly, use of the single rule that contributes to the\nerror most allows for interpretable results. The proposed approach extends to\nprobabilistic forecasting through generating prediction intervals based on the\nempirical error distribution. We conduct a detailed numerical study with EBLR\nand compare against various other approaches. We observe that EBLR\nsubstantially improves the base model performance through extracted features,\nand provide a comparable performance to other well established approaches. The\ninterpretability of the model predictions and high predictive accuracy of EBLR\nmakes it a promising method for time series forecasting.\n",
+      "similarity": 0.03344239729367441,
+      "distance": 28.902162551879883,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_29723",
+      "title": "Financial series prediction using Attention LSTM",
+      "abstract": "  Financial time series prediction, especially with machine learning\ntechniques, is an extensive field of study. In recent times, deep learning\nmethods (especially time series analysis) have performed outstandingly for\nvarious industrial problems, with better prediction than machine learning\nmethods. Moreover, many researchers have used deep learning methods to predict\nfinancial time series with various models in recent years. In this paper, we\nwill compare various deep learning models, such as multilayer perceptron (MLP),\none-dimensional convolutional neural networks (1D CNN), stacked long short-term\nmemory (stacked LSTM), attention networks, and weighted attention networks for\nfinancial time series prediction. In particular, attention LSTM is not only\nused for prediction, but also for visualizing intermediate outputs to analyze\nthe reason of prediction; therefore, we will show an example for understanding\nthe model prediction intuitively with attention vectors. In addition, we focus\non time and factors, which lead to an easy understanding of why certain trends\nare predicted when accessing a given time series table. We also modify the loss\nfunctions of the attention models with weighted categorical cross entropy; our\nproposed model produces a 0.76 hit ratio, which is superior to those of other\nmethods for predicting the trends of the KOSPI 200.\n",
+      "similarity": 0.03344076123451599,
+      "distance": 28.90362548828125,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_20459",
+      "title": "Hierarchical Attention-Based Recurrent Highway Networks for Time Series\n  Prediction",
+      "abstract": "  Time series prediction has been studied in a variety of domains. However, it\nis still challenging to predict future series given historical observations and\npast exogenous data. Existing methods either fail to consider the interactions\namong different components of exogenous variables which may affect the\nprediction accuracy, or cannot model the correlations between exogenous data\nand target data. Besides, the inherent temporal dynamics of exogenous data are\nalso related to the target series prediction, and thus should be considered as\nwell. To address these issues, we propose an end-to-end deep learning model,\ni.e., Hierarchical attention-based Recurrent Highway Network (HRHN), which\nincorporates spatio-temporal feature extraction of exogenous variables and\ntemporal dynamics modeling of target variables into a single framework.\nMoreover, by introducing the hierarchical attention mechanism, HRHN can\nadaptively select the relevant exogenous features in different semantic levels.\nWe carry out comprehensive empirical evaluations with various methods over\nseveral datasets, and show that HRHN outperforms the state of the arts in time\nseries prediction, especially in capturing sudden changes and sudden\noscillations of time series.\n",
+      "similarity": 0.03339602689655142,
+      "distance": 28.943681716918945,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_66734",
+      "title": "Improved Predictive Deep Temporal Neural Networks with Trend Filtering",
+      "abstract": "  Forecasting with multivariate time series, which aims to predict future\nvalues given previous and current several univariate time series data, has been\nstudied for decades, with one example being ARIMA. Because it is difficult to\nmeasure the extent to which noise is mixed with informative signals within\nrapidly fluctuating financial time series data, designing a good predictive\nmodel is not a simple task. Recently, many researchers have become interested\nin recurrent neural networks and attention-based neural networks, applying them\nin financial forecasting. There have been many attempts to utilize these\nmethods for the capturing of long-term temporal dependencies and to select more\nimportant features in multivariate time series data in order to make accurate\npredictions. In this paper, we propose a new prediction framework based on deep\nneural networks and a trend filtering, which converts noisy time series data\ninto a piecewise linear fashion. We reveal that the predictive performance of\ndeep temporal neural networks improves when the training data is temporally\nprocessed by a trend filtering. To verify the effect of our framework, three\ndeep temporal neural networks, state of the art models for predictions in time\nseries finance data, are used and compared with models that contain trend\nfiltering as an input feature. Extensive experiments on real-world multivariate\ntime series data show that the proposed method is effective and significantly\nbetter than existing baseline methods.\n",
+      "similarity": 0.033382041795043706,
+      "distance": 28.956226348876953,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_38542",
+      "title": "Quantile Convolutional Neural Networks for Value at Risk Forecasting",
+      "abstract": "  This article presents a new method for forecasting Value at Risk.\nConvolutional neural networks can do time series forecasting, since they can\nlearn local patterns in time. A simple modification enables them to forecast\nnot the mean, but arbitrary quantiles of the distribution, and thus allows them\nto be applied to VaR-forecasting. The proposed model can learn from the price\nhistory of different assets, and it seems to produce fairly accurate forecasts.\n",
+      "similarity": 0.03335100262354927,
+      "distance": 28.984106063842773,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_76776",
+      "title": "Variance Reduced Training with Stratified Sampling for Forecasting\n  Models",
+      "abstract": "  In large-scale time series forecasting, one often encounters the situation\nwhere the temporal patterns of time series, while drifting over time, differ\nfrom one another in the same dataset. In this paper, we provably show under\nsuch heterogeneity, training a forecasting model with commonly used stochastic\noptimizers (e.g. SGD) potentially suffers large variance on gradient\nestimation, and thus incurs long-time training. We show that this issue can be\nefficiently alleviated via stratification, which allows the optimizer to sample\nfrom pre-grouped time series strata. For better trading-off gradient variance\nand computation complexity, we further propose SCott (Stochastic Stratified\nControl Variate Gradient Descent), a variance reduced SGD-style optimizer that\nutilizes stratified sampling via control variate. In theory, we provide the\nconvergence guarantee of SCott on smooth non-convex objectives. Empirically, we\nevaluate SCott and other baseline optimizers on both synthetic and real-world\ntime series forecasting problems, and demonstrate SCott converges faster with\nrespect to both iterations and wall clock time.\n",
+      "similarity": 0.03324218522883327,
+      "distance": 29.082258224487305,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_40120",
+      "title": "Timage -- A Robust Time Series Classification Pipeline",
+      "abstract": "  Time series are series of values ordered by time. This kind of data can be\nfound in many real world settings. Classifying time series is a difficult task\nand an active area of research. This paper investigates the use of transfer\nlearning in Deep Neural Networks and a 2D representation of time series known\nas Recurrence Plots. In order to utilize the research done in the area of image\nclassification, where Deep Neural Networks have achieved very good results, we\nuse a Residual Neural Networks architecture known as ResNet. As preprocessing\nof time series is a major part of every time series classification pipeline,\nthe method proposed simplifies this step and requires only few parameters. For\nthe first time we propose a method for multi time series classification:\nTraining a single network to classify all datasets in the archive with one\nnetwork. We are among the first to evaluate the method on the latest 2018\nrelease of the UCR archive, a well established time series classification\nbenchmarking dataset.\n",
+      "similarity": 0.03320393024975779,
+      "distance": 29.11691665649414,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_40011",
+      "title": "Self-boosted Time-series Forecasting with Multi-task and Multi-view\n  Learning",
+      "abstract": "  A robust model for time series forecasting is highly important in many\ndomains, including but not limited to financial forecast, air temperature and\nelectricity consumption. To improve forecasting performance, traditional\napproaches usually require additional feature sets. However, adding more\nfeature sets from different sources of data is not always feasible due to its\naccessibility limitation. In this paper, we propose a novel self-boosted\nmechanism in which the original time series is decomposed into multiple time\nseries. These time series played the role of additional features in which the\nclosely related time series group is used to feed into multi-task learning\nmodel, and the loosely related group is fed into multi-view learning part to\nutilize its complementary information. We use three real-world datasets to\nvalidate our model and show the superiority of our proposed method over\nexisting state-of-the-art baseline methods.\n",
+      "similarity": 0.033146342713969344,
+      "distance": 29.169240951538086,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_61629",
+      "title": "FC-GAGA: Fully Connected Gated Graph Architecture for Spatio-Temporal\n  Traffic Forecasting",
+      "abstract": "  Forecasting of multivariate time-series is an important problem that has\napplications in traffic management, cellular network configuration, and\nquantitative finance. A special case of the problem arises when there is a\ngraph available that captures the relationships between the time-series. In\nthis paper we propose a novel learning architecture that achieves performance\ncompetitive with or better than the best existing algorithms, without requiring\nknowledge of the graph. The key element of our proposed architecture is the\nlearnable fully connected hard graph gating mechanism that enables the use of\nthe state-of-the-art and highly computationally efficient fully connected\ntime-series forecasting architecture in traffic forecasting applications.\nExperimental results for two public traffic network datasets illustrate the\nvalue of our approach, and ablation studies confirm the importance of each\nelement of the architecture. The code is available here:\nhttps://github.com/boreshkinai/fc-gaga.\n",
+      "similarity": 0.03314599694920878,
+      "distance": 29.1695556640625,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_63596",
+      "title": "LAVARNET: Neural Network Modeling of Causal Variable Relationships for\n  Multivariate Time Series Forecasting",
+      "abstract": "  Multivariate time series forecasting is of great importance to many\nscientific disciplines and industrial sectors. The evolution of a multivariate\ntime series depends on the dynamics of its variables and the connectivity\nnetwork of causal interrelationships among them. Most of the existing time\nseries models do not account for the causal effects among the system's\nvariables and even if they do they rely just on determining the\nbetween-variables causality network. Knowing the structure of such a complex\nnetwork and even more specifically knowing the exact lagged variables that\ncontribute to the underlying process is crucial for the task of multivariate\ntime series forecasting. The latter is a rather unexplored source of\ninformation to leverage. In this direction, here a novel neural network-based\narchitecture is proposed, termed LAgged VAriable Representation NETwork\n(LAVARNET), which intrinsically estimates the importance of lagged variables\nand combines high dimensional latent representations of them to predict future\nvalues of time series. Our model is compared with other baseline and state of\nthe art neural network architectures on one simulated data set and four real\ndata sets from meteorology, music, solar activity, and finance areas. The\nproposed architecture outperforms the competitive architectures in most of the\nexperiments.\n",
+      "similarity": 0.03313715620440614,
+      "distance": 29.17760467529297,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_30019",
+      "title": "GRATIS: GeneRAting TIme Series with diverse and controllable\n  characteristics",
+      "abstract": "  The explosion of time series data in recent years has brought a flourish of\nnew time series analysis methods, for forecasting, clustering, classification\nand other tasks. The evaluation of these new methods requires either collecting\nor simulating a diverse set of time series benchmarking data to enable reliable\ncomparisons against alternative approaches. We propose GeneRAting TIme Series\nwith diverse and controllable characteristics, named GRATIS, with the use of\nmixture autoregressive (MAR) models. We simulate sets of time series using MAR\nmodels and investigate the diversity and coverage of the generated time series\nin a time series feature space. By tuning the parameters of the MAR models,\nGRATIS is also able to efficiently generate new time series with controllable\nfeatures. In general, as a costless surrogate to the traditional data\ncollection approach, GRATIS can be used as an evaluation tool for tasks such as\ntime series forecasting and classification. We illustrate the usefulness of our\ntime series generation process through a time series forecasting application.\n",
+      "similarity": 0.03303165037538372,
+      "distance": 29.27399444580078,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_32602",
+      "title": "Think Globally, Act Locally: A Deep Neural Network Approach to\n  High-Dimensional Time Series Forecasting",
+      "abstract": "  Forecasting high-dimensional time series plays a crucial role in many\napplications such as demand forecasting and financial predictions. Modern\ndatasets can have millions of correlated time-series that evolve together, i.e\nthey are extremely high dimensional (one dimension for each individual\ntime-series). There is a need for exploiting global patterns and coupling them\nwith local calibration for better prediction. However, most recent deep\nlearning approaches in the literature are one-dimensional, i.e, even though\nthey are trained on the whole dataset, during prediction, the future forecast\nfor a single dimension mainly depends on past values from the same dimension.\nIn this paper, we seek to correct this deficiency and propose DeepGLO, a deep\nforecasting model which thinks globally and acts locally. In particular,\nDeepGLO is a hybrid model that combines a global matrix factorization model\nregularized by a temporal convolution network, along with another temporal\nnetwork that can capture local properties of each time-series and associated\ncovariates. Our model can be trained effectively on high-dimensional but\ndiverse time series, where different time series can have vastly different\nscales, without a priori normalization or rescaling. Empirical results\ndemonstrate that DeepGLO can outperform state-of-the-art approaches; for\nexample, we see more than 25% improvement in WAPE over other methods on a\npublic dataset that contains more than 100K-dimensional time series.\n",
+      "similarity": 0.03301638848111628,
+      "distance": 29.287988662719727,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_49357",
+      "title": "Conditional Mutual information-based Contrastive Loss for Financial Time\n  Series Forecasting",
+      "abstract": "  We present a representation learning framework for financial time series\nforecasting. One challenge of using deep learning models for finance\nforecasting is the shortage of available training data when using small\ndatasets. Direct trend classification using deep neural networks trained on\nsmall datasets is susceptible to the overfitting problem. In this paper, we\npropose to first learn compact representations from time series data, then use\nthe learned representations to train a simpler model for predicting time series\nmovements. We consider a class-conditioned latent variable model. We train an\nencoder network to maximize the mutual information between the latent variables\nand the trend information conditioned on the encoded observed variables. We\nshow that conditional mutual information maximization can be approximated by a\ncontrastive loss. Then, the problem is transformed into a classification task\nof determining whether two encoded representations are sampled from the same\nclass or not. This is equivalent to performing pairwise comparisons of the\ntraining datapoints, and thus, improves the generalization ability of the\nencoder network. We use deep autoregressive models as our encoder to capture\nlong-term dependencies of the sequence data. Empirical experiments indicate\nthat our proposed method has the potential to advance state-of-the-art\nperformance.\n",
+      "similarity": 0.03293609140097056,
+      "distance": 29.36182975769043,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_73902",
+      "title": "Temporal Latent Auto-Encoder: A Method for Probabilistic Multivariate\n  Time Series Forecasting",
+      "abstract": "  Probabilistic forecasting of high dimensional multivariate time series is a\nnotoriously challenging task, both in terms of computational burden and\ndistribution modeling. Most previous work either makes simple distribution\nassumptions or abandons modeling cross-series correlations. A promising line of\nwork exploits scalable matrix factorization for latent-space forecasting, but\nis limited to linear embeddings, unable to model distributions, and not\ntrainable end-to-end when using deep learning forecasting. We introduce a novel\ntemporal latent auto-encoder method which enables nonlinear factorization of\nmultivariate time series, learned end-to-end with a temporal deep learning\nlatent space forecast model. By imposing a probabilistic latent space model,\ncomplex distributions of the input series are modeled via the decoder.\nExtensive experiments demonstrate that our model achieves state-of-the-art\nperformance on many popular multivariate datasets, with gains sometimes as high\nas $50\\%$ for several standard metrics.\n",
+      "similarity": 0.03290663772138505,
+      "distance": 29.389005661010742,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_16061",
+      "title": "Long-Term Online Smoothing Prediction Using Expert Advice",
+      "abstract": "  For the prediction with experts' advice setting, we construct forecasting\nalgorithms that suffer loss not much more than any expert in the pool. In\ncontrast to the standard approach, we investigate the case of long-term\nforecasting of time series and consider two scenarios. In the first one, at\neach step $t$ the learner has to combine the point forecasts of the experts\nissued for the time interval $[t+1, t+d]$ ahead. Our approach implies that at\neach time step experts issue point forecasts for arbitrary many steps ahead and\nthen the learner (algorithm) combines these forecasts and the forecasts made\nearlier into one vector forecast for steps $[t+1,t+d]$. By combining past and\nthe current long-term forecasts we obtain a smoothing mechanism that protects\nour algorithm from temporary trend changes, noise and outliers. In the second\nscenario, at each step $t$ experts issue a prediction function, and the learner\nhas to combine these functions into the single one, which will be used for\nlong-term time-series prediction. For each scenario, we develop an algorithm\nfor combining experts forecasts and prove $O(\\ln T)$ adversarial regret upper\nbound for both algorithms.\n",
+      "similarity": 0.03289248366019223,
+      "distance": 29.402082443237305,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_83974",
+      "title": "RNN with Particle Flow for Probabilistic Spatio-temporal Forecasting",
+      "abstract": "  Spatio-temporal forecasting has numerous applications in analyzing wireless,\ntraffic, and financial networks. Many classical statistical models often fall\nshort in handling the complexity and high non-linearity present in time-series\ndata. Recent advances in deep learning allow for better modelling of spatial\nand temporal dependencies. While most of these models focus on obtaining\naccurate point forecasts, they do not characterize the prediction uncertainty.\nIn this work, we consider the time-series data as a random realization from a\nnonlinear state-space model and target Bayesian inference of the hidden states\nfor probabilistic forecasting. We use particle flow as the tool for\napproximating the posterior distribution of the states, as it is shown to be\nhighly effective in complex, high-dimensional settings. Thorough\nexperimentation on several real world time-series datasets demonstrates that\nour approach provides better characterization of uncertainty while maintaining\ncomparable accuracy to the state-of-the art point forecasting methods.\n",
+      "similarity": 0.03289246921506847,
+      "distance": 29.402095794677734,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_54311",
+      "title": "Multivariate Time Series Forecasting with Transfer Entropy Graph",
+      "abstract": "  Multivariate time series (MTS) forecasting is an essential problem in many\nfields. Accurate forecasting results can effectively help decision-making. To\ndate, many MTS forecasting methods have been proposed and widely applied.\nHowever, these methods assume that the predicted value of a single variable is\naffected by all other variables, which ignores the causal relationship among\nvariables. To address the above issue, we propose a novel end-to-end deep\nlearning model, termed graph neural network with Neural Granger Causality\n(CauGNN) in this paper. To characterize the causal information among variables,\nwe introduce the Neural Granger Causality graph in our model. Each variable is\nregarded as a graph node, and each edge represents the casual relationship\nbetween variables. In addition, convolutional neural network (CNN) filters with\ndifferent perception scales are used for time series feature extraction, which\nis used to generate the feature of each node. Finally, Graph Neural Network\n(GNN) is adopted to tackle the forecasting problem of graph structure generated\nby MTS. Three benchmark datasets from the real world are used to evaluate the\nproposed CauGNN. The comprehensive experiments show that the proposed method\nachieves state-of-the-art results in the MTS forecasting task.\n",
+      "similarity": 0.03288716045958271,
+      "distance": 29.40700340270996,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_86412",
+      "title": "Ensembles of Randomized NNs for Pattern-based Time Series Forecasting",
+      "abstract": "  In this work, we propose an ensemble forecasting approach based on randomized\nneural networks. Improved randomized learning streamlines the fitting abilities\nof individual learners by generating network parameters in accordance with the\ndata and target function features. A pattern-based representation of time\nseries makes the proposed approach suitable for forecasting time series with\nmultiple seasonality. We propose six strategies for controlling the diversity\nof ensemble members. Case studies conducted on four real-world forecasting\nproblems verified the effectiveness and superior performance of the proposed\nensemble forecasting approach. It outperformed statistical models as well as\nstate-of-the-art machine learning models in terms of forecasting accuracy. The\nproposed approach has several advantages: fast and easy training, simple\narchitecture, ease of implementation, high accuracy and the ability to deal\nwith nonstationarity and multiple seasonality in time series.\n",
+      "similarity": 0.03286722203492067,
+      "distance": 29.42544937133789,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_83914",
+      "title": "Deep Probabilistic Time Series Forecasting using Augmented Recurrent\n  Input for Dynamic Systems",
+      "abstract": "  The demand of probabilistic time series forecasting has been recently raised\nin various dynamic system scenarios, for example, system identification and\nprognostic and health management of machines. To this end, we combine the\nadvances in both deep generative models and state space model (SSM) to come up\nwith a novel, data-driven deep probabilistic sequence model. Specifically, we\nfollow the popular encoder-decoder generative structure to build the recurrent\nneural networks (RNN) assisted variational sequence model on an augmented\nrecurrent input space, which could induce rich stochastic sequence dependency.\nBesides, in order to alleviate the inconsistency issue of the posterior between\ntraining and predicting as well as improving the mining of dynamic patterns, we\n(i) propose using a lagged hybrid output as input for the posterior at next\ntime step, which brings training and predicting into alignment; and (ii)\nfurther devise a generalized auto-regressive strategy that encodes all the\nhistorical dependencies for the posterior. Thereafter, we first investigate the\nmethodological characteristics of the proposed deep probabilistic sequence\nmodel on toy cases, and then comprehensively demonstrate the superiority of our\nmodel against existing deep probabilistic SSM models through extensive\nnumerical experiments on eight system identification benchmarks from various\ndynamic systems. Finally, we apply our sequence model to a real-world\ncentrifugal compressor forecasting problem, and again verify its outstanding\nperformance by quantifying the time series predictive distribution.\n",
+      "similarity": 0.032791741220643746,
+      "distance": 29.4954833984375,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_62745",
+      "title": "Parallel Extraction of Long-term Trends and Short-term Fluctuation\n  Framework for Multivariate Time Series Forecasting",
+      "abstract": "  Multivariate time series forecasting is widely used in various fields.\nReasonable prediction results can assist people in planning and\ndecision-making, generate benefits and avoid risks. Normally, there are two\ncharacteristics of time series, that is, long-term trend and short-term\nfluctuation. For example, stock prices will have a long-term upward trend with\nthe market, but there may be a small decline in the short term. These two\ncharacteristics are often relatively independent of each other. However, the\nexisting prediction methods often do not distinguish between them, which\nreduces the accuracy of the prediction model. In this paper, a MTS forecasting\nframework that can capture the long-term trends and short-term fluctuations of\ntime series in parallel is proposed. This method uses the original time series\nand its first difference to characterize long-term trends and short-term\nfluctuations. Three prediction sub-networks are constructed to predict\nlong-term trends, short-term fluctuations and the final value to be predicted.\nIn the overall optimization goal, the idea of multi-task learning is used for\nreference, which is to make the prediction results of long-term trends and\nshort-term fluctuations as close to the real values as possible while requiring\nto approximate the values to be predicted. In this way, the proposed method\nuses more supervision information and can more accurately capture the changing\ntrend of the time series, thereby improving the forecasting performance.\n",
+      "similarity": 0.032681027615258894,
+      "distance": 29.598793029785156,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_18538",
+      "title": "Forecasting Economics and Financial Time Series: ARIMA vs. LSTM",
+      "abstract": "  Forecasting time series data is an important subject in economics, business,\nand finance. Traditionally, there are several techniques to effectively\nforecast the next lag of time series data such as univariate Autoregressive\n(AR), univariate Moving Average (MA), Simple Exponential Smoothing (SES), and\nmore notably Autoregressive Integrated Moving Average (ARIMA) with its many\nvariations. In particular, ARIMA model has demonstrated its outperformance in\nprecision and accuracy of predicting the next lags of time series. With the\nrecent advancement in computational power of computers and more importantly\ndeveloping more advanced machine learning algorithms and approaches such as\ndeep learning, new algorithms are developed to forecast time series data. The\nresearch question investigated in this article is that whether and how the\nnewly developed deep learning-based algorithms for forecasting time series\ndata, such as \"Long Short-Term Memory (LSTM)\", are superior to the traditional\nalgorithms. The empirical studies conducted and reported in this article show\nthat deep learning-based algorithms such as LSTM outperform traditional-based\nalgorithms such as ARIMA model. More specifically, the average reduction in\nerror rates obtained by LSTM is between 84 - 87 percent when compared to ARIMA\nindicating the superiority of LSTM to ARIMA. Furthermore, it was noticed that\nthe number of training times, known as \"epoch\" in deep learning, has no effect\non the performance of the trained forecast model and it exhibits a truly random\nbehavior.\n",
+      "similarity": 0.03267894171409367,
+      "distance": 29.600746154785156,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_100090",
+      "title": "Long Short-Term Memory Neural Network for Financial Time Series",
+      "abstract": "  Performance forecasting is an age-old problem in economics and finance.\nRecently, developments in machine learning and neural networks have given rise\nto non-linear time series models that provide modern and promising alternatives\nto traditional methods of analysis. In this paper, we present an ensemble of\nindependent and parallel long short-term memory (LSTM) neural networks for the\nprediction of stock price movement. LSTMs have been shown to be especially\nsuited for time series data due to their ability to incorporate past\ninformation, while neural network ensembles have been found to reduce\nvariability in results and improve generalization. A binary classification\nproblem based on the median of returns is used, and the ensemble's forecast\ndepends on a threshold value, which is the minimum number of LSTMs required to\nagree upon the result. The model is applied to the constituents of the smaller,\nless efficient Stockholm OMX30 instead of other major market indices such as\nthe DJIA and S&P500 commonly found in literature. With a straightforward\ntrading strategy, comparisons with a randomly chosen portfolio and a portfolio\ncontaining all the stocks in the index show that the portfolio resulting from\nthe LSTM ensemble provides better average daily returns and higher cumulative\nreturns over time. Moreover, the LSTM portfolio also exhibits less volatility,\nleading to higher risk-return ratios.\n",
+      "similarity": 0.03266440484004978,
+      "distance": 29.614364624023438,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_75683",
+      "title": "POLA: Online Time Series Prediction by Adaptive Learning Rates",
+      "abstract": "  Online prediction for streaming time series data has practical use for many\nreal-world applications where downstream decisions depend on accurate forecasts\nfor the future. Deployment in dynamic environments requires models to adapt\nquickly to changing data distributions without overfitting. We propose POLA\n(Predicting Online by Learning rate Adaptation) to automatically regulate the\nlearning rate of recurrent neural network models to adapt to changing time\nseries patterns across time. POLA meta-learns the learning rate of the\nstochastic gradient descent (SGD) algorithm by assimilating the prequential or\ninterleaved-test-then-train evaluation scheme for online prediction. We\nevaluate POLA on two real-world datasets across three commonly-used recurrent\nneural network models. POLA demonstrates overall comparable or better\npredictive performance over other online prediction methods.\n",
+      "similarity": 0.03262563193773371,
+      "distance": 29.650747299194336,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_39445",
+      "title": "Real Time Trajectory Prediction Using Deep Conditional Generative Models",
+      "abstract": "  Data driven methods for time series forecasting that quantify uncertainty\nopen new important possibilities for robot tasks with hard real time\nconstraints, allowing the robot system to make decisions that trade off between\nreaction time and accuracy in the predictions. Despite the recent advances in\ndeep learning, it is still challenging to make long term accurate predictions\nwith the low latency required by real time robotic systems. In this paper, we\npropose a deep conditional generative model for trajectory prediction that is\nlearned from a data set of collected trajectories. Our method uses encoder and\ndecoder deep networks that maps complete or partial trajectories to a Gaussian\ndistributed latent space and back, allowing for fast inference of the future\nvalues of a trajectory given previous observations. The encoder and decoder\nnetworks are trained using stochastic gradient variational Bayes. In the\nexperiments, we show that our model provides more accurate long term\npredictions with a lower latency that popular models for trajectory forecasting\nlike recurrent neural networks or physical models based on differential\nequations. Finally, we test our proposed approach in a robot table tennis\nscenario to evaluate the performance of the proposed method in a robotic task\nwith hard real time constraints.\n",
+      "similarity": 0.03256531146610301,
+      "distance": 29.707521438598633,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_58105",
+      "title": "Low-Rank Autoregressive Tensor Completion for Multivariate Time Series\n  Forecasting",
+      "abstract": "  Time series prediction has been a long-standing research topic and an\nessential application in many domains. Modern time series collected from sensor\nnetworks (e.g., energy consumption and traffic flow) are often large-scale and\nincomplete with considerable corruption and missing values, making it difficult\nto perform accurate predictions. In this paper, we propose a low-rank\nautoregressive tensor completion (LATC) framework to model multivariate time\nseries data. The key of LATC is to transform the original multivariate time\nseries matrix (e.g., sensor$\\times$time point) to a third-order tensor\nstructure (e.g., sensor$\\times$time of day$\\times$day) by introducing an\nadditional temporal dimension, which allows us to model the inherent rhythms\nand seasonality of time series as global patterns. With the tensor structure,\nwe can transform the time series prediction and missing data imputation\nproblems into a universal low-rank tensor completion problem. Besides\nminimizing tensor rank, we also integrate a novel autoregressive norm on the\noriginal matrix representation into the objective function. The two components\nserve different roles. The low-rank structure allows us to effectively capture\nthe global consistency and trends across all the three dimensions (i.e.,\nsimilarity among sensors, similarity of different days, and current time v.s.\nthe same time of historical days). The autoregressive norm can better model the\nlocal temporal trends. Our numerical experiments on three real-world data sets\ndemonstrate the superiority of the integration of global and local trends in\nLATC in both missing data imputation and rolling prediction tasks.\n",
+      "similarity": 0.032421088276487535,
+      "distance": 29.8441219329834,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_83504",
+      "title": "When in Doubt: Neural Non-Parametric Uncertainty Quantification for\n  Epidemic Forecasting",
+      "abstract": "  Accurate and trustworthy epidemic forecasting is an important problem that\nhas impact on public health planning and disease mitigation. Most existing\nepidemic forecasting models disregard uncertainty quantification, resulting in\nmis-calibrated predictions. Recent works in deep neural models for\nuncertainty-aware time-series forecasting also have several limitations; e.g.\nit is difficult to specify meaningful priors in Bayesian NNs, while methods\nlike deep ensembling are computationally expensive in practice. In this paper,\nwe fill this important gap. We model the forecasting task as a probabilistic\ngenerative process and propose a functional neural process model called EPIFNP,\nwhich directly models the probability density of the forecast value. EPIFNP\nleverages a dynamic stochastic correlation graph to model the correlations\nbetween sequences in a non-parametric way, and designs different stochastic\nlatent variables to capture functional uncertainty from different perspectives.\nOur extensive experiments in a real-time flu forecasting setting show that\nEPIFNP significantly outperforms previous state-of-the-art models in both\naccuracy and calibration metrics, up to 2.5x in accuracy and 2.4x in\ncalibration. Additionally, due to properties of its generative process,EPIFNP\nlearns the relations between the current season and similar patterns of\nhistorical seasons,enabling interpretable forecasts. Beyond epidemic\nforecasting, the EPIFNP can be of independent interest for advancing principled\nuncertainty quantification in deep sequential models for predictive analytics\n",
+      "similarity": 0.032384748762905785,
+      "distance": 29.878732681274414,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_72227",
+      "title": "Machine Learning Advances for Time Series Forecasting",
+      "abstract": "  In this paper we survey the most recent advances in supervised machine\nlearning and high-dimensional models for time series forecasting. We consider\nboth linear and nonlinear alternatives. Among the linear methods we pay special\nattention to penalized regressions and ensemble of models. The nonlinear\nmethods considered in the paper include shallow and deep neural networks, in\ntheir feed-forward and recurrent versions, and tree-based methods, such as\nrandom forests and boosted trees. We also consider ensemble and hybrid models\nby combining ingredients from different alternatives. Tests for superior\npredictive ability are briefly reviewed. Finally, we discuss application of\nmachine learning in economics and finance and provide an illustration with\nhigh-frequency financial data.\n",
+      "similarity": 0.03238156048106648,
+      "distance": 29.881772994995117,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_69092",
+      "title": "Hurricane Forecasting: A Novel Multimodal Machine Learning Framework",
+      "abstract": "  This paper describes a novel machine learning (ML) framework for tropical\ncyclone intensity and track forecasting, combining multiple ML techniques and\nutilizing diverse data sources. Our multimodal framework, called Hurricast,\nefficiently combines spatial-temporal data with statistical data by extracting\nfeatures with deep-learning encoder-decoder architectures and predicting with\ngradient-boosted trees. We evaluate our models in the North Atlantic and\nEastern Pacific basins on 2016-2019 for 24-hour lead time track and intensity\nforecasts and show they achieve comparable mean average error and skill to\ncurrent operational forecast models while computing in seconds. Furthermore,\nthe inclusion of Hurricast into an operational forecast consensus model could\nimprove over the National Hurricane Center's official forecast, thus\nhighlighting the complementary properties with existing approaches. In summary,\nour work demonstrates that utilizing machine learning techniques to combine\ndifferent data sources can lead to new opportunities in tropical cyclone\nforecasting.\n",
+      "similarity": 0.032352678555175166,
+      "distance": 29.90934181213379,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_27473",
+      "title": "Recurrent Neural Networks for Time Series Forecasting",
+      "abstract": "  Time series forecasting is difficult. It is difficult even for recurrent\nneural networks with their inherent ability to learn sequentiality. This\narticle presents a recurrent neural network based time series forecasting\nframework covering feature engineering, feature importances, point and interval\npredictions, and forecast evaluation. The description of the method is followed\nby an empirical study using both LSTM and GRU networks.\n",
+      "similarity": 0.032273415951804094,
+      "distance": 29.985254287719727,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_77582",
+      "title": "Hierarchical forecasting with a top-down alignment of independent level\n  forecasts",
+      "abstract": "  Hierarchical forecasting with intermittent time series is a challenge in both\nresearch and empirical studies. Extensive research focuses on improving the\naccuracy of each hierarchy, especially the intermittent time series at bottom\nlevels. Then hierarchical reconciliation could be used to improve the overall\nperformance further. In this paper, we present a\n\\emph{hierarchical-forecasting-with-alignment} approach that treats the bottom\nlevel forecasts as mutable to ensure higher forecasting accuracy on the upper\nlevels of the hierarchy. We employ a pure deep learning forecasting approach\nN-BEATS for continuous time series at the top levels and a widely used\ntree-based algorithm LightGBM for the intermittent time series at the bottom\nlevel. The \\emph{hierarchical-forecasting-with-alignment} approach is a simple\nyet effective variant of the bottom-up method, accounting for biases that are\ndifficult to observe at the bottom level. It allows suboptimal forecasts at the\nlower level to retain a higher overall performance. The approach in this\nempirical study was developed by the first author during the M5 Forecasting\nAccuracy competition, ranking second place. The method is also business\norientated and could benefit for business strategic planning.\n",
+      "similarity": 0.032210350258561095,
+      "distance": 30.045921325683594,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_87358",
+      "title": "A Framework for Imbalanced Time-series Forecasting",
+      "abstract": "  Time-series forecasting plays an important role in many domains. Boosted by\nthe advances in Deep Learning algorithms, it has for instance been used to\npredict wind power for eolic energy production, stock market fluctuations, or\nmotor overheating. In some of these tasks, we are interested in predicting\naccurately some particular moments which often are underrepresented in the\ndataset, resulting in a problem known as imbalanced regression. In the\nliterature, while recognized as a challenging problem, limited attention has\nbeen devoted on how to handle the problem in a practical setting. In this\npaper, we put forward a general approach to analyze time-series forecasting\nproblems focusing on those underrepresented moments to reduce imbalances. Our\napproach has been developed based on a case study in a large industrial\ncompany, which we use to exemplify the approach.\n",
+      "similarity": 0.03220471339636789,
+      "distance": 30.051355361938477,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_74278",
+      "title": "Spatio-temporal Weather Forecasting and Attention Mechanism on\n  Convolutional LSTMs",
+      "abstract": "  Numerical weather forecasting on high-resolution physical models consume\nhours of computations on supercomputers. Application of deep learning and\nmachine learning methods in forecasting revealed new solutions in this area. In\nthis paper, we forecast high-resolution numeric weather data using both input\nweather data and observations by providing a novel deep learning architecture.\nWe formulate the problem as spatio-temporal prediction. Our model is composed\nof Convolutional Long-short Term Memory, and Convolutional Neural Network units\nwith encoder-decoder structure. We enhance the short-long term performance and\ninterpretability with an attention and a context matcher mechanism. We perform\nexperiments on high-scale, real-life, benchmark numerical weather dataset, ERA5\nhourly data on pressure levels, and forecast the temperature. The results show\nsignificant improvements in capturing both spatial and temporal correlations\nwith attention matrices focusing on different parts of the input series. Our\nmodel obtains the best validation and the best test score among the baseline\nmodels, including ConvLSTM forecasting network and U-Net. We provide\nqualitative and quantitative results and show that our model forecasts 10 time\nsteps with 3 hour frequency with an average of 2 degrees error. Our code and\nthe data are publicly available.\n",
+      "similarity": 0.03217359484606856,
+      "distance": 30.081388473510742,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_79409",
+      "title": "The World as a Graph: Improving El Ni\\~no Forecasts with Graph Neural\n  Networks",
+      "abstract": "  Deep learning-based models have recently outperformed state-of-the-art\nseasonal forecasting models, such as for predicting El Ni\\~no-Southern\nOscillation (ENSO). However, current deep learning models are based on\nconvolutional neural networks which are difficult to interpret and can fail to\nmodel large-scale atmospheric patterns. In comparison, graph neural networks\n(GNNs) are capable of modeling large-scale spatial dependencies and are more\ninterpretable due to the explicit modeling of information flow through edge\nconnections. We propose the first application of graph neural networks to\nseasonal forecasting. We design a novel graph connectivity learning module that\nenables our GNN model to learn large-scale spatial interactions jointly with\nthe actual ENSO forecasting task. Our model, \\graphino, outperforms\nstate-of-the-art deep learning-based models for forecasts up to six months\nahead. Additionally, we show that our model is more interpretable as it learns\nsensible connectivity structures that correlate with the ENSO anomaly pattern.\n",
+      "similarity": 0.03212492722247637,
+      "distance": 30.128475189208984,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_15493",
+      "title": "Deep Learning in Multiple Multistep Time Series Prediction",
+      "abstract": "  The project aims to research on combining deep learning specifically\nLong-Short Memory (LSTM) and basic statistics in multiple multistep time series\nprediction. LSTM can dive into all the pages and learn the general trends of\nvariation in a large scope, while the well selected medians for each page can\nkeep the special seasonality of different pages so that the future trend will\nnot fluctuate too much from the reality. A recent Kaggle competition on 145K\nWeb Traffic Time Series Forecasting [1] is used to thoroughly illustrate and\ntest this idea.\n",
+      "similarity": 0.032078628273488466,
+      "distance": 30.173402786254883,
+      "rank": 100
+    }
+  ]
+}

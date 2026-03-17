@@ -1,0 +1,806 @@
+{
+  "topic": "transformer attention mechanism optimization",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_88463",
+      "title": "Adaptive Multi-Resolution Attention with Linear Complexity",
+      "abstract": "  Transformers have improved the state-of-the-art across numerous tasks in\nsequence modeling. Besides the quadratic computational and memory complexity\nw.r.t the sequence length, the self-attention mechanism only processes\ninformation at the same scale, i.e., all attention heads are in the same\nresolution, resulting in the limited power of the Transformer. To remedy this,\nwe propose a novel and efficient structure named Adaptive Multi-Resolution\nAttention (AdaMRA for short), which scales linearly to sequence length in terms\nof time and space. Specifically, we leverage a multi-resolution multi-head\nattention mechanism, enabling attention heads to capture long-range contextual\ninformation in a coarse-to-fine fashion. Moreover, to capture the potential\nrelations between query representation and clues of different attention\ngranularities, we leave the decision of which resolution of attention to use to\nquery, which further improves the model's capacity compared to vanilla\nTransformer. In an effort to reduce complexity, we adopt kernel attention\nwithout degrading the performance. Extensive experiments on several benchmarks\ndemonstrate the effectiveness and efficiency of our model by achieving a\nstate-of-the-art performance-efficiency-memory trade-off. To facilitate AdaMRA\nutilization by the scientific community, the code implementation will be made\npublicly available.\n",
+      "similarity": 0.03750636685686161,
+      "distance": 25.662139892578125,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_35219",
+      "title": "A Multiscale Visualization of Attention in the Transformer Model",
+      "abstract": "  The Transformer is a sequence model that forgoes traditional recurrent\narchitectures in favor of a fully attention-based approach. Besides improving\nperformance, an advantage of using attention is that it can also help to\ninterpret a model by showing how the model assigns weight to different input\nelements. However, the multi-layer, multi-head attention mechanism in the\nTransformer model can be difficult to decipher. To make the model more\naccessible, we introduce an open-source tool that visualizes attention at\nmultiple scales, each of which provides a unique perspective on the attention\nmechanism. We demonstrate the tool on BERT and OpenAI GPT-2 and present three\nexample use cases: detecting model bias, locating relevant attention heads, and\nlinking neurons to model behavior.\n",
+      "similarity": 0.037493982982648465,
+      "distance": 25.67094612121582,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_65266",
+      "title": "Attention that does not Explain Away",
+      "abstract": "  Models based on the Transformer architecture have achieved better accuracy\nthan the ones based on competing architectures for a large set of tasks. A\nunique feature of the Transformer is its universal application of a\nself-attention mechanism, which allows for free information flow at arbitrary\ndistances. Following a probabilistic view of the attention via the Gaussian\nmixture model, we find empirical evidence that the Transformer attention tends\nto \"explain away\" certain input neurons. To compensate for this, we propose a\ndoubly-normalized attention scheme that is simple to implement and provides\ntheoretical guarantees for avoiding the \"explaining away\" effect without\nintroducing significant computational or memory cost. Empirically, we show that\nthe new attention schemes result in improved performance on several well-known\nbenchmarks.\n",
+      "similarity": 0.03747660249917404,
+      "distance": 25.68331527709961,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_38983",
+      "title": "Transformer Dissection: A Unified Understanding of Transformer's\n  Attention via the Lens of Kernel",
+      "abstract": "  Transformer is a powerful architecture that achieves superior performance on\nvarious sequence learning tasks, including neural machine translation, language\nunderstanding, and sequence prediction. At the core of the Transformer is the\nattention mechanism, which concurrently processes all inputs in the streams. In\nthis paper, we present a new formulation of attention via the lens of the\nkernel. To be more precise, we realize that the attention can be seen as\napplying kernel smoother over the inputs with the kernel scores being the\nsimilarities between inputs. This new formulation gives us a better way to\nunderstand individual components of the Transformer's attention, such as the\nbetter way to integrate the positional embedding. Another important advantage\nof our kernel-based formulation is that it paves the way to a larger space of\ncomposing Transformer's attention. As an example, we propose a new variant of\nTransformer's attention which models the input as a product of symmetric\nkernels. This approach achieves competitive performance to the current state of\nthe art model with less computation. In our experiments, we empirically study\ndifferent kernel construction strategies on two widely used tasks: neural\nmachine translation and sequence prediction.\n",
+      "similarity": 0.036881997838664055,
+      "distance": 26.11349868774414,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_92091",
+      "title": "Ripple Attention for Visual Perception with Sub-quadratic Complexity",
+      "abstract": "  Transformer architectures are now central to sequence modeling tasks. At its\nheart is the attention mechanism, which enables effective modeling of long-term\ndependencies in a sequence. Recently, transformers have been successfully\napplied in the computer vision domain, where 2D images are first segmented into\npatches and then treated as 1D sequences. Such linearization, however, impairs\nthe notion of spatial locality in images, which bears important visual clues.\nTo bridge the gap, we propose ripple attention, a sub-quadratic attention\nmechanism for vision transformers. Built upon the recent kernel-based efficient\nattention mechanisms, we design a novel dynamic programming algorithm that\nweights contributions of different tokens to a query with respect to their\nrelative spatial distances in the 2D space in linear observed time. Extensive\nexperiments and analyses demonstrate the effectiveness of ripple attention on\nvarious visual tasks.\n",
+      "similarity": 0.03686956903318506,
+      "distance": 26.122638702392578,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_76297",
+      "title": "Evolving Attention with Residual Convolutions",
+      "abstract": "  Transformer is a ubiquitous model for natural language processing and has\nattracted wide attentions in computer vision. The attention maps are\nindispensable for a transformer model to encode the dependencies among input\ntokens. However, they are learned independently in each layer and sometimes\nfail to capture precise patterns. In this paper, we propose a novel and generic\nmechanism based on evolving attention to improve the performance of\ntransformers. On one hand, the attention maps in different layers share common\nknowledge, thus the ones in preceding layers can instruct the attention in\nsucceeding layers through residual connections. On the other hand, low-level\nand high-level attentions vary in the level of abstraction, so we adopt\nconvolutional layers to model the evolutionary process of attention maps. The\nproposed evolving attention mechanism achieves significant performance\nimprovement over various state-of-the-art models for multiple tasks, including\nimage classification, natural language understanding and machine translation.\n",
+      "similarity": 0.036306288326585966,
+      "distance": 26.543437957763672,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_61920",
+      "title": "TensorCoder: Dimension-Wise Attention via Tensor Representation for\n  Natural Language Modeling",
+      "abstract": "  Transformer has been widely-used in many Natural Language Processing (NLP)\ntasks and the scaled dot-product attention between tokens is a core module of\nTransformer. This attention is a token-wise design and its complexity is\nquadratic to the length of sequence, limiting its application potential for\nlong sequence tasks. In this paper, we propose a dimension-wise attention\nmechanism based on which a novel language modeling approach (namely\nTensorCoder) can be developed. The dimension-wise attention can reduce the\nattention complexity from the original $O(N^2d)$ to $O(Nd^2)$, where $N$ is the\nlength of the sequence and $d$ is the dimensionality of head. We verify\nTensorCoder on two tasks including masked language modeling and neural machine\ntranslation. Compared with the original Transformer, TensorCoder not only\ngreatly reduces the calculation of the original model but also obtains improved\nperformance on masked language modeling task (in PTB dataset) and comparable\nperformance on machine translation tasks.\n",
+      "similarity": 0.03618389291972741,
+      "distance": 26.636606216430664,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_93345",
+      "title": "Energon: Towards Efficient Acceleration of Transformers Using Dynamic\n  Sparse Attention",
+      "abstract": "  In recent years, transformer models have revolutionized Natural Language\nProcessing (NLP) and shown promising performance on Computer Vision (CV) tasks.\nDespite their effectiveness, transformers' attention operations are hard to\naccelerate due to the complicated data movement and quadratic computational\ncomplexity, prohibiting the real-time inference on resource-constrained\nedge-computing platforms.\n  To tackle this challenge, we propose Energon, an algorithm-architecture\nco-design approach that accelerates various transformers using dynamic sparse\nattention. With the observation that attention results only depend on a few\nimportant query-key pairs, we propose a Mix-Precision Multi-Round Filtering\n(MP-MRF) algorithm to dynamically identify such pairs at runtime. We adopt low\nbitwidth in each filtering round and only use high-precision tensors in the\nattention stage to reduce overall complexity. By this means, we significantly\nmitigate the computational cost with negligible accuracy loss. To enable such\nan algorithm with lower latency and better energy efficiency, we also propose\nan Energon co-processor architecture. Elaborated pipelines and specialized\noptimizations jointly boost the performance and reduce power consumption.\nExtensive experiments on both NLP and CV benchmarks demonstrate that Energon\nachieves $168\\times$ and $8.7\\times$ geo-mean speedup and up to $10^4\\times$\nand $10^3\\times$ energy reduction compared with Intel Xeon 5220 CPU and NVIDIA\nV100 GPU. Compared to state-of-the-art attention accelerators SpAtten and\n$A^3$, Energon also achieves $1.7\\times, 1.25\\times$ speedup and $1.6 \\times,\n1.5\\times $ higher energy efficiency.\n",
+      "similarity": 0.03560543252320688,
+      "distance": 27.085601806640625,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_65338",
+      "title": "Rethinking Attention with Performers",
+      "abstract": "  We introduce Performers, Transformer architectures which can estimate regular\n(softmax) full-rank-attention Transformers with provable accuracy, but using\nonly linear (as opposed to quadratic) space and time complexity, without\nrelying on any priors such as sparsity or low-rankness. To approximate softmax\nattention-kernels, Performers use a novel Fast Attention Via positive\nOrthogonal Random features approach (FAVOR+), which may be of independent\ninterest for scalable kernel methods. FAVOR+ can be also used to efficiently\nmodel kernelizable attention mechanisms beyond softmax. This representational\npower is crucial to accurately compare softmax with other kernels for the first\ntime on large-scale tasks, beyond the reach of regular Transformers, and\ninvestigate optimal attention-kernels. Performers are linear architectures\nfully compatible with regular Transformers and with strong theoretical\nguarantees: unbiased or nearly-unbiased estimation of the attention matrix,\nuniform convergence and low estimation variance. We tested Performers on a rich\nset of tasks stretching from pixel-prediction through text models to protein\nsequence modeling. We demonstrate competitive results with other examined\nefficient sparse and dense attention methods, showcasing effectiveness of the\nnovel attention-learning paradigm leveraged by Performers.\n",
+      "similarity": 0.035419535182104694,
+      "distance": 27.233007431030273,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_56507",
+      "title": "Masked Language Modeling for Proteins via Linearly Scalable Long-Context\n  Transformers",
+      "abstract": "  Transformer models have achieved state-of-the-art results across a diverse\nrange of domains. However, concern over the cost of training the attention\nmechanism to learn complex dependencies between distant inputs continues to\ngrow. In response, solutions that exploit the structure and sparsity of the\nlearned attention matrix have blossomed. However, real-world applications that\ninvolve long sequences, such as biological sequence analysis, may fall short of\nmeeting these assumptions, precluding exploration of these models. To address\nthis challenge, we present a new Transformer architecture, Performer, based on\nFast Attention Via Orthogonal Random features (FAVOR). Our mechanism scales\nlinearly rather than quadratically in the number of tokens in the sequence, is\ncharacterized by sub-quadratic space complexity and does not incorporate any\nsparsity pattern priors. Furthermore, it provides strong theoretical\nguarantees: unbiased estimation of the attention matrix and uniform\nconvergence. It is also backwards-compatible with pre-trained regular\nTransformers. We demonstrate its effectiveness on the challenging task of\nprotein sequence modeling and provide detailed theoretical analysis.\n",
+      "similarity": 0.034927027289538025,
+      "distance": 27.631122589111328,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_33102",
+      "title": "Adaptive Attention Span in Transformers",
+      "abstract": "  We propose a novel self-attention mechanism that can learn its optimal\nattention span. This allows us to extend significantly the maximum context size\nused in Transformer, while maintaining control over their memory footprint and\ncomputational time. We show the effectiveness of our approach on the task of\ncharacter level language modeling, where we achieve state-of-the-art\nperformances on text8 and enwiki8 by using a maximum context of 8k characters.\n",
+      "similarity": 0.03486785326489421,
+      "distance": 27.679712295532227,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_93240",
+      "title": "Improving Transformers with Probabilistic Attention Keys",
+      "abstract": "  Multi-head attention is a driving force behind state-of-the-art transformers,\nwhich achieve remarkable performance across a variety of natural language\nprocessing (NLP) and computer vision tasks. It has been observed that for many\napplications, those attention heads learn redundant embedding, and most of them\ncan be removed without degrading the performance of the model. Inspired by this\nobservation, we propose Transformer with a Mixture of Gaussian Keys\n(Transformer-MGK), a novel transformer architecture that replaces redundant\nheads in transformers with a mixture of keys at each head. These mixtures of\nkeys follow a Gaussian mixture model and allow each attention head to focus on\ndifferent parts of the input sequence efficiently. Compared to its conventional\ntransformer counterpart, Transformer-MGK accelerates training and inference,\nhas fewer parameters, and requires fewer FLOPs to compute while achieving\ncomparable or better accuracy across tasks. Transformer-MGK can also be easily\nextended to use with linear attention. We empirically demonstrate the advantage\nof Transformer-MGK in a range of practical applications, including language\nmodeling and tasks that involve very long sequences. On the Wikitext-103 and\nLong Range Arena benchmark, Transformer-MGKs with 4 heads attain comparable or\nbetter performance to the baseline transformers with 8 heads.\n",
+      "similarity": 0.03459607383972815,
+      "distance": 27.905014038085938,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_87507",
+      "title": "H-Transformer-1D: Fast One-Dimensional Hierarchical Attention for\n  Sequences",
+      "abstract": "  We describe an efficient hierarchical method to compute attention in the\nTransformer architecture. The proposed attention mechanism exploits a matrix\nstructure similar to the Hierarchical Matrix (H-Matrix) developed by the\nnumerical analysis community, and has linear run time and memory complexity. We\nperform extensive experiments to show that the inductive bias embodied by our\nhierarchical attention is effective in capturing the hierarchical structure in\nthe sequences typical for natural language and vision tasks. Our method is\nsuperior to alternative sub-quadratic proposals by over +6 points on average on\nthe Long Range Arena benchmark. It also sets a new SOTA test perplexity on\nOne-Billion Word dataset with 5x fewer model parameters than that of the\nprevious-best Transformer-based models.\n",
+      "similarity": 0.03420925516271105,
+      "distance": 28.231855392456055,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_85236",
+      "title": "Stable, Fast and Accurate: Kernelized Attention with Relative Positional\n  Encoding",
+      "abstract": "  The attention module, which is a crucial component in Transformer, cannot\nscale efficiently to long sequences due to its quadratic complexity. Many works\nfocus on approximating the dot-then-exponentiate softmax function in the\noriginal attention, leading to sub-quadratic or even linear-complexity\nTransformer architectures. However, we show that these methods cannot be\napplied to more powerful attention modules that go beyond the\ndot-then-exponentiate style, e.g., Transformers with relative positional\nencoding (RPE). Since in many state-of-the-art models, relative positional\nencoding is used as default, designing efficient Transformers that can\nincorporate RPE is appealing. In this paper, we propose a novel way to\naccelerate attention calculation for Transformers with RPE on top of the\nkernelized attention. Based upon the observation that relative positional\nencoding forms a Toeplitz matrix, we mathematically show that kernelized\nattention with RPE can be calculated efficiently using Fast Fourier Transform\n(FFT). With FFT, our method achieves $\\mathcal{O}(n\\log n)$ time complexity.\nInterestingly, we further demonstrate that properly using relative positional\nencoding can mitigate the training instability problem of vanilla kernelized\nattention. On a wide range of tasks, we empirically show that our models can be\ntrained from scratch without any optimization issues. The learned model\nperforms better than many efficient Transformer variants and is faster than\nstandard Transformer in the long-sequence regime.\n",
+      "similarity": 0.03419206978863561,
+      "distance": 28.24654769897461,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_102114",
+      "title": "Flowformer: Linearizing Transformers with Conservation Flows",
+      "abstract": "  Transformers based on the attention mechanism have achieved impressive\nsuccess in various areas. However, the attention mechanism has a quadratic\ncomplexity, significantly impeding Transformers from dealing with numerous\ntokens and scaling up to bigger models. Previous methods mainly utilize the\nsimilarity decomposition and the associativity of matrix multiplication to\ndevise linear-time attention mechanisms. They avoid degeneration of attention\nto a trivial distribution by reintroducing inductive biases such as the\nlocality, thereby at the expense of model generality and expressiveness. In\nthis paper, we linearize Transformers free from specific inductive biases based\non the flow network theory. We cast attention as the information flow\naggregated from the sources (values) to the sinks (results) through the learned\nflow capacities (attentions). Within this framework, we apply the property of\nflow conservation into attention and propose the Flow-Attention mechanism of\nlinear complexity. By respectively conserving the incoming flow of sinks for\nsource competition and the outgoing flow of sources for sink allocation,\nFlow-Attention inherently generates informative attentions without using\nspecific inductive biases. Empowered by the Flow-Attention, Flowformer yields\nstrong performance in linear time for wide areas, including long sequence, time\nseries, vision, natural language, and reinforcement learning. The code and\nsettings are available at this repository: https://github.com/thuml/Flowformer.\n",
+      "similarity": 0.03412118654635186,
+      "distance": 28.30730438232422,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_71868",
+      "title": "Toward Transformer-Based Object Detection",
+      "abstract": "  Transformers have become the dominant model in natural language processing,\nowing to their ability to pretrain on massive amounts of data, then transfer to\nsmaller, more specific tasks via fine-tuning. The Vision Transformer was the\nfirst major attempt to apply a pure transformer model directly to images as\ninput, demonstrating that as compared to convolutional networks,\ntransformer-based architectures can achieve competitive results on benchmark\nclassification tasks. However, the computational complexity of the attention\noperator means that we are limited to low-resolution inputs. For more complex\ntasks such as detection or segmentation, maintaining a high input resolution is\ncrucial to ensure that models can properly identify and reflect fine details in\ntheir output. This naturally raises the question of whether or not\ntransformer-based architectures such as the Vision Transformer are capable of\nperforming tasks other than classification. In this paper, we determine that\nVision Transformers can be used as a backbone by a common detection task head\nto produce competitive COCO results. The model that we propose, ViT-FRCNN,\ndemonstrates several known properties associated with transformers, including\nlarge pretraining capacity and fast fine-tuning performance. We also\ninvestigate improvements over a standard detection backbone, including superior\nperformance on out-of-domain images, better performance on large objects, and a\nlessened reliance on non-maximum suppression. We view ViT-FRCNN as an important\nstepping stone toward a pure-transformer solution of complex vision tasks such\nas object detection.\n",
+      "similarity": 0.03391702617402466,
+      "distance": 28.48371696472168,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_31177",
+      "title": "Modeling Point Clouds with Self-Attention and Gumbel Subset Sampling",
+      "abstract": "  Geometric deep learning is increasingly important thanks to the popularity of\n3D sensors. Inspired by the recent advances in NLP domain, the self-attention\ntransformer is introduced to consume the point clouds. We develop Point\nAttention Transformers (PATs), using a parameter-efficient Group Shuffle\nAttention (GSA) to replace the costly Multi-Head Attention. We demonstrate its\nability to process size-varying inputs, and prove its permutation equivariance.\nBesides, prior work uses heuristics dependence on the input data (e.g.,\nFurthest Point Sampling) to hierarchically select subsets of input points.\nThereby, we for the first time propose an end-to-end learnable and\ntask-agnostic sampling operation, named Gumbel Subset Sampling (GSS), to select\na representative subset of input points. Equipped with Gumbel-Softmax, it\nproduces a \"soft\" continuous subset in training phase, and a \"hard\" discrete\nsubset in test phase. By selecting representative subsets in a hierarchical\nfashion, the networks learn a stronger representation of the input sets with\nlower computation cost. Experiments on classification and segmentation\nbenchmarks show the effectiveness and efficiency of our methods. Furthermore,\nwe propose a novel application, to process event camera stream as point clouds,\nand achieve a state-of-the-art performance on DVS128 Gesture Dataset.\n",
+      "similarity": 0.033562375274480964,
+      "distance": 28.795269012451172,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_34985",
+      "title": "Analyzing the Structure of Attention in a Transformer Language Model",
+      "abstract": "  The Transformer is a fully attention-based alternative to recurrent networks\nthat has achieved state-of-the-art results across a range of NLP tasks. In this\npaper, we analyze the structure of attention in a Transformer language model,\nthe GPT-2 small pretrained model. We visualize attention for individual\ninstances and analyze the interaction between attention and syntax over a large\ncorpus. We find that attention targets different parts of speech at different\nlayer depths within the model, and that attention aligns with dependency\nrelations most strongly in the middle layers. We also find that the deepest\nlayers of the model capture the most distant relationships. Finally, we extract\nexemplar sentences that reveal highly specific patterns targeted by particular\nattention heads.\n",
+      "similarity": 0.033476317022806304,
+      "distance": 28.871864318847656,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_33459",
+      "title": "SCRAM: Spatially Coherent Randomized Attention Maps",
+      "abstract": "  Attention mechanisms and non-local mean operations in general are key\ningredients in many state-of-the-art deep learning techniques. In particular,\nthe Transformer model based on multi-head self-attention has recently achieved\ngreat success in natural language processing and computer vision. However, the\nvanilla algorithm computing the Transformer of an image with n pixels has\nO(n^2) complexity, which is often painfully slow and sometimes prohibitively\nexpensive for large-scale image data. In this paper, we propose a fast\nrandomized algorithm --- SCRAM --- that only requires O(n log(n)) time to\nproduce an image attention map. Such a dramatic acceleration is attributed to\nour insight that attention maps on real-world images usually exhibit (1)\nspatial coherence and (2) sparse structure. The central idea of SCRAM is to\nemploy PatchMatch, a randomized correspondence algorithm, to quickly pinpoint\nthe most compatible key (argmax) for each query first, and then exploit that\nknowledge to design a sparse approximation to non-local mean operations. Using\nthe argmax (mode) to dynamically construct the sparse approximation\ndistinguishes our algorithm from all of the existing sparse approximate methods\nand makes it very efficient. Moreover, SCRAM is a broadly applicable\napproximation to any non-local mean layer in contrast to some other sparse\napproximations that can only approximate self-attention. Our preliminary\nexperimental results suggest that SCRAM is indeed promising for speeding up or\nscaling up the computation of attention maps in the Transformer.\n",
+      "similarity": 0.0334657418940103,
+      "distance": 28.881303787231445,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_92911",
+      "title": "Leveraging redundancy in attention with Reuse Transformers",
+      "abstract": "  Pairwise dot product-based attention allows Transformers to exchange\ninformation between tokens in an input-dependent way, and is key to their\nsuccess across diverse applications in language and vision. However, a typical\nTransformer model computes such pairwise attention scores repeatedly for the\nsame sequence, in multiple heads in multiple layers. We systematically analyze\nthe empirical similarity of these scores across heads and layers and find them\nto be considerably redundant, especially adjacent layers showing high\nsimilarity. Motivated by these findings, we propose a novel architecture that\nreuses attention scores computed in one layer in multiple subsequent layers.\nExperiments on a number of standard benchmarks show that reusing attention\ndelivers performance equivalent to or better than standard transformers, while\nreducing both compute and memory usage.\n",
+      "similarity": 0.03346207666839523,
+      "distance": 28.88457679748535,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_87545",
+      "title": "Contextual Transformer Networks for Visual Recognition",
+      "abstract": "  Transformer with self-attention has led to the revolutionizing of natural\nlanguage processing field, and recently inspires the emergence of\nTransformer-style architecture design with competitive results in numerous\ncomputer vision tasks. Nevertheless, most of existing designs directly employ\nself-attention over a 2D feature map to obtain the attention matrix based on\npairs of isolated queries and keys at each spatial location, but leave the rich\ncontexts among neighbor keys under-exploited. In this work, we design a novel\nTransformer-style module, i.e., Contextual Transformer (CoT) block, for visual\nrecognition. Such design fully capitalizes on the contextual information among\ninput keys to guide the learning of dynamic attention matrix and thus\nstrengthens the capacity of visual representation. Technically, CoT block first\ncontextually encodes input keys via a $3\\times3$ convolution, leading to a\nstatic contextual representation of inputs. We further concatenate the encoded\nkeys with input queries to learn the dynamic multi-head attention matrix\nthrough two consecutive $1\\times1$ convolutions. The learnt attention matrix is\nmultiplied by input values to achieve the dynamic contextual representation of\ninputs. The fusion of the static and dynamic contextual representations are\nfinally taken as outputs. Our CoT block is appealing in the view that it can\nreadily replace each $3\\times3$ convolution in ResNet architectures, yielding a\nTransformer-style backbone named as Contextual Transformer Networks (CoTNet).\nThrough extensive experiments over a wide range of applications (e.g., image\nrecognition, object detection and instance segmentation), we validate the\nsuperiority of CoTNet as a stronger backbone. Source code is available at\n\\url{https://github.com/JDAI-CV/CoTNet}.\n",
+      "similarity": 0.03340834612221095,
+      "distance": 28.932640075683594,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_86645",
+      "title": "Combiner: Full Attention Transformer with Sparse Computation Cost",
+      "abstract": "  Transformers provide a class of expressive architectures that are extremely\neffective for sequence modeling. However, the key limitation of transformers is\ntheir quadratic memory and time complexity $\\mathcal{O}(L^2)$ with respect to\nthe sequence length in attention layers, which restricts application in\nextremely long sequences. Most existing approaches leverage sparsity or\nlow-rank assumptions in the attention matrix to reduce cost, but sacrifice\nexpressiveness. Instead, we propose Combiner, which provides full attention\ncapability in each attention head while maintaining low computation and memory\ncomplexity. The key idea is to treat the self-attention mechanism as a\nconditional expectation over embeddings at each location, and approximate the\nconditional distribution with a structured factorization. Each location can\nattend to all other locations, either via direct attention, or through indirect\nattention to abstractions, which are again conditional expectations of\nembeddings from corresponding local regions. We show that most sparse attention\npatterns used in existing sparse transformers are able to inspire the design of\nsuch factorization for full attention, resulting in the same sub-quadratic cost\n($\\mathcal{O}(L\\log(L))$ or $\\mathcal{O}(L\\sqrt{L})$). Combiner is a drop-in\nreplacement for attention layers in existing transformers and can be easily\nimplemented in common frameworks. An experimental evaluation on both\nautoregressive and bidirectional sequence tasks demonstrates the effectiveness\nof this approach, yielding state-of-the-art results on several image and text\nmodeling tasks.\n",
+      "similarity": 0.03339956489748335,
+      "distance": 28.940509796142578,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_78517",
+      "title": "Generic Attention-model Explainability for Interpreting Bi-Modal and\n  Encoder-Decoder Transformers",
+      "abstract": "  Transformers are increasingly dominating multi-modal reasoning tasks, such as\nvisual question answering, achieving state-of-the-art results thanks to their\nability to contextualize information using the self-attention and co-attention\nmechanisms. These attention modules also play a role in other computer vision\ntasks including object detection and image segmentation. Unlike Transformers\nthat only use self-attention, Transformers with co-attention require to\nconsider multiple attention maps in parallel in order to highlight the\ninformation that is relevant to the prediction in the model's input. In this\nwork, we propose the first method to explain prediction by any\nTransformer-based architecture, including bi-modal Transformers and\nTransformers with co-attentions. We provide generic solutions and apply these\nto the three most commonly used of these architectures: (i) pure\nself-attention, (ii) self-attention combined with co-attention, and (iii)\nencoder-decoder attention. We show that our method is superior to all existing\nmethods which are adapted from single modality explainability.\n",
+      "similarity": 0.033255264448515766,
+      "distance": 29.07042694091797,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_106130",
+      "title": "MaxViT: Multi-Axis Vision Transformer",
+      "abstract": "  Transformers have recently gained significant attention in the computer\nvision community. However, the lack of scalability of self-attention mechanisms\nwith respect to image size has limited their wide adoption in state-of-the-art\nvision backbones. In this paper we introduce an efficient and scalable\nattention model we call multi-axis attention, which consists of two aspects:\nblocked local and dilated global attention. These design choices allow\nglobal-local spatial interactions on arbitrary input resolutions with only\nlinear complexity. We also present a new architectural element by effectively\nblending our proposed attention model with convolutions, and accordingly\npropose a simple hierarchical vision backbone, dubbed MaxViT, by simply\nrepeating the basic building block over multiple stages. Notably, MaxViT is\nable to \"see\" globally throughout the entire network, even in earlier,\nhigh-resolution stages. We demonstrate the effectiveness of our model on a\nbroad spectrum of vision tasks. On image classification, MaxViT achieves\nstate-of-the-art performance under various settings: without extra data, MaxViT\nattains 86.5\\% ImageNet-1K top-1 accuracy; with ImageNet-21K pre-training, our\nmodel achieves 88.7\\% top-1 accuracy. For downstream tasks, MaxViT as a\nbackbone delivers favorable performance on object detection as well as visual\naesthetic assessment. We also show that our proposed model expresses strong\ngenerative modeling capability on ImageNet, demonstrating the superior\npotential of MaxViT blocks as a universal vision module. We will make the code\nand models publicly available.\n",
+      "similarity": 0.033071125805240104,
+      "distance": 29.237857818603516,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_52975",
+      "title": "Telling BERT's full story: from Local Attention to Global Aggregation",
+      "abstract": "  We take a deep look into the behavior of self-attention heads in the\ntransformer architecture. In light of recent work discouraging the use of\nattention distributions for explaining a model's behavior, we show that\nattention distributions can nevertheless provide insights into the local\nbehavior of attention heads. This way, we propose a distinction between local\npatterns revealed by attention and global patterns that refer back to the\ninput, and analyze BERT from both angles. We use gradient attribution to\nanalyze how the output of an attention attention head depends on the input\ntokens, effectively extending the local attention-based analysis to account for\nthe mixing of information throughout the transformer layers. We find that there\nis a significant discrepancy between attention and attribution distributions,\ncaused by the mixing of context inside the model. We quantify this discrepancy\nand observe that interestingly, there are some patterns that persist across all\nlayers despite the mixing.\n",
+      "similarity": 0.03303177316008403,
+      "distance": 29.273881912231445,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_56555",
+      "title": "Challenges and Thrills of Legal Arguments",
+      "abstract": "  State-of-the-art attention based models, mostly centered around the\ntransformer architecture, solve the problem of sequence-to-sequence translation\nusing the so-called scaled dot-product attention. While this technique is\nhighly effective for estimating inter-token attention, it does not answer the\nquestion of inter-sequence attention when we deal with conversation-like\nscenarios. We propose an extension, HumBERT, that attempts to perform\ncontinuous contextual argument generation using locally trained transformers.\n",
+      "similarity": 0.03296904731106835,
+      "distance": 29.331480026245117,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_93361",
+      "title": "Compositional Attention: Disentangling Search and Retrieval",
+      "abstract": "  Multi-head, key-value attention is the backbone of the widely successful\nTransformer model and its variants. This attention mechanism uses multiple\nparallel key-value attention blocks (called heads), each performing two\nfundamental computations: (1) search - selection of a relevant entity from a\nset via query-key interactions, and (2) retrieval - extraction of relevant\nfeatures from the selected entity via a value matrix. Importantly, standard\nattention heads learn a rigid mapping between search and retrieval. In this\nwork, we first highlight how this static nature of the pairing can potentially:\n(a) lead to learning of redundant parameters in certain tasks, and (b) hinder\ngeneralization. To alleviate this problem, we propose a novel attention\nmechanism, called Compositional Attention, that replaces the standard head\nstructure. The proposed mechanism disentangles search and retrieval and\ncomposes them in a dynamic, flexible and context-dependent manner through an\nadditional soft competition stage between the query-key combination and value\npairing. Through a series of numerical experiments, we show that it outperforms\nstandard multi-head attention on a variety of tasks, including some\nout-of-distribution settings. Through our qualitative analysis, we demonstrate\nthat Compositional Attention leads to dynamic specialization based on the type\nof retrieval needed. Our proposed mechanism generalizes multi-head attention,\nallows independent scaling of search and retrieval, and can easily be\nimplemented in lieu of standard attention heads in any network architecture.\n",
+      "similarity": 0.03285295980737185,
+      "distance": 29.438657760620117,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_55387",
+      "title": "Normalized Attention Without Probability Cage",
+      "abstract": "  Attention architectures are widely used; they recently gained renewed\npopularity with Transformers yielding a streak of state of the art results.\nYet, the geometrical implications of softmax-attention remain largely\nunexplored. In this work we highlight the limitations of constraining attention\nweights to the probability simplex and the resulting convex hull of value\nvectors. We show that Transformers are sequence length dependent biased towards\ntoken isolation at initialization and contrast Transformers to simple max- and\nsum-pooling - two strong baselines rarely reported. We propose to replace the\nsoftmax in self-attention with normalization, yielding a hyperparameter and\ndata-bias robust, generally applicable architecture. We support our insights\nwith empirical results from more than 25,000 trained models. All results and\nimplementations are made available.\n",
+      "similarity": 0.03284921352120364,
+      "distance": 29.442129135131836,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_115317",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "abstract": "Transformers are slow and memory-hungry on long sequences, since the time and\nmemory complexity of self-attention are quadratic in sequence length.\nApproximate attention methods have attempted to address this problem by trading\noff model quality to reduce the compute complexity, but often do not achieve\nwall-clock speedup. We argue that a missing principle is making attention\nalgorithms IO-aware -- accounting for reads and writes between levels of GPU\nmemory. We propose FlashAttention, an IO-aware exact attention algorithm that\nuses tiling to reduce the number of memory reads/writes between GPU high\nbandwidth memory (HBM) and GPU on-chip SRAM. We analyze the IO complexity of\nFlashAttention, showing that it requires fewer HBM accesses than standard\nattention, and is optimal for a range of SRAM sizes. We also extend\nFlashAttention to block-sparse attention, yielding an approximate attention\nalgorithm that is faster than any existing approximate attention method.\nFlashAttention trains Transformers faster than existing baselines: 15%\nend-to-end wall-clock speedup on BERT-large (seq. length 512) compared to the\nMLPerf 1.1 training speed record, 3$\\times$ speedup on GPT-2 (seq. length 1K),\nand 2.4$\\times$ speedup on long-range arena (seq. length 1K-4K). FlashAttention\nand block-sparse FlashAttention enable longer context in Transformers, yielding\nhigher quality models (0.7 better perplexity on GPT-2 and 6.4 points of lift on\nlong-document classification) and entirely new capabilities: the first\nTransformers to achieve better-than-chance performance on the Path-X challenge\n(seq. length 16K, 61.4% accuracy) and Path-256 (seq. length 64K, 63.1%\naccuracy).",
+      "similarity": 0.032730114892012496,
+      "distance": 29.552902221679688,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_110167",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with\n  IO-Awareness",
+      "abstract": "  Transformers are slow and memory-hungry on long sequences, since the time and\nmemory complexity of self-attention are quadratic in sequence length.\nApproximate attention methods have attempted to address this problem by trading\noff model quality to reduce the compute complexity, but often do not achieve\nwall-clock speedup. We argue that a missing principle is making attention\nalgorithms IO-aware -- accounting for reads and writes between levels of GPU\nmemory. We propose FlashAttention, an IO-aware exact attention algorithm that\nuses tiling to reduce the number of memory reads/writes between GPU high\nbandwidth memory (HBM) and GPU on-chip SRAM. We analyze the IO complexity of\nFlashAttention, showing that it requires fewer HBM accesses than standard\nattention, and is optimal for a range of SRAM sizes. We also extend\nFlashAttention to block-sparse attention, yielding an approximate attention\nalgorithm that is faster than any existing approximate attention method.\nFlashAttention trains Transformers faster than existing baselines: 15%\nend-to-end wall-clock speedup on BERT-large (seq. length 512) compared to the\nMLPerf 1.1 training speed record, 3$\\times$ speedup on GPT-2 (seq. length 1K),\nand 2.4$\\times$ speedup on long-range arena (seq. length 1K-4K). FlashAttention\nand block-sparse FlashAttention enable longer context in Transformers, yielding\nhigher quality models (0.7 better perplexity on GPT-2 and 6.4 points of lift on\nlong-document classification) and entirely new capabilities: the first\nTransformers to achieve better-than-chance performance on the Path-X challenge\n(seq. length 16K, 61.4% accuracy) and Path-256 (seq. length 64K, 63.1%\naccuracy).\n",
+      "similarity": 0.032730114892012496,
+      "distance": 29.552902221679688,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_56792",
+      "title": "Linformer: Self-Attention with Linear Complexity",
+      "abstract": "  Large transformer models have shown extraordinary success in achieving\nstate-of-the-art results in many natural language processing applications.\nHowever, training and deploying these models can be prohibitively costly for\nlong sequences, as the standard self-attention mechanism of the Transformer\nuses $O(n^2)$ time and space with respect to sequence length. In this paper, we\ndemonstrate that the self-attention mechanism can be approximated by a low-rank\nmatrix. We further exploit this finding to propose a new self-attention\nmechanism, which reduces the overall self-attention complexity from $O(n^2)$ to\n$O(n)$ in both time and space. The resulting linear transformer, the\n\\textit{Linformer}, performs on par with standard Transformer models, while\nbeing much more memory- and time-efficient.\n",
+      "similarity": 0.0324829982338708,
+      "distance": 29.785335540771484,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_107984",
+      "title": "A Probabilistic Interpretation of Transformers",
+      "abstract": "  We propose a probabilistic interpretation of exponential dot product\nattention of transformers and contrastive learning based off of exponential\nfamilies. The attention sublayer of transformers is equivalent to a gradient\nascent step of the log normalizer, which is the log-sum-exp term in the\nHopfield theory of attention. This ascent step induces a parallel expansion of\npoints, which is counterbalanced by a contraction from layer normalization. We\nalso state theoretical limitations of our theory and the Hopfield theory and\nsuggest directions for resolution.\n",
+      "similarity": 0.032476269728562046,
+      "distance": 29.79171371459961,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_82721",
+      "title": "Choose a Transformer: Fourier or Galerkin",
+      "abstract": "  In this paper, we apply the self-attention from the state-of-the-art\nTransformer in Attention Is All You Need for the first time to a data-driven\noperator learning problem related to partial differential equations. An effort\nis put together to explain the heuristics of, and to improve the efficacy of\nthe attention mechanism. By employing the operator approximation theory in\nHilbert spaces, it is demonstrated for the first time that the softmax\nnormalization in the scaled dot-product attention is sufficient but not\nnecessary. Without softmax, the approximation capacity of a linearized\nTransformer variant can be proved to be comparable to a Petrov-Galerkin\nprojection layer-wise, and the estimate is independent with respect to the\nsequence length. A new layer normalization scheme mimicking the Petrov-Galerkin\nprojection is proposed to allow a scaling to propagate through attention\nlayers, which helps the model achieve remarkable accuracy in operator learning\ntasks with unnormalized data. Finally, we present three operator learning\nexperiments, including the viscid Burgers' equation, an interface Darcy flow,\nand an inverse interface coefficient identification problem. The newly proposed\nsimple attention-based operator learner, Galerkin Transformer, shows\nsignificant improvements in both training cost and evaluation accuracy over its\nsoftmax-normalized counterparts.\n",
+      "similarity": 0.03243911802930477,
+      "distance": 29.82697868347168,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_57093",
+      "title": "Implicit Kernel Attention",
+      "abstract": "  \\textit{Attention} computes the dependency between representations, and it\nencourages the model to focus on the important selective features.\nAttention-based models, such as Transformer and graph attention network (GAT),\nare widely utilized for sequential data and graph-structured data. This paper\nsuggests a new interpretation and generalized structure of the attention in\nTransformer and GAT. For the attention in Transformer and GAT, we derive that\nthe attention is a product of two parts: 1) the RBF kernel to measure the\nsimilarity of two instances and 2) the exponential of $L^{2}$ norm to compute\nthe importance of individual instances. From this decomposition, we generalize\nthe attention in three ways. First, we propose implicit kernel attention with\nan implicit kernel function instead of manual kernel selection. Second, we\ngeneralize $L^{2}$ norm as the $L^{p}$ norm. Third, we extend our attention to\nstructured multi-head attention. Our generalized attention shows better\nperformance on classification, translation, and regression tasks.\n",
+      "similarity": 0.03243377000014847,
+      "distance": 29.832061767578125,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_49265",
+      "title": "Low-Rank Bottleneck in Multi-head Attention Models",
+      "abstract": "  Attention based Transformer architecture has enabled significant advances in\nthe field of natural language processing. In addition to new pre-training\ntechniques, recent improvements crucially rely on working with a relatively\nlarger embedding dimension for tokens. Unfortunately, this leads to models that\nare prohibitively large to be employed in the downstream tasks. In this paper\nwe identify one of the important factors contributing to the large embedding\nsize requirement. In particular, our analysis highlights that the scaling\nbetween the number of heads and the size of each head in the current\narchitecture gives rise to a low-rank bottleneck in attention heads, causing\nthis limitation. We further validate this in our experiments. As a solution we\npropose to set the head size of an attention unit to input sequence length, and\nindependent of the number of heads, resulting in multi-head attention layers\nwith provably more expressive power. We empirically show that this allows us to\ntrain models with a relatively smaller embedding dimension and with better\nperformance scaling.\n",
+      "similarity": 0.03219336453964953,
+      "distance": 30.062301635742188,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_83088",
+      "title": "DynamicViT: Efficient Vision Transformers with Dynamic Token\n  Sparsification",
+      "abstract": "  Attention is sparse in vision transformers. We observe the final prediction\nin vision transformers is only based on a subset of most informative tokens,\nwhich is sufficient for accurate image recognition. Based on this observation,\nwe propose a dynamic token sparsification framework to prune redundant tokens\nprogressively and dynamically based on the input. Specifically, we devise a\nlightweight prediction module to estimate the importance score of each token\ngiven the current features. The module is added to different layers to prune\nredundant tokens hierarchically. To optimize the prediction module in an\nend-to-end manner, we propose an attention masking strategy to differentiably\nprune a token by blocking its interactions with other tokens. Benefiting from\nthe nature of self-attention, the unstructured sparse tokens are still hardware\nfriendly, which makes our framework easy to achieve actual speed-up. By\nhierarchically pruning 66% of the input tokens, our method greatly reduces\n31%~37% FLOPs and improves the throughput by over 40% while the drop of\naccuracy is within 0.5% for various vision transformers. Equipped with the\ndynamic token sparsification framework, DynamicViT models can achieve very\ncompetitive complexity/accuracy trade-offs compared to state-of-the-art CNNs\nand vision transformers on ImageNet. Code is available at\nhttps://github.com/raoyongming/DynamicViT\n",
+      "similarity": 0.032153707438598994,
+      "distance": 30.10061264038086,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_93869",
+      "title": "CvT-ASSD: Convolutional vision-Transformer Based Attentive Single Shot\n  MultiBox Detector",
+      "abstract": "  Due to the success of Bidirectional Encoder Representations from Transformers\n(BERT) in natural language process (NLP), the multi-head attention transformer\nhas been more and more prevalent in computer-vision researches (CV). However,\nit still remains a challenge for researchers to put forward complex tasks such\nas vision detection and semantic segmentation. Although multiple\nTransformer-Based architectures like DETR and ViT-FRCNN have been proposed to\ncomplete object detection task, they inevitably decreases discrimination\naccuracy and brings down computational efficiency caused by the enormous\nlearning parameters and heavy computational complexity incurred by the\ntraditional self-attention operation. In order to alleviate these issues, we\npresent a novel object detection architecture, named Convolutional vision\nTransformer Based Attentive Single Shot MultiBox Detector (CvT-ASSD), that\nbuilt on the top of Convolutional vision Transormer (CvT) with the efficient\nAttentive Single Shot MultiBox Detector (ASSD). We provide comprehensive\nempirical evidence showing that our model CvT-ASSD can leads to good system\nefficiency and performance while being pretrained on large-scale detection\ndatasets such as PASCAL VOC and MS COCO. Code has been released on public\ngithub repository at https://github.com/albert-jin/CvT-ASSD.\n",
+      "similarity": 0.03208348088829033,
+      "distance": 30.16868782043457,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_46470",
+      "title": "Explicit Sparse Transformer: Concentrated Attention Through Explicit\n  Selection",
+      "abstract": "  Self-attention based Transformer has demonstrated the state-of-the-art\nperformances in a number of natural language processing tasks. Self-attention\nis able to model long-term dependencies, but it may suffer from the extraction\nof irrelevant information in the context. To tackle the problem, we propose a\nnovel model called \\textbf{Explicit Sparse Transformer}. Explicit Sparse\nTransformer is able to improve the concentration of attention on the global\ncontext through an explicit selection of the most relevant segments. Extensive\nexperimental results on a series of natural language processing and computer\nvision tasks, including neural machine translation, image captioning, and\nlanguage modeling, all demonstrate the advantages of Explicit Sparse\nTransformer in model performance. We also show that our proposed sparse\nattention method achieves comparable or better results than the previous sparse\nattention method, but significantly reduces training and testing time. For\nexample, the inference speed is twice that of sparsemax in Transformer model.\nCode will be available at\n\\url{https://github.com/lancopku/Explicit-Sparse-Transformer}\n",
+      "similarity": 0.03202976202985489,
+      "distance": 30.220962524414062,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_35783",
+      "title": "A Tensorized Transformer for Language Modeling",
+      "abstract": "  Latest development of neural models has connected the encoder and decoder\nthrough a self-attention mechanism. In particular, Transformer, which is solely\nbased on self-attention, has led to breakthroughs in Natural Language\nProcessing (NLP) tasks. However, the multi-head attention mechanism, as a key\ncomponent of Transformer, limits the effective deployment of the model to a\nresource-limited setting. In this paper, based on the ideas of tensor\ndecomposition and parameters sharing, we propose a novel self-attention model\n(namely Multi-linear attention) with Block-Term Tensor Decomposition (BTD). We\ntest and verify the proposed attention method on three language modeling tasks\n(i.e., PTB, WikiText-103 and One-billion) and a neural machine translation task\n(i.e., WMT-2016 English-German). Multi-linear attention can not only largely\ncompress the model parameters but also obtain performance improvements,\ncompared with a number of language modeling approaches, such as Transformer,\nTransformer-XL, and Transformer with tensor train decomposition.\n",
+      "similarity": 0.031970876139746966,
+      "distance": 30.278467178344727,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_687",
+      "title": "The Attentive Perceptron",
+      "abstract": "  We propose a focus of attention mechanism to speed up the Perceptron\nalgorithm. Focus of attention speeds up the Perceptron algorithm by lowering\nthe number of features evaluated throughout training and prediction. Whereas\nthe traditional Perceptron evaluates all the features of each example, the\nAttentive Perceptron evaluates less features for easy to classify examples,\nthereby achieving significant speedups and small losses in prediction accuracy.\nFocus of attention allows the Attentive Perceptron to stop the evaluation of\nfeatures at any interim point and filter the example. This creates an attentive\nfilter which concentrates computation at examples that are hard to classify,\nand quickly filters examples that are easy to classify.\n",
+      "similarity": 0.03191986524065682,
+      "distance": 30.328453063964844,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_114841",
+      "title": "Fair Comparison between Efficient Attentions",
+      "abstract": "Transformers have been successfully used in various fields and are becoming\nthe standard tools in computer vision. However, self-attention, a core\ncomponent of transformers, has a quadratic complexity problem, which limits the\nuse of transformers in various vision tasks that require dense prediction. Many\nstudies aiming at solving this problem have been reported proposed. However, no\ncomparative study of these methods using the same scale has been reported due\nto different model configurations, training schemes, and new methods. In our\npaper, we validate these efficient attention models on the ImageNet1K\nclassification task by changing only the attention operation and examining\nwhich efficient attention is better.",
+      "similarity": 0.0318957683512394,
+      "distance": 30.352121353149414,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_110619",
+      "title": "Fair Comparison between Efficient Attentions",
+      "abstract": "  Transformers have been successfully used in various fields and are becoming\nthe standard tools in computer vision. However, self-attention, a core\ncomponent of transformers, has a quadratic complexity problem, which limits the\nuse of transformers in various vision tasks that require dense prediction. Many\nstudies aiming at solving this problem have been reported proposed. However, no\ncomparative study of these methods using the same scale has been reported due\nto different model configurations, training schemes, and new methods. In our\npaper, we validate these efficient attention models on the ImageNet1K\nclassification task by changing only the attention operation and examining\nwhich efficient attention is better.\n",
+      "similarity": 0.0318957683512394,
+      "distance": 30.352121353149414,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_85908",
+      "title": "CSWin Transformer: A General Vision Transformer Backbone with\n  Cross-Shaped Windows",
+      "abstract": "  We present CSWin Transformer, an efficient and effective Transformer-based\nbackbone for general-purpose vision tasks. A challenging issue in Transformer\ndesign is that global self-attention is very expensive to compute whereas local\nself-attention often limits the field of interactions of each token. To address\nthis issue, we develop the Cross-Shaped Window self-attention mechanism for\ncomputing self-attention in the horizontal and vertical stripes in parallel\nthat form a cross-shaped window, with each stripe obtained by splitting the\ninput feature into stripes of equal width. We provide a mathematical analysis\nof the effect of the stripe width and vary the stripe width for different\nlayers of the Transformer network which achieves strong modeling capability\nwhile limiting the computation cost. We also introduce Locally-enhanced\nPositional Encoding (LePE), which handles the local positional information\nbetter than existing encoding schemes. LePE naturally supports arbitrary input\nresolutions, and is thus especially effective and friendly for downstream\ntasks. Incorporated with these designs and a hierarchical structure, CSWin\nTransformer demonstrates competitive performance on common vision tasks.\nSpecifically, it achieves 85.4\\% Top-1 accuracy on ImageNet-1K without any\nextra training data or label, 53.9 box AP and 46.4 mask AP on the COCO\ndetection task, and 52.2 mIOU on the ADE20K semantic segmentation task,\nsurpassing previous state-of-the-art Swin Transformer backbone by +1.2, +2.0,\n+1.4, and +2.0 respectively under the similar FLOPs setting. By further\npretraining on the larger dataset ImageNet-21K, we achieve 87.5% Top-1 accuracy\non ImageNet-1K and high segmentation performance on ADE20K with 55.7 mIoU. The\ncode and models are available at\nhttps://github.com/microsoft/CSWin-Transformer.\n",
+      "similarity": 0.03189455175296906,
+      "distance": 30.353317260742188,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_46505",
+      "title": "Is Attention All What You Need? -- An Empirical Investigation on\n  Convolution-Based Active Memory and Self-Attention",
+      "abstract": "  The key to a Transformer model is the self-attention mechanism, which allows\nthe model to analyze an entire sequence in a computationally efficient manner.\nRecent work has suggested the possibility that general attention mechanisms\nused by RNNs could be replaced by active-memory mechanisms. In this work, we\nevaluate whether various active-memory mechanisms could replace self-attention\nin a Transformer. Our experiments suggest that active-memory alone achieves\ncomparable results to the self-attention mechanism for language modelling, but\noptimal results are mostly achieved by using both active-memory and\nself-attention mechanisms together. We also note that, for some specific\nalgorithmic tasks, active-memory mechanisms alone outperform both\nself-attention and a combination of the two.\n",
+      "similarity": 0.031883881875754125,
+      "distance": 30.36380958557129,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_81376",
+      "title": "EL-Attention: Memory Efficient Lossless Attention for Generation",
+      "abstract": "  Transformer model with multi-head attention requires caching intermediate\nresults for efficient inference in generation tasks. However, cache brings new\nmemory-related costs and prevents leveraging larger batch size for faster\nspeed. We propose memory-efficient lossless attention (called EL-attention) to\naddress this issue. It avoids heavy operations for building multi-head keys and\nvalues, cache for them is not needed. EL-attention constructs an ensemble of\nattention results by expanding query while keeping key and value shared. It\nproduces the same result as multi-head attention with less GPU memory and\nfaster inference speed. We conduct extensive experiments on Transformer, BART,\nand GPT-2 for summarization and question generation tasks. The results show\nEL-attention speeds up existing models by 1.6x to 5.3x without accuracy loss.\n",
+      "similarity": 0.031796850650904256,
+      "distance": 30.449655532836914,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_105394",
+      "title": "Gransformer: Transformer-based Graph Generation",
+      "abstract": "  Transformers have become widely used in modern models for various tasks such\nas natural language processing and machine vision. This paper proposes\nGransformer, an algorithm for generating graphs based on the Transformer. We\nextend a simple autoregressive Transformer encoder to exploit the structural\ninformation of the given graph through efficient modifications. The attention\nmechanism is modified to consider the presence or absence of edges between each\npair of nodes. We also introduce a graph-based familiarity measure between node\npairs that applies to both the attention and the positional encoding. This\nmeasure of familiarity is based on message passing algorithms and contains\nstructural information about the graph. Furthermore, the proposed measure is\nautoregressive, which allows our mode to acquire the necessary conditional\nprobabilities in a single forward pass. In the output layer, we also use a\nmasked autoencoder for density estimation to efficiently model the sequential\ngeneration of dependent edges. Moreover, since we use BFS node orderings, we\npropose a technique to prevent the model from generating isolated nodes without\nconnection to preceding nodes. We evaluate this method on two real-world\ndatasets and compare it with other state-of-the-art autoregressive graph\ngeneration methods. Experimental results have shown that the proposed method\nperforms comparatively to these methods, including recurrent models and graph\nconvolutional networks.\n",
+      "similarity": 0.03170284772222857,
+      "distance": 30.54290771484375,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_114852",
+      "title": "Transformer with Fourier Integral Attentions",
+      "abstract": "Multi-head attention empowers the recent success of transformers, the\nstate-of-the-art models that have achieved remarkable success in sequence\nmodeling and beyond. These attention mechanisms compute the pairwise dot\nproducts between the queries and keys, which results from the use of\nunnormalized Gaussian kernels with the assumption that the queries follow a\nmixture of Gaussian distribution. There is no guarantee that this assumption is\nvalid in practice. In response, we first interpret attention in transformers as\na nonparametric kernel regression. We then propose the FourierFormer, a new\nclass of transformers in which the dot-product kernels are replaced by the\nnovel generalized Fourier integral kernels. Different from the dot-product\nkernels, where we need to choose a good covariance matrix to capture the\ndependency of the features of data, the generalized Fourier integral kernels\ncan automatically capture such dependency and remove the need to tune the\ncovariance matrix. We theoretically prove that our proposed Fourier integral\nkernels can efficiently approximate any key and query distributions. Compared\nto the conventional transformers with dot-product attention, FourierFormers\nattain better accuracy and reduce the redundancy between attention heads. We\nempirically corroborate the advantages of FourierFormers over the baseline\ntransformers in a variety of practical applications including language modeling\nand image classification.",
+      "similarity": 0.031695984359974026,
+      "distance": 30.54973793029785,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_110611",
+      "title": "Transformer with Fourier Integral Attentions",
+      "abstract": "  Multi-head attention empowers the recent success of transformers, the\nstate-of-the-art models that have achieved remarkable success in sequence\nmodeling and beyond. These attention mechanisms compute the pairwise dot\nproducts between the queries and keys, which results from the use of\nunnormalized Gaussian kernels with the assumption that the queries follow a\nmixture of Gaussian distribution. There is no guarantee that this assumption is\nvalid in practice. In response, we first interpret attention in transformers as\na nonparametric kernel regression. We then propose the FourierFormer, a new\nclass of transformers in which the dot-product kernels are replaced by the\nnovel generalized Fourier integral kernels. Different from the dot-product\nkernels, where we need to choose a good covariance matrix to capture the\ndependency of the features of data, the generalized Fourier integral kernels\ncan automatically capture such dependency and remove the need to tune the\ncovariance matrix. We theoretically prove that our proposed Fourier integral\nkernels can efficiently approximate any key and query distributions. Compared\nto the conventional transformers with dot-product attention, FourierFormers\nattain better accuracy and reduce the redundancy between attention heads. We\nempirically corroborate the advantages of FourierFormers over the baseline\ntransformers in a variety of practical applications including language modeling\nand image classification.\n",
+      "similarity": 0.031695984359974026,
+      "distance": 30.54973793029785,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_106853",
+      "title": "Neighborhood Attention Transformer",
+      "abstract": "  We present Neighborhood Attention Transformer (NAT), an efficient, accurate\nand scalable hierarchical transformer that works well on both image\nclassification and downstream vision tasks. It is built upon Neighborhood\nAttention (NA), a simple and flexible attention mechanism that localizes the\nreceptive field for each query to its nearest neighboring pixels. NA is a\nlocalization of self-attention, and approaches it as the receptive field size\nincreases. It is also equivalent in FLOPs and memory usage to Swin\nTransformer's shifted window attention given the same receptive field size,\nwhile being less constrained. Furthermore, NA includes local inductive biases,\nwhich eliminate the need for extra operations such as pixel shifts.\nExperimental results on NAT are competitive; NAT-Tiny reaches 83.2% top-1\naccuracy on ImageNet with only 4.3 GFLOPs and 28M parameters, 51.4% mAP on\nMS-COCO and 48.4% mIoU on ADE20k. We will open-source our checkpoints, training\nscript, configurations, and our CUDA kernel at:\nhttps://github.com/SHI-Labs/Neighborhood-Attention-Transformer .\n",
+      "similarity": 0.03169174439875039,
+      "distance": 30.553958892822266,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_98711",
+      "title": "Assessing the Impact of Attention and Self-Attention Mechanisms on the\n  Classification of Skin Lesions",
+      "abstract": "  Attention mechanisms have raised significant interest in the research\ncommunity, since they promise significant improvements in the performance of\nneural network architectures. However, in any specific problem, we still lack a\nprincipled way to choose specific mechanisms and hyper-parameters that lead to\nguaranteed improvements. More recently, self-attention has been proposed and\nwidely used in transformer-like architectures, leading to significant\nbreakthroughs in some applications. In this work we focus on two forms of\nattention mechanisms: attention modules and self-attention. Attention modules\nare used to reweight the features of each layer input tensor. Different modules\nhave different ways to perform this reweighting in fully connected or\nconvolutional layers. The attention models studied are completely modular and\nin this work they will be used with the popular ResNet architecture.\nSelf-Attention, originally proposed in the area of Natural Language Processing\nmakes it possible to relate all the items in an input sequence. Self-Attention\nis becoming increasingly popular in Computer Vision, where it is sometimes\ncombined with convolutional layers, although some recent architectures do away\nentirely with convolutions. In this work, we study and perform an objective\ncomparison of a number of different attention mechanisms in a specific computer\nvision task, the classification of samples in the widely used Skin Cancer MNIST\ndataset. The results show that attention modules do sometimes improve the\nperformance of convolutional neural network architectures, but also that this\nimprovement, although noticeable and statistically significant, is not\nconsistent in different settings. The results obtained with self-attention\nmechanisms, on the other hand, show consistent and significant improvements,\nleading to the best results even in architectures with a reduced number of\nparameters.\n",
+      "similarity": 0.03164486824738102,
+      "distance": 30.60070037841797,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_59877",
+      "title": "Do Transformers Need Deep Long-Range Memory",
+      "abstract": "  Deep attention models have advanced the modelling of sequential data across\nmany domains. For language modelling in particular, the Transformer-XL -- a\nTransformer augmented with a long-range memory of past activations -- has been\nshown to be state-of-the-art across a variety of well-studied benchmarks. The\nTransformer-XL incorporates a long-range memory at every layer of the network,\nwhich renders its state to be thousands of times larger than RNN predecessors.\nHowever it is unclear whether this is necessary. We perform a set of\ninterventions to show that comparable performance can be obtained with 6X fewer\nlong range memories and better performance can be obtained by limiting the\nrange of attention in lower layers of the network.\n",
+      "similarity": 0.031597544025733754,
+      "distance": 30.648029327392578,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_86155",
+      "title": "Vision Xformers: Efficient Attention for Image Classification",
+      "abstract": "  Although transformers have become the neural architectures of choice for\nnatural language processing, they require orders of magnitude more training\ndata, GPU memory, and computations in order to compete with convolutional\nneural networks for computer vision. The attention mechanism of transformers\nscales quadratically with the length of the input sequence, and unrolled images\nhave long sequence lengths. Plus, transformers lack an inductive bias that is\nappropriate for images. We tested three modifications to vision transformer\n(ViT) architectures that address these shortcomings. Firstly, we alleviate the\nquadratic bottleneck by using linear attention mechanisms, called X-formers\n(such that, X in {Performer, Linformer, Nystr\\\"omformer}), thereby creating\nVision X-formers (ViXs). This resulted in up to a seven times reduction in the\nGPU memory requirement. We also compared their performance with FNet and\nmulti-layer perceptron mixers, which further reduced the GPU memory\nrequirement. Secondly, we introduced an inductive bias for images by replacing\nthe initial linear embedding layer by convolutional layers in ViX, which\nsignificantly increased classification accuracy without increasing the model\nsize. Thirdly, we replaced the learnable 1D position embeddings in ViT with\nRotary Position Embedding (RoPE), which increases the classification accuracy\nfor the same model size. We believe that incorporating such changes can\ndemocratize transformers by making them accessible to those with limited data\nand computing resources.\n",
+      "similarity": 0.03159448219839475,
+      "distance": 30.65109634399414,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_101520",
+      "title": "Structure-Aware Transformer for Graph Representation Learning",
+      "abstract": "  The Transformer architecture has gained growing attention in graph\nrepresentation learning recently, as it naturally overcomes several limitations\nof graph neural networks (GNNs) by avoiding their strict structural inductive\nbiases and instead only encoding the graph structure via positional encoding.\nHere, we show that the node representations generated by the Transformer with\npositional encoding do not necessarily capture structural similarity between\nthem. To address this issue, we propose the Structure-Aware Transformer, a\nclass of simple and flexible graph Transformers built upon a new self-attention\nmechanism. This new self-attention incorporates structural information into the\noriginal self-attention by extracting a subgraph representation rooted at each\nnode before computing the attention. We propose several methods for\nautomatically generating the subgraph representation and show theoretically\nthat the resulting representations are at least as expressive as the subgraph\nrepresentations. Empirically, our method achieves state-of-the-art performance\non five graph prediction benchmarks. Our structure-aware framework can leverage\nany existing GNN to extract the subgraph representation, and we show that it\nsystematically improves performance relative to the base GNN model,\nsuccessfully combining the advantages of GNNs and Transformers. Our code is\navailable at https://github.com/BorgwardtLab/SAT.\n",
+      "similarity": 0.03151944580295717,
+      "distance": 30.7264461517334,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_85899",
+      "title": "Action Transformer: A Self-Attention Model for Short-Time Pose-Based\n  Human Action Recognition",
+      "abstract": "  Deep neural networks based purely on attention have been successful across\nseveral domains, relying on minimal architectural priors from the designer. In\nHuman Action Recognition (HAR), attention mechanisms have been primarily\nadopted on top of standard convolutional or recurrent layers, improving the\noverall generalization capability. In this work, we introduce Action\nTransformer (AcT), a simple, fully self-attentional architecture that\nconsistently outperforms more elaborated networks that mix convolutional,\nrecurrent and attentive layers. In order to limit computational and energy\nrequests, building on previous human action recognition research, the proposed\napproach exploits 2D pose representations over small temporal windows,\nproviding a low latency solution for accurate and effective real-time\nperformance. Moreover, we open-source MPOSE2021, a new large-scale dataset, as\nan attempt to build a formal training and evaluation benchmark for real-time,\nshort-time HAR. The proposed methodology was extensively tested on MPOSE2021\nand compared to several state-of-the-art architectures, proving the\neffectiveness of the AcT model and laying the foundations for future work on\nHAR.\n",
+      "similarity": 0.03151042863998706,
+      "distance": 30.735525131225586,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_80554",
+      "title": "Twins: Revisiting the Design of Spatial Attention in Vision Transformers",
+      "abstract": "  Very recently, a variety of vision transformer architectures for dense\nprediction tasks have been proposed and they show that the design of spatial\nattention is critical to their success in these tasks. In this work, we revisit\nthe design of the spatial attention and demonstrate that a carefully-devised\nyet simple spatial attention mechanism performs favourably against the\nstate-of-the-art schemes. As a result, we propose two vision transformer\narchitectures, namely, Twins-PCPVT and Twins-SVT. Our proposed architectures\nare highly-efficient and easy to implement, only involving matrix\nmultiplications that are highly optimized in modern deep learning frameworks.\nMore importantly, the proposed architectures achieve excellent performance on a\nwide range of visual tasks, including image level classification as well as\ndense detection and segmentation. The simplicity and strong performance suggest\nthat our proposed architectures may serve as stronger backbones for many vision\ntasks. Our code is released at https://github.com/Meituan-AutoML/Twins .\n",
+      "similarity": 0.031421635924639806,
+      "distance": 30.825204849243164,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_53281",
+      "title": "ETC: Encoding Long and Structured Inputs in Transformers",
+      "abstract": "  Transformer models have advanced the state of the art in many Natural\nLanguage Processing (NLP) tasks. In this paper, we present a new Transformer\narchitecture, Extended Transformer Construction (ETC), that addresses two key\nchallenges of standard Transformer architectures, namely scaling input length\nand encoding structured inputs. To scale attention to longer inputs, we\nintroduce a novel global-local attention mechanism between global tokens and\nregular input tokens. We also show that combining global-local attention with\nrelative position encodings and a Contrastive Predictive Coding (CPC)\npre-training objective allows ETC to encode structured inputs. We achieve\nstate-of-the-art results on four natural language datasets requiring long\nand/or structured inputs.\n",
+      "similarity": 0.03139509448055858,
+      "distance": 30.852109909057617,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_92376",
+      "title": "Token Pooling in Vision Transformers",
+      "abstract": "  Despite the recent success in many applications, the high computational\nrequirements of vision transformers limit their use in resource-constrained\nsettings. While many existing methods improve the quadratic complexity of\nattention, in most vision transformers, self-attention is not the major\ncomputation bottleneck, e.g., more than 80% of the computation is spent on\nfully-connected layers. To improve the computational complexity of all layers,\nwe propose a novel token downsampling method, called Token Pooling, efficiently\nexploiting redundancies in the images and intermediate token representations.\nWe show that, under mild assumptions, softmax-attention acts as a\nhigh-dimensional low-pass (smoothing) filter. Thus, its output contains\nredundancy that can be pruned to achieve a better trade-off between the\ncomputational cost and accuracy. Our new technique accurately approximates a\nset of tokens by minimizing the reconstruction error caused by downsampling. We\nsolve this optimization problem via cost-efficient clustering. We rigorously\nanalyze and compare to prior downsampling methods. Our experiments show that\nToken Pooling significantly improves the cost-accuracy trade-off over the\nstate-of-the-art downsampling. Token Pooling is a simple and effective operator\nthat can benefit many architectures. Applied to DeiT, it achieves the same\nImageNet top-1 accuracy using 42% fewer computations.\n",
+      "similarity": 0.03129863099532044,
+      "distance": 30.950279235839844,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_59193",
+      "title": "Multi-Head Attention: Collaborate Instead of Concatenate",
+      "abstract": "  Attention layers are widely used in natural language processing (NLP) and are\nbeginning to influence computer vision architectures. Training very large\ntransformer models allowed significant improvement in both fields, but once\ntrained, these networks show symptoms of over-parameterization. For instance,\nit is known that many attention heads can be pruned without impacting accuracy.\nThis work aims to enhance current understanding on how multiple heads interact.\nMotivated by the observation that attention heads learn redundant key/query\nprojections, we propose a collaborative multi-head attention layer that enables\nheads to learn shared projections. Our scheme decreases the number of\nparameters in an attention layer and can be used as a drop-in replacement in\nany transformer architecture. Our experiments confirm that sharing key/query\ndimensions can be exploited in language understanding, machine translation and\nvision. We also show that it is possible to re-parametrize a pre-trained\nmulti-head attention layer into our collaborative attention layer.\nCollaborative multi-head attention reduces the size of the key and query\nprojections by 4 for same accuracy and speed. Our code is public.\n",
+      "similarity": 0.03121265022957272,
+      "distance": 31.038291931152344,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_56467",
+      "title": "GMAT: Global Memory Augmentation for Transformers",
+      "abstract": "  Transformer-based models have become ubiquitous in natural language\nprocessing thanks to their large capacity, innate parallelism and high\nperformance. The contextualizing component of a Transformer block is the\n$\\textit{pairwise dot-product}$ attention that has a large $\\Omega(L^2)$ memory\nrequirement for length $L$ sequences, limiting its ability to process long\ndocuments. This has been the subject of substantial interest recently, where\nmultiple approximations were proposed to reduce the quadratic memory\nrequirement using sparse attention matrices. In this work, we propose to\naugment sparse Transformer blocks with a dense attention-based $\\textit{global\nmemory}$ of length $M$ ($\\ll L$) which provides an aggregate global view of the\nentire input sequence to each position. Our augmentation has a manageable\n$O(M\\cdot(L+M))$ memory overhead, and can be seamlessly integrated with prior\nsparse solutions. Moreover, global memory can also be used for sequence\ncompression, by representing a long input sequence with the memory\nrepresentations only. We empirically show that our method leads to substantial\nimprovement on a range of tasks, including (a) synthetic tasks that require\nglobal reasoning, (b) masked language modeling, and (c) reading comprehension.\n",
+      "similarity": 0.03119736105818539,
+      "distance": 31.053993225097656,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_39063",
+      "title": "Logic and the $2$-Simplicial Transformer",
+      "abstract": "  We introduce the $2$-simplicial Transformer, an extension of the Transformer\nwhich includes a form of higher-dimensional attention generalising the\ndot-product attention, and uses this attention to update entity representations\nwith tensor products of value vectors. We show that this architecture is a\nuseful inductive bias for logical reasoning in the context of deep\nreinforcement learning.\n",
+      "similarity": 0.031123821862471233,
+      "distance": 31.129730224609375,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_36933",
+      "title": "Agglomerative Attention",
+      "abstract": "  Neural networks using transformer-based architectures have recently\ndemonstrated great power and flexibility in modeling sequences of many types.\nOne of the core components of transformer networks is the attention layer,\nwhich allows contextual information to be exchanged among sequence elements.\nWhile many of the prevalent network structures thus far have utilized full\nattention -- which operates on all pairs of sequence elements -- the quadratic\nscaling of this attention mechanism significantly constrains the size of models\nthat can be trained. In this work, we present an attention model that has only\nlinear requirements in memory and computation time. We show that, despite the\nsimpler attention model, networks using this attention mechanism can attain\ncomparable performance to full attention networks on language modeling tasks.\n",
+      "similarity": 0.031107848031687892,
+      "distance": 31.146228790283203,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_54254",
+      "title": "Synthesizer: Rethinking Self-Attention in Transformer Models",
+      "abstract": "  The dot product self-attention is known to be central and indispensable to\nstate-of-the-art Transformer models. But is it really required? This paper\ninvestigates the true importance and contribution of the dot product-based\nself-attention mechanism on the performance of Transformer models. Via\nextensive experiments, we find that (1) random alignment matrices surprisingly\nperform quite competitively and (2) learning attention weights from token-token\n(query-key) interactions is useful but not that important after all. To this\nend, we propose \\textsc{Synthesizer}, a model that learns synthetic attention\nweights without token-token interactions. In our experiments, we first show\nthat simple Synthesizers achieve highly competitive performance when compared\nagainst vanilla Transformer models across a range of tasks, including machine\ntranslation, language modeling, text generation and GLUE/SuperGLUE benchmarks.\nWhen composed with dot product attention, we find that Synthesizers\nconsistently outperform Transformers. Moreover, we conduct additional\ncomparisons of Synthesizers against Dynamic Convolutions, showing that simple\nRandom Synthesizer is not only $60\\%$ faster but also improves perplexity by a\nrelative $3.5\\%$. Finally, we show that simple factorized Synthesizers can\noutperform Linformers on encoding only tasks.\n",
+      "similarity": 0.03108694065424714,
+      "distance": 31.167848587036133,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_91651",
+      "title": "Redesigning the Transformer Architecture with Insights from\n  Multi-particle Dynamical Systems",
+      "abstract": "  The Transformer and its variants have been proven to be efficient sequence\nlearners in many different domains. Despite their staggering success, a\ncritical issue has been the enormous number of parameters that must be trained\n(ranging from $10^7$ to $10^{11}$) along with the quadratic complexity of\ndot-product attention. In this work, we investigate the problem of\napproximating the two central components of the Transformer -- multi-head\nself-attention and point-wise feed-forward transformation, with reduced\nparameter space and computational complexity. We build upon recent developments\nin analyzing deep neural networks as numerical solvers of ordinary differential\nequations. Taking advantage of an analogy between Transformer stages and the\nevolution of a dynamical system of multiple interacting particles, we formulate\na temporal evolution scheme, TransEvolve, to bypass costly dot-product\nattention over multiple stacked layers. We perform exhaustive experiments with\nTransEvolve on well-known encoder-decoder as well as encoder-only tasks. We\nobserve that the degree of approximation (or inversely, the degree of parameter\nreduction) has different effects on the performance, depending on the task.\nWhile in the encoder-decoder regime, TransEvolve delivers performances\ncomparable to the original Transformer, in encoder-only tasks it consistently\noutperforms Transformer along with several subsequent variants.\n",
+      "similarity": 0.031082327664912625,
+      "distance": 31.172622680664062,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_83585",
+      "title": "Staircase Attention for Recurrent Processing of Sequences",
+      "abstract": "  Attention mechanisms have become a standard tool for sequence modeling tasks,\nin particular by stacking self-attention layers over the entire input sequence\nas in the Transformer architecture. In this work we introduce a novel attention\nprocedure called staircase attention that, unlike self-attention, operates\nacross the sequence (in time) recurrently processing the input by adding\nanother step of processing. A step in the staircase comprises of backward\ntokens (encoding the sequence so far seen) and forward tokens (ingesting a new\npart of the sequence), or an extreme Ladder version with a forward step of zero\nthat simply repeats the Transformer on each step of the ladder, sharing the\nweights. We thus describe a family of such models that can trade off\nperformance and compute, by either increasing the amount of recurrence through\ntime, the amount of sequential processing via recurrence in depth, or both.\nStaircase attention is shown to be able to solve tasks that involve tracking\nthat conventional Transformers cannot, due to this recurrence. Further, it is\nshown to provide improved modeling power for the same size model (number of\nparameters) compared to self-attentive Transformers on large language modeling\nand dialogue tasks, yielding significant perplexity gains.\n",
+      "similarity": 0.031014903880879692,
+      "distance": 31.242563247680664,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_67402",
+      "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at\n  Scale",
+      "abstract": "  While the Transformer architecture has become the de-facto standard for\nnatural language processing tasks, its applications to computer vision remain\nlimited. In vision, attention is either applied in conjunction with\nconvolutional networks, or used to replace certain components of convolutional\nnetworks while keeping their overall structure in place. We show that this\nreliance on CNNs is not necessary and a pure transformer applied directly to\nsequences of image patches can perform very well on image classification tasks.\nWhen pre-trained on large amounts of data and transferred to multiple mid-sized\nor small image recognition benchmarks (ImageNet, CIFAR-100, VTAB, etc.), Vision\nTransformer (ViT) attains excellent results compared to state-of-the-art\nconvolutional networks while requiring substantially fewer computational\nresources to train.\n",
+      "similarity": 0.030970737152314062,
+      "distance": 31.288543701171875,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_72044",
+      "title": "Sub-Linear Memory: How to Make Performers SLiM",
+      "abstract": "  The Transformer architecture has revolutionized deep learning on sequential\ndata, becoming ubiquitous in state-of-the-art solutions for a wide variety of\napplications. Yet vanilla Transformers are notoriously resource-expensive,\nrequiring $O(L^2)$ in serial time and memory as functions of input length $L$.\nRecent works proposed various linear self-attention mechanisms, scaling only as\n$O(L)$ for serial computation. We perform a thorough analysis of recent\nTransformer mechanisms with linear self-attention, Performers, in terms of\noverall computational complexity. We observe a remarkable computational\nflexibility: forward and backward propagation can be performed with no\napproximations using sublinear memory as a function of $L$ (in addition to\nnegligible storage for the input sequence), at a cost of greater time\ncomplexity in the parallel setting. In the extreme case, a Performer consumes\nonly $O(1)$ memory during training, and still requires $O(L)$ time. This\ndiscovered time-memory tradeoff can be used for training or, due to complete\nbackward-compatibility, for fine-tuning on a low-memory device, e.g. a\nsmartphone or an earlier-generation GPU, thus contributing towards\ndecentralized and democratized deep learning.\n",
+      "similarity": 0.030925851406465355,
+      "distance": 31.335407257080078,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_78814",
+      "title": "Keyword Transformer: A Self-Attention Model for Keyword Spotting",
+      "abstract": "  The Transformer architecture has been successful across many domains,\nincluding natural language processing, computer vision and speech recognition.\nIn keyword spotting, self-attention has primarily been used on top of\nconvolutional or recurrent encoders. We investigate a range of ways to adapt\nthe Transformer architecture to keyword spotting and introduce the Keyword\nTransformer (KWT), a fully self-attentional architecture that exceeds\nstate-of-the-art performance across multiple tasks without any pre-training or\nadditional data. Surprisingly, this simple architecture outperforms more\ncomplex models that mix convolutional, recurrent and attentive layers. KWT can\nbe used as a drop-in replacement for these models, setting two new benchmark\nrecords on the Google Speech Commands dataset with 98.6% and 97.7% accuracy on\nthe 12 and 35-command tasks respectively.\n",
+      "similarity": 0.03088080637090977,
+      "distance": 31.3825740814209,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_79532",
+      "title": "Structural analysis of an all-purpose question answering model",
+      "abstract": "  Attention is a key component of the now ubiquitous pre-trained language\nmodels. By learning to focus on relevant pieces of information, these\nTransformer-based architectures have proven capable of tackling several tasks\nat once and sometimes even surpass their single-task counterparts. To better\nunderstand this phenomenon, we conduct a structural analysis of a new\nall-purpose question answering model that we introduce. Surprisingly, this\nmodel retains single-task performance even in the absence of a strong transfer\neffect between tasks. Through attention head importance scoring, we observe\nthat attention heads specialize in a particular task and that some heads are\nmore conducive to learning than others in both the multi-task and single-task\nsettings.\n",
+      "similarity": 0.030866943531570018,
+      "distance": 31.397117614746094,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_107779",
+      "title": "Depth Estimation with Simplified Transformer",
+      "abstract": "  Transformer and its variants have shown state-of-the-art results in many\nvision tasks recently, ranging from image classification to dense prediction.\nDespite of their success, limited work has been reported on improving the model\nefficiency for deployment in latency-critical applications, such as autonomous\ndriving and robotic navigation. In this paper, we aim at improving upon the\nexisting transformers in vision, and propose a method for self-supervised\nmonocular Depth Estimation with Simplified Transformer (DEST), which is\nefficient and particularly suitable for deployment on GPU-based platforms.\nThrough strategic design choices, our model leads to significant reduction in\nmodel size, complexity, as well as inference latency, while achieving superior\naccuracy as compared to state-of-the-art. We also show that our design\ngeneralize well to other dense prediction task without bells and whistles.\n",
+      "similarity": 0.03084604827955361,
+      "distance": 31.419063568115234,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_84562",
+      "title": "Eigen Analysis of Self-Attention and its Reconstruction from Partial\n  Computation",
+      "abstract": "  State-of-the-art transformer models use pairwise dot-product based\nself-attention, which comes at a computational cost quadratic in the input\nsequence length. In this paper, we investigate the global structure of\nattention scores computed using this dot product mechanism on a typical\ndistribution of inputs, and study the principal components of their variation.\nThrough eigen analysis of full attention score matrices, as well as of their\nindividual rows, we find that most of the variation among attention scores lie\nin a low-dimensional eigenspace. Moreover, we find significant overlap between\nthese eigenspaces for different layers and even different transformer models.\nBased on this, we propose to compute scores only for a partial subset of token\npairs, and use them to estimate scores for the remaining pairs. Beyond\ninvestigating the accuracy of reconstructing attention scores themselves, we\ninvestigate training transformer models that employ these approximations, and\nanalyze the effect on overall accuracy. Our analysis and the proposed method\nprovide insights into how to balance the benefits of exact pair-wise attention\nand its significant computational expense.\n",
+      "similarity": 0.03083329549900035,
+      "distance": 31.432472229003906,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_97385",
+      "title": "Human Parity on CommonsenseQA: Augmenting Self-Attention with External\n  Attention",
+      "abstract": "  Most of today's AI systems focus on using self-attention mechanisms and\ntransformer architectures on large amounts of diverse data to achieve\nimpressive performance gains. In this paper, we propose to augment the\ntransformer architecture with an external attention mechanism to bring external\nknowledge and context to bear. By integrating external information into the\nprediction process, we hope to reduce the need for ever-larger models and\nincrease the democratization of AI systems. We find that the proposed external\nattention mechanism can significantly improve the performance of existing AI\nsystems, allowing practitioners to easily customize foundation AI models to\nmany diverse downstream applications. In particular, we focus on the task of\nCommonsense Reasoning, demonstrating that the proposed external attention\nmechanism can augment existing transformer models and significantly improve the\nmodel's reasoning capabilities. The proposed system, Knowledgeable External\nAttention for commonsense Reasoning (KEAR), reaches human parity on the open\nCommonsenseQA research benchmark with an accuracy of 89.4\\% in comparison to\nthe human accuracy of 88.9\\%.\n",
+      "similarity": 0.030742169787794427,
+      "distance": 31.528608322143555,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_81230",
+      "title": "FNet: Mixing Tokens with Fourier Transforms",
+      "abstract": "  We show that Transformer encoder architectures can be sped up, with limited\naccuracy costs, by replacing the self-attention sublayers with simple linear\ntransformations that \"mix\" input tokens. These linear mixers, along with\nstandard nonlinearities in feed-forward layers, prove competent at modeling\nsemantic relationships in several text classification tasks. Most surprisingly,\nwe find that replacing the self-attention sublayer in a Transformer encoder\nwith a standard, unparameterized Fourier Transform achieves 92-97% of the\naccuracy of BERT counterparts on the GLUE benchmark, but trains 80% faster on\nGPUs and 70% faster on TPUs at standard 512 input lengths. At longer input\nlengths, our FNet model is significantly faster: when compared to the\n\"efficient\" Transformers on the Long Range Arena benchmark, FNet matches the\naccuracy of the most accurate models, while outpacing the fastest models across\nall sequence lengths on GPUs (and across relatively shorter lengths on TPUs).\nFinally, FNet has a light memory footprint and is particularly efficient at\nsmaller model sizes; for a fixed speed and accuracy budget, small FNet models\noutperform Transformer counterparts.\n",
+      "similarity": 0.030741248687325088,
+      "distance": 31.529582977294922,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_82577",
+      "title": "An Attention Free Transformer",
+      "abstract": "  We introduce Attention Free Transformer (AFT), an efficient variant of\nTransformers that eliminates the need for dot product self attention. In an AFT\nlayer, the key and value are first combined with a set of learned position\nbiases, the result of which is multiplied with the query in an element-wise\nfashion. This new operation has a memory complexity linear w.r.t. both the\ncontext size and the dimension of features, making it compatible to both large\ninput and model sizes. We also introduce AFT-local and AFT-conv, two model\nvariants that take advantage of the idea of locality and spatial weight sharing\nwhile maintaining global connectivity. We conduct extensive experiments on two\nautoregressive modeling tasks (CIFAR10 and Enwik8) as well as an image\nrecognition task (ImageNet-1K classification). We show that AFT demonstrates\ncompetitive performance on all the benchmarks, while providing excellent\nefficiency at the same time.\n",
+      "similarity": 0.03066437590016157,
+      "distance": 31.61113166809082,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_110272",
+      "title": "3D-C2FT: Coarse-to-fine Transformer for Multi-view 3D Reconstruction",
+      "abstract": "  Recently, the transformer model has been successfully employed for the\nmulti-view 3D reconstruction problem. However, challenges remain on designing\nan attention mechanism to explore the multiview features and exploit their\nrelations for reinforcing the encoding-decoding modules. This paper proposes a\nnew model, namely 3D coarse-to-fine transformer (3D-C2FT), by introducing a\nnovel coarse-to-fine(C2F) attention mechanism for encoding multi-view features\nand rectifying defective 3D objects. C2F attention mechanism enables the model\nto learn multi-view information flow and synthesize 3D surface correction in a\ncoarse to fine-grained manner. The proposed model is evaluated by ShapeNet and\nMulti-view Real-life datasets. Experimental results show that 3D-C2FT achieves\nnotable results and outperforms several competing models on these datasets.\n",
+      "similarity": 0.03059007463262189,
+      "distance": 31.69034194946289,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_115205",
+      "title": "3D-C2FT: Coarse-to-fine Transformer for Multi-view 3D Reconstruction",
+      "abstract": "Recently, the transformer model has been successfully employed for the\nmulti-view 3D reconstruction problem. However, challenges remain on designing\nan attention mechanism to explore the multiview features and exploit their\nrelations for reinforcing the encoding-decoding modules. This paper proposes a\nnew model, namely 3D coarse-to-fine transformer (3D-C2FT), by introducing a\nnovel coarse-to-fine(C2F) attention mechanism for encoding multi-view features\nand rectifying defective 3D objects. C2F attention mechanism enables the model\nto learn multi-view information flow and synthesize 3D surface correction in a\ncoarse to fine-grained manner. The proposed model is evaluated by ShapeNet and\nMulti-view Real-life datasets. Experimental results show that 3D-C2FT achieves\nnotable results and outperforms several competing models on these datasets.",
+      "similarity": 0.03059007463262189,
+      "distance": 31.69034194946289,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_80416",
+      "title": "Vision Transformers with Patch Diversification",
+      "abstract": "  Vision transformer has demonstrated promising performance on challenging\ncomputer vision tasks. However, directly training the vision transformers may\nyield unstable and sub-optimal results. Recent works propose to improve the\nperformance of the vision transformers by modifying the transformer structures,\ne.g., incorporating convolution layers. In contrast, we investigate an\northogonal approach to stabilize the vision transformer training without\nmodifying the networks. We observe the instability of the training can be\nattributed to the significant similarity across the extracted patch\nrepresentations. More specifically, for deep vision transformers, the\nself-attention blocks tend to map different patches into similar latent\nrepresentations, yielding information loss and performance degradation. To\nalleviate this problem, in this work, we introduce novel loss functions in\nvision transformer training to explicitly encourage diversity across patch\nrepresentations for more discriminative feature extraction. We empirically show\nthat our proposed techniques stabilize the training and allow us to train wider\nand deeper vision transformers. We further show the diversified features\nsignificantly benefit the downstream tasks in transfer learning. For semantic\nsegmentation, we enhance the state-of-the-art (SOTA) results on Cityscapes and\nADE20k. Our code is available at\nhttps://github.com/ChengyueGongR/PatchVisionTransformer.\n",
+      "similarity": 0.03056586862252282,
+      "distance": 31.716230392456055,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_38111",
+      "title": "On Identifiability in Transformers",
+      "abstract": "  In this paper we delve deep in the Transformer architecture by investigating\ntwo of its core components: self-attention and contextual embeddings. In\nparticular, we study the identifiability of attention weights and token\nembeddings, and the aggregation of context into hidden tokens. We show that,\nfor sequences longer than the attention head dimension, attention weights are\nnot identifiable. We propose effective attention as a complementary tool for\nimproving explanatory interpretations based on attention. Furthermore, we show\nthat input tokens retain to a large degree their identity across the model. We\nalso find evidence suggesting that identity information is mainly encoded in\nthe angle of the embeddings and gradually decreases with depth. Finally, we\ndemonstrate strong mixing of input information in the generation of contextual\nembeddings by means of a novel quantification method based on gradient\nattribution. Overall, we show that self-attention distributions are not\ndirectly interpretable and present tools to better understand and further\ninvestigate Transformer models.\n",
+      "similarity": 0.030528245649523528,
+      "distance": 31.756549835205078,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_54245",
+      "title": "DeFormer: Decomposing Pre-trained Transformers for Faster Question\n  Answering",
+      "abstract": "  Transformer-based QA models use input-wide self-attention -- i.e. across both\nthe question and the input passage -- at all layers, causing them to be slow\nand memory-intensive. It turns out that we can get by without input-wide\nself-attention at all layers, especially in the lower layers. We introduce\nDeFormer, a decomposed transformer, which substitutes the full self-attention\nwith question-wide and passage-wide self-attentions in the lower layers. This\nallows for question-independent processing of the input text representations,\nwhich in turn enables pre-computing passage representations reducing runtime\ncompute drastically. Furthermore, because DeFormer is largely similar to the\noriginal model, we can initialize DeFormer with the pre-training weights of a\nstandard transformer, and directly fine-tune on the target QA dataset. We show\nDeFormer versions of BERT and XLNet can be used to speed up QA by over 4.3x and\nwith simple distillation-based losses they incur only a 1% drop in accuracy. We\nopen source the code at https://github.com/StonyBrookNLP/deformer.\n",
+      "similarity": 0.030483976620237475,
+      "distance": 31.804119110107422,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_86147",
+      "title": "Long-Short Transformer: Efficient Transformers for Language and Vision",
+      "abstract": "  Transformers have achieved success in both language and vision domains.\nHowever, it is prohibitively expensive to scale them to long sequences such as\nlong documents or high-resolution images, because self-attention mechanism has\nquadratic time and memory complexities with respect to the input sequence\nlength. In this paper, we propose Long-Short Transformer (Transformer-LS), an\nefficient self-attention mechanism for modeling long sequences with linear\ncomplexity for both language and vision tasks. It aggregates a novel long-range\nattention with dynamic projection to model distant correlations and a\nshort-term attention to capture fine-grained local correlations. We propose a\ndual normalization strategy to account for the scale mismatch between the two\nattention mechanisms. Transformer-LS can be applied to both autoregressive and\nbidirectional models without additional complexity. Our method outperforms the\nstate-of-the-art models on multiple tasks in language and vision domains,\nincluding the Long Range Arena benchmark, autoregressive language modeling, and\nImageNet classification. For instance, Transformer-LS achieves 0.97 test BPC on\nenwik8 using half the number of parameters than previous method, while being\nfaster and is able to handle 3x as long sequences compared to its\nfull-attention version on the same hardware. On ImageNet, it can obtain the\nstate-of-the-art results (e.g., a moderate size of 55.8M model solely trained\non 224x224 ImageNet-1K can obtain Top-1 accuracy 84.1%), while being more\nscalable on high-resolution images. The source code and models are released at\nhttps://github.com/NVIDIA/transformer-ls .\n",
+      "similarity": 0.030480187599006194,
+      "distance": 31.808197021484375,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_67933",
+      "title": "Higher Order Linear Transformer",
+      "abstract": "  Following up on the linear transformer part of the article from Katharopoulos\net al., that takes this idea from Shen et al., the trick that produces a linear\ncomplexity for the attention mechanism is re-used and extended to a\nsecond-order approximation of the softmax normalization.\n",
+      "similarity": 0.030415799823604046,
+      "distance": 31.877649307250977,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_9188",
+      "title": "Radio Transformer Networks: Attention Models for Learning to Synchronize\n  in Wireless Systems",
+      "abstract": "  We introduce learned attention models into the radio machine learning domain\nfor the task of modulation recognition by leveraging spatial transformer\nnetworks and introducing new radio domain appropriate transformations. This\nattention model allows the network to learn a localization network capable of\nsynchronizing and normalizing a radio signal blindly with zero knowledge of the\nsignals structure based on optimization of the network for classification\naccuracy, sparse representation, and regularization. Using this architecture we\nare able to outperform our prior results in accuracy vs signal to noise ratio\nagainst an identical system without attention, however we believe such an\nattention model has implication far beyond the task of modulation recognition.\n",
+      "similarity": 0.03040801671800614,
+      "distance": 31.886064529418945,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_39805",
+      "title": "Tree Transformer: Integrating Tree Structures into Self-Attention",
+      "abstract": "  Pre-training Transformer from large-scale raw texts and fine-tuning on the\ndesired task have achieved state-of-the-art results on diverse NLP tasks.\nHowever, it is unclear what the learned attention captures. The attention\ncomputed by attention heads seems not to match human intuitions about\nhierarchical structures. This paper proposes Tree Transformer, which adds an\nextra constraint to attention heads of the bidirectional Transformer encoder in\norder to encourage the attention heads to follow tree structures. The tree\nstructures can be automatically induced from raw texts by our proposed\n\"Constituent Attention\" module, which is simply implemented by self-attention\nbetween two adjacent words. With the same training procedure identical to BERT,\nthe experiments demonstrate the effectiveness of Tree Transformer in terms of\ninducing tree structures, better language modeling, and further learning more\nexplainable attention scores.\n",
+      "similarity": 0.03039732056821505,
+      "distance": 31.89763641357422,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_54284",
+      "title": "Quantifying Attention Flow in Transformers",
+      "abstract": "  In the Transformer model, \"self-attention\" combines information from attended\nembeddings into the representation of the focal embedding in the next layer.\nThus, across layers of the Transformer, information originating from different\ntokens gets increasingly mixed. This makes attention weights unreliable as\nexplanations probes. In this paper, we consider the problem of quantifying this\nflow of information through self-attention. We propose two methods for\napproximating the attention to input tokens given attention weights, attention\nrollout and attention flow, as post hoc methods when we use attention weights\nas the relative relevance of the input tokens. We show that these methods give\ncomplementary views on the flow of information, and compared to raw attention,\nboth yield higher correlations with importance scores of input tokens obtained\nusing an ablation method and input gradients.\n",
+      "similarity": 0.03038331958721783,
+      "distance": 31.912796020507812,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_103105",
+      "title": "Attention Enables Zero Approximation Error",
+      "abstract": "  Deep learning models have been widely applied in various aspects of daily\nlife. Many variant models based on deep learning structures have achieved even\nbetter performances. Attention-based architectures have become almost\nubiquitous in deep learning structures. Especially, the transformer model has\nnow defeated the convolutional neural network in image classification tasks to\nbecome the most widely used tool. However, the theoretical properties of\nattention-based models are seldom considered. In this work, we show that with\nsuitable adaptations, the single-head self-attention transformer with a fixed\nnumber of transformer encoder blocks and free parameters is able to generate\nany desired polynomial of the input with no error. The number of transformer\nencoder blocks is the same as the degree of the target polynomial. Even more\nexciting, we find that these transformer encoder blocks in this model do not\nneed to be trained. As a direct consequence, we show that the single-head\nself-attention transformer with increasing numbers of free parameters is\nuniversal. These surprising theoretical results clearly explain the outstanding\nperformances of the transformer model and may shed light on future\nmodifications in real applications. We also provide some experiments to verify\nour theoretical result.\n",
+      "similarity": 0.030367686790599552,
+      "distance": 31.929738998413086,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_79885",
+      "title": "A Simple and Effective Positional Encoding for Transformers",
+      "abstract": "  Transformer models are permutation equivariant. To supply the order and type\ninformation of the input tokens, position and segment embeddings are usually\nadded to the input. Recent works proposed variations of positional encodings\nwith relative position encodings achieving better performance. Our analysis\nshows that the gain actually comes from moving positional information to\nattention layer from the input. Motivated by this, we introduce Decoupled\nPositional Attention for Transformers (DIET), a simple yet effective mechanism\nto encode position and segment information into the Transformer models. The\nproposed method has faster training and inference time, while achieving\ncompetitive performance on GLUE, XTREME and WMT benchmarks. We further\ngeneralize our method to long-range transformers and show performance gain.\n",
+      "similarity": 0.030349766634880593,
+      "distance": 31.949182510375977,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_43955",
+      "title": "Sequential Recommendation with Relation-Aware Kernelized Self-Attention",
+      "abstract": "  Recent studies identified that sequential Recommendation is improved by the\nattention mechanism. By following this development, we propose Relation-Aware\nKernelized Self-Attention (RKSA) adopting a self-attention mechanism of the\nTransformer with augmentation of a probabilistic model. The original\nself-attention of Transformer is a deterministic measure without\nrelation-awareness. Therefore, we introduce a latent space to the\nself-attention, and the latent space models the recommendation context from\nrelation as a multivariate skew-normal distribution with a kernelized\ncovariance matrix from co-occurrences, item characteristics, and user\ninformation. This work merges the self-attention of the Transformer and the\nsequential recommendation by adding a probabilistic model of the recommendation\ntask specifics. We experimented RKSA over the benchmark datasets, and RKSA\nshows significant improvements compared to the recent baseline models. Also,\nRKSA were able to produce a latent space model that answers the reasons for\nrecommendation.\n",
+      "similarity": 0.030338351244441918,
+      "distance": 31.961580276489258,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_79585",
+      "title": "Co-Scale Conv-Attentional Image Transformers",
+      "abstract": "  In this paper, we present Co-scale conv-attentional image Transformers\n(CoaT), a Transformer-based image classifier equipped with co-scale and\nconv-attentional mechanisms. First, the co-scale mechanism maintains the\nintegrity of Transformers' encoder branches at individual scales, while\nallowing representations learned at different scales to effectively communicate\nwith each other; we design a series of serial and parallel blocks to realize\nthe co-scale mechanism. Second, we devise a conv-attentional mechanism by\nrealizing a relative position embedding formulation in the factorized attention\nmodule with an efficient convolution-like implementation. CoaT empowers image\nTransformers with enriched multi-scale and contextual modeling capabilities. On\nImageNet, relatively small CoaT models attain superior classification results\ncompared with similar-sized convolutional neural networks and image/vision\nTransformers. The effectiveness of CoaT's backbone is also illustrated on\nobject detection and instance segmentation, demonstrating its applicability to\ndownstream computer vision tasks.\n",
+      "similarity": 0.030333576890781755,
+      "distance": 31.966768264770508,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_102783",
+      "title": "Transformer Quality in Linear Time",
+      "abstract": "  We revisit the design choices in Transformers, and propose methods to address\ntheir weaknesses in handling long sequences. First, we propose a simple layer\nnamed gated attention unit, which allows the use of a weaker single-head\nattention with minimal quality loss. We then propose a linear approximation\nmethod complementary to this new layer, which is accelerator-friendly and\nhighly competitive in quality. The resulting model, named FLASH, matches the\nperplexity of improved Transformers over both short (512) and long (8K) context\nlengths, achieving training speedups of up to 4.9$\\times$ on Wiki-40B and\n12.1$\\times$ on PG-19 for auto-regressive language modeling, and 4.8$\\times$ on\nC4 for masked language modeling.\n",
+      "similarity": 0.030268390878654402,
+      "distance": 32.03776550292969,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_87067",
+      "title": "Long-term series forecasting with Query Selector -- efficient model of\n  sparse attention",
+      "abstract": "  Various modifications of TRANSFORMER were recently used to solve time-series\nforecasting problem. We propose Query Selector - an efficient, deterministic\nalgorithm for sparse attention matrix. Experiments show it achieves\nstate-of-the art results on ETT, Helpdesk and BPI'12 datasets.\n",
+      "similarity": 0.03026085069394342,
+      "distance": 32.045997619628906,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_51015",
+      "title": "Transformer++",
+      "abstract": "  Recent advancements in attention mechanisms have replaced recurrent neural\nnetworks and its variants for machine translation tasks. Transformer using\nattention mechanism solely achieved state-of-the-art results in sequence\nmodeling. Neural machine translation based on the attention mechanism is\nparallelizable and addresses the problem of handling long-range dependencies\namong words in sentences more effectively than recurrent neural networks. One\nof the key concepts in attention is to learn three matrices, query, key, and\nvalue, where global dependencies among words are learned through linearly\nprojecting word embeddings through these matrices. Multiple query, key, value\nmatrices can be learned simultaneously focusing on a different subspace of the\nembedded dimension, which is called multi-head in Transformer. We argue that\ncertain dependencies among words could be learned better through an\nintermediate context than directly modeling word-word dependencies. This could\nhappen due to the nature of certain dependencies or lack of patterns that lend\nthem difficult to be modeled globally using multi-head self-attention. In this\nwork, we propose a new way of learning dependencies through a context in\nmulti-head using convolution. This new form of multi-head attention along with\nthe traditional form achieves better results than Transformer on the WMT 2014\nEnglish-to-German and English-to-French translation tasks. We also introduce a\nframework to learn POS tagging and NER information during the training of\nencoder which further improves results achieving a new state-of-the-art of 32.1\nBLEU, better than existing best by 1.4 BLEU, on the WMT 2014 English-to-German\nand 44.6 BLEU, better than existing best by 1.1 BLEU, on the WMT 2014\nEnglish-to-French translation tasks. We call this Transformer++.\n",
+      "similarity": 0.030223101515743696,
+      "distance": 32.08727264404297,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_99554",
+      "title": "On the Efficacy of Co-Attention Transformer Layers in Visual Question\n  Answering",
+      "abstract": "  In recent years, multi-modal transformers have shown significant progress in\nVision-Language tasks, such as Visual Question Answering (VQA), outperforming\nprevious architectures by a considerable margin. This improvement in VQA is\noften attributed to the rich interactions between vision and language streams.\nIn this work, we investigate the efficacy of co-attention transformer layers in\nhelping the network focus on relevant regions while answering the question. We\ngenerate visual attention maps using the question-conditioned image attention\nscores in these co-attention layers. We evaluate the effect of the following\ncritical components on visual attention of a state-of-the-art VQA model: (i)\nnumber of object region proposals, (ii) question part of speech (POS) tags,\n(iii) question semantics, (iv) number of co-attention layers, and (v) answer\naccuracy. We compare the neural network attention maps against human attention\nmaps both qualitatively and quantitatively. Our findings indicate that\nco-attention transformer modules are crucial in attending to relevant regions\nof the image given a question. Importantly, we observe that the semantic\nmeaning of the question is not what drives visual attention, but specific\nkeywords in the question do. Our work sheds light on the function and\ninterpretation of co-attention transformer layers, highlights gaps in current\nnetworks, and can guide the development of future VQA models and networks that\nsimultaneously process visual and language streams.\n",
+      "similarity": 0.030168091268419184,
+      "distance": 32.147605895996094,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_100403",
+      "title": "Convolutional Xformers for Vision",
+      "abstract": "  Vision transformers (ViTs) have found only limited practical use in\nprocessing images, in spite of their state-of-the-art accuracy on certain\nbenchmarks. The reason for their limited use include their need for larger\ntraining datasets and more computational resources compared to convolutional\nneural networks (CNNs), owing to the quadratic complexity of their\nself-attention mechanism. We propose a linear attention-convolution hybrid\narchitecture -- Convolutional X-formers for Vision (CXV) -- to overcome these\nlimitations. We replace the quadratic attention with linear attention\nmechanisms, such as Performer, Nystr\\\"omformer, and Linear Transformer, to\nreduce its GPU usage. Inductive prior for image data is provided by\nconvolutional sub-layers, thereby eliminating the need for class token and\npositional embeddings used by the ViTs. We also propose a new training method\nwhere we use two different optimizers during different phases of training and\nshow that it improves the top-1 image classification accuracy across different\narchitectures. CXV outperforms other architectures, token mixers (e.g.\nConvMixer, FNet and MLP Mixer), transformer models (e.g. ViT, CCT, CvT and\nhybrid Xformers), and ResNets for image classification in scenarios with\nlimited data and GPU resources (cores, RAM, power).\n",
+      "similarity": 0.030156978632978122,
+      "distance": 32.159820556640625,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_93675",
+      "title": "Transformer Acceleration with Dynamic Sparse Attention",
+      "abstract": "  Transformers are the mainstream of NLP applications and are becoming\nincreasingly popular in other domains such as Computer Vision. Despite the\nimprovements in model quality, the enormous computation costs make Transformers\ndifficult at deployment, especially when the sequence length is large in\nemerging applications. Processing attention mechanism as the essential\ncomponent of Transformer is the bottleneck of execution due to the quadratic\ncomplexity. Prior art explores sparse patterns in attention to support long\nsequence modeling, but those pieces of work are on static or fixed patterns. We\ndemonstrate that the sparse patterns are dynamic, depending on input sequences.\nThus, we propose the Dynamic Sparse Attention (DSA) that can efficiently\nexploit the dynamic sparsity in the attention of Transformers. Compared with\nother methods, our approach can achieve better trade-offs between accuracy and\nmodel complexity. Moving forward, we identify challenges and provide solutions\nto implement DSA on existing hardware (GPUs) and specialized hardware in order\nto achieve practical speedup and efficiency improvements for Transformer\nexecution.\n",
+      "similarity": 0.030153277396371976,
+      "distance": 32.16389083862305,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_113162",
+      "title": "CtrlFormer: Learning Transferable State Representation for Visual Control via Transformer",
+      "abstract": "Transformer has achieved great successes in learning vision and language\nrepresentation, which is general across various downstream tasks. In visual\ncontrol, learning transferable state representation that can transfer between\ndifferent control tasks is important to reduce the training sample size.\nHowever, porting Transformer to sample-efficient visual control remains a\nchallenging and unsolved problem. To this end, we propose a novel Control\nTransformer (CtrlFormer), possessing many appealing benefits that prior arts do\nnot have. Firstly, CtrlFormer jointly learns self-attention mechanisms between\nvisual tokens and policy tokens among different control tasks, where multitask\nrepresentation can be learned and transferred without catastrophic forgetting.\nSecondly, we carefully design a contrastive reinforcement learning paradigm to\ntrain CtrlFormer, enabling it to achieve high sample efficiency, which is\nimportant in control problems. For example, in the DMControl benchmark, unlike\nrecent advanced methods that failed by producing a zero score in the \"Cartpole\"\ntask after transfer learning with 100k samples, CtrlFormer can achieve a\nstate-of-the-art score with only 100k samples while maintaining the performance\nof previous tasks. The code and models are released in our project homepage.",
+      "similarity": 0.030003074198047482,
+      "distance": 32.329917907714844,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_23851",
+      "title": "Set Transformer: A Framework for Attention-based Permutation-Invariant\n  Neural Networks",
+      "abstract": "  Many machine learning tasks such as multiple instance learning, 3D shape\nrecognition, and few-shot image classification are defined on sets of\ninstances. Since solutions to such problems do not depend on the order of\nelements of the set, models used to address them should be permutation\ninvariant. We present an attention-based neural network module, the Set\nTransformer, specifically designed to model interactions among elements in the\ninput set. The model consists of an encoder and a decoder, both of which rely\non attention mechanisms. In an effort to reduce computational complexity, we\nintroduce an attention scheme inspired by inducing point methods from sparse\nGaussian process literature. It reduces the computation time of self-attention\nfrom quadratic to linear in the number of elements in the set. We show that our\nmodel is theoretically attractive and we evaluate it on a range of tasks,\ndemonstrating the state-of-the-art performance compared to recent methods for\nset-structured data.\n",
+      "similarity": 0.029953285972960184,
+      "distance": 32.385318756103516,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_89435",
+      "title": "Shatter: An Efficient Transformer Encoder with Single-Headed\n  Self-Attention and Relative Sequence Partitioning",
+      "abstract": "  The highly popular Transformer architecture, based on self-attention, is the\nfoundation of large pretrained models such as BERT, that have become an\nenduring paradigm in NLP. While powerful, the computational resources and time\nrequired to pretrain such models can be prohibitive. In this work, we present\nan alternative self-attention architecture, Shatter, that more efficiently\nencodes sequence information by softly partitioning the space of relative\npositions and applying different value matrices to different parts of the\nsequence. This mechanism further allows us to simplify the multi-headed\nattention in Transformer to single-headed. We conduct extensive experiments\nshowing that Shatter achieves better performance than BERT, with pretraining\nbeing faster per step (15% on TPU), converging in fewer steps, and offering\nconsiderable memory savings (>50%). Put together, Shatter can be pretrained on\n8 V100 GPUs in 7 days, and match the performance of BERT_Base -- making the\ncost of pretraining much more affordable.\n",
+      "similarity": 0.029927153711274617,
+      "distance": 32.41447067260742,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_97712",
+      "title": "Sketching as a Tool for Understanding and Accelerating Self-attention\n  for Long Sequences",
+      "abstract": "  Transformer-based models are not efficient in processing long sequences due\nto the quadratic space and time complexity of the self-attention modules. To\naddress this limitation, Linformer and Informer are proposed to reduce the\nquadratic complexity to linear (modulo logarithmic factors) via low-dimensional\nprojection and row selection respectively. These two models are intrinsically\nconnected, and to understand their connection, we introduce a theoretical\nframework of matrix sketching. Based on the theoretical analysis, we propose\nSkeinformer to accelerate self-attention and further improve the accuracy of\nmatrix approximation to self-attention with three carefully designed\ncomponents: column sampling, adaptive row normalization and pilot sampling\nreutilization. Experiments on the Long Range Arena (LRA) benchmark demonstrate\nthat our methods outperform alternatives with a consistently smaller time/space\nfootprint.\n",
+      "similarity": 0.029885120631374246,
+      "distance": 32.46146774291992,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_102381",
+      "title": "The NLP Task Effectiveness of Long-Range Transformers",
+      "abstract": "  Transformer models cannot easily scale to long sequences due to their O(N^2)\ntime and space complexity. This has led to Transformer variants seeking to\nlessen computational complexity, such as Longformer and Performer. While such\nmodels have theoretically greater efficiency, their effectiveness on real NLP\ntasks has not been well studied. We benchmark 7 variants of Transformer models\non 5 difficult NLP tasks and 7 datasets. We design experiments to isolate the\neffect of pretraining and hyperparameter settings, to focus on their capacity\nfor long-range attention. Moreover, we present various methods to investigate\nattention behaviors, to illuminate model details beyond metric scores. We find\nthat attention of long-range transformers has advantages on content selection\nand query-guided decoding, but they come with previously unrecognized drawbacks\nsuch as insufficient attention to distant tokens.\n",
+      "similarity": 0.029849427456317384,
+      "distance": 32.50148010253906,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_45075",
+      "title": "Multi-Scale Self-Attention for Text Classification",
+      "abstract": "  In this paper, we introduce the prior knowledge, multi-scale structure, into\nself-attention modules. We propose a Multi-Scale Transformer which uses\nmulti-scale multi-head self-attention to capture features from different\nscales. Based on the linguistic perspective and the analysis of pre-trained\nTransformer (BERT) on a huge corpus, we further design a strategy to control\nthe scale distribution for each layer. Results of three different kinds of\ntasks (21 datasets) show our Multi-Scale Transformer outperforms the standard\nTransformer consistently and significantly on small and moderate size datasets.\n",
+      "similarity": 0.02979706162307508,
+      "distance": 32.56035614013672,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_102464",
+      "title": "The Quarks of Attention",
+      "abstract": "  Attention plays a fundamental role in both natural and artificial\nintelligence systems. In deep learning, attention-based neural architectures,\nsuch as transformer architectures, are widely used to tackle problems in\nnatural language processing and beyond. Here we investigate the fundamental\nbuilding blocks of attention and their computational properties. Within the\nstandard model of deep learning, we classify all possible fundamental building\nblocks of attention in terms of their source, target, and computational\nmechanism. We identify and study three most important mechanisms: additive\nactivation attention, multiplicative output attention (output gating), and\nmultiplicative synaptic attention (synaptic gating). The gating mechanisms\ncorrespond to multiplicative extensions of the standard model and are used\nacross all current attention-based deep learning architectures. We study their\nfunctional properties and estimate the capacity of several attentional building\nblocks in the case of linear and polynomial threshold gates. Surprisingly,\nadditive activation attention plays a central role in the proofs of the lower\nbounds. Attention mechanisms reduce the depth of certain basic circuits and\nleverage the power of quadratic activations without incurring their full cost.\n",
+      "similarity": 0.029778306424707326,
+      "distance": 32.58149337768555,
+      "rank": 100
+    }
+  ]
+}

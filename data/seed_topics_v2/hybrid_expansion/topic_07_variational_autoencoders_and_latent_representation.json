@@ -1,0 +1,863 @@
+{
+  "topic": "variational autoencoders and latent representations",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_26974",
+      "title": "Learning Latent Subspaces in Variational Autoencoders",
+      "abstract": "  Variational autoencoders (VAEs) are widely used deep generative models\ncapable of learning unsupervised latent representations of data. Such\nrepresentations are often difficult to interpret or control. We consider the\nproblem of unsupervised learning of features correlated to specific labels in a\ndataset. We propose a VAE-based generative model which we show is capable of\nextracting features correlated to binary labels in the data and structuring it\nin a latent subspace which is easy to interpret. Our model, the Conditional\nSubspace VAE (CSVAE), uses mutual information minimization to learn a\nlow-dimensional latent subspace associated with each label that can easily be\ninspected and independently manipulated. We demonstrate the utility of the\nlearned representations for attribute manipulation tasks on both the Toronto\nFace and CelebA datasets.\n",
+      "similarity": 0.06279947744560184,
+      "distance": 14.923699378967285,
+      "rank": 1,
+      "hybrid_score": 0.03200204813108039
+    },
+    {
+      "id": "arxiv_31467",
+      "title": "Variational AutoEncoder For Regression: Application to Brain Aging\n  Analysis",
+      "abstract": "  While unsupervised variational autoencoders (VAE) have become a powerful tool\nin neuroimage analysis, their application to supervised learning is\nunder-explored. We aim to close this gap by proposing a unified probabilistic\nmodel for learning the latent space of imaging data and performing supervised\nregression. Based on recent advances in learning disentangled representations,\nthe novel generative process explicitly models the conditional distribution of\nlatent representations with respect to the regression target variable.\nPerforming a variational inference procedure on this model leads to joint\nregularization between the VAE and a neural-network regressor. In predicting\nthe age of 245 subjects from their structural Magnetic Resonance (MR) images,\nour model is more accurate than state-of-the-art methods when applied to either\nregion-of-interest (ROI) measurements or raw 3D volume images. More\nimportantly, unlike simple feed-forward neural-networks, disentanglement of age\nin latent representations allows for intuitive interpretation of the structural\ndevelopmental patterns of the human brain.\n",
+      "similarity": 0.060945079531196884,
+      "distance": 15.408215522766113,
+      "rank": 2,
+      "hybrid_score": 0.031009615384615385
+    },
+    {
+      "id": "arxiv_12987",
+      "title": "Learning Latent Representations for Speech Generation and Transformation",
+      "abstract": "  An ability to model a generative process and learn a latent representation\nfor speech in an unsupervised fashion will be crucial to process vast\nquantities of unlabelled speech data. Recently, deep probabilistic generative\nmodels such as Variational Autoencoders (VAEs) have achieved tremendous success\nin modeling natural images. In this paper, we apply a convolutional VAE to\nmodel the generative process of natural speech. We derive latent space\narithmetic operations to disentangle learned latent representations. We\ndemonstrate the capability of our model to modify the phonetic content or the\nspeaker identity for speech segments using the derived operations, without the\nneed for parallel supervisory data.\n",
+      "similarity": 0.05551537137541607,
+      "distance": 17.013029098510742,
+      "rank": 3,
+      "hybrid_score": 0.028588564574170333
+    },
+    {
+      "id": "arxiv_75749",
+      "title": "VAE Approximation Error: ELBO and Exponential Families",
+      "abstract": "  The importance of Variational Autoencoders reaches far beyond standalone\ngenerative models -- the approach is also used for learning latent\nrepresentations and can be generalized to semi-supervised learning. This\nrequires a thorough analysis of their commonly known shortcomings: posterior\ncollapse and approximation errors. This paper analyzes VAE approximation errors\ncaused by the combination of the ELBO objective and encoder models from\nconditional exponential families, including, but not limited to, commonly used\nconditionally independent discrete and continuous models. We characterize\nsubclasses of generative models consistent with these encoder families. We show\nthat the ELBO optimizer is pulled away from the likelihood optimizer towards\nthe consistent subset and study this effect experimentally. Importantly, this\nsubset can not be enlarged, and the respective error cannot be decreased, by\nconsidering deeper encoder/decoder networks.\n",
+      "similarity": 0.05777691429392581,
+      "distance": 16.307950973510742,
+      "rank": 4,
+      "hybrid_score": 0.028006267136701922
+    },
+    {
+      "id": "arxiv_44601",
+      "title": "dpVAEs: Fixing Sample Generation for Regularized VAEs",
+      "abstract": "  Unsupervised representation learning via generative modeling is a staple to\nmany computer vision applications in the absence of labeled data. Variational\nAutoencoders (VAEs) are powerful generative models that learn representations\nuseful for data generation. However, due to inherent challenges in the training\nobjective, VAEs fail to learn useful representations amenable for downstream\ntasks. Regularization-based methods that attempt to improve the representation\nlearning aspect of VAEs come at a price: poor sample generation. In this paper,\nwe explore this representation-generation trade-off for regularized VAEs and\nintroduce a new family of priors, namely decoupled priors, or dpVAEs, that\ndecouple the representation space from the generation space. This decoupling\nenables the use of VAE regularizers on the representation space without\nimpacting the distribution used for sample generation, and thereby reaping the\nrepresentation learning benefits of the regularizations without sacrificing the\nsample generation. dpVAE leverages invertible networks to learn a bijective\nmapping from an arbitrarily complex representation distribution to a simple,\ntractable, generative distribution. Decoupled priors can be adapted to the\nstate-of-the-art VAE regularizers without additional hyperparameter tuning. We\nshowcase the use of dpVAEs with different regularizers. Experiments on MNIST,\nSVHN, and CelebA demonstrate, quantitatively and qualitatively, that dpVAE\nfixes sample generation for regularized VAEs.\n",
+      "similarity": 0.06067458887627523,
+      "distance": 15.481364250183105,
+      "rank": 5,
+      "hybrid_score": 0.027149321266968326
+    },
+    {
+      "id": "arxiv_8402",
+      "title": "Ladder Variational Autoencoders",
+      "abstract": "  Variational Autoencoders are powerful models for unsupervised learning.\nHowever deep models with several layers of dependent stochastic variables are\ndifficult to train which limits the improvements obtained using these highly\nexpressive models. We propose a new inference model, the Ladder Variational\nAutoencoder, that recursively corrects the generative distribution by a data\ndependent approximate likelihood in a process resembling the recently proposed\nLadder Network. We show that this model provides state of the art predictive\nlog-likelihood and tighter log-likelihood lower bound compared to the purely\nbottom-up inference in layered Variational Autoencoders and other generative\nmodels. We provide a detailed analysis of the learned hierarchical latent\nrepresentation and show that our new inference model is qualitatively different\nand utilizes a deeper more distributed hierarchy of latent variables. Finally,\nwe observe that batch normalization and deterministic warm-up (gradually\nturning on the KL-term) are crucial for training variational models with many\nstochastic layers.\n",
+      "similarity": 0.06518946097414408,
+      "distance": 14.339902877807617,
+      "rank": 6,
+      "hybrid_score": 0.02681010928961749
+    },
+    {
+      "id": "arxiv_27597",
+      "title": "MAE: Mutual Posterior-Divergence Regularization for Variational\n  AutoEncoders",
+      "abstract": "  Variational Autoencoder (VAE), a simple and effective deep generative model,\nhas led to a number of impressive empirical successes and spawned many advanced\nvariants and theoretical investigations. However, recent studies demonstrate\nthat, when equipped with expressive generative distributions (aka. decoders),\nVAE suffers from learning uninformative latent representations with the\nobservation called KL Varnishing, in which case VAE collapses into an\nunconditional generative model. In this work, we introduce mutual\nposterior-divergence regularization, a novel regularization that is able to\ncontrol the geometry of the latent space to accomplish meaningful\nrepresentation learning, while achieving comparable or superior capability of\ndensity estimation. Experiments on three image benchmark datasets demonstrate\nthat, when equipped with powerful decoders, our model performs well both on\ndensity estimation and representation learning.\n",
+      "similarity": 0.05310496964702467,
+      "distance": 17.830629348754883,
+      "rank": 7,
+      "hybrid_score": 0.024799311926605505
+    },
+    {
+      "id": "arxiv_11315",
+      "title": "Inducing Interpretable Representations with Variational Autoencoders",
+      "abstract": "  We develop a framework for incorporating structured graphical models in the\n\\emph{encoders} of variational autoencoders (VAEs) that allows us to induce\ninterpretable representations through approximate variational inference. This\nallows us to both perform reasoning (e.g. classification) under the structural\nconstraints of a given graphical model, and use deep generative models to deal\nwith messy, high-dimensional domains where it is often difficult to model all\nthe variation. Learning in this framework is carried out end-to-end with a\nvariational objective, applying to both unsupervised and semi-supervised\nschemes.\n",
+      "similarity": 0.05747675333872704,
+      "distance": 16.398338317871094,
+      "rank": 8,
+      "hybrid_score": 0.02317541613316261
+    },
+    {
+      "id": "arxiv_83792",
+      "title": "On Algorithmic Stability in Unsupervised Representation Learning",
+      "abstract": "  In this paper, we investigate the algorithmic stability of unsupervised\nrepresentation learning with deep generative models, as a function of repeated\nre-training on the same input data. Algorithms for learning low dimensional\nlinear representations -- for example principal components analysis (PCA), or\nlinear independent components analysis (ICA) -- come with guarantees that they\nwill always reveal the same latent representations (perhaps up to an arbitrary\nrotation or permutation). Unfortunately, for non-linear representation\nlearning, such as in a variational auto-encoder (VAE) model trained by\nstochastic gradient descent, we have no such guarantees. Recent work on\nidentifiability in non-linear ICA have introduced a family of deep generative\nmodels that have identifiable latent representations, achieved by conditioning\non side information (e.g. informative labels). We empirically evaluate the\nstability of these models under repeated re-estimation of parameters, and\ncompare them to both standard VAEs and deep generative models which learn to\ncluster in their latent space. Surprisingly, we discover side information is\nnot necessary for algorithmic stability: using standard quantitative measures\nof identifiability, we find deep generative models with latent clusterings are\nempirically identifiable to the same degree as models which rely on auxiliary\nlabels. We relate these results to the possibility of identifiable non-linear\nICA.\n",
+      "similarity": 0.057469942685491694,
+      "distance": 16.400400161743164,
+      "rank": 9,
+      "hybrid_score": 0.02258454106280193
+    },
+    {
+      "id": "arxiv_11213",
+      "title": "Deep Variational Inference Without Pixel-Wise Reconstruction",
+      "abstract": "  Variational autoencoders (VAEs), that are built upon deep neural networks\nhave emerged as popular generative models in computer vision. Most of the work\ntowards improving variational autoencoders has focused mainly on making the\napproximations to the posterior flexible and accurate, leading to tremendous\nprogress. However, there have been limited efforts to replace pixel-wise\nreconstruction, which have known shortcomings. In this work, we use real-valued\nnon-volume preserving transformations (real NVP) to exactly compute the\nconditional likelihood of the data given the latent distribution. We show that\na simple VAE with this form of reconstruction is competitive with complicated\nVAE structures, on image modeling tasks. As part of our model, we develop\npowerful conditional coupling layers that enable real NVP to learn with fewer\nintermediate layers.\n",
+      "similarity": 0.0528441710376069,
+      "distance": 17.92356300354004,
+      "rank": 10,
+      "hybrid_score": 0.021441202475685234
+    },
+    {
+      "id": "arxiv_30836",
+      "title": "From Variational to Deterministic Autoencoders",
+      "abstract": "  Variational Autoencoders (VAEs) provide a theoretically-backed and popular\nframework for deep generative models. However, learning a VAE from data poses\nstill unanswered theoretical questions and considerable practical challenges.\nIn this work, we propose an alternative framework for generative modeling that\nis simpler, easier to train, and deterministic, yet has many of the advantages\nof VAEs. We observe that sampling a stochastic encoder in a Gaussian VAE can be\ninterpreted as simply injecting noise into the input of a deterministic\ndecoder. We investigate how substituting this kind of stochasticity, with other\nexplicit and implicit regularization schemes, can lead to an equally smooth and\nmeaningful latent space without forcing it to conform to an arbitrarily chosen\nprior. To retrieve a generative mechanism to sample new data, we introduce an\nex-post density estimation step that can be readily applied also to existing\nVAEs, improving their sample quality. We show, in a rigorous empirical study,\nthat the proposed regularized deterministic autoencoders are able to generate\nsamples that are comparable to, or better than, those of VAEs and more powerful\nalternatives when applied to images as well as to structured data such as\nmolecules. \\footnote{An implementation is available at:\n\\url{https://github.com/ParthaEth/Regularized_autoencoders-RAE-}}\n",
+      "similarity": 0.05704906081255696,
+      "distance": 16.528772354125977,
+      "rank": 11,
+      "hybrid_score": 0.021147101299773055
+    },
+    {
+      "id": "arxiv_13707",
+      "title": "Learning Disentangled Representations with Semi-Supervised Deep\n  Generative Models",
+      "abstract": "  Variational autoencoders (VAEs) learn representations of data by jointly\ntraining a probabilistic encoder and decoder network. Typically these models\nencode all features of the data into a single variable. Here we are interested\nin learning disentangled representations that encode distinct aspects of the\ndata into separate variables. We propose to learn such representations using\nmodel architectures that generalise from standard VAEs, employing a general\ngraphical model structure in the encoder and decoder. This allows us to train\npartially-specified models that make relatively strong assumptions about a\nsubset of interpretable variables and rely on the flexibility of neural\nnetworks to learn representations for the remaining variables. We further\ndefine a general objective for semi-supervised learning in this model class,\nwhich can be approximated using an importance sampling procedure. We evaluate\nour framework's ability to learn disentangled representations, both by\nqualitative exploration of its generative capacity, and quantitative evaluation\nof its discriminative ability on a variety of models and datasets.\n",
+      "similarity": 0.05664388686866766,
+      "distance": 16.654155731201172,
+      "rank": 12,
+      "hybrid_score": 0.020738950971509112
+    },
+    {
+      "id": "arxiv_13911",
+      "title": "Adversarially Regularized Autoencoders",
+      "abstract": "  Deep latent variable models, trained using variational autoencoders or\ngenerative adversarial networks, are now a key technique for representation\nlearning of continuous structures. However, applying similar methods to\ndiscrete structures, such as text sequences or discretized images, has proven\nto be more challenging. In this work, we propose a flexible method for training\ndeep latent variable models of discrete structures. Our approach is based on\nthe recently-proposed Wasserstein autoencoder (WAE) which formalizes the\nadversarial autoencoder (AAE) as an optimal transport problem. We first extend\nthis framework to model discrete sequences, and then further explore different\nlearned priors targeting a controllable representation. This adversarially\nregularized autoencoder (ARAE) allows us to generate natural textual outputs as\nwell as perform manipulations in the latent space to induce change in the\noutput space. Finally we show that the latent representation can be trained to\nperform unaligned textual style transfer, giving improvements both in\nautomatic/human evaluation compared to existing methods.\n",
+      "similarity": 0.055533764994751024,
+      "distance": 17.007062911987305,
+      "rank": 13,
+      "hybrid_score": 0.018797291915571484
+    },
+    {
+      "id": "arxiv_32472",
+      "title": "Adversarial Variational Embedding for Robust Semi-supervised Learning",
+      "abstract": "  Semi-supervised learning is sought for leveraging the unlabelled data when\nlabelled data is difficult or expensive to acquire. Deep generative models\n(e.g., Variational Autoencoder (VAE)) and semisupervised Generative Adversarial\nNetworks (GANs) have recently shown promising performance in semi-supervised\nclassification for the excellent discriminative representing ability. However,\nthe latent code learned by the traditional VAE is not exclusive (repeatable)\nfor a specific input sample, which prevents it from excellent classification\nperformance. In particular, the learned latent representation depends on a\nnon-exclusive component which is stochastically sampled from the prior\ndistribution. Moreover, the semi-supervised GAN models generate data from\npre-defined distribution (e.g., Gaussian noises) which is independent of the\ninput data distribution and may obstruct the convergence and is difficult to\ncontrol the distribution of the generated data. To address the aforementioned\nissues, we propose a novel Adversarial Variational Embedding (AVAE) framework\nfor robust and effective semi-supervised learning to leverage both the\nadvantage of GAN as a high quality generative model and VAE as a posterior\ndistribution learner. The proposed approach first produces an exclusive latent\ncode by the model which we call VAE++, and meanwhile, provides a meaningful\nprior distribution for the generator of GAN. The proposed approach is evaluated\nover four different real-world applications and we show that our method\noutperforms the state-of-the-art models, which confirms that the combination of\nVAE++ and GAN can provide significant improvements in semisupervised\nclassification.\n",
+      "similarity": 0.05394438919210795,
+      "distance": 17.537609100341797,
+      "rank": 14,
+      "hybrid_score": 0.018656397090286693
+    },
+    {
+      "id": "arxiv_17646",
+      "title": "TVAE: Triplet-Based Variational Autoencoder using Metric Learning",
+      "abstract": "  Deep metric learning has been demonstrated to be highly effective in learning\nsemantic representation and encoding information that can be used to measure\ndata similarity, by relying on the embedding learned from metric learning. At\nthe same time, variational autoencoder (VAE) has widely been used to\napproximate inference and proved to have a good performance for directed\nprobabilistic models. However, for traditional VAE, the data label or feature\ninformation are intractable. Similarly, traditional representation learning\napproaches fail to represent many salient aspects of the data. In this project,\nwe propose a novel integrated framework to learn latent embedding in VAE by\nincorporating deep metric learning. The features are learned by optimizing a\ntriplet loss on the mean vectors of VAE in conjunction with standard evidence\nlower bound (ELBO) of VAE. This approach, which we call Triplet based\nVariational Autoencoder (TVAE), allows us to capture more fine-grained\ninformation in the latent embedding. Our model is tested on MNIST data set and\nachieves a high triplet accuracy of 95.60% while the traditional VAE (Kingma &\nWelling, 2013) achieves triplet accuracy of 75.08%.\n",
+      "similarity": 0.053350146357565895,
+      "distance": 17.744091033935547,
+      "rank": 15,
+      "hybrid_score": 0.01770873786407767
+    },
+    {
+      "id": "arxiv_34707",
+      "title": "An Introduction to Variational Autoencoders",
+      "abstract": "  Variational autoencoders provide a principled framework for learning deep\nlatent-variable models and corresponding inference models. In this work, we\nprovide an introduction to variational autoencoders and some important\nextensions.\n",
+      "similarity": 0.06347282379659466,
+      "distance": 14.75477409362793,
+      "rank": 16,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_67329",
+      "title": "A Quaternion-Valued Variational Autoencoder",
+      "abstract": "  Deep probabilistic generative models have achieved incredible success in many\nfields of application. Among such models, variational autoencoders (VAEs) have\nproved their ability in modeling a generative process by learning a latent\nrepresentation of the input. In this paper, we propose a novel VAE defined in\nthe quaternion domain, which exploits the properties of quaternion algebra to\nimprove performance while significantly reducing the number of parameters\nrequired by the network. The success of the proposed quaternion VAE with\nrespect to traditional VAEs relies on the ability to leverage the internal\nrelations between quaternion-valued input features and on the properties of\nsecond-order statistics which allow to define the latent variables in the\naugmented quaternion domain. In order to show the advantages due to such\nproperties, we define a plain convolutional VAE in the quaternion domain and we\nevaluate its performance with respect to its real-valued counterpart on the\nCelebA face dataset.\n",
+      "bm25_score": 39.1979769998786,
+      "rank": 17,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_15932",
+      "title": "Neural Discrete Representation Learning",
+      "abstract": "  Learning useful representations without supervision remains a key challenge\nin machine learning. In this paper, we propose a simple yet powerful generative\nmodel that learns such discrete representations. Our model, the Vector\nQuantised-Variational AutoEncoder (VQ-VAE), differs from VAEs in two key ways:\nthe encoder network outputs discrete, rather than continuous, codes; and the\nprior is learnt rather than static. In order to learn a discrete latent\nrepresentation, we incorporate ideas from vector quantisation (VQ). Using the\nVQ method allows the model to circumvent issues of \"posterior collapse\" --\nwhere the latents are ignored when they are paired with a powerful\nautoregressive decoder -- typically observed in the VAE framework. Pairing\nthese representations with an autoregressive prior, the model can generate high\nquality images, videos, and speech as well as doing high quality speaker\nconversion and unsupervised learning of phonemes, providing further evidence of\nthe utility of the learnt representations.\n",
+      "similarity": 0.06046531099636958,
+      "distance": 15.538408279418945,
+      "rank": 18,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_44265",
+      "title": "Mixed-curvature Variational Autoencoders",
+      "abstract": "  Euclidean geometry has historically been the typical \"workhorse\" for machine\nlearning applications due to its power and simplicity. However, it has recently\nbeen shown that geometric spaces with constant non-zero curvature improve\nrepresentations and performance on a variety of data types and downstream\ntasks. Consequently, generative models like Variational Autoencoders (VAEs)\nhave been successfully generalized to elliptical and hyperbolic latent spaces.\nWhile these approaches work well on data with particular kinds of biases e.g.\ntree-like data for a hyperbolic VAE, there exists no generic approach unifying\nand leveraging all three models. We develop a Mixed-curvature Variational\nAutoencoder, an efficient way to train a VAE whose latent space is a product of\nconstant curvature Riemannian manifolds, where the per-component curvature is\nfixed or learnable. This generalizes the Euclidean VAE to curved latent spaces\nand recovers it when curvatures of all latent space components go to 0.\n",
+      "bm25_score": 36.237015076558976,
+      "rank": 19,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_54109",
+      "title": "Preventing Posterior Collapse with Levenshtein Variational Autoencoder",
+      "abstract": "  Variational autoencoders (VAEs) are a standard framework for inducing latent\nvariable models that have been shown effective in learning text representations\nas well as in text generation. The key challenge with using VAEs is the {\\it\nposterior collapse} problem: learning tends to converge to trivial solutions\nwhere the generators ignore latent variables. In our Levenstein VAE, we propose\nto replace the evidence lower bound (ELBO) with a new objective which is simple\nto optimize and prevents posterior collapse. Intuitively, it corresponds to\ngenerating a sequence from the autoencoder and encouraging the model to predict\nan optimal continuation according to the Levenshtein distance (LD) with the\nreference sentence at each time step in the generated sequence. We motivate the\nmethod from the probabilistic perspective by showing that it is closely related\nto optimizing a bound on the intractable Kullback-Leibler divergence of an\nLD-based kernel density estimator from the model distribution. With this\nobjective, any generator disregarding latent variables will incur large\npenalties and hence posterior collapse does not happen. We relate our approach\nto policy distillation \\cite{RossGB11} and dynamic oracles \\cite{GoldbergN12}.\nBy considering Yelp and SNLI benchmarks, we show that Levenstein VAE produces\nmore informative latent representations than alternative approaches to\npreventing posterior collapse.\n",
+      "similarity": 0.0512072810352722,
+      "distance": 18.528472900390625,
+      "rank": 20,
+      "hybrid_score": 0.015114770740510968
+    },
+    {
+      "id": "arxiv_52985",
+      "title": "ControlVAE: Controllable Variational Autoencoder",
+      "abstract": "  Variational Autoencoders (VAE) and their variants have been widely used in a\nvariety of applications, such as dialog generation, image generation and\ndisentangled representation learning. However, the existing VAE models have\nsome limitations in different applications. For example, a VAE easily suffers\nfrom KL vanishing in language modeling and low reconstruction quality for\ndisentangling. To address these issues, we propose a novel controllable\nvariational autoencoder framework, ControlVAE, that combines a controller,\ninspired by automatic control theory, with the basic VAE to improve the\nperformance of resulting generative models. Specifically, we design a new\nnon-linear PI controller, a variant of the proportional-integral-derivative\n(PID) control, to automatically tune the hyperparameter (weight) added in the\nVAE objective using the output KL-divergence as feedback during model training.\nThe framework is evaluated using three applications; namely, language modeling,\ndisentangled representation learning, and image generation. The results show\nthat ControlVAE can achieve better disentangling and reconstruction quality\nthan the existing methods. For language modelling, it not only averts the\nKL-vanishing, but also improves the diversity of generated text. Finally, we\nalso demonstrate that ControlVAE improves the reconstruction quality of\ngenerated images compared to the original VAE.\n",
+      "similarity": 0.05286179092950356,
+      "distance": 17.917255401611328,
+      "rank": 21,
+      "hybrid_score": 0.0150650789255054
+    },
+    {
+      "id": "arxiv_40336",
+      "title": "Supervised Vector Quantized Variational Autoencoder for Learning\n  Interpretable Global Representations",
+      "abstract": "  Learning interpretable representations of data remains a central challenge in\ndeep learning. When training a deep generative model, the observed data are\noften associated with certain categorical labels, and, in parallel with\nlearning to regenerate data and simulate new data, learning an interpretable\nrepresentation of each class of data is also a process of acquiring knowledge.\nHere, we present a novel generative model, referred to as the Supervised Vector\nQuantized Variational AutoEncoder (S-VQ-VAE), which combines the power of\nsupervised and unsupervised learning to obtain a unique, interpretable global\nrepresentation for each class of data. Compared with conventional generative\nmodels, our model has three key advantages: first, it is an integrative model\nthat can simultaneously learn a feature representation for individual data\npoint and a global representation for each class of data; second, the learning\nof global representations with embedding codes is guided by supervised\ninformation, which clearly defines the interpretation of each code; and third,\nthe global representations capture crucial characteristics of different\nclasses, which reveal similarity and differences of statistical structures\nunderlying different groups of data. We evaluated the utility of S-VQ-VAE on a\nmachine learning benchmark dataset, the MNIST dataset, and on gene expression\ndata from the Library of Integrated Network-Based Cellular Signatures (LINCS).\nWe proved that S-VQ-VAE was able to learn the global genetic characteristics of\nsamples perturbed by the same class of perturbagen (PCL), and further revealed\nthe mechanism correlations between PCLs. Such knowledge is crucial for\npromoting new drug development for complex diseases like cancer.\n",
+      "similarity": 0.05969135459155486,
+      "distance": 15.75284481048584,
+      "rank": 22,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_43827",
+      "title": "Wavelets to the Rescue: Improving Sample Quality of Latent Variable Deep\n  Generative Models",
+      "abstract": "  Variational Autoencoders (VAE) are probabilistic deep generative models\nunderpinned by elegant theory, stable training processes, and meaningful\nmanifold representations. However, they produce blurry images due to a lack of\nexplicit emphasis over high-frequency textural details of the images, and the\ndifficulty to directly model the complex joint probability distribution over\nthe high-dimensional image space. In this work, we approach these two\nchallenges with a novel wavelet space VAE that uses the decoder to model the\nimages in the wavelet coefficient space. This enables the VAE to emphasize over\nhigh-frequency components within an image obtained via wavelet decomposition.\nAdditionally, by decomposing the complex function of generating\nhigh-dimensional images into inverse wavelet transformation and generation of\nwavelet coefficients, the latter becomes simpler to model by the VAE. We\nempirically validate that deep generative models operating in the wavelet space\ncan generate images of higher quality than the image (RGB) space counterparts.\nQuantitatively, on benchmark natural image datasets, we achieve consistently\nbetter FID scores than VAE based architectures and competitive FID scores with\na variety of GAN models for the same architectural and experimental setup.\nFurthermore, the proposed wavelet-based generative model retains desirable\nattributes like disentangled and informative latent representation without\nlosing the quality in the generated samples.\n",
+      "bm25_score": 36.211544203648074,
+      "rank": 23,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_52355",
+      "title": "Epitomic Variational Graph Autoencoder",
+      "abstract": "  Variational autoencoder (VAE) is a widely used generative model for learning\nlatent representations. Burda et al. in their seminal paper showed that\nlearning capacity of VAE is limited by over-pruning. It is a phenomenon where a\nsignificant number of latent variables fail to capture any information about\nthe input data and the corresponding hidden units become inactive. This\nadversely affects learning diverse and interpretable latent representations. As\nvariational graph autoencoder (VGAE) extends VAE for graph-structured data, it\ninherits the over-pruning problem. In this paper, we adopt a model based\napproach and propose epitomic VGAE (EVGAE),a generative variational framework\nfor graph datasets which successfully mitigates the over-pruning problem and\nalso boosts the generative ability of VGAE. We consider EVGAE to consist of\nmultiple sparse VGAE models, called epitomes, that are groups of latent\nvariables sharing the latent space. This approach aids in increasing active\nunits as epitomes compete to learn better representation of the graph data. We\nverify our claims via experiments on three benchmark datasets. Our experiments\nshow that EVGAE has a better generative ability than VGAE. Moreover, EVGAE\noutperforms VGAE on link prediction task in citation networks.\n",
+      "similarity": 0.05257323971880344,
+      "distance": 18.02108383178711,
+      "rank": 24,
+      "hybrid_score": 0.014886979366208745
+    },
+    {
+      "id": "arxiv_33650",
+      "title": "Quantization-Based Regularization for Autoencoders",
+      "abstract": "  Autoencoders and their variations provide unsupervised models for learning\nlow-dimensional representations for downstream tasks. Without proper\nregularization, autoencoder models are susceptible to the overfitting problem\nand the so-called posterior collapse phenomenon. In this paper, we introduce a\nquantization-based regularizer in the bottleneck stage of autoencoder models to\nlearn meaningful latent representations. We combine both perspectives of Vector\nQuantized-Variational AutoEncoders (VQ-VAE) and classical denoising\nregularization methods of neural networks. We interpret quantizers as\nregularizers that constrain latent representations while fostering a\nsimilarity-preserving mapping at the encoder. Before quantization, we impose\nnoise on the latent codes and use a Bayesian estimator to optimize the\nquantizer-based representation. The introduced bottleneck Bayesian estimator\noutputs the posterior mean of the centroids to the decoder, and thus, is\nperforming soft quantization of the noisy latent codes. We show that our\nproposed regularization method results in improved latent representations for\nboth supervised learning and clustering downstream tasks when compared to\nautoencoders using other bottleneck structures.\n",
+      "similarity": 0.058724093267150446,
+      "distance": 16.028785705566406,
+      "rank": 25,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_27456",
+      "title": "Latent Variable Modeling for Generative Concept Representations and Deep\n  Generative Models",
+      "abstract": "  Latent representations are the essence of deep generative models and\ndetermine their usefulness and power. For latent representations to be useful\nas generative concept representations, their latent space must support latent\nspace interpolation, attribute vectors and concept vectors, among other things.\nWe investigate and discuss latent variable modeling, including latent variable\nmodels, latent representations and latent spaces, particularly hierarchical\nlatent representations and latent space vectors and geometry. Our focus is on\nthat used in variational autoencoders and generative adversarial networks.\n",
+      "bm25_score": 34.93625714097113,
+      "rank": 26,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_40721",
+      "title": "On the Importance of the Kullback-Leibler Divergence Term in Variational\n  Autoencoders for Text Generation",
+      "abstract": "  Variational Autoencoders (VAEs) are known to suffer from learning\nuninformative latent representation of the input due to issues such as\napproximated posterior collapse, or entanglement of the latent space. We impose\nan explicit constraint on the Kullback-Leibler (KL) divergence term inside the\nVAE objective function. While the explicit constraint naturally avoids\nposterior collapse, we use it to further understand the significance of the KL\nterm in controlling the information transmitted through the VAE channel. Within\nthis framework, we explore different properties of the estimated posterior\ndistribution, and highlight the trade-off between the amount of information\nencoded in a latent code during training, and the generative capacity of the\nmodel.\n",
+      "bm25_score": 33.74632264621755,
+      "rank": 27,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_21701",
+      "title": "Learning Product Codebooks using Vector Quantized Autoencoders for Image\n  Retrieval",
+      "abstract": "  Vector-Quantized Variational Autoencoders (VQ-VAE)[1] provide an unsupervised\nmodel for learning discrete representations by combining vector quantization\nand autoencoders. In this paper, we study the use of VQ-VAE for representation\nlearning for downstream tasks, such as image retrieval. We first describe the\nVQ-VAE in the context of an information-theoretic framework. We show that the\nregularization term on the learned representation is determined by the size of\nthe embedded codebook before the training and it affects the generalization\nability of the model. As a result, we introduce a hyperparameter to balance the\nstrength of the vector quantizer and the reconstruction error. By tuning the\nhyperparameter, the embedded bottleneck quantizer is used as a regularizer that\nforces the output of the encoder to share a constrained coding space such that\nlearned latent features preserve the similarity relations of the data space. In\naddition, we provide a search range for finding the best hyperparameter.\nFinally, we incorporate the product quantization into the bottleneck stage of\nVQ-VAE and propose an end-to-end unsupervised learning model for the image\nretrieval task. The product quantizer has the advantage of generating\nlarge-size codebooks. Fast retrieval can be achieved by using the lookup tables\nthat store the distance between any pair of sub-codewords. State-of-the-art\nretrieval results are achieved by the learned codebooks.\n",
+      "similarity": 0.057556812717722984,
+      "distance": 16.37413787841797,
+      "rank": 28,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_90529",
+      "title": "Disentangling Generative Factors of Physical Fields Using Variational\n  Autoencoders",
+      "abstract": "  The ability to extract generative parameters from high-dimensional fields of\ndata in an unsupervised manner is a highly desirable yet unrealized goal in\ncomputational physics. This work explores the use of variational autoencoders\n(VAEs) for non-linear dimension reduction with the specific aim of {\\em\ndisentangling} the low-dimensional latent variables to identify independent\nphysical parameters that generated the data. A disentangled decomposition is\ninterpretable, and can be transferred to a variety of tasks including\ngenerative modeling, design optimization, and probabilistic reduced order\nmodelling. A major emphasis of this work is to characterize disentanglement\nusing VAEs while minimally modifying the classic VAE loss function (i.e. the\nEvidence Lower Bound) to maintain high reconstruction accuracy. The loss\nlandscape is characterized by over-regularized local minima which surround\ndesirable solutions. We illustrate comparisons between disentangled and\nentangled representations by juxtaposing learned latent distributions and the\ntrue generative factors in a model porous flow problem. Hierarchical priors are\nshown to facilitate the learning of disentangled representations. The\nregularization loss is unaffected by latent rotation when training with\nrotationally-invariant priors, and thus learning non-rotationally-invariant\npriors aids in capturing the properties of generative factors, improving\ndisentanglement. Finally, it is shown that semi-supervised learning -\naccomplished by labeling a small number of samples ($O(1\\%)$) - results in\naccurate disentangled latent representations that can be consistently learned.\n",
+      "bm25_score": 33.67437440240179,
+      "rank": 29,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_90145",
+      "title": "Supervising the Decoder of Variational Autoencoders to Improve\n  Scientific Utility",
+      "abstract": "  Probabilistic generative models are attractive for scientific modeling\nbecause their inferred parameters can be used to generate hypotheses and design\nexperiments. This requires that the learned model provide an accurate\nrepresentation of the input data and yield a latent space that effectively\npredicts outcomes relevant to the scientific question. Supervised Variational\nAutoencoders (SVAEs) have previously been used for this purpose, where a\ncarefully designed decoder can be used as an interpretable generative model\nwhile the supervised objective ensures a predictive latent representation.\nUnfortunately, the supervised objective forces the encoder to learn a biased\napproximation to the generative posterior distribution, which renders the\ngenerative parameters unreliable when used in scientific models. This issue has\nremained undetected as reconstruction losses commonly used to evaluate model\nperformance do not detect bias in the encoder. We address this\npreviously-unreported issue by developing a second order supervision framework\n(SOS-VAE) that influences the decoder to induce a predictive latent\nrepresentation. This ensures that the associated encoder maintains a reliable\ngenerative interpretation. We extend this technique to allow the user to\ntrade-off some bias in the generative parameters for improved predictive\nperformance, acting as an intermediate option between SVAEs and our new\nSOS-VAE. We also use this methodology to address missing data issues that often\narise when combining recordings from multiple scientific experiments. We\ndemonstrate the effectiveness of these developments using synthetic data and\nelectrophysiological recordings with an emphasis on how our learned\nrepresentations can be used to design scientific experiments.\n",
+      "similarity": 0.051520519010111246,
+      "distance": 18.40974235534668,
+      "rank": 30,
+      "hybrid_score": 0.014249492900608519
+    },
+    {
+      "id": "arxiv_96881",
+      "title": "The Exponentially Tilted Gaussian Prior for Variational Autoencoders",
+      "abstract": "  An important property for deep neural networks is the ability to perform\nrobust out-of-distribution detection on previously unseen data. This property\nis essential for safety purposes when deploying models for real world\napplications. Recent studies show that probabilistic generative models can\nperform poorly on this task, which is surprising given that they seek to\nestimate the likelihood of training data. To alleviate this issue, we propose\nthe exponentially tilted Gaussian prior distribution for the Variational\nAutoencoder (VAE) which pulls points onto the surface of a hyper-sphere in\nlatent space. This achieves state-of-the art results on the area under the\ncurve-receiver operator characteristics metric using just the log-likelihood\nthat the VAE naturally assigns. Because this prior is a simple modification of\nthe traditional VAE prior, it is faster and easier to implement than\ncompetitive methods.\n",
+      "bm25_score": 33.65065219662489,
+      "rank": 31,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_16924",
+      "title": "Variational Autoencoders for Learning Latent Representations of Speech\n  Emotion: A Preliminary Study",
+      "abstract": "  Learning the latent representation of data in unsupervised fashion is a very\ninteresting process that provides relevant features for enhancing the\nperformance of a classifier. For speech emotion recognition tasks, generating\neffective features is crucial. Currently, handcrafted features are mostly used\nfor speech emotion recognition, however, features learned automatically using\ndeep learning have shown strong success in many problems, especially in image\nprocessing. In particular, deep generative models such as Variational\nAutoencoders (VAEs) have gained enormous success for generating features for\nnatural images. Inspired by this, we propose VAEs for deriving the latent\nrepresentation of speech signals and use this representation to classify\nemotions. To the best of our knowledge, we are the first to propose VAEs for\nspeech emotion classification. Evaluations on the IEMOCAP dataset demonstrate\nthat features learned by VAEs can produce state-of-the-art results for speech\nemotion classification.\n",
+      "bm25_score": 33.60602133423647,
+      "rank": 32,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_5065",
+      "title": "Winner-Take-All Autoencoders",
+      "abstract": "  In this paper, we propose a winner-take-all method for learning hierarchical\nsparse representations in an unsupervised fashion. We first introduce\nfully-connected winner-take-all autoencoders which use mini-batch statistics to\ndirectly enforce a lifetime sparsity in the activations of the hidden units. We\nthen propose the convolutional winner-take-all autoencoder which combines the\nbenefits of convolutional architectures and autoencoders for learning\nshift-invariant sparse representations. We describe a way to train\nconvolutional autoencoders layer by layer, where in addition to lifetime\nsparsity, a spatial sparsity within each feature map is achieved using\nwinner-take-all activation functions. We will show that winner-take-all\nautoencoders can be used to to learn deep sparse representations from the\nMNIST, CIFAR-10, ImageNet, Street View House Numbers and Toronto Face datasets,\nand achieve competitive classification performance.\n",
+      "similarity": 0.05736564746487381,
+      "distance": 16.432035446166992,
+      "rank": 33,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_60487",
+      "title": "Failure Modes of Variational Autoencoders and Their Effects on\n  Downstream Tasks",
+      "abstract": "  Variational Auto-encoders (VAEs) are deep generative latent variable models\nthat are widely used for a number of downstream tasks. While it has been\ndemonstrated that VAE training can suffer from a number of pathologies,\nexisting literature lacks characterizations of exactly when these pathologies\noccur and how they impact downstream task performance. In this paper, we\nconcretely characterize conditions under which VAE training exhibits\npathologies and connect these failure modes to undesirable effects on specific\ndownstream tasks, such as learning compressed and disentangled representations,\nadversarial robustness, and semi-supervised learning.\n",
+      "bm25_score": 33.59129003637769,
+      "rank": 34,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_28146",
+      "title": "On the Transformation of Latent Space in Autoencoders",
+      "abstract": "  Noting the importance of the latent variables in inference and learning, we\npropose a novel framework for autoencoders based on the homeomorphic\ntransformation of latent variables, which could reduce the distance between\nvectors in the transformed space, while preserving the topological properties\nof the original space, and investigate the effect of the latent space\ntransformation on learning generative models and denoising corrupted data. The\nexperimental results demonstrate that our generative and denoising models based\non the proposed framework can provide better performance than conventional\nvariational and denoising autoencoders due to the transformation, where we\nevaluate the performance of generative and denoising models in terms of the\nHausdorff distance between the sets of training and processed i.e., either\ngenerated or denoised images, which can objectively measure their differences,\nas well as through direct comparison of the visual characteristics of the\nprocessed images.\n",
+      "similarity": 0.0570241914055409,
+      "distance": 16.53641700744629,
+      "rank": 35,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_99630",
+      "title": "Deep clustering with fusion autoencoder",
+      "abstract": "  Embracing the deep learning techniques for representation learning in\nclustering research has attracted broad attention in recent years, yielding a\nnewly developed clustering paradigm, viz. the deep clustering (DC). Typically,\nthe DC models capitalize on autoencoders to learn the intrinsic features which\nfacilitate the clustering process in consequence. Nowadays, a generative model\nnamed variational autoencoder (VAE) has got wide acceptance in DC studies.\nNevertheless, the plain VAE is insufficient to perceive the comprehensive\nlatent features, leading to the deteriorative clustering performance. In this\npaper, a novel DC method is proposed to address this issue. Specifically, the\ngenerative adversarial network and VAE are coalesced into a new autoencoder\ncalled fusion autoencoder (FAE) for discerning more discriminative\nrepresentation that benefits the downstream clustering task. Besides, the FAE\nis implemented with the deep residual network architecture which further\nenhances the representation learning ability. Finally, the latent space of the\nFAE is transformed to an embedding space shaped by a deep dense neural network\nfor pulling away different clusters from each other and collapsing data points\nwithin individual clusters. Experiment conducted on several image datasets\ndemonstrate the effectiveness of the proposed DC model against the baseline\nmethods.\n",
+      "bm25_score": 33.53284868695425,
+      "rank": 36,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_16216",
+      "title": "Zero-Shot Learning via Class-Conditioned Deep Generative Models",
+      "abstract": "  We present a deep generative model for learning to predict classes not seen\nat training time. Unlike most existing methods for this problem, that represent\neach class as a point (via a semantic embedding), we represent each seen/unseen\nclass using a class-specific latent-space distribution, conditioned on class\nattributes. We use these latent-space distributions as a prior for a supervised\nvariational autoencoder (VAE), which also facilitates learning highly\ndiscriminative feature representations for the inputs. The entire framework is\nlearned end-to-end using only the seen-class training data. The model infers\ncorresponding attributes of a test image by maximizing the VAE lower bound; the\ninferred attributes may be linked to labels not seen when training. We further\nextend our model to a (1) semi-supervised/transductive setting by leveraging\nunlabeled unseen-class data via an unsupervised learning module, and (2)\nfew-shot learning where we also have a small number of labeled inputs from the\nunseen classes. We compare our model with several state-of-the-art methods\nthrough a comprehensive set of experiments on a variety of benchmark data sets.\n",
+      "similarity": 0.05684371491232445,
+      "distance": 16.59209442138672,
+      "rank": 37,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_45691",
+      "title": "Multimodal Generative Models for Compositional Representation Learning",
+      "abstract": "  As deep neural networks become more adept at traditional tasks, many of the\nmost exciting new challenges concern multimodality---observations that combine\ndiverse types, such as image and text. In this paper, we introduce a family of\nmultimodal deep generative models derived from variational bounds on the\nevidence (data marginal likelihood). As part of our derivation we find that\nmany previous multimodal variational autoencoders used objectives that do not\ncorrectly bound the joint marginal likelihood across modalities. We further\ngeneralize our objective to work with several types of deep generative model\n(VAE, GAN, and flow-based), and allow use of different model types for\ndifferent modalities. We benchmark our models across many image, label, and\ntext datasets, and find that our multimodal VAEs excel with and without weak\nsupervision. Additional improvements come from use of GAN image models with VAE\nlanguage models. Finally, we investigate the effect of language on learned\nimage representations through a variety of downstream tasks, such as\ncompositionally, bounding box prediction, and visual relation prediction. We\nfind evidence that these image representations are more abstract and\ncompositional than equivalent representations learned from only visual data.\n",
+      "bm25_score": 33.26696325035819,
+      "rank": 38,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_72247",
+      "title": "Private-Shared Disentangled Multimodal VAE for Learning of Hybrid Latent\n  Representations",
+      "abstract": "  Multi-modal generative models represent an important family of deep models,\nwhose goal is to facilitate representation learning on data with multiple views\nor modalities. However, current deep multi-modal models focus on the inference\nof shared representations, while neglecting the important private aspects of\ndata within individual modalities. In this paper, we introduce a disentangled\nmulti-modal variational autoencoder (DMVAE) that utilizes disentangled VAE\nstrategy to separate the private and shared latent spaces of multiple\nmodalities. We specifically consider the instance where the latent factor may\nbe of both continuous and discrete nature, leading to the family of general\nhybrid DMVAE models. We demonstrate the utility of DMVAE on a semi-supervised\nlearning task, where one of the modalities contains partial data labels, both\nrelevant and irrelevant to the other modality. Our experiments on several\nbenchmarks indicate the importance of the private-shared disentanglement as\nwell as the hybrid latent representation.\n",
+      "bm25_score": 33.1300167747094,
+      "rank": 39,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_20445",
+      "title": "Autoencoders Learn Generative Linear Models",
+      "abstract": "  We provide a series of results for unsupervised learning with autoencoders.\nSpecifically, we study shallow two-layer autoencoder architectures with shared\nweights. We focus on three generative models for data that are common in\nstatistical machine learning: (i) the mixture-of-gaussians model, (ii) the\nsparse coding model, and (iii) the sparsity model with non-negative\ncoefficients. For each of these models, we prove that under suitable choices of\nhyperparameters, architectures, and initialization, autoencoders learned by\ngradient descent can successfully recover the parameters of the corresponding\nmodel. To our knowledge, this is the first result that rigorously studies the\ndynamics of gradient descent for weight-sharing autoencoders. Our analysis can\nbe viewed as theoretical evidence that shallow autoencoder modules indeed can\nbe used as feature learning mechanisms for a variety of data models, and may\nshed insight on how to train larger stacked architectures with autoencoders as\nbasic building blocks.\n",
+      "similarity": 0.05638171044280282,
+      "distance": 16.736248016357422,
+      "rank": 40,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_27439",
+      "title": "Soft Autoencoder and Its Wavelet Adaptation Interpretation",
+      "abstract": "  Recently, deep learning becomes the main focus of machine learning research\nand has greatly impacted many important fields. However, deep learning is\ncriticized for lack of interpretability. As a successful unsupervised model in\ndeep learning, the autoencoder embraces a wide spectrum of applications, yet it\nsuffers from the model opaqueness as well. In this paper, we propose a new type\nof convolutional autoencoders, termed as Soft Autoencoder (Soft-AE), in which\nthe activation functions of encoding layers are implemented with adaptable\nsoft-thresholding units while decoding layers are realized with linear units.\nConsequently, Soft-AE can be naturally interpreted as a learned cascaded\nwavelet shrinkage system. Our denoising experiments demonstrate that Soft-AE\nnot only is interpretable but also offers a competitive performance relative to\nits counterparts. Furthermore, we propose a generalized linear unit (GenLU) to\nmake an autoencoder more adaptive in nonlinearly filtering images and data,\nsuch as denoising and deblurring.\n",
+      "similarity": 0.05615179302680086,
+      "distance": 16.808870315551758,
+      "rank": 41,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_21724",
+      "title": "Avoiding Latent Variable Collapse With Generative Skip Models",
+      "abstract": "  Variational autoencoders learn distributions of high-dimensional data. They\nmodel data with a deep latent-variable model and then fit the model by\nmaximizing a lower bound of the log marginal likelihood. VAEs can capture\ncomplex distributions, but they can also suffer from an issue known as \"latent\nvariable collapse,\" especially if the likelihood model is powerful.\nSpecifically, the lower bound involves an approximate posterior of the latent\nvariables; this posterior \"collapses\" when it is set equal to the prior, i.e.,\nwhen the approximate posterior is independent of the data. While VAEs learn\ngood generative models, latent variable collapse prevents them from learning\nuseful representations. In this paper, we propose a simple new way to avoid\nlatent variable collapse by including skip connections in our generative model;\nthese connections enforce strong links between the latent variables and the\nlikelihood function. We study generative skip models both theoretically and\nempirically. Theoretically, we prove that skip models increase the mutual\ninformation between the observations and the inferred latent variables.\nEmpirically, we study images (MNIST and Omniglot) and text (Yahoo). Compared to\nexisting VAE architectures, we show that generative skip models maintain\nsimilar predictive performance but lead to less collapse and provide more\nmeaningful representations of the data.\n",
+      "bm25_score": 32.33984507772133,
+      "rank": 42,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_20545",
+      "title": "Training Generative Reversible Networks",
+      "abstract": "  Generative models with an encoding component such as autoencoders currently\nreceive great interest. However, training of autoencoders is typically\ncomplicated by the need to train a separate encoder and decoder model that have\nto be enforced to be reciprocal to each other. To overcome this problem,\nby-design reversible neural networks (RevNets) had been previously used as\ngenerative models either directly optimizing the likelihood of the data under\nthe model or using an adversarial approach on the generated data. Here, we\ninstead investigate their performance using an adversary on the latent space in\nthe adversarial autoencoder framework. We investigate the generative\nperformance of RevNets on the CelebA dataset, showing that generative RevNets\ncan generate coherent faces with similar quality as Variational Autoencoders.\nThis first attempt to use RevNets inside the adversarial autoencoder framework\nslightly underperformed relative to recent advanced generative models using an\nautoencoder component on CelebA, but this gap may diminish with further\noptimization of the training setup of generative RevNets. In addition to the\nexperiments on CelebA, we show a proof-of-principle experiment on the MNIST\ndataset suggesting that adversary-free trained RevNets can discover meaningful\nlatent dimensions without pre-specifying the number of dimensions of the latent\nsampling distribution. In summary, this study shows that RevNets can be\nemployed in different generative training settings.\n  Source code for this study is at\nhttps://github.com/robintibor/generative-reversible\n",
+      "similarity": 0.05553771227268529,
+      "distance": 17.005783081054688,
+      "rank": 43,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_72687",
+      "title": "Factor Analysis, Probabilistic Principal Component Analysis, Variational\n  Inference, and Variational Autoencoder: Tutorial and Survey",
+      "abstract": "  This is a tutorial and survey paper on factor analysis, probabilistic\nPrincipal Component Analysis (PCA), variational inference, and Variational\nAutoencoder (VAE). These methods, which are tightly related, are dimensionality\nreduction and generative models. They assume that every data point is generated\nfrom or caused by a low-dimensional latent factor. By learning the parameters\nof distribution of latent space, the corresponding low-dimensional factors are\nfound for the sake of dimensionality reduction. For their stochastic and\ngenerative behaviour, these models can also be used for generation of new data\npoints in the data space. In this paper, we first start with variational\ninference where we derive the Evidence Lower Bound (ELBO) and Expectation\nMaximization (EM) for learning the parameters. Then, we introduce factor\nanalysis, derive its joint and marginal distributions, and work out its EM\nsteps. Probabilistic PCA is then explained, as a special case of factor\nanalysis, and its closed-form solutions are derived. Finally, VAE is explained\nwhere the encoder, decoder and sampling from the latent space are introduced.\nTraining VAE using both EM and backpropagation are explained.\n",
+      "bm25_score": 32.18846994593898,
+      "rank": 44,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_25431",
+      "title": "Disentangling Latent Factors of Variational Auto-Encoder with Whitening",
+      "abstract": "  After deep generative models were successfully applied to image generation\ntasks, learning disentangled latent variables of data has become a crucial part\nof deep generative model research. Many models have been proposed to learn an\ninterpretable and factorized representation of latent variable by modifying\ntheir objective function or model architecture. To disentangle the latent\nvariable, some models show lower quality of reconstructed images and others\nincrease the model complexity which is hard to train. In this paper, we propose\na simple disentangling method based on a traditional whitening process. The\nproposed method is applied to the latent variables of variational auto-encoder\n(VAE), although it can be applied to any generative models with latent\nvariables. In experiment, we apply the proposed method to simple VAE models and\nexperiment results confirm that our method finds more interpretable factors\nfrom the latent space while keeping the reconstruction error the same as the\nconventional VAE's error.\n",
+      "bm25_score": 32.174197686439854,
+      "rank": 45,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_50928",
+      "title": "Variational Inference for Deep Probabilistic Canonical Correlation\n  Analysis",
+      "abstract": "  In this paper, we propose a deep probabilistic multi-view model that is\ncomposed of a linear multi-view layer based on probabilistic canonical\ncorrelation analysis (CCA) description in the latent space together with deep\ngenerative networks as observation models. The network is designed to decompose\nthe variations of all views into a shared latent representation and a set of\nview-specific components where the shared latent representation is intended to\ndescribe the common underlying sources of variation among the views. An\nefficient variational inference procedure is developed that approximates the\nposterior distributions of the latent probabilistic multi-view layer while\ntaking into account the solution of probabilistic CCA. A generalization to\nmodels with arbitrary number of views is also proposed. The empirical studies\nconfirm that the proposed deep generative multi-view model can successfully\nextend deep variational inference to multi-view learning while it efficiently\nintegrates the relationship between multiple views to alleviate the difficulty\nof learning.\n",
+      "bm25_score": 31.969015925345694,
+      "rank": 46,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_11883",
+      "title": "A Deep Convolutional Auto-Encoder with Pooling - Unpooling Layers in\n  Caffe",
+      "abstract": "  This paper presents the development of several models of a deep convolutional\nauto-encoder in the Caffe deep learning framework and their experimental\nevaluation on the example of MNIST dataset. We have created five models of a\nconvolutional auto-encoder which differ architecturally by the presence or\nabsence of pooling and unpooling layers in the auto-encoder's encoder and\ndecoder parts. Our results show that the developed models provide very good\nresults in dimensionality reduction and unsupervised clustering tasks, and\nsmall classification errors when we used the learned internal code as an input\nof a supervised linear classifier and multi-layer perceptron. The best results\nwere provided by a model where the encoder part contains convolutional and\npooling layers, followed by an analogous decoder part with deconvolution and\nunpooling layers without the use of switch variables in the decoder part. The\npaper also discusses practical details of the creation of a deep convolutional\nauto-encoder in the very popular Caffe deep learning framework. We believe that\nour approach and results presented in this paper could help other researchers\nto build efficient deep neural network architectures in the future.\n",
+      "similarity": 0.05540369591160398,
+      "distance": 17.04933738708496,
+      "rank": 47,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_104777",
+      "title": "Image Super-Resolution With Deep Variational Autoencoders",
+      "abstract": "  Image super-resolution (SR) techniques are used to generate a high-resolution\nimage from a low-resolution image. Until now, deep generative models such as\nautoregressive models and Generative Adversarial Networks (GANs) have proven to\nbe effective at modelling high-resolution images. Models based on Variational\nAutoencoders (VAEs) have often been criticized for their feeble generative\nperformance, but with new advancements such as VDVAE (very deep VAE), there is\nnow strong evidence that deep VAEs have the potential to outperform current\nstate-of-the-art models for high-resolution image generation. In this paper, we\nintroduce VDVAE-SR, a new model that aims to exploit the most recent deep VAE\nmethodologies to improve upon image super-resolution using transfer learning on\npretrained VDVAEs. Through qualitative and quantitative evaluations, we show\nthat the proposed model is competitive with other state-of-the-art methods.\n",
+      "bm25_score": 31.871027273524067,
+      "rank": 48,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_74365",
+      "title": "Anomaly Detection of Time Series with Smoothness-Inducing Sequential\n  Variational Auto-Encoder",
+      "abstract": "  Deep generative models have demonstrated their effectiveness in learning\nlatent representation and modeling complex dependencies of time series. In this\npaper, we present a Smoothness-Inducing Sequential Variational Auto-Encoder\n(SISVAE) model for robust estimation and anomaly detection of multi-dimensional\ntime series. Our model is based on Variational Auto-Encoder (VAE), and its\nbackbone is fulfilled by a Recurrent Neural Network to capture latent temporal\nstructures of time series for both generative model and inference model.\nSpecifically, our model parameterizes mean and variance for each time-stamp\nwith flexible neural networks, resulting in a non-stationary model that can\nwork without the assumption of constant noise as commonly made by existing\nMarkov models. However, such a flexibility may cause the model fragile to\nanomalies. To achieve robust density estimation which can also benefit\ndetection tasks, we propose a smoothness-inducing prior over possible\nestimations. The proposed prior works as a regularizer that places penalty at\nnon-smooth reconstructions. Our model is learned efficiently with a novel\nstochastic gradient variational Bayes estimator. In particular, we study two\ndecision criteria for anomaly detection: reconstruction probability and\nreconstruction error. We show the effectiveness of our model on both synthetic\ndatasets and public real-world benchmarks.\n",
+      "similarity": 0.05508115016444353,
+      "distance": 17.155031204223633,
+      "rank": 49,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_11112",
+      "title": "Variational Lossy Autoencoder",
+      "abstract": "  Representation learning seeks to expose certain aspects of observed data in a\nlearned representation that's amenable to downstream tasks like classification.\nFor instance, a good representation for 2D images might be one that describes\nonly global structure and discards information about detailed texture. In this\npaper, we present a simple but principled method to learn such global\nrepresentations by combining Variational Autoencoder (VAE) with neural\nautoregressive models such as RNN, MADE and PixelRNN/CNN. Our proposed VAE\nmodel allows us to have control over what the global latent code can learn and\n, by designing the architecture accordingly, we can force the global latent\ncode to discard irrelevant information such as texture in 2D images, and hence\nthe VAE only \"autoencodes\" data in a lossy fashion. In addition, by leveraging\nautoregressive models as both prior distribution $p(z)$ and decoding\ndistribution $p(x|z)$, we can greatly improve generative modeling performance\nof VAEs, achieving new state-of-the-art results on MNIST, OMNIGLOT and\nCaltech-101 Silhouettes density estimation tasks.\n",
+      "bm25_score": 31.865707883646863,
+      "rank": 50,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_46532",
+      "title": "Discriminative Autoencoder for Feature Extraction: Application to\n  Character Recognition",
+      "abstract": "  Conventionally, autoencoders are unsupervised representation learning tools.\nIn this work, we propose a novel discriminative autoencoder. Use of supervised\ndiscriminative learning ensures that the learned representation is robust to\nvariations commonly encountered in image datasets. Using the basic\ndiscriminating autoencoder as a unit, we build a stacked architecture aimed at\nextracting relevant representation from the training data. The efficiency of\nour feature extraction algorithm ensures a high classification accuracy with\neven simple classification schemes like KNN (K-nearest neighbor). We\ndemonstrate the superiority of our model for representation learning by\nconducting experiments on standard datasets for character/image recognition and\nsubsequent comparison with existing supervised deep architectures like class\nsparse stacked autoencoder and discriminative deep belief network.\n",
+      "similarity": 0.0547800358298681,
+      "distance": 17.254825592041016,
+      "rank": 51,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_47624",
+      "title": "Target-Embedding Autoencoders for Supervised Representation Learning",
+      "abstract": "  Autoencoder-based learning has emerged as a staple for disciplining\nrepresentations in unsupervised and semi-supervised settings. This paper\nanalyzes a framework for improving generalization in a purely supervised\nsetting, where the target space is high-dimensional. We motivate and formalize\nthe general framework of target-embedding autoencoders (TEA) for supervised\nprediction, learning intermediate latent representations jointly optimized to\nbe both predictable from features as well as predictive of targets---encoding\nthe prior that variations in targets are driven by a compact set of underlying\nfactors. As our theoretical contribution, we provide a guarantee of\ngeneralization for linear TEAs by demonstrating uniform stability, interpreting\nthe benefit of the auxiliary reconstruction task as a form of regularization.\nAs our empirical contribution, we extend validation of this approach beyond\nexisting static classification applications to multivariate sequence\nforecasting, verifying their advantage on both linear and nonlinear recurrent\narchitectures---thereby underscoring the further generality of this framework\nbeyond feedforward instantiations.\n",
+      "similarity": 0.05469078345844975,
+      "distance": 17.284616470336914,
+      "rank": 52,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_99699",
+      "title": "Reproducible, incremental representation learning with Rosetta VAE",
+      "abstract": "  Variational autoencoders are among the most popular methods for distilling\nlow-dimensional structure from high-dimensional data, making them increasingly\nvaluable as tools for data exploration and scientific discovery. However,\nunlike typical machine learning problems in which a single model is trained\nonce on a single large dataset, scientific workflows privilege learned features\nthat are reproducible, portable across labs, and capable of incrementally\nadding new data. Ideally, methods used by different research groups should\nproduce comparable results, even without sharing fully trained models or entire\ndata sets. Here, we address this challenge by introducing the Rosetta VAE\n(R-VAE), a method of distilling previously learned representations and\nretraining new models to reproduce and build on prior results. The R-VAE uses\npost hoc clustering over the latent space of a fully-trained model to identify\na small number of Rosetta Points (input, latent pairs) to serve as anchors for\ntraining future models. An adjustable hyperparameter, $\\rho$, balances fidelity\nto the previously learned latent space against accommodation of new data. We\ndemonstrate that the R-VAE reconstructs data as well as the VAE and\n$\\beta$-VAE, outperforms both methods in recovery of a target latent space in a\nsequential training setting, and dramatically increases consistency of the\nlearned representation across training runs.\n",
+      "bm25_score": 31.767442380828136,
+      "rank": 53,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_44810",
+      "title": "SAG-VAE: End-to-end Joint Inference of Data Representations and Feature\n  Relations",
+      "abstract": "  Variational Autoencoders (VAEs) are powerful in data representation\ninference, but it cannot learn relations between features with its vanilla form\nand common variations. The ability to capture relations within data can provide\nthe much needed inductive bias necessary for building more robust Machine\nLearning algorithms with more interpretable results. In this paper, inspired by\nrecent advances in relational learning using Graph Neural Networks, we propose\nthe Self-Attention Graph Variational AutoEncoder (SAG-VAE) network which can\nsimultaneously learn feature relations and data representations in an\nend-to-end manner. SAG-VAE is trained by jointly inferring the posterior\ndistribution of two types of latent variables, which denote the data\nrepresentation and a shared graph structure, respectively. Furthermore, we\nintroduce a novel self-attention graph network that improves the generative\ncapabilities of SAG-VAE by parameterizing the generative distribution allowing\nSAG-VAE to generate new data via graph convolution, while still trainable via\nbackpropagation. A learnable relational graph representation enhances SAG-VAE's\nrobustness to perturbation and noise, while also providing deeper intuition\ninto model performance. Experiments based on graphs show that SAG-VAE is\ncapable of approximately retrieving edges and links between nodes based\nentirely on feature observations. Finally, results on image data illustrate\nthat SAG-VAE is fairly robust against perturbations in image reconstruction and\nsampling.\n",
+      "similarity": 0.054520852337555756,
+      "distance": 17.34160614013672,
+      "rank": 54,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_109907",
+      "title": "RENs: Relevance Encoding Networks",
+      "abstract": "  The manifold assumption for high-dimensional data assumes that the data is\ngenerated by varying a set of parameters obtained from a low-dimensional latent\nspace. Deep generative models (DGMs) are widely used to learn data\nrepresentations in an unsupervised way. DGMs parameterize the underlying\nlow-dimensional manifold in the data space using bottleneck architectures such\nas variational autoencoders (VAEs). The bottleneck dimension for VAEs is\ntreated as a hyperparameter that depends on the dataset and is fixed at design\ntime after extensive tuning. As the intrinsic dimensionality of most real-world\ndatasets is unknown, often, there is a mismatch between the intrinsic\ndimensionality and the latent dimensionality chosen as a hyperparameter. This\nmismatch can negatively contribute to the model performance for representation\nlearning and sample generation tasks. This paper proposes relevance encoding\nnetworks (RENs): a novel probabilistic VAE-based framework that uses the\nautomatic relevance determination (ARD) prior in the latent space to learn the\ndata-specific bottleneck dimensionality. The relevance of each latent dimension\nis directly learned from the data along with the other model parameters using\nstochastic gradient descent and a reparameterization trick adapted to\nnon-Gaussian priors. We leverage the concept of DeepSets to capture permutation\ninvariant statistical properties in both data and latent spaces for relevance\ndetermination. The proposed framework is general and flexible and can be used\nfor the state-of-the-art VAE models that leverage regularizers to impose\nspecific characteristics in the latent space (e.g., disentanglement). With\nextensive experimentation on synthetic and public image datasets, we show that\nthe proposed model learns the relevant latent bottleneck dimensionality without\ncompromising the representation and generation quality of the samples.\n",
+      "bm25_score": 31.73911588712641,
+      "rank": 55,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_109223",
+      "title": "Closing the gap: Exact maximum likelihood training of generative\n  autoencoders using invertible layers",
+      "abstract": "  In this work, we provide an exact likelihood alternative to the variational\ntraining of generative autoencoders. We show that VAE-style autoencoders can be\nconstructed using invertible layers, which offer a tractable exact likelihood\nwithout the need for any regularization terms. This is achieved while leaving\ncomplete freedom in the choice of encoder, decoder and prior architectures,\nmaking our approach a drop-in replacement for the training of existing VAEs and\nVAE-style models. We refer to the resulting models as Autoencoders within Flows\n(AEF), since the encoder, decoder and prior are defined as individual layers of\nan overall invertible architecture. We show that the approach results in\nstrikingly higher performance than architecturally equivalent VAEs in term of\nlog-likelihood, sample quality and denoising performance. In a broad sense, the\nmain ambition of this work is to close the gap between the normalizing flow and\nautoencoder literature under the common framework of invertibility and exact\nmaximum likelihood.\n",
+      "similarity": 0.054489658835794465,
+      "distance": 17.35210609436035,
+      "rank": 56,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_115576",
+      "title": "RENs: Relevance Encoding Networks",
+      "abstract": "The manifold assumption for high-dimensional data assumes that the data is\ngenerated by varying a set of parameters obtained from a low-dimensional latent\nspace. Deep generative models (DGMs) are widely used to learn data\nrepresentations in an unsupervised way. DGMs parameterize the underlying\nlow-dimensional manifold in the data space using bottleneck architectures such\nas variational autoencoders (VAEs). The bottleneck dimension for VAEs is\ntreated as a hyperparameter that depends on the dataset and is fixed at design\ntime after extensive tuning. As the intrinsic dimensionality of most real-world\ndatasets is unknown, often, there is a mismatch between the intrinsic\ndimensionality and the latent dimensionality chosen as a hyperparameter. This\nmismatch can negatively contribute to the model performance for representation\nlearning and sample generation tasks. This paper proposes relevance encoding\nnetworks (RENs): a novel probabilistic VAE-based framework that uses the\nautomatic relevance determination (ARD) prior in the latent space to learn the\ndata-specific bottleneck dimensionality. The relevance of each latent dimension\nis directly learned from the data along with the other model parameters using\nstochastic gradient descent and a reparameterization trick adapted to\nnon-Gaussian priors. We leverage the concept of DeepSets to capture permutation\ninvariant statistical properties in both data and latent spaces for relevance\ndetermination. The proposed framework is general and flexible and can be used\nfor the state-of-the-art VAE models that leverage regularizers to impose\nspecific characteristics in the latent space (e.g., disentanglement). With\nextensive experimentation on synthetic and public image datasets, we show that\nthe proposed model learns the relevant latent bottleneck dimensionality without\ncompromising the representation and generation quality of the samples.",
+      "bm25_score": 31.73911588712641,
+      "rank": 57,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_116242",
+      "title": "Closing the gap: Exact maximum likelihood training of generative autoencoders using invertible layers",
+      "abstract": "In this work, we provide an exact likelihood alternative to the variational\ntraining of generative autoencoders. We show that VAE-style autoencoders can be\nconstructed using invertible layers, which offer a tractable exact likelihood\nwithout the need for any regularization terms. This is achieved while leaving\ncomplete freedom in the choice of encoder, decoder and prior architectures,\nmaking our approach a drop-in replacement for the training of existing VAEs and\nVAE-style models. We refer to the resulting models as Autoencoders within Flows\n(AEF), since the encoder, decoder and prior are defined as individual layers of\nan overall invertible architecture. We show that the approach results in\nstrikingly higher performance than architecturally equivalent VAEs in term of\nlog-likelihood, sample quality and denoising performance. In a broad sense, the\nmain ambition of this work is to close the gap between the normalizing flow and\nautoencoder literature under the common framework of invertibility and exact\nmaximum likelihood.",
+      "similarity": 0.054489658835794465,
+      "distance": 17.35210609436035,
+      "rank": 58,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_60519",
+      "title": "Relaxed-Responsibility Hierarchical Discrete VAEs",
+      "abstract": "  Successfully training Variational Autoencoders (VAEs) with a hierarchy of\ndiscrete latent variables remains an area of active research.\n  Vector-Quantised VAEs are a powerful approach to discrete VAEs, but naive\nhierarchical extensions can be unstable when training. Leveraging insights from\nclassical methods of inference we introduce \\textit{Relaxed-Responsibility\nVector-Quantisation}, a novel way to parameterise discrete latent variables, a\nrefinement of relaxed Vector-Quantisation that gives better performance and\nmore stable training. This enables a novel approach to hierarchical discrete\nvariational autoencoders with numerous layers of latent variables (here up to\n32) that we train end-to-end. Within hierarchical probabilistic deep generative\nmodels with discrete latent variables trained end-to-end, we achieve\nstate-of-the-art bits-per-dim results for various standard datasets. % Unlike\ndiscrete VAEs with a single layer of latent variables, we can produce samples\nby ancestral sampling: it is not essential to train a second autoregressive\ngenerative model over the learnt latent representations to then sample from and\nthen decode. % Moreover, that latter approach in these deep hierarchical models\nwould require thousands of forward passes to generate a single sample. Further,\nwe observe different layers of our model become associated with different\naspects of the data.\n",
+      "bm25_score": 31.668693357031675,
+      "rank": 59,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_94848",
+      "title": "Equivariant Deep Dynamical Model for Motion Prediction",
+      "abstract": "  Learning representations through deep generative modeling is a powerful\napproach for dynamical modeling to discover the most simplified and compressed\nunderlying description of the data, to then use it for other tasks such as\nprediction. Most learning tasks have intrinsic symmetries, i.e., the input\ntransformations leave the output unchanged, or the output undergoes a similar\ntransformation. The learning process is, however, usually uninformed of these\nsymmetries. Therefore, the learned representations for individually transformed\ninputs may not be meaningfully related. In this paper, we propose an SO(3)\nequivariant deep dynamical model (EqDDM) for motion prediction that learns a\nstructured representation of the input space in the sense that the embedding\nvaries with symmetry transformations. EqDDM is equipped with equivariant\nnetworks to parameterize the state-space emission and transition models. We\ndemonstrate the superior predictive performance of the proposed model on\nvarious motion data.\n",
+      "similarity": 0.054312099195659075,
+      "distance": 17.4121036529541,
+      "rank": 60,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_50117",
+      "title": "Controllable Level Blending between Games using Variational Autoencoders",
+      "abstract": "  Previous work explored blending levels from existing games to create levels\nfor a new game that mixes properties of the original games. In this paper, we\nuse Variational Autoencoders (VAEs) for improving upon such techniques. VAEs\nare artificial neural networks that learn and use latent representations of\ndatasets to generate novel outputs. We train a VAE on level data from Super\nMario Bros. and Kid Icarus, enabling it to capture the latent space spanning\nboth games. We then use this space to generate level segments that combine\nproperties of levels from both games. Moreover, by applying evolutionary search\nin the latent space, we evolve level segments satisfying specific constraints.\nWe argue that these affordances make the VAE-based approach especially suitable\nfor co-creative level design and compare its performance with similar\ngenerative models like the GAN and the VAE-GAN.\n",
+      "bm25_score": 31.623447991597395,
+      "rank": 61,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_111592",
+      "title": "GD-VAEs: Geometric Dynamic Variational Autoencoders for Learning\n  Nonlinear Dynamics and Dimension Reductions",
+      "abstract": "  We develop data-driven methods incorporating geometric and topological\ninformation to learn parsimonious representations of nonlinear dynamics from\nobservations. We develop approaches for learning nonlinear state space models\nof the dynamics for general manifold latent spaces using training strategies\nrelated to Variational Autoencoders (VAEs). Our methods are referred to as\nGeometric Dynamic (GD) Variational Autoencoders (GD-VAEs). We learn encoders\nand decoders for the system states and evolution based on deep neural network\narchitectures that include general Multilayer Perceptrons (MLPs), Convolutional\nNeural Networks (CNNs), and Transpose CNNs (T-CNNs). Motivated by problems\narising in parameterized PDEs and physics, we investigate the performance of\nour methods on tasks for learning low dimensional representations of the\nnonlinear Burgers equations, constrained mechanical systems, and spatial fields\nof reaction-diffusion systems. GD-VAEs provide methods for obtaining\nrepresentations for use in learning tasks involving dynamics.\n",
+      "similarity": 0.05417593041514406,
+      "distance": 17.45838165283203,
+      "rank": 62,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_51341",
+      "title": "Characterizing and Avoiding Problematic Global Optima of Variational\n  Autoencoders",
+      "abstract": "  Variational Auto-encoders (VAEs) are deep generative latent variable models\nconsisting of two components: a generative model that captures a data\ndistribution p(x) by transforming a distribution p(z) over latent space, and an\ninference model that infers likely latent codes for each data point (Kingma and\nWelling, 2013). Recent work shows that traditional training methods tend to\nyield solutions that violate modeling desiderata: (1) the learned generative\nmodel captures the observed data distribution but does so while ignoring the\nlatent codes, resulting in codes that do not represent the data (e.g. van den\nOord et al. (2017); Kim et al. (2018)); (2) the aggregate of the learned latent\ncodes does not match the prior p(z). This mismatch means that the learned\ngenerative model will be unable to generate realistic data with samples from\np(z)(e.g. Makhzani et al. (2015); Tomczak and Welling (2017)). In this paper,\nwe demonstrate that both issues stem from the fact that the global optima of\nthe VAE training objective often correspond to undesirable solutions. Our\nanalysis builds on two observations: (1) the generative model is unidentifiable\n- there exist many generative models that explain the data equally well, each\nwith different (and potentially unwanted) properties and (2) bias in the VAE\nobjective - the VAE objective may prefer generative models that explain the\ndata poorly but have posteriors that are easy to approximate. We present a\nnovel inference method, LiBI, mitigating the problems identified in our\nanalysis. On synthetic datasets, we show that LiBI can learn generative models\nthat capture the data distribution and inference models that better satisfy\nmodeling assumptions when traditional methods struggle to do so.\n",
+      "bm25_score": 31.603660299913873,
+      "rank": 63,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_113865",
+      "title": "GD-VAEs: Geometric Dynamic Variational Autoencoders for Learning Nonlinear Dynamics and Dimension Reductions",
+      "abstract": "We develop data-driven methods incorporating geometric and topological\ninformation to learn parsimonious representations of nonlinear dynamics from\nobservations. We develop approaches for learning nonlinear state space models\nof the dynamics for general manifold latent spaces using training strategies\nrelated to Variational Autoencoders (VAEs). Our methods are referred to as\nGeometric Dynamic (GD) Variational Autoencoders (GD-VAEs). We learn encoders\nand decoders for the system states and evolution based on deep neural network\narchitectures that include general Multilayer Perceptrons (MLPs), Convolutional\nNeural Networks (CNNs), and Transpose CNNs (T-CNNs). Motivated by problems\narising in parameterized PDEs and physics, we investigate the performance of\nour methods on tasks for learning low dimensional representations of the\nnonlinear Burgers equations, constrained mechanical systems, and spatial fields\nof reaction-diffusion systems. GD-VAEs provide methods for obtaining\nrepresentations for use in learning tasks involving dynamics.",
+      "similarity": 0.05417593041514406,
+      "distance": 17.45838165283203,
+      "rank": 64,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_28586",
+      "title": "Towards Generating Long and Coherent Text with Multi-Level Latent\n  Variable Models",
+      "abstract": "  Variational autoencoders (VAEs) have received much attention recently as an\nend-to-end architecture for text generation with latent variables. In this\npaper, we investigate several multi-level structures to learn a VAE model to\ngenerate long, and coherent text. In particular, we use a hierarchy of\nstochastic layers between the encoder and decoder networks to generate more\ninformative latent codes. We also investigate a multi-level decoder structure\nto learn a coherent long-term structure by generating intermediate sentence\nrepresentations as high-level plan vectors. Empirical results demonstrate that\na multi-level VAE model produces more coherent and less repetitive long text\ncompared to the standard VAE models and can further mitigate the\nposterior-collapse issue.\n",
+      "bm25_score": 31.576782394657336,
+      "rank": 65,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_5340",
+      "title": "Conditional Random Field Autoencoders for Unsupervised Structured\n  Prediction",
+      "abstract": "  We introduce a framework for unsupervised learning of structured predictors\nwith overlapping, global features. Each input's latent representation is\npredicted conditional on the observable data using a feature-rich conditional\nrandom field. Then a reconstruction of the input is (re)generated, conditional\non the latent structure, using models for which maximum likelihood estimation\nhas a closed-form. Our autoencoder formulation enables efficient learning\nwithout making unrealistic independence assumptions or restricting the kinds of\nfeatures that can be used. We illustrate insightful connections to traditional\nautoencoders, posterior regularization and multi-view learning. We show\ncompetitive results with instantiations of the model for two canonical NLP\ntasks: part-of-speech induction and bitext word alignment, and show that\ntraining our model can be substantially more efficient than comparable\nfeature-rich baselines.\n",
+      "similarity": 0.05410561972424594,
+      "distance": 17.48236846923828,
+      "rank": 66,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_110261",
+      "title": "Improving VAE-based Representation Learning",
+      "abstract": "  Latent variable models like the Variational Auto-Encoder (VAE) are commonly\nused to learn representations of images. However, for downstream tasks like\nsemantic classification, the representations learned by VAE are less\ncompetitive than other non-latent variable models. This has led to some\nspeculations that latent variable models may be fundamentally unsuitable for\nrepresentation learning. In this work, we study what properties are required\nfor good representations and how different VAE structure choices could affect\nthe learned properties. We show that by using a decoder that prefers to learn\nlocal features, the remaining global features can be well captured by the\nlatent, which significantly improves performance of a downstream classification\ntask. We further apply the proposed model to semi-supervised learning tasks and\ndemonstrate improvements in data efficiency.\n",
+      "bm25_score": 31.41123759933493,
+      "rank": 67,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_2662",
+      "title": "Switched linear encoding with rectified linear autoencoders",
+      "abstract": "  Several recent results in machine learning have established formal\nconnections between autoencoders---artificial neural network models that\nattempt to reproduce their inputs---and other coding models like sparse coding\nand K-means. This paper explores in depth an autoencoder model that is\nconstructed using rectified linear activations on its hidden units. Our\nanalysis builds on recent results to further unify the world of sparse linear\ncoding models. We provide an intuitive interpretation of the behavior of these\ncoding models and demonstrate this intuition using small, artificial datasets\nwith known distributions.\n",
+      "similarity": 0.05394568246142816,
+      "distance": 17.53716468811035,
+      "rank": 68,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_115217",
+      "title": "Improving VAE-based Representation Learning",
+      "abstract": "Latent variable models like the Variational Auto-Encoder (VAE) are commonly\nused to learn representations of images. However, for downstream tasks like\nsemantic classification, the representations learned by VAE are less\ncompetitive than other non-latent variable models. This has led to some\nspeculations that latent variable models may be fundamentally unsuitable for\nrepresentation learning. In this work, we study what properties are required\nfor good representations and how different VAE structure choices could affect\nthe learned properties. We show that by using a decoder that prefers to learn\nlocal features, the remaining global features can be well captured by the\nlatent, which significantly improves performance of a downstream classification\ntask. We further apply the proposed model to semi-supervised learning tasks and\ndemonstrate improvements in data efficiency.",
+      "bm25_score": 31.41123759933493,
+      "rank": 69,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_58010",
+      "title": "Analytical Probability Distributions and EM-Learning for Deep Generative\n  Networks",
+      "abstract": "  Deep Generative Networks (DGNs) with probabilistic modeling of their output\nand latent space are currently trained via Variational Autoencoders (VAEs). In\nthe absence of a known analytical form for the posterior and likelihood\nexpectation, VAEs resort to approximations, including (Amortized) Variational\nInference (AVI) and Monte-Carlo (MC) sampling. We exploit the Continuous\nPiecewise Affine (CPA) property of modern DGNs to derive their posterior and\nmarginal distributions as well as the latter's first moments. These findings\nenable us to derive an analytical Expectation-Maximization (EM) algorithm that\nenables gradient-free DGN learning. We demonstrate empirically that EM training\nof DGNs produces greater likelihood than VAE training. Our findings will guide\nthe design of new VAE AVI that better approximate the true posterior and open\navenues to apply standard statistical tools for model comparison, anomaly\ndetection, and missing data imputation.\n",
+      "bm25_score": 31.39865685454523,
+      "rank": 70,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_34017",
+      "title": "Educating Text Autoencoders: Latent Representation Guidance via\n  Denoising",
+      "abstract": "  Generative autoencoders offer a promising approach for controllable text\ngeneration by leveraging their latent sentence representations. However,\ncurrent models struggle to maintain coherent latent spaces required to perform\nmeaningful text manipulations via latent vector operations. Specifically, we\ndemonstrate by example that neural encoders do not necessarily map similar\nsentences to nearby latent vectors. A theoretical explanation for this\nphenomenon establishes that high capacity autoencoders can learn an arbitrary\nmapping between sequences and associated latent representations. To remedy this\nissue, we augment adversarial autoencoders with a denoising objective where\noriginal sentences are reconstructed from perturbed versions (referred to as\nDAAE). We prove that this simple modification guides the latent space geometry\nof the resulting model by encouraging the encoder to map similar texts to\nsimilar latent representations. In empirical comparisons with various types of\nautoencoders, our model provides the best trade-off between generation quality\nand reconstruction capacity. Moreover, the improved geometry of the DAAE latent\nspace enables zero-shot text style transfer via simple latent vector\narithmetic.\n",
+      "similarity": 0.05377811440158144,
+      "distance": 17.594924926757812,
+      "rank": 71,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_14276",
+      "title": "Least Square Variational Bayesian Autoencoder with Regularization",
+      "abstract": "  In recent years Variation Autoencoders have become one of the most popular\nunsupervised learning of complicated distributions.Variational Autoencoder\n(VAE) provides more efficient reconstructive performance over a traditional\nautoencoder. Variational auto enocders make better approximaiton than MCMC. The\nVAE defines a generative process in terms of ancestral sampling through a\ncascade of hidden stochastic layers. They are a directed graphic models.\nVariational autoencoder is trained to maximise the variational lower bound.\nHere we are trying maximise the likelihood and also at the same time we are\ntrying to make a good approximation of the data. Its basically trading of the\ndata log-likelihood and the KL divergence from the true posterior. This paper\ndescribes the scenario in which we wish to find a point-estimate to the\nparameters $\\theta$ of some parametric model in which we generate each\nobservations by first sampling a local latent variable and then sampling the\nassociated observation. Here we use least square loss function with\nregularization in the the reconstruction of the image, the least square loss\nfunction was found to give better reconstructed images and had a faster\ntraining time.\n",
+      "similarity": 0.053693287663124104,
+      "distance": 17.62430191040039,
+      "rank": 72,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_85197",
+      "title": "Unsupervised Speech Enhancement using Dynamical Variational\n  Auto-Encoders",
+      "abstract": "  Dynamical variational autoencoders (DVAEs) are a class of deep generative\nmodels with latent variables, dedicated to model time series of\nhigh-dimensional data. DVAEs can be considered as extensions of the variational\nautoencoder (VAE) that include temporal dependencies between successive\nobserved and/or latent vectors. Previous work has shown the interest of using\nDVAEs over the VAE for speech spectrograms modeling. Independently, the VAE has\nbeen successfully applied to speech enhancement in noise, in an unsupervised\nnoise-agnostic set-up that requires neither noise samples nor noisy speech\nsamples at training time, but only requires clean speech signals. In this\npaper, we extend these works to DVAE-based single-channel unsupervised speech\nenhancement, hence exploiting both speech signals unsupervised representation\nlearning and dynamics modeling. We propose an unsupervised speech enhancement\nalgorithm that combines a DVAE speech prior pre-trained on clean speech signals\nwith a noise model based on nonnegative matrix factorization, and we derive a\nvariational expectation-maximization (VEM) algorithm to perform speech\nenhancement. The algorithm is presented with the most general DVAE formulation\nand is then applied with three specific DVAE models to illustrate the\nversatility of the framework. Experimental results show that the proposed\nDVAE-based approach outperforms its VAE-based counterpart, as well as several\nsupervised and unsupervised noise-dependent baselines, especially when the\nnoise type is unseen during training.\n",
+      "bm25_score": 31.224599840781632,
+      "rank": 73,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_6387",
+      "title": "Lateral Connections in Denoising Autoencoders Support Supervised\n  Learning",
+      "abstract": "  We show how a deep denoising autoencoder with lateral connections can be used\nas an auxiliary unsupervised learning task to support supervised learning. The\nproposed model is trained to minimize simultaneously the sum of supervised and\nunsupervised cost functions by back-propagation, avoiding the need for\nlayer-wise pretraining. It improves the state of the art significantly in the\npermutation-invariant MNIST classification task.\n",
+      "similarity": 0.053519730122906284,
+      "distance": 17.6846981048584,
+      "rank": 74,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_17781",
+      "title": "Quantum Variational Autoencoder",
+      "abstract": "  Variational autoencoders (VAEs) are powerful generative models with the\nsalient ability to perform inference. Here, we introduce a quantum variational\nautoencoder (QVAE): a VAE whose latent generative process is implemented as a\nquantum Boltzmann machine (QBM). We show that our model can be trained\nend-to-end by maximizing a well-defined loss-function: a 'quantum' lower-bound\nto a variational approximation of the log-likelihood. We use quantum Monte\nCarlo (QMC) simulations to train and evaluate the performance of QVAEs. To\nachieve the best performance, we first create a VAE platform with discrete\nlatent space generated by a restricted Boltzmann machine (RBM). Our model\nachieves state-of-the-art performance on the MNIST dataset when compared\nagainst similar approaches that only involve discrete variables in the\ngenerative process. We consider QVAEs with a smaller number of latent units to\nbe able to perform QMC simulations, which are computationally expensive. We\nshow that QVAEs can be trained effectively in regimes where quantum effects are\nrelevant despite training via the quantum bound. Our findings open the way to\nthe use of quantum computers to train QVAEs to achieve competitive performance\nfor generative models. Placing a QBM in the latent space of a VAE leverages the\nfull potential of current and next-generation quantum computers as sampling\ndevices.\n",
+      "bm25_score": 31.071908833917384,
+      "rank": 75,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_61821",
+      "title": "IntroVAC: Introspective Variational Classifiers for Learning\n  Interpretable Latent Subspaces",
+      "abstract": "  Learning useful representations of complex data has been the subject of\nextensive research for many years. With the diffusion of Deep Neural Networks,\nVariational Autoencoders have gained lots of attention since they provide an\nexplicit model of the data distribution based on an encoder/decoder\narchitecture which is able to both generate images and encode them in a\nlow-dimensional subspace. However, the latent space is not easily interpretable\nand the generation capabilities show some limitations since images typically\nlook blurry and lack details. In this paper, we propose the Introspective\nVariational Classifier (IntroVAC), a model that learns interpretable latent\nsubspaces by exploiting information from an additional label and provides\nimproved image quality thanks to an adversarial training strategy.We show that\nIntroVAC is able to learn meaningful directions in the latent space enabling\nfine-grained manipulation of image attributes. We validate our approach on the\nCelebA dataset.\n",
+      "similarity": 0.053465092501927866,
+      "distance": 17.703792572021484,
+      "rank": 76,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_104862",
+      "title": "Defending Variational Autoencoders from Adversarial Attacks with MCMC",
+      "abstract": "  Variational autoencoders (VAEs) are deep generative models used in various\ndomains. VAEs can generate complex objects and provide meaningful latent\nrepresentations, which can be further used in downstream tasks such as\nclassification. As previous work has shown, one can easily fool VAEs to produce\nunexpected latent representations and reconstructions for a visually slightly\nmodified input. Here, we examine several objective functions for adversarial\nattacks construction, suggest metrics assess the model robustness, and propose\na solution to alleviate the effect of an attack. Our method utilizes the Markov\nChain Monte Carlo (MCMC) technique in the inference step and is motivated by\nour theoretical analysis. Thus, we do not incorporate any additional costs\nduring training or we do not decrease the performance on non-attacked inputs.\nWe validate our approach on a variety of datasets (MNIST, Fashion MNIST, Color\nMNIST, CelebA) and VAE configurations ($\\beta$-VAE, NVAE, TC-VAE) and show that\nit consistently improves the model robustness to adversarial attacks.\n",
+      "bm25_score": 31.06234731597442,
+      "rank": 77,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_55249",
+      "title": "Robust Training of Vector Quantized Bottleneck Models",
+      "abstract": "  In this paper we demonstrate methods for reliable and efficient training of\ndiscrete representation using Vector-Quantized Variational Auto-Encoder models\n(VQ-VAEs). Discrete latent variable models have been shown to learn nontrivial\nrepresentations of speech, applicable to unsupervised voice conversion and\nreaching state-of-the-art performance on unit discovery tasks. For unsupervised\nrepresentation learning, they became viable alternatives to continuous latent\nvariable models such as the Variational Auto-Encoder (VAE). However, training\ndeep discrete variable models is challenging, due to the inherent\nnon-differentiability of the discretization operation. In this paper we focus\non VQ-VAE, a state-of-the-art discrete bottleneck model shown to perform on par\nwith its continuous counterparts. It quantizes encoder outputs with on-line\n$k$-means clustering. We show that the codebook learning can suffer from poor\ninitialization and non-stationarity of clustered encoder outputs. We\ndemonstrate that these can be successfully overcome by increasing the learning\nrate for the codebook and periodic date-dependent codeword re-initialization.\nAs a result, we achieve more robust training across different tasks, and\nsignificantly increase the usage of latent codewords even for large codebooks.\nThis has practical benefit, for instance, in unsupervised representation\nlearning, where large codebooks may lead to disentanglement of latent\nrepresentations.\n",
+      "similarity": 0.05344786369310458,
+      "distance": 17.709821701049805,
+      "rank": 78,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_25719",
+      "title": "Concept-Oriented Deep Learning: Generative Concept Representations",
+      "abstract": "  Generative concept representations have three major advantages over\ndiscriminative ones: they can represent uncertainty, they support integration\nof learning and reasoning, and they are good for unsupervised and\nsemi-supervised learning. We discuss probabilistic and generative deep\nlearning, which generative concept representations are based on, and the use of\nvariational autoencoders and generative adversarial networks for learning\ngenerative concept representations, particularly for concepts whose data are\nsequences, structured data or graphs.\n",
+      "bm25_score": 30.866046612132283,
+      "rank": 79,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_49229",
+      "title": "Hybrid Embedded Deep Stacked Sparse Autoencoder with w_LPPD SVM Ensemble",
+      "abstract": "  Deep learning is a kind of feature learning method with strong nonliear\nfeature transformation and becomes more and more important in many fields of\nartificial intelligence. Deep autoencoder is one representative method of the\ndeep learning methods, and can effectively extract abstract the information of\ndatasets. However, it does not consider the complementarity between the deep\nfeatures and original features during deep feature transformation. Besides, it\nsuffers from small sample problem. In order to solve these problems, a novel\ndeep autoencoder - hybrid feature embedded stacked sparse autoencoder(HESSAE)\nhas been proposed in this paper. HFESAE is capable to learn discriminant deep\nfeatures with the help of embedding original features to filter weak\nhidden-layer outputs during training. For the issue that class representation\nability of abstract information is limited by small sample problem, a feature\nfusion strategy has been designed aiming to combining abstract information\nlearned by HFESAE with original feature and obtain hybrid features for feature\nreduction. The strategy is hybrid feature selection strategy based on L1\nregularization followed by an support vector machine(SVM) ensemble model, in\nwhich weighted local discriminant preservation projection (w_LPPD), is designed\nand employed on each base classifier. At the end of this paper, several\nrepresentative public datasets are used to verify the effectiveness of the\nproposed algorithm. The experimental results demonstrated that, the proposed\nfeature learning method yields superior performance compared to other existing\nand state of art feature learning algorithms including some representative deep\nautoencoder methods.\n",
+      "similarity": 0.053396145938276185,
+      "distance": 17.727943420410156,
+      "rank": 80,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_62388",
+      "title": "Open Set Recognition with Conditional Probabilistic Generative Models",
+      "abstract": "  Deep neural networks have made breakthroughs in a wide range of visual\nunderstanding tasks. A typical challenge that hinders their real-world\napplications is that unknown samples may be fed into the system during the\ntesting phase, but traditional deep neural networks will wrongly recognize\nthese unknown samples as one of the known classes. Open set recognition (OSR)\nis a potential solution to overcome this problem, where the open set classifier\nshould have the flexibility to reject unknown samples and meanwhile maintain\nhigh classification accuracy in known classes. Probabilistic generative models,\nsuch as Variational Autoencoders (VAE) and Adversarial Autoencoders (AAE), are\npopular methods to detect unknowns, but they cannot provide discriminative\nrepresentations for known classification. In this paper, we propose a novel\nframework, called Conditional Probabilistic Generative Models (CPGM), for open\nset recognition. The core insight of our work is to add discriminative\ninformation into the probabilistic generative models, such that the proposed\nmodels can not only detect unknown samples but also classify known classes by\nforcing different latent features to approximate conditional Gaussian\ndistributions. We discuss many model variants and provide comprehensive\nexperiments to study their characteristics. Experiment results on multiple\nbenchmark datasets reveal that the proposed method significantly outperforms\nthe baselines and achieves new state-of-the-art performance.\n",
+      "bm25_score": 30.786334152367786,
+      "rank": 81,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_82243",
+      "title": "Deep Neural Networks and End-to-End Learning for Audio Compression",
+      "abstract": "  Recent achievements in end-to-end deep learning have encouraged the\nexploration of tasks dealing with highly structured data with unified deep\nnetwork models. Having such models for compressing audio signals has been\nchallenging since it requires discrete representations that are not easy to\ntrain with end-to-end backpropagation. In this paper, we present an end-to-end\ndeep learning approach that combines recurrent neural networks (RNNs) within\nthe training strategy of variational autoencoders (VAEs) with a binary\nrepresentation of the latent space. We apply a reparametrization trick for the\nBernoulli distribution for the discrete representations, which allows smooth\nbackpropagation. In addition, our approach allows the separation of the encoder\nand decoder, which is necessary for compression tasks. To our best knowledge,\nthis is the first end-to-end learning for a single audio compression model with\nRNNs, and our model achieves a Signal to Distortion Ratio (SDR) of 20.54.\n",
+      "similarity": 0.05338456522505016,
+      "distance": 17.732006072998047,
+      "rank": 82,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_99110",
+      "title": "DiffuseVAE: Efficient, Controllable and High-Fidelity Generation from\n  Low-Dimensional Latents",
+      "abstract": "  Diffusion Probabilistic models have been shown to generate state-of-the-art\nresults on several competitive image synthesis benchmarks but lack a\nlow-dimensional, interpretable latent space, and are slow at generation. On the\nother hand, Variational Autoencoders (VAEs) typically have access to a\nlow-dimensional latent space but exhibit poor sample quality. Despite recent\nadvances, VAEs usually require high-dimensional hierarchies of the latent codes\nto generate high-quality samples. We present DiffuseVAE, a novel generative\nframework that integrates VAE within a diffusion model framework, and leverage\nthis to design a novel conditional parameterization for diffusion models. We\nshow that the resulting model can improve upon the unconditional diffusion\nmodel in terms of sampling efficiency while also equipping diffusion models\nwith the low-dimensional VAE inferred latent code. Furthermore, we show that\nthe proposed model can generate high-resolution samples and exhibits synthesis\nquality comparable to state-of-the-art models on standard benchmarks. Lastly,\nwe show that the proposed method can be used for controllable image synthesis\nand also exhibits out-of-the-box capabilities for downstream tasks like image\nsuper-resolution and denoising. For reproducibility, our source code is\npublicly available at \\url{https://github.com/kpandey008/DiffuseVAE}.\n",
+      "bm25_score": 30.633432311875396,
+      "rank": 83,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_56318",
+      "title": "Variational Mutual Information Maximization Framework for VAE Latent\n  Codes with Continuous and Discrete Priors",
+      "abstract": "  Learning interpretable and disentangled representations of data is a key\ntopic in machine learning research. Variational Autoencoder (VAE) is a scalable\nmethod for learning directed latent variable models of complex data. It employs\na clear and interpretable objective that can be easily optimized. However, this\nobjective does not provide an explicit measure for the quality of latent\nvariable representations which may result in their poor quality. We propose\nVariational Mutual Information Maximization Framework for VAE to address this\nissue. In comparison to other methods, it provides an explicit objective that\nmaximizes lower bound on mutual information between latent codes and\nobservations. The objective acts as a regularizer that forces VAE to not ignore\nthe latent variable and allows one to select particular components of it to be\nmost informative with respect to the observations. On top of that, the proposed\nframework provides a way to evaluate mutual information between latent codes\nand observations for a fixed VAE model. We have conducted our experiments on\nVAE models with Gaussian and joint Gaussian and discrete latent variables. Our\nresults illustrate that the proposed approach strengthens relationships between\nlatent codes and observations and improves learned representations.\n",
+      "bm25_score": 30.50794940208248,
+      "rank": 84,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_75598",
+      "title": "Analysis of feature learning in weight-tied autoencoders via the mean\n  field lens",
+      "abstract": "  Autoencoders are among the earliest introduced nonlinear models for\nunsupervised learning. Although they are widely adopted beyond research, it has\nbeen a longstanding open problem to understand mathematically the feature\nextraction mechanism that trained nonlinear autoencoders provide.\n  In this work, we make progress in this problem by analyzing a class of\ntwo-layer weight-tied nonlinear autoencoders in the mean field framework. Upon\na suitable scaling, in the regime of a large number of neurons, the models\ntrained with stochastic gradient descent are shown to admit a mean field\nlimiting dynamics. This limiting description reveals an asymptotically precise\npicture of feature learning by these models: their training dynamics exhibit\ndifferent phases that correspond to the learning of different principal\nsubspaces of the data, with varying degrees of nonlinear shrinkage dependent on\nthe $\\ell_{2}$-regularization and stopping time. While we prove these results\nunder an idealized assumption of (correlated) Gaussian data, experiments on\nreal-life data demonstrate an interesting match with the theory.\n  The autoencoder setup of interests poses a nontrivial mathematical challenge\nto proving these results. In this setup, the \"Lipschitz\" constants of the\nmodels grow with the data dimension $d$. Consequently an adaptation of previous\nanalyses requires a number of neurons $N$ that is at least exponential in $d$.\nOur main technical contribution is a new argument which proves that the\nrequired $N$ is only polynomial in $d$. We conjecture that $N\\gg d$ is\nsufficient and that $N$ is necessarily larger than a data-dependent intrinsic\ndimension, a behavior that is fundamentally different from previously studied\nsetups.\n",
+      "similarity": 0.05328878507123663,
+      "distance": 17.765674591064453,
+      "rank": 85,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_63371",
+      "title": "Dynamical Variational Autoencoders: A Comprehensive Review",
+      "abstract": "  The Variational Autoencoder (VAE) is a powerful deep generative model that is\nnow extensively used to represent high-dimensional complex data via a\nlow-dimensional latent space learned in an unsupervised manner. In the original\nVAE model, input data vectors are processed independently. In recent years, a\nseries of papers have presented different extensions of the VAE to process\nsequential data, that not only model the latent space, but also model the\ntemporal dependencies within a sequence of data vectors and corresponding\nlatent vectors, relying on recurrent neural networks or state space models. In\nthis paper we perform an extensive literature review of these models.\nImportantly, we introduce and discuss a general class of models called\nDynamical Variational Autoencoders (DVAEs) that encompasses a large subset of\nthese temporal VAE extensions. Then we present in detail seven different\ninstances of DVAE that were recently proposed in the literature, with an effort\nto homogenize the notations and presentation lines, as well as to relate these\nmodels with existing classical temporal models. We reimplemented those seven\nDVAE models and we present the results of an experimental benchmark conducted\non the speech analysis-resynthesis task (the PyTorch code is made publicly\navailable). The paper is concluded with an extensive discussion on important\nissues concerning the DVAE class of models and future research guidelines.\n",
+      "bm25_score": 30.443787910220653,
+      "rank": 86,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_87599",
+      "title": "Deep Variational Models for Collaborative Filtering-based Recommender\n  Systems",
+      "abstract": "  Deep learning provides accurate collaborative filtering models to improve\nrecommender system results. Deep matrix factorization and their related\ncollaborative neural networks are the state-of-art in the field; nevertheless,\nboth models lack the necessary stochasticity to create the robust, continuous,\nand structured latent spaces that variational autoencoders exhibit. On the\nother hand, data augmentation through variational autoencoder does not provide\naccurate results in the collaborative filtering field due to the high sparsity\nof recommender systems. Our proposed models apply the variational concept to\ninject stochasticity in the latent space of the deep architecture, introducing\nthe variational technique in the neural collaborative filtering field. This\nmethod does not depend on the particular model used to generate the latent\nrepresentation. In this way, this approach can be applied as a plugin to any\ncurrent and future specific models. The proposed models have been tested using\nfour representative open datasets, three different quality measures, and\nstate-of-art baselines. The results show the superiority of the proposed\napproach in scenarios where the variational enrichment exceeds the injected\nnoise effect. Additionally, a framework is provided to enable the\nreproducibility of the conducted experiments.\n",
+      "similarity": 0.053252401643823374,
+      "distance": 17.77849578857422,
+      "rank": 87,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_65943",
+      "title": "Learning Deep-Latent Hierarchies by Stacking Wasserstein Autoencoders",
+      "abstract": "  Probabilistic models with hierarchical-latent-variable structures provide\nstate-of-the-art results amongst non-autoregressive, unsupervised density-based\nmodels. However, the most common approach to training such models based on\nVariational Autoencoders (VAEs) often fails to leverage deep-latent\nhierarchies; successful approaches require complex inference and optimisation\nschemes. Optimal Transport is an alternative, non-likelihood-based framework\nfor training generative models with appealing theoretical properties, in\nprinciple allowing easier training convergence between distributions. In this\nwork we propose a novel approach to training models with deep-latent\nhierarchies based on Optimal Transport, without the need for highly bespoke\nmodels and inference networks. We show that our method enables the generative\nmodel to fully leverage its deep-latent hierarchy, avoiding the well known\n\"latent variable collapse\" issue of VAEs; therefore, providing qualitatively\nbetter sample generations as well as more interpretable latent representation\nthan the original Wasserstein Autoencoder with Maximum Mean Discrepancy\ndivergence.\n",
+      "bm25_score": 30.43325560610193,
+      "rank": 88,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_60154",
+      "title": "Self-Reflective Variational Autoencoder",
+      "abstract": "  The Variational Autoencoder (VAE) is a powerful framework for learning\nprobabilistic latent variable generative models. However, typical assumptions\non the approximate posterior distribution of the encoder and/or the prior,\nseriously restrict its capacity for inference and generative modeling.\nVariational inference based on neural autoregressive models respects the\nconditional dependencies of the exact posterior, but this flexibility comes at\na cost: such models are expensive to train in high-dimensional regimes and can\nbe slow to produce samples. In this work, we introduce an orthogonal solution,\nwhich we call self-reflective inference. By redesigning the hierarchical\nstructure of existing VAE architectures, self-reflection ensures that the\nstochastic flow preserves the factorization of the exact posterior,\nsequentially updating the latent codes in a recurrent manner consistent with\nthe generative model. We empirically demonstrate the clear advantages of\nmatching the variational posterior to the exact posterior - on binarized MNIST,\nself-reflective inference achieves state-of-the art performance without\nresorting to complex, computationally expensive components such as\nautoregressive layers. Moreover, we design a variational normalizing flow that\nemploys the proposed architecture, yielding predictive benefits compared to its\npurely generative counterpart. Our proposed modification is quite general and\ncomplements the existing literature; self-reflective inference can naturally\nleverage advances in distribution estimation and generative modeling to improve\nthe capacity of each layer in the hierarchy.\n",
+      "similarity": 0.053246452524973495,
+      "distance": 17.780593872070312,
+      "rank": 89,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_21506",
+      "title": "Deep Multiple Instance Feature Learning via Variational Autoencoder",
+      "abstract": "  We describe a novel weakly supervised deep learning framework that combines\nboth the discriminative and generative models to learn meaningful\nrepresentation in the multiple instance learning (MIL) setting. MIL is a weakly\nsupervised learning problem where labels are associated with groups of\ninstances (referred as bags) instead of individual instances. To address the\nessential challenge in MIL problems raised from the uncertainty of positive\ninstances label, we use a discriminative model regularized by variational\nautoencoders (VAEs) to maximize the differences between latent representations\nof all instances and negative instances. As a result, the hidden layer of the\nvariational autoencoder learns meaningful representation. This representation\ncan effectively be used for MIL problems as illustrated by better performance\non the standard benchmark datasets comparing to the state-of-the-art\napproaches. More importantly, unlike most related studies, the proposed\nframework can be easily scaled to large dataset problems, as illustrated by the\naudio event detection and segmentation task. Visualization also confirms the\neffectiveness of the latent representation in discriminating positive and\nnegative classes.\n",
+      "bm25_score": 30.425719931748265,
+      "rank": 90,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_43121",
+      "title": "Enhancing VAEs for Collaborative Filtering: Flexible Priors & Gating\n  Mechanisms",
+      "abstract": "  Neural network based models for collaborative filtering have started to gain\nattention recently. One branch of research is based on using deep generative\nmodels to model user preferences where variational autoencoders were shown to\nproduce state-of-the-art results. However, there are some potentially\nproblematic characteristics of the current variational autoencoder for CF. The\nfirst is the too simplistic prior that VAEs incorporate for learning the latent\nrepresentations of user preference. The other is the model's inability to learn\ndeeper representations with more than one hidden layer for each network. Our\ngoal is to incorporate appropriate techniques to mitigate the aforementioned\nproblems of variational autoencoder CF and further improve the recommendation\nperformance. Our work is the first to apply flexible priors to collaborative\nfiltering and show that simple priors (in original VAEs) may be too restrictive\nto fully model user preferences and setting a more flexible prior gives\nsignificant gains. We experiment with the VampPrior, originally proposed for\nimage generation, to examine the effect of flexible priors in CF. We also show\nthat VampPriors coupled with gating mechanisms outperform SOTA results\nincluding the Variational Autoencoder for Collaborative Filtering by meaningful\nmargins on 2 popular benchmark datasets (MovieLens & Netflix).\n",
+      "similarity": 0.053178149254591224,
+      "distance": 17.804716110229492,
+      "rank": 91,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_39610",
+      "title": "Independent Subspace Analysis for Unsupervised Learning of Disentangled\n  Representations",
+      "abstract": "  Recently there has been an increased interest in unsupervised learning of\ndisentangled representations using the Variational Autoencoder (VAE) framework.\nMost of the existing work has focused largely on modifying the variational cost\nfunction to achieve this goal. We first show that these modifications, e.g.\nbeta-VAE, simplify the tendency of variational inference to underfit causing\npathological over-pruning and over-orthogonalization of learned components.\nSecond we propose a complementary approach: to modify the probabilistic model\nwith a structured latent prior. This prior allows to discover latent variable\nrepresentations that are structured into a hierarchy of independent vector\nspaces. The proposed prior has three major advantages: First, in contrast to\nthe standard VAE normal prior the proposed prior is not rotationally invariant.\nThis resolves the problem of unidentifiability of the standard VAE normal\nprior. Second, we demonstrate that the proposed prior encourages a disentangled\nlatent representation which facilitates learning of disentangled\nrepresentations. Third, extensive quantitative experiments demonstrate that the\nprior significantly mitigates the trade-off between reconstruction loss and\ndisentanglement over the state of the art.\n",
+      "bm25_score": 30.368697420199645,
+      "rank": 92,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_48105",
+      "title": "On Implicit Regularization in $\\beta$-VAEs",
+      "abstract": "  While the impact of variational inference (VI) on posterior inference in a\nfixed generative model is well-characterized, its role in regularizing a\nlearned generative model when used in variational autoencoders (VAEs) is poorly\nunderstood. We study the regularizing effects of variational distributions on\nlearning in generative models from two perspectives. First, we analyze the role\nthat the choice of variational family plays in imparting uniqueness to the\nlearned model by restricting the set of optimal generative models. Second, we\nstudy the regularization effect of the variational family on the local geometry\nof the decoding model. This analysis uncovers the regularizer implicit in the\n$\\beta$-VAE objective, and leads to an approximation consisting of a\ndeterministic autoencoding objective plus analytic regularizers that depend on\nthe Hessian or Jacobian of the decoding model, unifying VAEs with recent\nheuristics proposed for training regularized autoencoders. We empirically\nverify these findings, observing that the proposed deterministic objective\nexhibits similar behavior to the $\\beta$-VAE in terms of objective value and\nsample quality.\n",
+      "similarity": 0.053138523432821105,
+      "distance": 17.81873893737793,
+      "rank": 93,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_43455",
+      "title": "Variational Mixture-of-Experts Autoencoders for Multi-Modal Deep\n  Generative Models",
+      "abstract": "  Learning generative models that span multiple data modalities, such as vision\nand language, is often motivated by the desire to learn more useful,\ngeneralisable representations that faithfully capture common underlying factors\nbetween the modalities. In this work, we characterise successful learning of\nsuch models as the fulfillment of four criteria: i) implicit latent\ndecomposition into shared and private subspaces, ii) coherent joint generation\nover all modalities, iii) coherent cross-generation across individual\nmodalities, and iv) improved model learning for individual modalities through\nmulti-modal integration. Here, we propose a mixture-of-experts multimodal\nvariational autoencoder (MMVAE) to learn generative models on different sets of\nmodalities, including a challenging image-language dataset, and demonstrate its\nability to satisfy all four criteria, both qualitatively and quantitatively.\n",
+      "bm25_score": 30.353479300161784,
+      "rank": 94,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_60378",
+      "title": "PRI-VAE: Principle-of-Relevant-Information Variational Autoencoders",
+      "abstract": "  Although substantial efforts have been made to learn disentangled\nrepresentations under the variational autoencoder (VAE) framework, the\nfundamental properties to the dynamics of learning of most VAE models still\nremain unknown and under-investigated. In this work, we first propose a novel\nlearning objective, termed the principle-of-relevant-information variational\nautoencoder (PRI-VAE), to learn disentangled representations. We then present\nan information-theoretic perspective to analyze existing VAE models by\ninspecting the evolution of some critical information-theoretic quantities\nacross training epochs. Our observations unveil some fundamental properties\nassociated with VAEs. Empirical results also demonstrate the effectiveness of\nPRI-VAE on four benchmark data sets.\n",
+      "bm25_score": 30.227265633002926,
+      "rank": 95,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_13228",
+      "title": "KATE: K-Competitive Autoencoder for Text",
+      "abstract": "  Autoencoders have been successful in learning meaningful representations from\nimage datasets. However, their performance on text datasets has not been widely\nstudied. Traditional autoencoders tend to learn possibly trivial\nrepresentations of text documents due to their confounding properties such as\nhigh-dimensionality, sparsity and power-law word distributions. In this paper,\nwe propose a novel k-competitive autoencoder, called KATE, for text documents.\nDue to the competition between the neurons in the hidden layer, each neuron\nbecomes specialized in recognizing specific data patterns, and overall the\nmodel can learn meaningful representations of textual data. A comprehensive set\nof experiments show that KATE can learn better representations than traditional\nautoencoders including denoising, contractive, variational, and k-sparse\nautoencoders. Our model also outperforms deep generative models, probabilistic\ntopic models, and even word representation models (e.g., Word2Vec) in terms of\nseveral downstream tasks such as document classification, regression, and\nretrieval.\n",
+      "similarity": 0.053090170802775574,
+      "distance": 17.835878372192383,
+      "rank": 96,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_19076",
+      "title": "Variational Composite Autoencoders",
+      "abstract": "  Learning in the latent variable model is challenging in the presence of the\ncomplex data structure or the intractable latent variable. Previous variational\nautoencoders can be low effective due to the straightforward encoder-decoder\nstructure. In this paper, we propose a variational composite autoencoder to\nsidestep this issue by amortizing on top of the hierarchical latent variable\nmodel. The experimental results confirm the advantages of our model.\n",
+      "similarity": 0.0530391909208747,
+      "distance": 17.85398292541504,
+      "rank": 97,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_56799",
+      "title": "tvGP-VAE: Tensor-variate Gaussian Process Prior Variational Autoencoder",
+      "abstract": "  Variational autoencoders (VAEs) are a powerful class of deep generative\nlatent variable model for unsupervised representation learning on\nhigh-dimensional data. To ensure computational tractability, VAEs are often\nimplemented with a univariate standard Gaussian prior and a mean-field Gaussian\nvariational posterior distribution. This results in a vector-valued latent\nvariables that are agnostic to the original data structure which might be\nhighly correlated across and within multiple dimensions. We propose a\ntensor-variate extension to the VAE framework, the tensor-variate Gaussian\nprocess prior variational autoencoder (tvGP-VAE), which replaces the standard\nunivariate Gaussian prior and posterior distributions with tensor-variate\nGaussian processes. The tvGP-VAE is able to explicitly model correlation\nstructures via the use of kernel functions over the dimensions of tensor-valued\nlatent variables. Using spatiotemporally correlated image time series as an\nexample, we show that the choice of which correlation structures to explicitly\nrepresent in the latent space has a significant impact on model performance in\nterms of reconstruction.\n",
+      "bm25_score": 29.93908716796091,
+      "rank": 98,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_11875",
+      "title": "Adversarial Variational Bayes: Unifying Variational Autoencoders and\n  Generative Adversarial Networks",
+      "abstract": "  Variational Autoencoders (VAEs) are expressive latent variable models that\ncan be used to learn complex probability distributions from training data.\nHowever, the quality of the resulting model crucially relies on the\nexpressiveness of the inference model. We introduce Adversarial Variational\nBayes (AVB), a technique for training Variational Autoencoders with arbitrarily\nexpressive inference models. We achieve this by introducing an auxiliary\ndiscriminative network that allows to rephrase the maximum-likelihood-problem\nas a two-player game, hence establishing a principled connection between VAEs\nand Generative Adversarial Networks (GANs). We show that in the nonparametric\nlimit our method yields an exact maximum-likelihood assignment for the\nparameters of the generative model, as well as the exact posterior distribution\nover the latent variables given an observation. Contrary to competing\napproaches which combine VAEs with GANs, our approach has a clear theoretical\njustification, retains most advantages of standard Variational Autoencoders and\nis easy to implement.\n",
+      "similarity": 0.052896628360546344,
+      "distance": 17.904796600341797,
+      "rank": 99,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_27042",
+      "title": "Variational Autoencoders Pursue PCA Directions (by Accident)",
+      "abstract": "  The Variational Autoencoder (VAE) is a powerful architecture capable of\nrepresentation learning and generative modeling. When it comes to learning\ninterpretable (disentangled) representations, VAE and its variants show\nunparalleled performance. However, the reasons for this are unclear, since a\nvery particular alignment of the latent embedding is needed but the design of\nthe VAE does not encourage it in any explicit way. We address this matter and\noffer the following explanation: the diagonal approximation in the encoder\ntogether with the inherent stochasticity force local orthogonality of the\ndecoder. The local behavior of promoting both reconstruction and orthogonality\nmatches closely how the PCA embedding is chosen. Alongside providing an\nintuitive understanding, we justify the statement with full theoretical\nanalysis as well as with experiments.\n",
+      "bm25_score": 29.902416200301275,
+      "rank": 100,
+      "hybrid_score": 0.008928571428571428
+    }
+  ]
+}

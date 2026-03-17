@@ -1,0 +1,871 @@
+{
+  "topic": "recurrent neural networks and sequence modeling",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_5531",
+      "title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence\n  Modeling",
+      "abstract": "  In this paper we compare different types of recurrent units in recurrent\nneural networks (RNNs). Especially, we focus on more sophisticated units that\nimplement a gating mechanism, such as a long short-term memory (LSTM) unit and\na recently proposed gated recurrent unit (GRU). We evaluate these recurrent\nunits on the tasks of polyphonic music modeling and speech signal modeling. Our\nexperiments revealed that these advanced recurrent units are indeed better than\nmore traditional recurrent units such as tanh units. Also, we found GRU to be\ncomparable to LSTM.\n",
+      "similarity": 0.061203442717000095,
+      "distance": 15.338950157165527,
+      "rank": 1,
+      "hybrid_score": 0.030621785881252923
+    },
+    {
+      "id": "arxiv_18287",
+      "title": "On Extended Long Short-term Memory and Dependent Bidirectional Recurrent\n  Neural Network",
+      "abstract": "  In this work, we first analyze the memory behavior in three recurrent neural\nnetworks (RNN) cells; namely, the simple RNN (SRN), the long short-term memory\n(LSTM) and the gated recurrent unit (GRU), where the memory is defined as a\nfunction that maps previous elements in a sequence to the current output. Our\nstudy shows that all three of them suffer rapid memory decay. Then, to\nalleviate this effect, we introduce trainable scaling factors that act like an\nattention mechanism to adjust memory decay adaptively. The new design is called\nthe extended LSTM (ELSTM). Finally, to design a system that is robust to\nprevious erroneous predictions, we propose a dependent bidirectional recurrent\nneural network (DBRNN). Extensive experiments are conducted on different\nlanguage tasks to demonstrate the superiority of the proposed ELSTM and DBRNN\nsolutions. The ELTSM has achieved up to 30% increase in the labeled attachment\nscore (LAS) as compared to LSTM and GRU in the dependency parsing (DP) task.\nOur models also outperform other state-of-the-art models such as bi-attention\nand convolutional sequence to sequence (convseq2seq) by close to 10% in the\nLAS. The code is released as an open source\n(https://github.com/yuanhangsu/ELSTM-DBRNN)\n",
+      "similarity": 0.06590445533365664,
+      "distance": 14.173480987548828,
+      "rank": 2,
+      "hybrid_score": 0.02976190476190476
+    },
+    {
+      "id": "arxiv_10586",
+      "title": "Memory Visualization for Gated Recurrent Neural Networks in Speech\n  Recognition",
+      "abstract": "  Recurrent neural networks (RNNs) have shown clear superiority in sequence\nmodeling, particularly the ones with gated units, such as long short-term\nmemory (LSTM) and gated recurrent unit (GRU). However, the dynamic properties\nbehind the remarkable performance remain unclear in many applications, e.g.,\nautomatic speech recognition (ASR). This paper employs visualization techniques\nto study the behavior of LSTM and GRU when performing speech recognition tasks.\nOur experiments show some interesting patterns in the gated memory, and some of\nthem have inspired simple yet effective modifications on the network structure.\nWe report two of such modifications: (1) lazy cell update in LSTM, and (2)\nshortcut connections for residual learning. Both modifications lead to more\ncomprehensible and powerful networks.\n",
+      "similarity": 0.06030230630258637,
+      "distance": 15.583113670349121,
+      "rank": 3,
+      "hybrid_score": 0.028577260665441927
+    },
+    {
+      "id": "arxiv_86156",
+      "title": "A comparison of LSTM and GRU networks for learning symbolic sequences",
+      "abstract": "  We explore relations between the hyper-parameters of a recurrent neural\nnetwork (RNN) and the complexity of string sequences it is able to memorize. We\ncompare long short-term memory (LSTM) networks and gated recurrent units\n(GRUs). We find that an increase of RNN depth does not necessarily result in\nbetter memorization capability when the training time is constrained. Our\nresults also indicate that the learning rate and the number of units per layer\nare among the most important hyper-parameters to be tuned. Generally, GRUs\noutperform LSTM networks on low complexity sequences while on high complexity\nsequences LSTMs perform better.\n",
+      "similarity": 0.057977367408984896,
+      "distance": 16.248109817504883,
+      "rank": 4,
+      "hybrid_score": 0.02844163539403516
+    },
+    {
+      "id": "arxiv_56897",
+      "title": "A bio-inspired bistable recurrent cell allows for long-lasting memory",
+      "abstract": "  Recurrent neural networks (RNNs) provide state-of-the-art performances in a\nwide variety of tasks that require memory. These performances can often be\nachieved thanks to gated recurrent cells such as gated recurrent units (GRU)\nand long short-term memory (LSTM). Standard gated cells share a layer internal\nstate to store information at the network level, and long term memory is shaped\nby network-wide recurrent connection weights. Biological neurons on the other\nhand are capable of holding information at the cellular level for an arbitrary\nlong amount of time through a process called bistability. Through bistability,\ncells can stabilize to different stable states depending on their own past\nstate and inputs, which permits the durable storing of past information in\nneuron state. In this work, we take inspiration from biological neuron\nbistability to embed RNNs with long-lasting memory at the cellular level. This\nleads to the introduction of a new bistable biologically-inspired recurrent\ncell that is shown to strongly improves RNN performance on time-series which\nrequire very long memory, despite using only cellular connections (all\nrecurrent connections are from neurons to themselves, i.e. a neuron state is\nnot influenced by the state of other neurons). Furthermore, equipping this cell\nwith recurrent neuromodulation permits to link them to standard GRU cells,\ntaking a step towards the biological plausibility of GRU.\n",
+      "similarity": 0.05929434048408383,
+      "distance": 15.865015983581543,
+      "rank": 5,
+      "hybrid_score": 0.028438886647841874
+    },
+    {
+      "id": "arxiv_38512",
+      "title": "Restricted Recurrent Neural Networks",
+      "abstract": "  Recurrent Neural Network (RNN) and its variations such as Long Short-Term\nMemory (LSTM) and Gated Recurrent Unit (GRU), have become standard building\nblocks for learning online data of sequential nature in many research areas,\nincluding natural language processing and speech data analysis. In this paper,\nwe present a new methodology to significantly reduce the number of parameters\nin RNNs while maintaining performance that is comparable or even better than\nclassical RNNs. The new proposal, referred to as Restricted Recurrent Neural\nNetwork (RRNN), restricts the weight matrices corresponding to the input data\nand hidden states at each time step to share a large proportion of parameters.\nThe new architecture can be regarded as a compression of its classical\ncounterpart, but it does not require pre-training or sophisticated parameter\nfine-tuning, both of which are major issues in most existing compression\ntechniques. Experiments on natural language modeling show that compared with\nits classical counterpart, the restricted recurrent architecture generally\nproduces comparable results at about 50\\% compression rate. In particular, the\nRestricted LSTM can outperform classical RNN with even less number of\nparameters.\n",
+      "similarity": 0.06247756690603245,
+      "distance": 15.005744934082031,
+      "rank": 6,
+      "hybrid_score": 0.02804284323271665
+    },
+    {
+      "id": "arxiv_104741",
+      "title": "Recurrent Neural Networks for Forecasting Time Series with Multiple\n  Seasonality: A Comparative Study",
+      "abstract": "  This paper compares recurrent neural networks (RNNs) with different types of\ngated cells for forecasting time series with multiple seasonality. The cells we\ncompare include classical long short term memory (LSTM), gated recurrent unit\n(GRU), modified LSTM with dilation, and two new cells we proposed recently,\nwhich are equipped with dilation and attention mechanisms. To model the\ntemporal dependencies of different scales, our RNN architecture has multiple\ndilated recurrent layers stacked with hierarchical dilations. The proposed RNN\nproduces both point forecasts and predictive intervals (PIs) for them. An\nempirical study concerning short-term electrical load forecasting for 35\nEuropean countries confirmed that the new gated cells with dilation and\nattention performed best.\n",
+      "similarity": 0.055633808047827284,
+      "distance": 16.974681854248047,
+      "rank": 7,
+      "hybrid_score": 0.026984126984126985
+    },
+    {
+      "id": "arxiv_41363",
+      "title": "Kernel-Based Approaches for Sequence Modeling: Connections to Neural\n  Methods",
+      "abstract": "  We investigate time-dependent data analysis from the perspective of recurrent\nkernel machines, from which models with hidden units and gated memory cells\narise naturally. By considering dynamic gating of the memory cell, a model\nclosely related to the long short-term memory (LSTM) recurrent neural network\nis derived. Extending this setup to $n$-gram filters, the convolutional neural\nnetwork (CNN), Gated CNN, and recurrent additive network (RAN) are also\nrecovered as special cases. Our analysis provides a new perspective on the\nLSTM, while also extending it to $n$-gram convolutional filters. Experiments\nare performed on natural language processing tasks and on analysis of local\nfield potentials (neuroscience). We demonstrate that the variants we derive\nfrom kernels perform on par or even better than traditional neural methods. For\nthe neuroscience application, the new models demonstrate significant\nimprovements relative to the prior state of the art.\n",
+      "similarity": 0.05941499987137599,
+      "distance": 15.830766677856445,
+      "rank": 8,
+      "hybrid_score": 0.026856524873828405
+    },
+    {
+      "id": "arxiv_27432",
+      "title": "Comparison between DeepESNs and gated RNNs on multivariate time-series\n  prediction",
+      "abstract": "  We propose an experimental comparison between Deep Echo State Networks\n(DeepESNs) and gated Recurrent Neural Networks (RNNs) on multivariate\ntime-series prediction tasks. In particular, we compare reservoir and\nfully-trained RNNs able to represent signals featured by multiple time-scales\ndynamics. The analysis is performed in terms of efficiency and prediction\naccuracy on 4 polyphonic music tasks. Our results show that DeepESN is able to\noutperform ESN in terms of prediction accuracy and efficiency. Whereas, between\nfully-trained approaches, Gated Recurrent Units (GRU) outperforms Long\nShort-Term Memory (LSTM) and simple RNN models in most cases. Overall, DeepESN\nturned out to be extremely more efficient than others RNN approaches and the\nbest solution in terms of prediction accuracy on 3 out of 4 tasks.\n",
+      "similarity": 0.05497848785039888,
+      "distance": 17.188932418823242,
+      "rank": 9,
+      "hybrid_score": 0.026022913256955812
+    },
+    {
+      "id": "arxiv_89546",
+      "title": "Working Memory Connections for LSTM",
+      "abstract": "  Recurrent Neural Networks with Long Short-Term Memory (LSTM) make use of\ngating mechanisms to mitigate exploding and vanishing gradients when learning\nlong-term dependencies. For this reason, LSTMs and other gated RNNs are widely\nadopted, being the standard de facto for many sequence modeling tasks. Although\nthe memory cell inside the LSTM contains essential information, it is not\nallowed to influence the gating mechanism directly. In this work, we improve\nthe gate potential by including information coming from the internal cell\nstate. The proposed modification, named Working Memory Connection, consists in\nadding a learnable nonlinear projection of the cell content into the network\ngates. This modification can fit into the classical LSTM gates without any\nassumption on the underlying task, being particularly effective when dealing\nwith longer sequences. Previous research effort in this direction, which goes\nback to the early 2000s, could not bring a consistent improvement over vanilla\nLSTM. As part of this paper, we identify a key issue tied to previous\nconnections that heavily limits their effectiveness, hence preventing a\nsuccessful integration of the knowledge coming from the internal cell state. We\nshow through extensive experimental evaluation that Working Memory Connections\nconstantly improve the performance of LSTMs on a variety of tasks. Numerical\nresults suggest that the cell state contains useful information that is worth\nincluding in the gate structure.\n",
+      "similarity": 0.06246916236861129,
+      "distance": 15.007898330688477,
+      "rank": 10,
+      "hybrid_score": 0.026021080368906456
+    },
+    {
+      "id": "arxiv_13837",
+      "title": "Gated Orthogonal Recurrent Units: On Learning to Forget",
+      "abstract": "  We present a novel recurrent neural network (RNN) based model that combines\nthe remembering ability of unitary RNNs with the ability of gated RNNs to\neffectively forget redundant/irrelevant information in its memory. We achieve\nthis by extending unitary RNNs with a gating mechanism. Our model is able to\noutperform LSTMs, GRUs and Unitary RNNs on several long-term dependency\nbenchmark tasks. We empirically both show the orthogonal/unitary RNNs lack the\nability to forget and also the ability of GORU to simultaneously remember long\nterm dependencies while forgetting irrelevant information. This plays an\nimportant role in recurrent neural networks. We provide competitive results\nalong with an analysis of our model on many natural sequential tasks including\nthe bAbI Question Answering, TIMIT speech spectrum prediction, Penn TreeBank,\nand synthetic tasks that involve long-term dependencies such as algorithmic,\nparenthesis, denoising and copying tasks.\n",
+      "similarity": 0.0579991484118567,
+      "distance": 16.24163246154785,
+      "rank": 11,
+      "hybrid_score": 0.025528455284552845
+    },
+    {
+      "id": "arxiv_4132",
+      "title": "Long Short-Term Memory Based Recurrent Neural Network Architectures for\n  Large Vocabulary Speech Recognition",
+      "abstract": "  Long Short-Term Memory (LSTM) is a recurrent neural network (RNN)\narchitecture that has been designed to address the vanishing and exploding\ngradient problems of conventional RNNs. Unlike feedforward neural networks,\nRNNs have cyclic connections making them powerful for modeling sequences. They\nhave been successfully used for sequence labeling and sequence prediction\ntasks, such as handwriting recognition, language modeling, phonetic labeling of\nacoustic frames. However, in contrast to the deep neural networks, the use of\nRNNs in speech recognition has been limited to phone recognition in small scale\ntasks. In this paper, we present novel LSTM based RNN architectures which make\nmore effective use of model parameters to train acoustic models for large\nvocabulary speech recognition. We train and compare LSTM, RNN and DNN models at\nvarious numbers of parameters and configurations. We show that LSTM models\nconverge quickly and give state of the art speech recognition performance for\nrelatively small sized models.\n",
+      "similarity": 0.05366713698566196,
+      "distance": 17.633377075195312,
+      "rank": 12,
+      "hybrid_score": 0.025052505250525055
+    },
+    {
+      "id": "arxiv_49333",
+      "title": "Assessing the Memory Ability of Recurrent Neural Networks",
+      "abstract": "  It is known that Recurrent Neural Networks (RNNs) can remember, in their\nhidden layers, part of the semantic information expressed by a sequence (e.g.,\na sentence) that is being processed. Different types of recurrent units have\nbeen designed to enable RNNs to remember information over longer time spans.\nHowever, the memory abilities of different recurrent units are still\ntheoretically and empirically unclear, thus limiting the development of more\neffective and explainable RNNs. To tackle the problem, in this paper, we\nidentify and analyze the internal and external factors that affect the memory\nability of RNNs, and propose a Semantic Euclidean Space to represent the\nsemantics expressed by a sequence. Based on the Semantic Euclidean Space, a\nseries of evaluation indicators are defined to measure the memory abilities of\ndifferent recurrent units and analyze their limitations. These evaluation\nindicators also provide a useful guidance to select suitable sequence lengths\nfor different RNNs during training.\n",
+      "similarity": 0.05449142579668381,
+      "distance": 17.351511001586914,
+      "rank": 13,
+      "hybrid_score": 0.02481203007518797
+    },
+    {
+      "id": "arxiv_19418",
+      "title": "Can recurrent neural networks warp time?",
+      "abstract": "  Successful recurrent models such as long short-term memories (LSTMs) and\ngated recurrent units (GRUs) use ad hoc gating mechanisms. Empirically these\nmodels have been found to improve the learning of medium to long term temporal\ndependencies and to help with vanishing gradient issues. We prove that\nlearnable gates in a recurrent model formally provide quasi- invariance to\ngeneral time transformations in the input data. We recover part of the LSTM\narchitecture from a simple axiomatic approach. This result leads to a new way\nof initializing gate biases in LSTMs and GRUs. Ex- perimentally, this new\nchrono initialization is shown to greatly improve learning of long term\ndependencies, with minimal implementation effort.\n",
+      "similarity": 0.05535198247615154,
+      "distance": 17.066200256347656,
+      "rank": 14,
+      "hybrid_score": 0.023690078037904124
+    },
+    {
+      "id": "arxiv_44666",
+      "title": "Gating Revisited: Deep Multi-layer RNNs That Can Be Trained",
+      "abstract": "  We propose a new STAckable Recurrent cell (STAR) for recurrent neural\nnetworks (RNNs), which has fewer parameters than widely used LSTM and GRU while\nbeing more robust against vanishing or exploding gradients. Stacking recurrent\nunits into deep architectures suffers from two major limitations: (i) many\nrecurrent cells (e.g., LSTMs) are costly in terms of parameters and computation\nresources; and (ii) deep RNNs are prone to vanishing or exploding gradients\nduring training. We investigate the training of multi-layer RNNs and examine\nthe magnitude of the gradients as they propagate through the network in the\n\"vertical\" direction. We show that, depending on the structure of the basic\nrecurrent unit, the gradients are systematically attenuated or amplified. Based\non our analysis we design a new type of gated cell that better preserves\ngradient magnitude. We validate our design on a large number of sequence\nmodelling tasks and demonstrate that the proposed STAR cell allows to build and\ntrain deeper recurrent architectures, ultimately leading to improved\nperformance while being computationally more efficient.\n",
+      "similarity": 0.052747479170154404,
+      "distance": 17.958251953125,
+      "rank": 15,
+      "hybrid_score": 0.02107907383136741
+    },
+    {
+      "id": "arxiv_5714",
+      "title": "Sequence Modeling using Gated Recurrent Neural Networks",
+      "abstract": "  In this paper, we have used Recurrent Neural Networks to capture and model\nhuman motion data and generate motions by prediction of the next immediate data\npoint at each time-step. Our RNN is armed with recently proposed Gated\nRecurrent Units which has shown promising results in some sequence modeling\nproblems such as Machine Translation and Speech Synthesis. We demonstrate that\nthis model is able to capture long-term dependencies in data and generate\nrealistic motions.\n",
+      "similarity": 0.053640655042792265,
+      "distance": 17.642576217651367,
+      "rank": 16,
+      "hybrid_score": 0.020915032679738564
+    },
+    {
+      "id": "arxiv_22330",
+      "title": "MCRM: Mother Compact Recurrent Memory",
+      "abstract": "  LSTMs and GRUs are the most common recurrent neural network architectures\nused to solve temporal sequence problems. The two architectures have differing\ndata flows dealing with a common component called the cell state (also referred\nto as the memory). We attempt to enhance the memory by presenting a\nmodification that we call the Mother Compact Recurrent Memory (MCRM). MCRMs are\na type of a nested LSTM-GRU architecture where the cell state is the GRU hidden\nstate. The concatenation of the forget gate and input gate interactions from\nthe LSTM are considered an input to the GRU cell. Because MCRMs has this type\nof nesting, MCRMs have a compact memory pattern consisting of neurons that acts\nexplicitly in both long-term and short-term fashions. For some specific tasks,\nempirical results show that MCRMs outperform previously used architectures.\n",
+      "similarity": 0.056781081232702924,
+      "distance": 16.611499786376953,
+      "rank": 17,
+      "hybrid_score": 0.020773714891361948
+    },
+    {
+      "id": "arxiv_21123",
+      "title": "Persistent Hidden States and Nonlinear Transformation for Long\n  Short-Term Memory",
+      "abstract": "  Recurrent neural networks (RNNs) have been drawing much attention with great\nsuccess in many applications like speech recognition and neural machine\ntranslation. Long short-term memory (LSTM) is one of the most popular RNN units\nin deep learning applications. LSTM transforms the input and the previous\nhidden states to the next states with the affine transformation, multiplication\noperations and a nonlinear activation function, which makes a good data\nrepresentation for a given task. The affine transformation includes rotation\nand reflection, which change the semantic or syntactic information of\ndimensions in the hidden states. However, considering that a model interprets\nthe output sequence of LSTM over the whole input sequence, the dimensions of\nthe states need to keep the same type of semantic or syntactic information\nregardless of the location in the sequence. In this paper, we propose a simple\nvariant of the LSTM unit, persistent recurrent unit (PRU), where each dimension\nof hidden states keeps persistent information across time, so that the space\nkeeps the same meaning over the whole sequence. In addition, to improve the\nnonlinear transformation power, we add a feedforward layer in the PRU\nstructure. In the experiment, we evaluate our proposed methods with three\ndifferent tasks, and the results confirm that our methods have better\nperformance than the conventional LSTM.\n",
+      "similarity": 0.05880367065332452,
+      "distance": 16.005741119384766,
+      "rank": 18,
+      "hybrid_score": 0.020512820512820513
+    },
+    {
+      "id": "arxiv_25810",
+      "title": "Compressing Recurrent Neural Networks with Tensor Ring for Action\n  Recognition",
+      "abstract": "  Recurrent Neural Networks (RNNs) and their variants, such as Long-Short Term\nMemory (LSTM) networks, and Gated Recurrent Unit (GRU) networks, have achieved\npromising performance in sequential data modeling. The hidden layers in RNNs\ncan be regarded as the memory units, which are helpful in storing information\nin sequential contexts. However, when dealing with high dimensional input data,\nsuch as video and text, the input-to-hidden linear transformation in RNNs\nbrings high memory usage and huge computational cost. This makes the training\nof RNNs unscalable and difficult. To address this challenge, we propose a novel\ncompact LSTM model, named as TR-LSTM, by utilizing the low-rank tensor ring\ndecomposition (TRD) to reformulate the input-to-hidden transformation. Compared\nwith other tensor decomposition methods, TR-LSTM is more stable. In addition,\nTR-LSTM can complete an end-to-end training and also provide a fundamental\nbuilding block for RNNs in handling large input data. Experiments on real-world\naction recognition datasets have demonstrated the promising performance of the\nproposed TR-LSTM compared with the tensor train LSTM and other state-of-the-art\ncompetitors.\n",
+      "similarity": 0.05500184112989775,
+      "distance": 17.181209564208984,
+      "rank": 19,
+      "hybrid_score": 0.02001194743130227
+    },
+    {
+      "id": "arxiv_88418",
+      "title": "Recurrent Neural Network-based Internal Model Control design for stable\n  nonlinear systems",
+      "abstract": "  Owing to their superior modeling capabilities, gated Recurrent Neural\nNetworks, such as Gated Recurrent Units (GRUs) and Long Short-Term Memory\nnetworks (LSTMs), have become popular tools for learning dynamical systems.\nThis paper aims to discuss how these networks can be adopted for the synthesis\nof Internal Model Control (IMC) architectures. To this end, first a gated\nrecurrent network is used to learn a model of the unknown input-output stable\nplant. Then, a controller gated recurrent network is trained to approximate the\nmodel inverse. The stability of these networks, ensured by means of a suitable\ntraining procedure, allows to guarantee the input-output closed-loop stability.\nThe proposed scheme is able to cope with the saturation of the control\nvariables, and can be deployed on low-power embedded controllers, as it\nrequires limited online computations. The approach is then tested on the\nQuadruple Tank benchmark system and compared to alternative control laws,\nresulting in remarkable closed-loop performances.\n",
+      "similarity": 0.050774958065878215,
+      "distance": 18.694747924804688,
+      "rank": 20,
+      "hybrid_score": 0.019455600178491746
+    },
+    {
+      "id": "arxiv_55917",
+      "title": "Learning Various Length Dependence by Dual Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks (RNNs) are widely used as a memory model for\nsequence-related problems. Many variants of RNN have been proposed to solve the\ngradient problems of training RNNs and process long sequences. Although some\nclassical models have been proposed, capturing long-term dependence while\nresponding to short-term changes remains a challenge. To this problem, we\npropose a new model named Dual Recurrent Neural Networks (DuRNN). The DuRNN\nconsists of two parts to learn the short-term dependence and progressively\nlearn the long-term dependence. The first part is a recurrent neural network\nwith constrained full recurrent connections to deal with short-term dependence\nin sequence and generate short-term memory. Another part is a recurrent neural\nnetwork with independent recurrent connections which helps to learn long-term\ndependence and generate long-term memory. A selection mechanism is added\nbetween two parts to help the needed long-term information transfer to the\nindependent neurons. Multiple modules can be stacked to form a multi-layer\nmodel for better performance. Our contributions are: 1) a new recurrent model\ndeveloped based on the divide-and-conquer strategy to learn long and short-term\ndependence separately, and 2) a selection mechanism to enhance the separating\nand learning of different temporal scales of dependence. Both theoretical\nanalysis and extensive experiments are conducted to validate the performance of\nour model, and we also conduct simple visualization experiments and ablation\nanalyses for the model interpretability. Experimental results indicate that the\nproposed DuRNN model can handle not only very long sequences (over 5000 time\nsteps), but also short sequences very well. Compared with many state-of-the-art\nRNN models, our model has demonstrated efficient and better performance.\n",
+      "similarity": 0.05281343496551032,
+      "distance": 17.9345760345459,
+      "rank": 21,
+      "hybrid_score": 0.019360269360269362
+    },
+    {
+      "id": "arxiv_14631",
+      "title": "Regularizing and Optimizing LSTM Language Models",
+      "abstract": "  Recurrent neural networks (RNNs), such as long short-term memory networks\n(LSTMs), serve as a fundamental building block for many sequence learning\ntasks, including machine translation, language modeling, and question\nanswering. In this paper, we consider the specific problem of word-level\nlanguage modeling and investigate strategies for regularizing and optimizing\nLSTM-based models. We propose the weight-dropped LSTM which uses DropConnect on\nhidden-to-hidden weights as a form of recurrent regularization. Further, we\nintroduce NT-ASGD, a variant of the averaged stochastic gradient method,\nwherein the averaging trigger is determined using a non-monotonic condition as\nopposed to being tuned by the user. Using these and other regularization\nstrategies, we achieve state-of-the-art word level perplexities on two data\nsets: 57.3 on Penn Treebank and 65.8 on WikiText-2. In exploring the\neffectiveness of a neural cache in conjunction with our proposed model, we\nachieve an even lower state-of-the-art perplexity of 52.8 on Penn Treebank and\n52.0 on WikiText-2.\n",
+      "similarity": 0.05796825836280093,
+      "distance": 16.25082015991211,
+      "rank": 22,
+      "hybrid_score": 0.01861617130073506
+    },
+    {
+      "id": "arxiv_15757",
+      "title": "Advanced LSTM: A Study about Better Time Dependency Modeling in Emotion\n  Recognition",
+      "abstract": "  Long short-term memory (LSTM) is normally used in recurrent neural network\n(RNN) as basic recurrent unit. However,conventional LSTM assumes that the state\nat current time step depends on previous time step. This assumption constraints\nthe time dependency modeling capability. In this study, we propose a new\nvariation of LSTM, advanced LSTM (A-LSTM), for better temporal context\nmodeling. We employ A-LSTM in weighted pooling RNN for emotion recognition. The\nA-LSTM outperforms the conventional LSTM by 5.5% relatively. The A-LSTM based\nweighted pooling RNN can also complement the state-of-the-art emotion\nclassification framework. This shows the advantage of A-LSTM.\n",
+      "similarity": 0.0519903085387533,
+      "distance": 18.23435401916504,
+      "rank": 23,
+      "hybrid_score": 0.018499573742540493
+    },
+    {
+      "id": "arxiv_50028",
+      "title": "Refined Gate: A Simple and Effective Gating Mechanism for Recurrent\n  Units",
+      "abstract": "  Recurrent neural network (RNN) has been widely studied in sequence learning\ntasks, while the mainstream models (e.g., LSTM and GRU) rely on the gating\nmechanism (in control of how information flows between hidden states). However,\nthe vanilla gates in RNN (e.g., the input gate in LSTM) suffer from the problem\nof gate undertraining, which can be caused by various factors, such as the\nsaturating activation functions, the gate layouts (e.g., the gate number and\ngating functions), or even the suboptimal memory state etc.. Those may result\nin failures of learning gating switch roles and thus the weak performance. In\nthis paper, we propose a new gating mechanism within general gated recurrent\nneural networks to handle this issue. Specifically, the proposed gates directly\nshort connect the extracted input features to the outputs of vanilla gates,\ndenoted as refined gates. The refining mechanism allows enhancing gradient\nback-propagation as well as extending the gating activation scope, which can\nguide RNN to reach possibly deeper minima. We verify the proposed gating\nmechanism on three popular types of gated RNNs including LSTM, GRU and MGU.\nExtensive experiments on 3 synthetic tasks, 3 language modeling tasks and 5\nscene text recognition benchmarks demonstrate the effectiveness of our method.\n",
+      "similarity": 0.051453478729294726,
+      "distance": 18.43503189086914,
+      "rank": 24,
+      "hybrid_score": 0.018264462809917358
+    },
+    {
+      "id": "arxiv_5871",
+      "title": "Gated Feedback Recurrent Neural Networks",
+      "abstract": "  In this work, we propose a novel recurrent neural network (RNN) architecture.\nThe proposed RNN, gated-feedback RNN (GF-RNN), extends the existing approach of\nstacking multiple recurrent layers by allowing and controlling signals flowing\nfrom upper recurrent layers to lower layers using a global gating unit for each\npair of layers. The recurrent signals exchanged between layers are gated\nadaptively based on the previous hidden states and the current input. We\nevaluated the proposed GF-RNN with different types of recurrent units, such as\ntanh, long short-term memory and gated recurrent units, on the tasks of\ncharacter-level language modeling and Python program evaluation. Our empirical\nevaluation of different RNN units, revealed that in both tasks, the GF-RNN\noutperforms the conventional approaches to build deep stacked RNNs. We suggest\nthat the improvement arises because the GF-RNN can adaptively assign different\nlayers to different timescales and layer-to-layer interactions (including the\ntop-down ones which are not usually present in a stacked RNN) by learning to\ngate these interactions.\n",
+      "similarity": 0.05427515951392444,
+      "distance": 17.42463493347168,
+      "rank": 25,
+      "hybrid_score": 0.018061216335011586
+    },
+    {
+      "id": "arxiv_10570",
+      "title": "Automatic Construction of a Recurrent Neural Network based Classifier\n  for Vehicle Passage Detection",
+      "abstract": "  Recurrent Neural Networks (RNNs) are extensively used for time-series\nmodeling and prediction. We propose an approach for automatic construction of a\nbinary classifier based on Long Short-Term Memory RNNs (LSTM-RNNs) for\ndetection of a vehicle passage through a checkpoint. As an input to the\nclassifier we use multidimensional signals of various sensors that are\ninstalled on the checkpoint. Obtained results demonstrate that the previous\napproach to handcrafting a classifier, consisting of a set of deterministic\nrules, can be successfully replaced by an automatic RNN training on an\nappropriately labelled data.\n",
+      "similarity": 0.055792810788658956,
+      "distance": 16.9234561920166,
+      "rank": 26,
+      "hybrid_score": 0.018030303030303032
+    },
+    {
+      "id": "arxiv_15145",
+      "title": "LSTM Fully Convolutional Networks for Time Series Classification",
+      "abstract": "  Fully convolutional neural networks (FCN) have been shown to achieve\nstate-of-the-art performance on the task of classifying time series sequences.\nWe propose the augmentation of fully convolutional networks with long short\nterm memory recurrent neural network (LSTM RNN) sub-modules for time series\nclassification. Our proposed models significantly enhance the performance of\nfully convolutional networks with a nominal increase in model size and require\nminimal preprocessing of the dataset. The proposed Long Short Term Memory Fully\nConvolutional Network (LSTM-FCN) achieves state-of-the-art performance compared\nto others. We also explore the usage of attention mechanism to improve time\nseries classification with the Attention Long Short Term Memory Fully\nConvolutional Network (ALSTM-FCN). Utilization of the attention mechanism\nallows one to visualize the decision process of the LSTM cell. Furthermore, we\npropose fine-tuning as a method to enhance the performance of trained models.\nAn overall analysis of the performance of our model is provided and compared to\nother techniques.\n",
+      "similarity": 0.053301380916570905,
+      "distance": 17.761240005493164,
+      "rank": 27,
+      "hybrid_score": 0.017927170868347338
+    },
+    {
+      "id": "arxiv_14343",
+      "title": "Simplified Long Short-term Memory Recurrent Neural Networks: part III",
+      "abstract": "  This is part III of three-part work. In parts I and II, we have presented\neight variants for simplified Long Short Term Memory (LSTM) recurrent neural\nnetworks (RNNs). It is noted that fast computation, specially in constrained\ncomputing resources, are an important factor in processing big time-sequence\ndata. In this part III paper, we present and evaluate two new LSTM model\nvariants which dramatically reduce the computational load while retaining\ncomparable performance to the base (standard) LSTM RNNs. In these new variants,\nwe impose (Hadamard) pointwise state multiplications in the cell-memory network\nin addition to the gating signal networks.\n",
+      "similarity": 0.05574861911880076,
+      "distance": 16.937664031982422,
+      "rank": 28,
+      "hybrid_score": 0.017565068980230407
+    },
+    {
+      "id": "arxiv_40180",
+      "title": "Understanding LSTM -- a tutorial into Long Short-Term Memory Recurrent\n  Neural Networks",
+      "abstract": "  Long Short-Term Memory Recurrent Neural Networks (LSTM-RNN) are one of the\nmost powerful dynamic classifiers publicly known. The network itself and the\nrelated learning algorithms are reasonably well documented to get an idea how\nit works. This paper will shed more light into understanding how LSTM-RNNs\nevolved and why they work impressively well, focusing on the early,\nground-breaking publications. We significantly improved documentation and fixed\na number of errors and inconsistencies that accumulated in previous\npublications. To support understanding we as well revised and unified the\nnotation used.\n",
+      "similarity": 0.05408711081766975,
+      "distance": 17.488693237304688,
+      "rank": 29,
+      "hybrid_score": 0.017296280214213346
+    },
+    {
+      "id": "arxiv_7455",
+      "title": "Optimizing and Contrasting Recurrent Neural Network Architectures",
+      "abstract": "  Recurrent Neural Networks (RNNs) have long been recognized for their\npotential to model complex time series. However, it remains to be determined\nwhat optimization techniques and recurrent architectures can be used to best\nrealize this potential. The experiments presented take a deep look into Hessian\nfree optimization, a powerful second order optimization method that has shown\npromising results, but still does not enjoy widespread use. This algorithm was\nused to train to a number of RNN architectures including standard RNNs, long\nshort-term memory, multiplicative RNNs, and stacked RNNs on the task of\ncharacter prediction. The insights from these experiments led to the creation\nof a new multiplicative LSTM hybrid architecture that outperformed both LSTM\nand multiplicative RNNs. When tested on a larger scale, multiplicative LSTM\nachieved character level modelling results competitive with the state of the\nart for RNNs using very different methodology.\n",
+      "similarity": 0.04991413582020522,
+      "distance": 19.034404754638672,
+      "rank": 30,
+      "hybrid_score": 0.01713180436584692
+    },
+    {
+      "id": "arxiv_8999",
+      "title": "Learning Compact Recurrent Neural Networks",
+      "abstract": "  Recurrent neural networks (RNNs), including long short-term memory (LSTM)\nRNNs, have produced state-of-the-art results on a variety of speech recognition\ntasks. However, these models are often too large in size for deployment on\nmobile devices with memory and latency constraints. In this work, we study\nmechanisms for learning compact RNNs and LSTMs via low-rank factorizations and\nparameter sharing schemes. Our goal is to investigate redundancies in recurrent\narchitectures where compression can be admitted without losing performance. A\nhybrid strategy of using structured matrices in the bottom layers and shared\nlow-rank factors on the top layers is found to be particularly effective,\nreducing the parameters of a standard LSTM by 75%, at a small cost of 0.3%\nincrease in WER, on a 2,000-hr English Voice Search task.\n",
+      "similarity": 0.051417510127313965,
+      "distance": 18.448627471923828,
+      "rank": 31,
+      "hybrid_score": 0.01639784946236559
+    },
+    {
+      "id": "arxiv_28022",
+      "title": "Reducing state updates via Gaussian-gated LSTMs",
+      "abstract": "  Recurrent neural networks can be difficult to train on long sequence data due\nto the well-known vanishing gradient problem. Some architectures incorporate\nmethods to reduce RNN state updates, therefore allowing the network to preserve\nmemory over long temporal intervals. To address these problems of convergence,\nthis paper proposes a timing-gated LSTM RNN model, called the Gaussian-gated\nLSTM (g-LSTM). The time gate controls when a neuron can be updated during\ntraining, enabling longer memory persistence and better error-gradient flow.\nThis model captures long-temporal dependencies better than an LSTM and the time\ngate parameters can be learned even from non-optimal initialization values.\nBecause the time gate limits the updates of the neuron state, the number of\ncomputes needed for the network update is also reduced. By adding a\ncomputational budget term to the training loss, we can obtain a network which\nfurther reduces the number of computes by at least 10x. Finally, by employing a\ntemporal curriculum learning schedule for the g-LSTM, we can reduce the\nconvergence time of the equivalent LSTM network on long sequences.\n",
+      "similarity": 0.066458106223856,
+      "distance": 14.047073364257812,
+      "rank": 32,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_27416",
+      "title": "SLIM LSTMs",
+      "abstract": "  Long Short-Term Memory (LSTM) Recurrent Neural networks (RNNs) rely on gating\nsignals, each driven by a function of a weighted sum of at least 3 components:\n(i) one of an adaptive weight matrix multiplied by the incoming external input\nvector sequence, (ii) one adaptive weight matrix multiplied by the previous\nmemory/state vector, and (iii) one adaptive bias vector. In effect, they\naugment the simple Recurrent Neural Networks (sRNNs) structure with the\naddition of a \"memory cell\" and the incorporation of at most 3 gating signals.\n  The standard LSTM structure and components encompass redundancy and overly\nincreased parameterization. In this paper, we systemically introduce variants\nof the LSTM RNNs, referred to as SLIM LSTMs. These variants express\naggressively reduced parameterizations to achieve computational saving and/or\nspeedup in (training) performance---while necessarily retaining (validation\naccuracy) performance comparable to the standard LSTM RNN.\n",
+      "similarity": 0.06604456378003243,
+      "distance": 14.141291618347168,
+      "rank": 33,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_20016",
+      "title": "Echo: Compiler-based GPU Memory Footprint Reduction for LSTM RNN\n  Training",
+      "abstract": "  The Long-Short-Term-Memory Recurrent Neural Networks (LSTM RNNs) are a\npopular class of machine learning models for analyzing sequential data. Their\ntraining on modern GPUs, however, is limited by the GPU memory capacity. Our\nprofiling results of the LSTM RNN-based Neural Machine Translation (NMT) model\nreveal that feature maps of the attention and RNN layers form the memory\nbottleneck and runtime is unevenly distributed across different layers when\ntraining on GPUs. Based on these two observations, we propose to recompute the\nfeature maps rather than stashing them persistently in the GPU memory.\n  While the idea of feature map recomputation has been considered before,\nexisting solutions fail to deliver satisfactory footprint reduction, as they do\nnot address two key challenges. For each feature map recomputation to be\neffective and efficient, its effect on (1) the total memory footprint, and (2)\nthe total execution time has to be carefully estimated. To this end, we propose\n*Echo*, a new compiler-based optimization scheme that addresses the first\nchallenge with a practical mechanism that estimates the memory benefits of\nrecomputation over the entire computation graph, and the second challenge by\nnon-conservatively estimating the recomputation overhead leveraging layer\nspecifics. *Echo* reduces the GPU memory footprint automatically and\ntransparently without any changes required to the training source code, and is\neffective for models beyond LSTM RNNs.\n  We evaluate *Echo* on numerous state-of-the-art machine learning workloads on\nreal systems with modern GPUs and observe footprint reduction ratios of 1.89X\non average and 3.13X maximum. Such reduction can be converted into faster\ntraining with a larger batch size, savings in GPU energy consumption (e.g.,\ntraining with one GPU as fast as with four), and/or an increase in the maximum\nnumber of layers under the same GPU memory budget.\n",
+      "similarity": 0.06305641296774049,
+      "distance": 14.85881519317627,
+      "rank": 34,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_15379",
+      "title": "Improving speech recognition by revising gated recurrent units",
+      "abstract": "  Speech recognition is largely taking advantage of deep learning, showing that\nsubstantial benefits can be obtained by modern Recurrent Neural Networks\n(RNNs). The most popular RNNs are Long Short-Term Memory (LSTMs), which\ntypically reach state-of-the-art performance in many tasks thanks to their\nability to learn long-term dependencies and robustness to vanishing gradients.\nNevertheless, LSTMs have a rather complex design with three multiplicative\ngates, that might impair their efficient implementation. An attempt to simplify\nLSTMs has recently led to Gated Recurrent Units (GRUs), which are based on just\ntwo multiplicative gates.\n  This paper builds on these efforts by further revising GRUs and proposing a\nsimplified architecture potentially more suitable for speech recognition. The\ncontribution of this work is two-fold. First, we suggest to remove the reset\ngate in the GRU design, resulting in a more efficient single-gate architecture.\nSecond, we propose to replace tanh with ReLU activations in the state update\nequations. Results show that, in our implementation, the revised architecture\nreduces the per-epoch training time with more than 30% and consistently\nimproves recognition performance across different tasks, input features, and\nnoisy conditions when compared to a standard GRU.\n",
+      "bm25_score": 52.568138932764285,
+      "rank": 35,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_31759",
+      "title": "Language Modeling through Long Term Memory Network",
+      "abstract": "  Recurrent Neural Networks (RNN), Long Short-Term Memory Networks (LSTM), and\nMemory Networks which contain memory are popularly used to learn patterns in\nsequential data. Sequential data has long sequences that hold relationships.\nRNN can handle long sequences but suffers from the vanishing and exploding\ngradient problems. While LSTM and other memory networks address this problem,\nthey are not capable of handling long sequences (50 or more data points long\nsequence patterns). Language modelling requiring learning from longer sequences\nare affected by the need for more information in memory. This paper introduces\nLong Term Memory network (LTM), which can tackle the exploding and vanishing\ngradient problems and handles long sequences without forgetting. LTM is\ndesigned to scale data in the memory and gives a higher weight to the input in\nthe sequence. LTM avoid overfitting by scaling the cell state after achieving\nthe optimal results. The LTM is tested on Penn treebank dataset, and Text8\ndataset and LTM achieves test perplexities of 83 and 82 respectively. 650 LTM\ncells achieved a test perplexity of 67 for Penn treebank, and 600 cells\nachieved a test perplexity of 77 for Text8. LTM achieves state of the art\nresults by only using ten hidden LTM cells for both datasets.\n",
+      "similarity": 0.06211088367400624,
+      "distance": 15.100237846374512,
+      "rank": 36,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_18465",
+      "title": "Independently Recurrent Neural Network (IndRNN): Building A Longer and\n  Deeper RNN",
+      "abstract": "  Recurrent neural networks (RNNs) have been widely used for processing\nsequential data. However, RNNs are commonly difficult to train due to the\nwell-known gradient vanishing and exploding problems and hard to learn\nlong-term patterns. Long short-term memory (LSTM) and gated recurrent unit\n(GRU) were developed to address these problems, but the use of hyperbolic\ntangent and the sigmoid action functions results in gradient decay over layers.\nConsequently, construction of an efficiently trainable deep network is\nchallenging. In addition, all the neurons in an RNN layer are entangled\ntogether and their behaviour is hard to interpret. To address these problems, a\nnew type of RNN, referred to as independently recurrent neural network\n(IndRNN), is proposed in this paper, where neurons in the same layer are\nindependent of each other and they are connected across layers. We have shown\nthat an IndRNN can be easily regulated to prevent the gradient exploding and\nvanishing problems while allowing the network to learn long-term dependencies.\nMoreover, an IndRNN can work with non-saturated activation functions such as\nrelu (rectified linear unit) and be still trained robustly. Multiple IndRNNs\ncan be stacked to construct a network that is deeper than the existing RNNs.\nExperimental results have shown that the proposed IndRNN is able to process\nvery long sequences (over 5000 time steps), can be used to construct very deep\nnetworks (21 layers used in the experiment) and still be trained robustly.\nBetter performances have been achieved on various tasks by using IndRNNs\ncompared with the traditional RNN and LSTM. The code is available at\nhttps://github.com/Sunnydreamrain/IndRNN_Theano_Lasagne.\n",
+      "similarity": 0.06140961903027272,
+      "distance": 15.284093856811523,
+      "rank": 37,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_6991",
+      "title": "Fast and Accurate Recurrent Neural Network Acoustic Models for Speech\n  Recognition",
+      "abstract": "  We have recently shown that deep Long Short-Term Memory (LSTM) recurrent\nneural networks (RNNs) outperform feed forward deep neural networks (DNNs) as\nacoustic models for speech recognition. More recently, we have shown that the\nperformance of sequence trained context dependent (CD) hidden Markov model\n(HMM) acoustic models using such LSTM RNNs can be equaled by sequence trained\nphone models initialized with connectionist temporal classification (CTC). In\nthis paper, we present techniques that further improve performance of LSTM RNN\nacoustic models for large vocabulary speech recognition. We show that frame\nstacking and reduced frame rate lead to more accurate models and faster\ndecoding. CD phone modeling leads to further improvements. We also present\ninitial results for LSTM RNN models outputting words directly.\n",
+      "bm25_score": 49.76438773628562,
+      "rank": 38,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_87915",
+      "title": "Gates are not what you need in RNNs",
+      "abstract": "  Recurrent neural networks have flourished in many areas. Consequently, we can\nsee new RNN cells being developed continuously, usually by creating or using\ngates in a new, original way. But what if we told you that gates in RNNs are\nredundant? In this paper, we propose a new recurrent cell called Residual\nRecurrent Unit (RRU) which beats traditional cells and does not employ a single\ngate. It is based on the residual shortcut connection together with linear\ntransformations, ReLU, and normalization. To evaluate our cell's effectiveness,\nwe compare its performance against the widely-used GRU and LSTM cells and the\nrecently proposed Mogrifier LSTM on several tasks including, polyphonic music\nmodeling, language modeling, and sentiment analysis. Our experiments show that\nRRU outperforms the traditional gated units on most of these tasks. Also, it\nhas better robustness to parameter selection, allowing immediate application in\nnew tasks without much tuning. We have implemented the RRU in TensorFlow, and\nthe code is made available at https://github.com/LUMII-Syslab/RRU .\n",
+      "similarity": 0.05107565273216671,
+      "distance": 18.578800201416016,
+      "rank": 39,
+      "hybrid_score": 0.01467673683646687
+    },
+    {
+      "id": "arxiv_45177",
+      "title": "Long Distance Relationships without Time Travel: Boosting the\n  Performance of a Sparse Predictive Autoencoder in Sequence Modeling",
+      "abstract": "  In sequence learning tasks such as language modelling, Recurrent Neural\nNetworks must learn relationships between input features separated by time.\nState of the art models such as LSTM and Transformer are trained by\nbackpropagation of losses into prior hidden states and inputs held in memory.\nThis allows gradients to flow from present to past and effectively learn with\nperfect hindsight, but at a significant memory cost. In this paper we show that\nit is possible to train high performance recurrent networks using information\nthat is local in time, and thereby achieve a significantly reduced memory\nfootprint. We describe a predictive autoencoder called bRSM featuring recurrent\nconnections, sparse activations, and a boosting rule for improved cell\nutilization. The architecture demonstrates near optimal performance on a\nnon-deterministic (stochastic) partially-observable sequence learning task\nconsisting of high-Markov-order sequences of MNIST digits. We find that this\nmodel learns these sequences faster and more completely than an LSTM, and offer\nseveral possible explanations why the LSTM architecture might struggle with the\npartially observable sequence structure in this task. We also apply our model\nto a next word prediction task on the Penn Treebank (PTB) dataset. We show that\na 'flattened' RSM network, when paired with a modern semantic word embedding\nand the addition of boosting, achieves 103.5 PPL (a 20-point improvement over\nthe best N-gram models), beating ordinary RNNs trained with BPTT and\napproaching the scores of early LSTM implementations. This work provides\nencouraging evidence that strong results on challenging tasks such as language\nmodelling may be possible using less memory intensive, biologically-plausible\ntraining regimes.\n",
+      "similarity": 0.04995158120428463,
+      "distance": 19.019386291503906,
+      "rank": 40,
+      "hybrid_score": 0.014391447368421052
+    },
+    {
+      "id": "arxiv_15047",
+      "title": "A Neural Network Architecture Combining Gated Recurrent Unit (GRU) and\n  Support Vector Machine (SVM) for Intrusion Detection in Network Traffic Data",
+      "abstract": "  Gated Recurrent Unit (GRU) is a recently-developed variation of the long\nshort-term memory (LSTM) unit, both of which are types of recurrent neural\nnetwork (RNN). Through empirical evidence, both models have been proven to be\neffective in a wide variety of machine learning tasks such as natural language\nprocessing (Wen et al., 2015), speech recognition (Chorowski et al., 2015), and\ntext classification (Yang et al., 2016). Conventionally, like most neural\nnetworks, both of the aforementioned RNN variants employ the Softmax function\nas its final output layer for its prediction, and the cross-entropy function\nfor computing its loss. In this paper, we present an amendment to this norm by\nintroducing linear support vector machine (SVM) as the replacement for Softmax\nin the final output layer of a GRU model. Furthermore, the cross-entropy\nfunction shall be replaced with a margin-based function. While there have been\nsimilar studies (Alalshekmubarak & Smith, 2013; Tang, 2013), this proposal is\nprimarily intended for binary classification on intrusion detection using the\n2013 network traffic data from the honeypot systems of Kyoto University.\nResults show that the GRU-SVM model performs relatively higher than the\nconventional GRU-Softmax model. The proposed model reached a training accuracy\nof ~81.54% and a testing accuracy of ~84.15%, while the latter was able to\nreach a training accuracy of ~63.07% and a testing accuracy of ~70.75%. In\naddition, the juxtaposition of these two final output layers indicate that the\nSVM would outperform Softmax in prediction time - a theoretical implication\nwhich was supported by the actual training and testing time in the study.\n",
+      "similarity": 0.06111134390860807,
+      "distance": 15.363574028015137,
+      "rank": 41,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_28474",
+      "title": "Short-term Demand Forecasting for Online Car-hailing Services using\n  Recurrent Neural Networks",
+      "abstract": "  Short-term traffic flow prediction is one of the crucial issues in\nintelligent transportation system, which is an important part of smart cities.\nAccurate predictions can enable both the drivers and the passengers to make\nbetter decisions about their travel route, departure time and travel origin\nselection, which can be helpful in traffic management. Multiple models and\nalgorithms based on time series prediction and machine learning were applied to\nthis issue and achieved acceptable results. Recently, the availability of\nsufficient data and computational power, motivates us to improve the prediction\naccuracy via deep-learning approaches. Recurrent neural networks have become\none of the most popular methods for time series forecasting, however, due to\nthe variety of these networks, the question that which type is the most\nappropriate one for this task remains unsolved. In this paper, we use three\nkinds of recurrent neural networks including simple RNN units, GRU and LSTM\nneural network to predict short-term traffic flow. The dataset from TAP30\nCorporation is used for building the models and comparing RNNs with several\nwell-known models, such as DEMA, LASSO and XGBoost. The results show that all\nthree types of RNNs outperform the others, however, more simple RNNs such as\nsimple recurrent units and GRU perform work better than LSTM in terms of\naccuracy and training time.\n",
+      "bm25_score": 48.72388350087259,
+      "rank": 42,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_10939",
+      "title": "Phased LSTM: Accelerating Recurrent Network Training for Long or\n  Event-based Sequences",
+      "abstract": "  Recurrent Neural Networks (RNNs) have become the state-of-the-art choice for\nextracting patterns from temporal sequences. However, current RNN models are\nill-suited to process irregularly sampled data triggered by events generated in\ncontinuous time by sensors or other neurons. Such data can occur, for example,\nwhen the input comes from novel event-driven artificial sensors that generate\nsparse, asynchronous streams of events or from multiple conventional sensors\nwith different update intervals. In this work, we introduce the Phased LSTM\nmodel, which extends the LSTM unit by adding a new time gate. This gate is\ncontrolled by a parametrized oscillation with a frequency range that produces\nupdates of the memory cell only during a small percentage of the cycle. Even\nwith the sparse updates imposed by the oscillation, the Phased LSTM network\nachieves faster convergence than regular LSTMs on tasks which require learning\nof long sequences. The model naturally integrates inputs from sensors of\narbitrary sampling rates, thereby opening new areas of investigation for\nprocessing asynchronous sensory events that carry timing information. It also\ngreatly improves the performance of LSTMs in standard RNN applications, and\ndoes so with an order-of-magnitude fewer computes at runtime.\n",
+      "similarity": 0.0596155431500537,
+      "distance": 15.774148941040039,
+      "rank": 43,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_12096",
+      "title": "Parallel Long Short-Term Memory for Multi-stream Classification",
+      "abstract": "  Recently, machine learning methods have provided a broad spectrum of original\nand efficient algorithms based on Deep Neural Networks (DNN) to automatically\npredict an outcome with respect to a sequence of inputs. Recurrent hidden cells\nallow these DNN-based models to manage long-term dependencies such as Recurrent\nNeural Networks (RNN) and Long Short-Term Memory (LSTM). Nevertheless, these\nRNNs process a single input stream in one (LSTM) or two (Bidirectional LSTM)\ndirections. But most of the information available nowadays is from multistreams\nor multimedia documents, and require RNNs to process these information\nsynchronously during the training. This paper presents an original LSTM-based\narchitecture, named Parallel LSTM (PLSTM), that carries out multiple parallel\nsynchronized input sequences in order to predict a common output. The proposed\nPLSTM method could be used for parallel sequence classification purposes. The\nPLSTM approach is evaluated on an automatic telecast genre sequences\nclassification task and compared with different state-of-the-art architectures.\nResults show that the proposed PLSTM method outperforms the baseline n-gram\nmodels as well as the state-of-the-art LSTM approach.\n",
+      "bm25_score": 47.98515259770499,
+      "rank": 44,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_98258",
+      "title": "A Comparative Study of Detecting Anomalies in Time Series Data Using\n  LSTM and TCN Models",
+      "abstract": "  There exist several data-driven approaches that enable us model time series\ndata including traditional regression-based modeling approaches (i.e., ARIMA).\nRecently, deep learning techniques have been introduced and explored in the\ncontext of time series analysis and prediction. A major research question to\nask is the performance of these many variations of deep learning techniques in\npredicting time series data. This paper compares two prominent deep learning\nmodeling techniques. The Recurrent Neural Network (RNN)-based Long Short-Term\nMemory (LSTM) and the convolutional Neural Network (CNN)-based Temporal\nConvolutional Networks (TCN) are compared and their performance and training\ntime are reported. According to our experimental results, both modeling\ntechniques perform comparably having TCN-based models outperform LSTM slightly.\nMoreover, the CNN-based TCN model builds a stable model faster than the\nRNN-based LSTM models.\n",
+      "bm25_score": 47.963613778312855,
+      "rank": 45,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_25332",
+      "title": "Bidirectional Quaternion Long-Short Term Memory Recurrent Neural\n  Networks for Speech Recognition",
+      "abstract": "  Recurrent neural networks (RNN) are at the core of modern automatic speech\nrecognition (ASR) systems. In particular, long-short term memory (LSTM)\nrecurrent neural networks have achieved state-of-the-art results in many speech\nrecognition tasks, due to their efficient representation of long and short term\ndependencies in sequences of inter-dependent features. Nonetheless, internal\ndependencies within the element composing multidimensional features are weakly\nconsidered by traditional real-valued representations. We propose a novel\nquaternion long-short term memory (QLSTM) recurrent neural network that takes\ninto account both the external relations between the features composing a\nsequence, and these internal latent structural dependencies with the quaternion\nalgebra. QLSTMs are compared to LSTMs during a memory copy-task and a realistic\napplication of speech recognition on the Wall Street Journal (WSJ) dataset.\nQLSTM reaches better performances during the two experiments with up to $2.8$\ntimes less learning parameters, leading to a more expressive representation of\nthe information.\n",
+      "similarity": 0.059100075638104925,
+      "distance": 15.920452117919922,
+      "rank": 46,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_44454",
+      "title": "A Comparative Analysis of Forecasting Financial Time Series Using ARIMA,\n  LSTM, and BiLSTM",
+      "abstract": "  Machine and deep learning-based algorithms are the emerging approaches in\naddressing prediction problems in time series. These techniques have been shown\nto produce more accurate results than conventional regression-based modeling.\nIt has been reported that artificial Recurrent Neural Networks (RNN) with\nmemory, such as Long Short-Term Memory (LSTM), are superior compared to\nAutoregressive Integrated Moving Average (ARIMA) with a large margin. The\nLSTM-based models incorporate additional \"gates\" for the purpose of memorizing\nlonger sequences of input data. The major question is that whether the gates\nincorporated in the LSTM architecture already offers a good prediction and\nwhether additional training of data would be necessary to further improve the\nprediction.\n  Bidirectional LSTMs (BiLSTMs) enable additional training by traversing the\ninput data twice (i.e., 1) left-to-right, and 2) right-to-left). The research\nquestion of interest is then whether BiLSTM, with additional training\ncapability, outperforms regular unidirectional LSTM. This paper reports a\nbehavioral analysis and comparison of BiLSTM and LSTM models. The objective is\nto explore to what extend additional layers of training of data would be\nbeneficial to tune the involved parameters. The results show that additional\ntraining of data and thus BiLSTM-based modeling offers better predictions than\nregular LSTM-based models. More specifically, it was observed that BiLSTM\nmodels provide better predictions compared to ARIMA and LSTM models. It was\nalso observed that BiLSTM models reach the equilibrium much slower than\nLSTM-based models.\n",
+      "similarity": 0.059086724628880836,
+      "distance": 15.924275398254395,
+      "rank": 47,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_27129",
+      "title": "Deep Gated Recurrent and Convolutional Network Hybrid Model for\n  Univariate Time Series Classification",
+      "abstract": "  Hybrid LSTM-fully convolutional networks (LSTM-FCN) for time series\nclassification have produced state-of-the-art classification results on\nunivariate time series. We show that replacing the LSTM with a gated recurrent\nunit (GRU) to create a GRU-fully convolutional network hybrid model (GRU-FCN)\ncan offer even better performance on many time series datasets. The proposed\nGRU-FCN model outperforms state-of-the-art classification performance in many\nunivariate and multivariate time series datasets. In addition, since the GRU\nuses a simpler architecture than the LSTM, it has fewer training parameters,\nless training time, and a simpler hardware implementation, compared to the\nLSTM-based models.\n",
+      "similarity": 0.05021830568581356,
+      "distance": 18.913057327270508,
+      "rank": 48,
+      "hybrid_score": 0.013092029264536002
+    },
+    {
+      "id": "arxiv_95080",
+      "title": "Recurrent Neural Networks for Learning Long-term Temporal Dependencies\n  with Reanalysis of Time Scale Representation",
+      "abstract": "  Recurrent neural networks with a gating mechanism such as an LSTM or GRU are\npowerful tools to model sequential data. In the mechanism, a forget gate, which\nwas introduced to control information flow in a hidden state in the RNN, has\nrecently been re-interpreted as a representative of the time scale of the\nstate, i.e., a measure how long the RNN retains information on inputs. On the\nbasis of this interpretation, several parameter initialization methods to\nexploit prior knowledge on temporal dependencies in data have been proposed to\nimprove learnability. However, the interpretation relies on various unrealistic\nassumptions, such as that there are no inputs after a certain time point. In\nthis work, we reconsider this interpretation of the forget gate in a more\nrealistic setting. We first generalize the existing theory on gated RNNs so\nthat we can consider the case where inputs are successively given. We then\nargue that the interpretation of a forget gate as a temporal representation is\nvalid when the gradient of loss with respect to the state decreases\nexponentially as time goes back. We empirically demonstrate that existing RNNs\nsatisfy this gradient condition at the initial training phase on several tasks,\nwhich is in good agreement with previous initialization methods. On the basis\nof this finding, we propose an approach to construct new RNNs that can\nrepresent a longer time scale than conventional models, which will improve the\nlearnability for long-term sequential data. We verify the effectiveness of our\nmethod by experiments with real-world datasets.\n",
+      "similarity": 0.05881550512266393,
+      "distance": 16.0023193359375,
+      "rank": 49,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_13795",
+      "title": "Gated Recurrent Neural Tensor Network",
+      "abstract": "  Recurrent Neural Networks (RNNs), which are a powerful scheme for modeling\ntemporal and sequential data need to capture long-term dependencies on datasets\nand represent them in hidden layers with a powerful model to capture more\ninformation from inputs. For modeling long-term dependencies in a dataset, the\ngating mechanism concept can help RNNs remember and forget previous\ninformation. Representing the hidden layers of an RNN with more expressive\noperations (i.e., tensor products) helps it learn a more complex relationship\nbetween the current input and the previous hidden layer information. These\nideas can generally improve RNN performances. In this paper, we proposed a\nnovel RNN architecture that combine the concepts of gating mechanism and the\ntensor product into a single model. By combining these two concepts into a\nsingle RNN, our proposed models learn long-term dependencies by modeling with\ngating units and obtain more expressive and direct interaction between input\nand hidden layers using a tensor product on 3-dimensional array (tensor) weight\nparameters. We use Long Short Term Memory (LSTM) RNN and Gated Recurrent Unit\n(GRU) RNN and combine them with a tensor product inside their formulations. Our\nproposed RNNs, which are called a Long-Short Term Memory Recurrent Neural\nTensor Network (LSTMRNTN) and Gated Recurrent Unit Recurrent Neural Tensor\nNetwork (GRURNTN), are made by combining the LSTM and GRU RNN models with the\ntensor product. We conducted experiments with our proposed models on word-level\nand character-level language modeling tasks and revealed that our proposed\nmodels significantly improved their performance compared to our baseline\nmodels.\n",
+      "bm25_score": 47.35490458306149,
+      "rank": 50,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_24975",
+      "title": "Recurrent Attention Unit",
+      "abstract": "  Recurrent Neural Network (RNN) has been successfully applied in many sequence\nlearning problems. Such as handwriting recognition, image description, natural\nlanguage processing and video motion analysis. After years of development,\nresearchers have improved the internal structure of the RNN and introduced many\nvariants. Among others, Gated Recurrent Unit (GRU) is one of the most widely\nused RNN model. However, GRU lacks the capability of adaptively paying\nattention to certain regions or locations, so that it may cause information\nredundancy or loss during leaning. In this paper, we propose a RNN model,\ncalled Recurrent Attention Unit (RAU), which seamlessly integrates the\nattention mechanism into the interior of GRU by adding an attention gate. The\nattention gate can enhance GRU's ability to remember long-term memory and help\nmemory cells quickly discard unimportant content. RAU is capable of extracting\ninformation from the sequential data by adaptively selecting a sequence of\nregions or locations and pay more attention to the selected regions during\nlearning. Extensive experiments on image classification, sentiment\nclassification and language modeling show that RAU consistently outperforms GRU\nand other baseline methods.\n",
+      "similarity": 0.058569501850684456,
+      "distance": 16.073732376098633,
+      "rank": 51,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_48103",
+      "title": "Gating creates slow modes and controls phase-space complexity in GRUs\n  and LSTMs",
+      "abstract": "  Recurrent neural networks (RNNs) are powerful dynamical models for data with\ncomplex temporal structure. However, training RNNs has traditionally proved\nchallenging due to exploding or vanishing of gradients. RNN models such as\nLSTMs and GRUs (and their variants) significantly mitigate these issues\nassociated with training by introducing various types of gating units into the\narchitecture. While these gates empirically improve performance, how the\naddition of gates influences the dynamics and trainability of GRUs and LSTMs is\nnot well understood. Here, we take the perspective of studying randomly\ninitialized LSTMs and GRUs as dynamical systems, and ask how the salient\ndynamical properties are shaped by the gates. We leverage tools from random\nmatrix theory and mean-field theory to study the state-to-state Jacobians of\nGRUs and LSTMs. We show that the update gate in the GRU and the forget gate in\nthe LSTM can lead to an accumulation of slow modes in the dynamics. Moreover,\nthe GRU update gate can poise the system at a marginally stable point. The\nreset gate in the GRU and the output and input gates in the LSTM control the\nspectral radius of the Jacobian, and the GRU reset gate also modulates the\ncomplexity of the landscape of fixed-points. Furthermore, for the GRU we obtain\na phase diagram describing the statistical properties of fixed-points. We also\nprovide a preliminary comparison of training performance to the various\ndynamical regimes realized by varying hyperparameters. Looking to the future,\nwe have introduced a powerful set of techniques which can be adapted to a broad\nclass of RNNs, to study the influence of various architectural choices on\ndynamics, and potentially motivate the principled discovery of novel\narchitectures.\n",
+      "similarity": 0.05853966814852199,
+      "distance": 16.082433700561523,
+      "rank": 52,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_79231",
+      "title": "CARRNN: A Continuous Autoregressive Recurrent Neural Network for Deep\n  Representation Learning from Sporadic Temporal Data",
+      "abstract": "  Learning temporal patterns from multivariate longitudinal data is challenging\nespecially in cases when data is sporadic, as often seen in, e.g., healthcare\napplications where the data can suffer from irregularity and asynchronicity as\nthe time between consecutive data points can vary across features and samples,\nhindering the application of existing deep learning models that are constructed\nfor complete, evenly spaced data with fixed sequence lengths. In this paper, a\nnovel deep learning-based model is developed for modeling multiple temporal\nfeatures in sporadic data using an integrated deep learning architecture based\non a recurrent neural network (RNN) unit and a continuous-time autoregressive\n(CAR) model. The proposed model, called CARRNN, uses a generalized\ndiscrete-time autoregressive model that is trainable end-to-end using neural\nnetworks modulated by time lags to describe the changes caused by the\nirregularity and asynchronicity. It is applied to multivariate time-series\nregression tasks using data provided for Alzheimer's disease progression\nmodeling and intensive care unit (ICU) mortality rate prediction, where the\nproposed model based on a gated recurrent unit (GRU) achieves the lowest\nprediction errors among the proposed RNN-based models and state-of-the-art\nmethods using GRUs and long short-term memory (LSTM) networks in their\narchitecture.\n",
+      "bm25_score": 46.83121401384813,
+      "rank": 53,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_96275",
+      "title": "Modeling Irregular Time Series with Continuous Recurrent Units",
+      "abstract": "  Recurrent neural networks (RNNs) are a popular choice for modeling sequential\ndata. Modern RNN architectures assume constant time intervals between\nobservations. However, in many datasets (e.g. medical records) observation\ntimes are irregular and can carry important information. To address this\nchallenge, we propose continuous recurrent units (CRUs) -- a neural\narchitecture that can naturally handle irregular intervals between\nobservations. The CRU assumes a hidden state, which evolves according to a\nlinear stochastic differential equation and is integrated into an\nencoder-decoder framework. The recursive computations of the CRU can be derived\nusing the continuous-discrete Kalman filter and are in closed form. The\nresulting recurrent architecture has temporal continuity between hidden states\nand a gating mechanism that can optimally integrate noisy observations. We\nderive an efficient parameterization scheme for the CRU that leads to a fast\nimplementation (f-CRU). We empirically study the CRU on a number of challenging\ndatasets and find that it can interpolate irregular time-series better than\nmethods based on neural ordinary differential equations.\n",
+      "similarity": 0.0582436801161212,
+      "distance": 16.16924476623535,
+      "rank": 54,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_54658",
+      "title": "Sentiment Analysis Using Simplified Long Short-term Memory Recurrent\n  Neural Networks",
+      "abstract": "  LSTM or Long Short Term Memory Networks is a specific type of Recurrent\nNeural Network (RNN) that is very effective in dealing with long sequence data\nand learning long term dependencies. In this work, we perform sentiment\nanalysis on a GOP Debate Twitter dataset. To speed up training and reduce the\ncomputational cost and time, six different parameter reduced slim versions of\nthe LSTM model (slim LSTM) are proposed. We evaluate two of these models on the\ndataset. The performance of these two LSTM models along with the standard LSTM\nmodel is compared. The effect of Bidirectional LSTM Layers is also studied. The\nwork also consists of a study to choose the best architecture, apart from\nestablishing the best set of hyper parameters for different LSTM Models.\n",
+      "bm25_score": 46.672708581017694,
+      "rank": 55,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_7641",
+      "title": "Learning to Diagnose with LSTM Recurrent Neural Networks",
+      "abstract": "  Clinical medical data, especially in the intensive care unit (ICU), consist\nof multivariate time series of observations. For each patient visit (or\nepisode), sensor data and lab test results are recorded in the patient's\nElectronic Health Record (EHR). While potentially containing a wealth of\ninsights, the data is difficult to mine effectively, owing to varying length,\nirregular sampling and missing data. Recurrent Neural Networks (RNNs),\nparticularly those using Long Short-Term Memory (LSTM) hidden units, are\npowerful and increasingly popular models for learning from sequence data. They\neffectively model varying length sequences and capture long range dependencies.\nWe present the first study to empirically evaluate the ability of LSTMs to\nrecognize patterns in multivariate time series of clinical measurements.\nSpecifically, we consider multilabel classification of diagnoses, training a\nmodel to classify 128 diagnoses given 13 frequently but irregularly sampled\nclinical measurements. First, we establish the effectiveness of a simple LSTM\nnetwork for modeling clinical data. Then we demonstrate a straightforward and\neffective training strategy in which we replicate targets at each sequence\nstep. Trained only on raw time series, our models outperform several strong\nbaselines, including a multilayer perceptron trained on hand-engineered\nfeatures.\n",
+      "bm25_score": 45.753562719999465,
+      "rank": 56,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_6025",
+      "title": "Improved Semantic Representations From Tree-Structured Long Short-Term\n  Memory Networks",
+      "abstract": "  Because of their superior ability to preserve sequence information over time,\nLong Short-Term Memory (LSTM) networks, a type of recurrent neural network with\na more complex computational unit, have obtained strong results on a variety of\nsequence modeling tasks. The only underlying LSTM structure that has been\nexplored so far is a linear chain. However, natural language exhibits syntactic\nproperties that would naturally combine words to phrases. We introduce the\nTree-LSTM, a generalization of LSTMs to tree-structured network topologies.\nTree-LSTMs outperform all existing systems and strong LSTM baselines on two\ntasks: predicting the semantic relatedness of two sentences (SemEval 2014, Task\n1) and sentiment classification (Stanford Sentiment Treebank).\n",
+      "bm25_score": 44.343525676367825,
+      "rank": 57,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_5231",
+      "title": "Learning to Execute",
+      "abstract": "  Recurrent Neural Networks (RNNs) with Long Short-Term Memory units (LSTM) are\nwidely used because they are expressive and are easy to train. Our interest\nlies in empirically evaluating the expressiveness and the learnability of LSTMs\nin the sequence-to-sequence regime by training them to evaluate short computer\nprograms, a domain that has traditionally been seen as too complex for neural\nnetworks. We consider a simple class of programs that can be evaluated with a\nsingle left-to-right pass using constant memory. Our main result is that LSTMs\ncan learn to map the character-level representations of such programs to their\ncorrect outputs. Notably, it was necessary to use curriculum learning, and\nwhile conventional curriculum learning proved ineffective, we developed a new\nvariant of curriculum learning that improved our networks' performance in all\nexperimental conditions. The improved curriculum had a dramatic impact on an\naddition problem, making it possible to train an LSTM to add two 9-digit\nnumbers with 99% accuracy.\n",
+      "similarity": 0.05643816741302101,
+      "distance": 16.718505859375,
+      "rank": 58,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_17936",
+      "title": "Data-Driven Forecasting of High-Dimensional Chaotic Systems with Long\n  Short-Term Memory Networks",
+      "abstract": "  We introduce a data-driven forecasting method for high-dimensional chaotic\nsystems using long short-term memory (LSTM) recurrent neural networks. The\nproposed LSTM neural networks perform inference of high-dimensional dynamical\nsystems in their reduced order space and are shown to be an effective set of\nnonlinear approximators of their attractor. We demonstrate the forecasting\nperformance of the LSTM and compare it with Gaussian processes (GPs) in time\nseries obtained from the Lorenz 96 system, the Kuramoto-Sivashinsky equation\nand a prototype climate model. The LSTM networks outperform the GPs in\nshort-term forecasting accuracy in all applications considered. A hybrid\narchitecture, extending the LSTM with a mean stochastic model (MSM-LSTM), is\nproposed to ensure convergence to the invariant measure. This novel hybrid\nmethod is fully data-driven and extends the forecasting capabilities of LSTM\nnetworks.\n",
+      "bm25_score": 44.195677458610696,
+      "rank": 59,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_76025",
+      "title": "Introducing the Hidden Neural Markov Chain framework",
+      "abstract": "  Nowadays, neural network models achieve state-of-the-art results in many\nareas as computer vision or speech processing. For sequential data, especially\nfor Natural Language Processing (NLP) tasks, Recurrent Neural Networks (RNNs)\nand their extensions, the Long Short Term Memory (LSTM) network and the Gated\nRecurrent Unit (GRU), are among the most used models, having a \"term-to-term\"\nsequence processing. However, if many works create extensions and improvements\nof the RNN, few have focused on developing other ways for sequential data\nprocessing with neural networks in a \"term-to-term\" way. This paper proposes\nthe original Hidden Neural Markov Chain (HNMC) framework, a new family of\nsequential neural models. They are not based on the RNN but on the Hidden\nMarkov Model (HMM), a probabilistic graphical model. This neural extension is\npossible thanks to the recent Entropic Forward-Backward algorithm for HMM\nrestoration. We propose three different models: the classic HNMC, the HNMC2,\nand the HNMC-CN. After describing our models' whole construction, we compare\nthem with classic RNN and Bidirectional RNN (BiRNN) models for some sequence\nlabeling tasks: Chunking, Part-Of-Speech Tagging, and Named Entity Recognition.\nFor every experiment, whatever the architecture or the embedding method used,\none of our proposed models has the best results. It shows this new neural\nsequential framework's potential, which can open the way to new models, and\nmight eventually compete with the prevalent BiLSTM and BiGRU.\n",
+      "similarity": 0.0562159746446534,
+      "distance": 16.788537979125977,
+      "rank": 60,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_7533",
+      "title": "Highway Long Short-Term Memory RNNs for Distant Speech Recognition",
+      "abstract": "  In this paper, we extend the deep long short-term memory (DLSTM) recurrent\nneural networks by introducing gated direct connections between memory cells in\nadjacent layers. These direct links, called highway connections, enable\nunimpeded information flow across different layers and thus alleviate the\ngradient vanishing problem when building deeper LSTMs. We further introduce the\nlatency-controlled bidirectional LSTMs (BLSTMs) which can exploit the whole\nhistory while keeping the latency under control. Efficient algorithms are\nproposed to train these novel networks using both frame and sequence\ndiscriminative criteria. Experiments on the AMI distant speech recognition\n(DSR) task indicate that we can train deeper LSTMs and achieve better\nimprovement from sequence training with highway LSTMs (HLSTMs). Our novel model\nobtains $43.9/47.7\\%$ WER on AMI (SDM) dev and eval sets, outperforming all\nprevious works. It beats the strong DNN and DLSTM baselines with $15.7\\%$ and\n$5.3\\%$ relative improvement respectively.\n",
+      "bm25_score": 44.03835391587737,
+      "rank": 61,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_18440",
+      "title": "From Nodes to Networks: Evolving Recurrent Neural Networks",
+      "abstract": "  Gated recurrent networks such as those composed of Long Short-Term Memory\n(LSTM) nodes have recently been used to improve state of the art in many\nsequential processing tasks such as speech recognition and machine translation.\nHowever, the basic structure of the LSTM node is essentially the same as when\nit was first conceived 25 years ago. Recently, evolutionary and reinforcement\nlearning mechanisms have been employed to create new variations of this\nstructure. This paper proposes a new method, evolution of a tree-based encoding\nof the gated memory nodes, and shows that it makes it possible to explore new\nvariations more effectively than other methods. The method discovers nodes with\nmultiple recurrent paths and multiple memory cells, which lead to significant\nimprovement in the standard language modeling benchmark task. The paper also\nshows how the search process can be speeded up by training an LSTM network to\nestimate performance of candidate structures, and by encouraging exploration of\nnovel solutions. Thus, evolutionary design of complex neural network structures\npromises to improve performance of deep learning architectures beyond human\nability to do so.\n",
+      "bm25_score": 43.99177034823033,
+      "rank": 62,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_6099",
+      "title": "Single stream parallelization of generalized LSTM-like RNNs on a GPU",
+      "abstract": "  Recurrent neural networks (RNNs) have shown outstanding performance on\nprocessing sequence data. However, they suffer from long training time, which\ndemands parallel implementations of the training procedure. Parallelization of\nthe training algorithms for RNNs are very challenging because internal\nrecurrent paths form dependencies between two different time frames. In this\npaper, we first propose a generalized graph-based RNN structure that covers the\nmost popular long short-term memory (LSTM) network. Then, we present a\nparallelization approach that automatically explores parallelisms of arbitrary\nRNNs by analyzing the graph structure. The experimental results show that the\nproposed approach shows great speed-up even with a single training stream, and\nfurther accelerates the training when combined with multiple parallel training\nstreams.\n",
+      "bm25_score": 43.55267956180683,
+      "rank": 63,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_27077",
+      "title": "E-RNN: Design Optimization for Efficient Recurrent Neural Networks in\n  FPGAs",
+      "abstract": "  Recurrent Neural Networks (RNNs) are becoming increasingly important for time\nseries-related applications which require efficient and real-time\nimplementations. The two major types are Long Short-Term Memory (LSTM) and\nGated Recurrent Unit (GRU) networks. It is a challenging task to have\nreal-time, efficient, and accurate hardware RNN implementations because of the\nhigh sensitivity to imprecision accumulation and the requirement of special\nactivation function implementations.\n  A key limitation of the prior works is the lack of a systematic design\noptimization framework of RNN model and hardware implementations, especially\nwhen the block size (or compression ratio) should be jointly optimized with RNN\ntype, layer size, etc. In this paper, we adopt the block-circulant matrix-based\nframework, and present the Efficient RNN (E-RNN) framework for FPGA\nimplementations of the Automatic Speech Recognition (ASR) application. The\noverall goal is to improve performance/energy efficiency under accuracy\nrequirement. We use the alternating direction method of multipliers (ADMM)\ntechnique for more accurate block-circulant training, and present two design\nexplorations providing guidance on block size and reducing RNN training trials.\nBased on the two observations, we decompose E-RNN in two phases: Phase I on\ndetermining RNN model to reduce computation and storage subject to accuracy\nrequirement, and Phase II on hardware implementations given RNN model,\nincluding processing element design/optimization, quantization, activation\nimplementation, etc. Experimental results on actual FPGA deployments show that\nE-RNN achieves a maximum energy efficiency improvement of 37.4$\\times$ compared\nwith ESE, and more than 2$\\times$ compared with C-LSTM, under the same\naccuracy.\n",
+      "similarity": 0.05541290694751919,
+      "distance": 17.046337127685547,
+      "rank": 64,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_19623",
+      "title": "Long Short-Term Memory as a Dynamically Computed Element-wise Weighted\n  Sum",
+      "abstract": "  LSTMs were introduced to combat vanishing gradients in simple RNNs by\naugmenting them with gated additive recurrent connections. We present an\nalternative view to explain the success of LSTMs: the gates themselves are\nversatile recurrent models that provide more representational power than\npreviously appreciated. We do this by decoupling the LSTM's gates from the\nembedded simple RNN, producing a new class of RNNs where the recurrence\ncomputes an element-wise weighted sum of context-independent functions of the\ninput. Ablations on a range of problems demonstrate that the gating mechanism\nalone performs as well as an LSTM in most settings, strongly suggesting that\nthe gates are doing much more in practice than just alleviating vanishing\ngradients.\n",
+      "bm25_score": 43.45865728051912,
+      "rank": 65,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_86200",
+      "title": "Dynamical System Parameter Identification using Deep Recurrent Cell\n  Networks",
+      "abstract": "  In this paper, we investigate the parameter identification problem in\ndynamical systems through a deep learning approach. Focusing mainly on\nsecond-order, linear time-invariant dynamical systems, the topic of damping\nfactor identification is studied. By utilizing a six-layer deep neural network\nwith different recurrent cells, namely GRUs, LSTMs or BiLSTMs; and by feeding\ninput-output sequence pairs captured from a dynamical system simulator, we\nsearch for an effective deep recurrent architecture in order to resolve damping\nfactor identification problem. Our study results show that, although previously\nnot utilized for this task in the literature, bidirectional gated recurrent\ncells (BiLSTMs) provide better parameter identification results when compared\nto unidirectional gated recurrent memory cells such as GRUs and LSTM. Thus,\nindicating that an input-output sequence pair of finite length, collected from\na dynamical system and when observed anachronistically, may carry information\nin both time directions for prediction of a dynamical systems parameter.\n",
+      "bm25_score": 43.132715632048345,
+      "rank": 66,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_21102",
+      "title": "Complex Gated Recurrent Neural Networks",
+      "abstract": "  Complex numbers have long been favoured for digital signal processing, yet\ncomplex representations rarely appear in deep learning architectures. RNNs,\nwidely used to process time series and sequence information, could greatly\nbenefit from complex representations. We present a novel complex gated\nrecurrent cell, which is a hybrid cell combining complex-valued and\nnorm-preserving state transitions with a gating mechanism. The resulting RNN\nexhibits excellent stability and convergence properties and performs\ncompetitively on the synthetic memory and adding task, as well as on the\nreal-world tasks of human motion prediction.\n",
+      "bm25_score": 43.06114690744536,
+      "rank": 67,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_9963",
+      "title": "Recurrent Memory Array Structures",
+      "abstract": "  The following report introduces ideas augmenting standard Long Short Term\nMemory (LSTM) architecture with multiple memory cells per hidden unit in order\nto improve its generalization capabilities. It considers both deterministic and\nstochastic variants of memory operation. It is shown that the nondeterministic\nArray-LSTM approach improves state-of-the-art performance on character level\ntext prediction achieving 1.402 BPC on enwik8 dataset. Furthermore, this report\nestabilishes baseline neural-based results of 1.12 BPC and 1.19 BPC for enwik9\nand enwik10 datasets respectively.\n",
+      "similarity": 0.05444564641380033,
+      "distance": 17.366941452026367,
+      "rank": 68,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_82930",
+      "title": "Warming-up recurrent neural networks to maximize reachable\n  multi-stability greatly improves learning",
+      "abstract": "  Training recurrent neural networks is known to be difficult when time\ndependencies become long. Consequently, training standard gated cells such as\ngated recurrent units and long-short term memory on benchmarks where long-term\nmemory is required remains an arduous task. In this work, we propose a general\nway to initialize any recurrent network connectivity through a process called\n\"warm-up\" to improve its capability to learn arbitrarily long time\ndependencies. This initialization process is designed to maximize network\nreachable multi-stability, i.e. the number of attractors within the network\nthat can be reached through relevant input trajectories. Warming-up is\nperformed before training, using stochastic gradient descent on a specifically\ndesigned loss. We show that warming-up greatly improves recurrent neural\nnetwork performance on long-term memory benchmarks for multiple recurrent cell\ntypes, but can sometimes impede precision. We therefore introduce a parallel\nrecurrent network structure with partial warm-up that is shown to greatly\nimprove learning on long time-series while maintaining high levels of\nprecision. This approach provides a general framework for improving learning\nabilities of any recurrent cell type when long-term memory is required.\n",
+      "bm25_score": 42.972399917813,
+      "rank": 69,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_63685",
+      "title": "Quantum Long Short-Term Memory",
+      "abstract": "  Long short-term memory (LSTM) is a kind of recurrent neural networks (RNN)\nfor sequence and temporal dependency data modeling and its effectiveness has\nbeen extensively established. In this work, we propose a hybrid\nquantum-classical model of LSTM, which we dub QLSTM. We demonstrate that the\nproposed model successfully learns several kinds of temporal data. In\nparticular, we show that for certain testing cases, this quantum version of\nLSTM converges faster, or equivalently, reaches a better accuracy, than its\nclassical counterpart. Due to the variational nature of our approach, the\nrequirements on qubit counts and circuit depth are eased, and our work thus\npaves the way toward implementing machine learning algorithms for sequence\nmodeling on noisy intermediate-scale quantum (NISQ) devices.\n",
+      "bm25_score": 42.967172660222616,
+      "rank": 70,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_3840",
+      "title": "Dropout improves Recurrent Neural Networks for Handwriting Recognition",
+      "abstract": "  Recurrent neural networks (RNNs) with Long Short-Term memory cells currently\nhold the best known results in unconstrained handwriting recognition. We show\nthat their performance can be greatly improved using dropout - a recently\nproposed regularization method for deep architectures. While previous works\nshowed that dropout gave superior performance in the context of convolutional\nnetworks, it had never been applied to RNNs. In our approach, dropout is\ncarefully used in the network so that it does not affect the recurrent\nconnections, hence the power of RNNs in modeling sequence is preserved.\nExtensive experiments on a broad range of handwritten databases confirm the\neffectiveness of dropout on deep architectures even when the network mainly\nconsists of recurrent and shared connections.\n",
+      "bm25_score": 42.92064686457037,
+      "rank": 71,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_56698",
+      "title": "Learning Long-Term Dependencies in Irregularly-Sampled Time Series",
+      "abstract": "  Recurrent neural networks (RNNs) with continuous-time hidden states are a\nnatural fit for modeling irregularly-sampled time series. These models,\nhowever, face difficulties when the input data possess long-term dependencies.\nWe prove that similar to standard RNNs, the underlying reason for this issue is\nthe vanishing or exploding of the gradient during training. This phenomenon is\nexpressed by the ordinary differential equation (ODE) representation of the\nhidden state, regardless of the ODE solver's choice. We provide a solution by\ndesigning a new algorithm based on the long short-term memory (LSTM) that\nseparates its memory from its time-continuous state. This way, we encode a\ncontinuous-time dynamical flow within the RNN, allowing it to respond to inputs\narriving at arbitrary time-lags while ensuring a constant error propagation\nthrough the memory path. We call these RNN models ODE-LSTMs. We experimentally\nshow that ODE-LSTMs outperform advanced RNN-based counterparts on non-uniformly\nsampled data with long-term dependencies. All code and data is available at\nhttps://github.com/mlech26l/ode-lstms.\n",
+      "similarity": 0.05405044858363037,
+      "distance": 17.50123405456543,
+      "rank": 72,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_85169",
+      "title": "Structured in Space, Randomized in Time: Leveraging Dropout in RNNs for\n  Efficient Training",
+      "abstract": "  Recurrent Neural Networks (RNNs), more specifically their Long Short-Term\nMemory (LSTM) variants, have been widely used as a deep learning tool for\ntackling sequence-based learning tasks in text and speech. Training of such\nLSTM applications is computationally intensive due to the recurrent nature of\nhidden state computation that repeats for each time step. While sparsity in\nDeep Neural Nets has been widely seen as an opportunity for reducing\ncomputation time in both training and inference phases, the usage of non-ReLU\nactivation in LSTM RNNs renders the opportunities for such dynamic sparsity\nassociated with neuron activation and gradient values to be limited or\nnon-existent. In this work, we identify dropout induced sparsity for LSTMs as a\nsuitable mode of computation reduction. Dropout is a widely used regularization\nmechanism, which randomly drops computed neuron values during each iteration of\ntraining. We propose to structure dropout patterns, by dropping out the same\nset of physical neurons within a batch, resulting in column (row) level hidden\nstate sparsity, which are well amenable to computation reduction at run-time in\ngeneral-purpose SIMD hardware as well as systolic arrays. We conduct our\nexperiments for three representative NLP tasks: language modelling on the PTB\ndataset, OpenNMT based machine translation using the IWSLT De-En and En-Vi\ndatasets, and named entity recognition sequence labelling using the CoNLL-2003\nshared task. We demonstrate that our proposed approach can be used to translate\ndropout-based computation reduction into reduced training time, with\nimprovement ranging from 1.23x to 1.64x, without sacrificing the target metric.\n",
+      "similarity": 0.05392415455265326,
+      "distance": 17.544565200805664,
+      "rank": 73,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_12368",
+      "title": "The Statistical Recurrent Unit",
+      "abstract": "  Sophisticated gated recurrent neural network architectures like LSTMs and\nGRUs have been shown to be highly effective in a myriad of applications. We\ndevelop an un-gated unit, the statistical recurrent unit (SRU), that is able to\nlearn long term dependencies in data by only keeping moving averages of\nstatistics. The SRU's architecture is simple, un-gated, and contains a\ncomparable number of parameters to LSTMs; yet, SRUs perform favorably to more\nsophisticated LSTM and GRU alternatives, often outperforming one or both in\nvarious tasks. We show the efficacy of SRUs as compared to LSTMs and GRUs in an\nunbiased manner by optimizing respective architectures' hyperparameters in a\nBayesian optimization scheme for both synthetic and real-world tasks.\n",
+      "bm25_score": 42.611163744212234,
+      "rank": 74,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_106314",
+      "title": "Deep transfer learning for system identification using long short-term\n  memory neural networks",
+      "abstract": "  Recurrent neural networks (RNNs) have many advantages over more traditional\nsystem identification techniques. They may be applied to linear and nonlinear\nsystems, and they require fewer modeling assumptions. However, these neural\nnetwork models may also need larger amounts of data to learn and generalize.\nFurthermore, neural networks training is a time-consuming process. Hence,\nbuilding upon long-short term memory neural networks (LSTM), this paper\nproposes using two types of deep transfer learning, namely parameter\nfine-tuning and freezing, to reduce the data and computation requirements for\nsystem identification. We apply these techniques to identify two dynamical\nsystems, namely a second-order linear system and a Wiener-Hammerstein nonlinear\nsystem. Results show that compared with direct learning, our method accelerates\nlearning by 10% to 50%, which also saves data and computing resources.\n",
+      "similarity": 0.05360003582277785,
+      "distance": 17.65670394897461,
+      "rank": 75,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_26841",
+      "title": "A Hybrid Distribution Feeder Long-Term Load Forecasting Method Based on\n  Sequence Prediction",
+      "abstract": "  Distribution feeder long-term load forecast (LTLF) is a critical task many\nelectric utility companies perform on an annual basis. The goal of this task is\nto forecast the annual load of distribution feeders. The previous top-down and\nbottom-up LTLF methods are unable to incorporate different levels of\ninformation. This paper proposes a hybrid modeling method using sequence\nprediction for this classic and important task. The proposed method can\nseamlessly integrate top-down, bottom-up and sequential information hidden in\nmulti-year data. Two advanced sequence prediction models Long Short-Term Memory\n(LSTM) and Gated Recurrent Unit (GRU) networks are investigated in this paper.\nThey successfully solve the vanishing and exploding gradient problems a\nstandard recurrent neural network has. This paper firstly explains the theories\nof LSTM and GRU networks and then discusses the steps of feature selection,\nfeature engineering and model implementation in detail. In the end, a\nreal-world application example for a large urban grid in West Canada is\nprovided. LSTM and GRU networks under different sequential configurations and\ntraditional models including bottom-up, ARIMA and feed-forward neural network\nare all implemented and compared in detail. The proposed method demonstrates\nsuperior performance and great practicality.\n",
+      "bm25_score": 42.529653802111106,
+      "rank": 76,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_30921",
+      "title": "Neural Speed Reading with Structural-Jump-LSTM",
+      "abstract": "  Recurrent neural networks (RNNs) can model natural language by sequentially\n'reading' input tokens and outputting a distributed representation of each\ntoken. Due to the sequential nature of RNNs, inference time is linearly\ndependent on the input length, and all inputs are read regardless of their\nimportance. Efforts to speed up this inference, known as 'neural speed\nreading', either ignore or skim over part of the input. We present\nStructural-Jump-LSTM: the first neural speed reading model to both skip and\njump text during inference. The model consists of a standard LSTM and two\nagents: one capable of skipping single words when reading, and one capable of\nexploiting punctuation structure (sub-sentence separators (,:), sentence end\nsymbols (.!?), or end of text markers) to jump ahead after reading a word. A\ncomprehensive experimental evaluation of our model against all five\nstate-of-the-art neural reading models shows that Structural-Jump-LSTM achieves\nthe best overall floating point operations (FLOP) reduction (hence is faster),\nwhile keeping the same accuracy or even improving it compared to a vanilla LSTM\nthat reads the whole text.\n",
+      "similarity": 0.053319643271930096,
+      "distance": 17.75481414794922,
+      "rank": 77,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_15095",
+      "title": "Parallelizing Linear Recurrent Neural Nets Over Sequence Length",
+      "abstract": "  Recurrent neural networks (RNNs) are widely used to model sequential data but\ntheir non-linear dependencies between sequence elements prevent parallelizing\ntraining over sequence length. We show the training of RNNs with only linear\nsequential dependencies can be parallelized over the sequence length using the\nparallel scan algorithm, leading to rapid training on long sequences even with\nsmall minibatch size. We develop a parallel linear recurrence CUDA kernel and\nshow that it can be applied to immediately speed up training and inference of\nseveral state of the art RNN architectures by up to 9x. We abstract recent work\non linear RNNs into a new framework of linear surrogate RNNs and develop a\nlinear surrogate model for the long short-term memory unit, the GILR-LSTM, that\nutilizes parallel linear recurrence. We extend sequence learning to new\nextremely long sequence regimes that were previously out of reach by\nsuccessfully training a GILR-LSTM on a synthetic sequence classification task\nwith a one million timestep dependency.\n",
+      "bm25_score": 42.50360347702723,
+      "rank": 78,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_23358",
+      "title": "Classifying Process Instances Using Recurrent Neural Networks",
+      "abstract": "  Process Mining consists of techniques where logs created by operative systems\nare transformed into process models. In process mining tools it is often\ndesired to be able to classify ongoing process instances, e.g., to predict how\nlong the process will still require to complete, or to classify process\ninstances to different classes based only on the activities that have occurred\nin the process instance thus far. Recurrent neural networks and its subclasses,\nsuch as Gated Recurrent Unit (GRU) and Long Short-Term Memory (LSTM), have been\ndemonstrated to be able to learn relevant temporal features for subsequent\nclassification tasks. In this paper we apply recurrent neural networks to\nclassifying process instances. The proposed model is trained in a supervised\nfashion using labeled process instances extracted from event log traces. This\nis the first time we know of GRU having been used in classifying business\nprocess instances. Our main experimental results shows that GRU outperforms\nLSTM remarkably in training time while giving almost identical accuracies to\nLSTM models. Additional contributions of our paper are improving the\nclassification model training time by filtering infrequent activities, which is\na technique commonly used, e.g., in Natural Language Processing (NLP).\n",
+      "bm25_score": 42.355147596650326,
+      "rank": 79,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_25704",
+      "title": "Multi-cell LSTM Based Neural Language Model",
+      "abstract": "  Language models, being at the heart of many NLP problems, are always of great\ninterest to researchers. Neural language models come with the advantage of\ndistributed representations and long range contexts. With its particular\ndynamics that allow the cycling of information within the network, `Recurrent\nneural network' (RNN) becomes an ideal paradigm for neural language modeling.\nLong Short-Term Memory (LSTM) architecture solves the inadequacies of the\nstandard RNN in modeling long-range contexts. In spite of a plethora of RNN\nvariants, possibility to add multiple memory cells in LSTM nodes was seldom\nexplored. Here we propose a multi-cell node architecture for LSTMs and study\nits applicability for neural language modeling. The proposed multi-cell LSTM\nlanguage models outperform the state-of-the-art results on well-known Penn\nTreebank (PTB) setup.\n",
+      "similarity": 0.053262626416551107,
+      "distance": 17.774890899658203,
+      "rank": 80,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_13349",
+      "title": "A Long Short-Term Memory Recurrent Neural Network Framework for Network\n  Traffic Matrix Prediction",
+      "abstract": "  Network Traffic Matrix (TM) prediction is defined as the problem of\nestimating future network traffic from the previous and achieved network\ntraffic data. It is widely used in network planning, resource management and\nnetwork security. Long Short-Term Memory (LSTM) is a specific recurrent neural\nnetwork (RNN) architecture that is well-suited to learn from experience to\nclassify, process and predict time series with time lags of unknown size. LSTMs\nhave been shown to model temporal sequences and their long-range dependencies\nmore accurately than conventional RNNs. In this paper, we propose a LSTM RNN\nframework for predicting short and long term Traffic Matrix (TM) in large\nnetworks. By validating our framework on real-world data from GEANT network, we\nshow that our LSTM models converge quickly and give state of the art TM\nprediction performance for relatively small sized models.\n",
+      "bm25_score": 42.3328666491697,
+      "rank": 81,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_79709",
+      "title": "Memory Capacity of Neural Turing Machines with Matrix Representation",
+      "abstract": "  It is well known that recurrent neural networks (RNNs) faced limitations in\nlearning long-term dependencies that have been addressed by memory structures\nin long short-term memory (LSTM) networks. Matrix neural networks feature\nmatrix representation which inherently preserves the spatial structure of data\nand has the potential to provide better memory structures when compared to\ncanonical neural networks that use vector representation. Neural Turing\nmachines (NTMs) are novel RNNs that implement notion of programmable computers\nwith neural network controllers to feature algorithms that have copying,\nsorting, and associative recall tasks. In this paper, we study the augmentation\nof memory capacity with a matrix representation of RNNs and NTMs (MatNTMs). We\ninvestigate if matrix representation has a better memory capacity than the\nvector representations in conventional neural networks. We use a probabilistic\nmodel of the memory capacity using Fisher information and investigate how the\nmemory capacity for matrix representation networks are limited under various\nconstraints, and in general, without any constraints. In the case of memory\ncapacity without any constraints, we found that the upper bound on memory\ncapacity to be $N^2$ for an $N\\times N$ state matrix. The results from our\nexperiments using synthetic algorithmic tasks show that MatNTMs have a better\nlearning capacity when compared to its counterparts.\n",
+      "similarity": 0.05298398741371588,
+      "distance": 17.873626708984375,
+      "rank": 82,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_80189",
+      "title": "Aedes-AI: Neural Network Models of Mosquito Abundance",
+      "abstract": "  We present artificial neural networks as a feasible replacement for a\nmechanistic model of mosquito abundance. We develop a feed-forward neural\nnetwork, a long short-term memory recurrent neural network, and a gated\nrecurrent unit network. We evaluate the networks in their ability to replicate\nthe spatiotemporal features of mosquito populations predicted by the\nmechanistic model, and discuss how augmenting the training data with time\nseries that emphasize specific dynamical behaviors affects model performance.\nWe conclude with an outlook on how such equation-free models may facilitate\nvector control or the estimation of disease risk at arbitrary spatial scales.\n",
+      "bm25_score": 42.19388935507386,
+      "rank": 83,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_19187",
+      "title": "Fast Weight Long Short-Term Memory",
+      "abstract": "  Associative memory using fast weights is a short-term memory mechanism that\nsubstantially improves the memory capacity and time scale of recurrent neural\nnetworks (RNNs). As recent studies introduced fast weights only to regular\nRNNs, it is unknown whether fast weight memory is beneficial to gated RNNs. In\nthis work, we report a significant synergy between long short-term memory\n(LSTM) networks and fast weight associative memories. We show that this\ncombination, in learning associative retrieval tasks, results in much faster\ntraining and lower test error, a performance boost most prominent at high\nmemory task difficulties.\n",
+      "bm25_score": 42.00630377448016,
+      "rank": 84,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_102313",
+      "title": "Vau da muntanialas: Energy-efficient multi-die scalable acceleration of\n  RNN inference",
+      "abstract": "  Recurrent neural networks such as Long Short-Term Memories (LSTMs) learn\ntemporal dependencies by keeping an internal state, making them ideal for\ntime-series problems such as speech recognition. However, the output-to-input\nfeedback creates distinctive memory bandwidth and scalability challenges in\ndesigning accelerators for RNNs. We present Muntaniala, an RNN accelerator\narchitecture for LSTM inference with a silicon-measured energy-efficiency of\n3.25$TOP/s/W$ and performance of 30.53$GOP/s$ in UMC 65 $nm$ technology. The\nscalable design of Muntaniala allows running large RNN models by combining\nmultiple tiles in a systolic array. We keep all parameters stationary on every\ndie in the array, drastically reducing the I/O communication to only loading\nnew features and sharing partial results with other dies. For quantifying the\noverall system power, including I/O power, we built Vau da Muntanialas, to the\nbest of our knowledge, the first demonstration of a systolic multi-chip-on-PCB\narray of RNN accelerator. Our multi-die prototype performs LSTM inference with\n192 hidden states in 330$\\mu s$ with a total system power of 9.0$mW$ at 10$MHz$\nconsuming 2.95$\\mu J$. Targeting the 8/16-bit quantization implemented in\nMuntaniala, we show a phoneme error rate (PER) drop of approximately 3% with\nrespect to floating-point (FP) on a 3L-384NH-123NI LSTM network on the TIMIT\ndataset.\n",
+      "similarity": 0.05256548076308016,
+      "distance": 18.02389144897461,
+      "rank": 85,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_35304",
+      "title": "On the Computational Power of RNNs",
+      "abstract": "  Recent neural network architectures such as the basic recurrent neural\nnetwork (RNN) and Gated Recurrent Unit (GRU) have gained prominence as\nend-to-end learning architectures for natural language processing tasks. But\nwhat is the computational power of such systems? We prove that finite precision\nRNNs with one hidden layer and ReLU activation and finite precision GRUs are\nexactly as computationally powerful as deterministic finite automata. Allowing\narbitrary precision, we prove that RNNs with one hidden layer and ReLU\nactivation are at least as computationally powerful as pushdown automata. If we\nalso allow infinite precision, infinite edge weights, and nonlinear output\nactivation functions, we prove that GRUs are at least as computationally\npowerful as pushdown automata. All results are shown constructively.\n",
+      "bm25_score": 41.85589755323728,
+      "rank": 86,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_90318",
+      "title": "Applications of Recurrent Neural Network for Biometric Authentication &\n  Anomaly Detection",
+      "abstract": "  Recurrent Neural Networks are powerful machine learning frameworks that allow\nfor data to be saved and referenced in a temporal sequence. This opens many new\npossibilities in fields such as handwriting analysis and speech recognition.\nThis paper seeks to explore current research being conducted on RNNs in four\nvery important areas, being biometric authentication, expression recognition,\nanomaly detection, and applications to aircraft. This paper reviews the\nmethodologies, purpose, results, and the benefits and drawbacks of each\nproposed method below. These various methodologies all focus on how they can\nleverage distinct RNN architectures such as the popular Long Short-Term Memory\n(LSTM) RNN or a Deep-Residual RNN. This paper also examines which frameworks\nwork best in certain situations, and the advantages and disadvantages of each\npro-posed model.\n",
+      "similarity": 0.05251327285070765,
+      "distance": 18.042804718017578,
+      "rank": 87,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_12793",
+      "title": "Position-based Content Attention for Time Series Forecasting with\n  Sequence-to-sequence RNNs",
+      "abstract": "  We propose here an extended attention model for sequence-to-sequence\nrecurrent neural networks (RNNs) designed to capture (pseudo-)periods in time\nseries. This extended attention model can be deployed on top of any RNN and is\nshown to yield state-of-the-art performance for time series forecasting on\nseveral univariate and multivariate time series.\n",
+      "similarity": 0.052277821651071706,
+      "distance": 18.128570556640625,
+      "rank": 88,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_92559",
+      "title": "Long Expressive Memory for Sequence Modeling",
+      "abstract": "  We propose a novel method called Long Expressive Memory (LEM) for learning\nlong-term sequential dependencies. LEM is gradient-based, it can efficiently\nprocess sequential tasks with very long-term dependencies, and it is\nsufficiently expressive to be able to learn complicated input-output maps. To\nderive LEM, we consider a system of multiscale ordinary differential equations,\nas well as a suitable time-discretization of this system. For LEM, we derive\nrigorous bounds to show the mitigation of the exploding and vanishing gradients\nproblem, a well-known challenge for gradient-based recurrent sequential\nlearning methods. We also prove that LEM can approximate a large class of\ndynamical systems to high accuracy. Our empirical results, ranging from image\nand time-series classification through dynamical systems prediction to speech\nrecognition and language modeling, demonstrate that LEM outperforms\nstate-of-the-art recurrent neural networks, gated recurrent units, and long\nshort-term memory models.\n",
+      "bm25_score": 41.60333145356961,
+      "rank": 89,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_4172",
+      "title": "A Clockwork RNN",
+      "abstract": "  Sequence prediction and classification are ubiquitous and challenging\nproblems in machine learning that can require identifying complex dependencies\nbetween temporally distant inputs. Recurrent Neural Networks (RNNs) have the\nability, in theory, to cope with these temporal dependencies by virtue of the\nshort-term memory implemented by their recurrent (feedback) connections.\nHowever, in practice they are difficult to train successfully when the\nlong-term memory is required. This paper introduces a simple, yet powerful\nmodification to the standard RNN architecture, the Clockwork RNN (CW-RNN), in\nwhich the hidden layer is partitioned into separate modules, each processing\ninputs at its own temporal granularity, making computations only at its\nprescribed clock rate. Rather than making the standard RNN models more complex,\nCW-RNN reduces the number of RNN parameters, improves the performance\nsignificantly in the tasks tested, and speeds up the network evaluation. The\nnetwork is demonstrated in preliminary experiments involving two tasks: audio\nsignal generation and TIMIT spoken word classification, where it outperforms\nboth RNN and LSTM networks.\n",
+      "similarity": 0.052166714426720155,
+      "distance": 18.1693115234375,
+      "rank": 90,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_9977",
+      "title": "Recurrent Highway Networks",
+      "abstract": "  Many sequential processing tasks require complex nonlinear transition\nfunctions from one step to the next. However, recurrent neural networks with\n'deep' transition functions remain difficult to train, even when using Long\nShort-Term Memory (LSTM) networks. We introduce a novel theoretical analysis of\nrecurrent networks based on Gersgorin's circle theorem that illuminates several\nmodeling and optimization issues and improves our understanding of the LSTM\ncell. Based on this analysis we propose Recurrent Highway Networks, which\nextend the LSTM architecture to allow step-to-step transition depths larger\nthan one. Several language modeling experiments demonstrate that the proposed\narchitecture results in powerful and efficient models. On the Penn Treebank\ncorpus, solely increasing the transition depth from 1 to 10 improves word-level\nperplexity from 90.6 to 65.4 using the same number of parameters. On the larger\nWikipedia datasets for character prediction (text8 and enwik8), RHNs outperform\nall previous results and achieve an entropy of 1.27 bits per character.\n",
+      "bm25_score": 41.575737403042915,
+      "rank": 91,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_55304",
+      "title": "Achieving Online Regression Performance of LSTMs with Simple RNNs",
+      "abstract": "  Recurrent Neural Networks (RNNs) are widely used for online regression due to\ntheir ability to generalize nonlinear temporal dependencies. As an RNN model,\nLong-Short-Term-Memory Networks (LSTMs) are commonly preferred in practice, as\nthese networks are capable of learning long-term dependencies while avoiding\nthe vanishing gradient problem. However, due to their large number of\nparameters, training LSTMs requires considerably longer training time compared\nto simple RNNs (SRNNs). In this paper, we achieve the online regression\nperformance of LSTMs with SRNNs efficiently. To this end, we introduce a\nfirst-order training algorithm with a linear time complexity in the number of\nparameters. We show that when SRNNs are trained with our algorithm, they\nprovide very similar regression performance with the LSTMs in two to three\ntimes shorter training time. We provide strong theoretical analysis to support\nour experimental results by providing regret bounds on the convergence rate of\nour algorithm. Through an extensive set of experiments, we verify our\ntheoretical work and demonstrate significant performance improvements of our\nalgorithm with respect to LSTMs and the other state-of-the-art learning models.\n",
+      "similarity": 0.05199260285905368,
+      "distance": 18.233505249023438,
+      "rank": 92,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_60092",
+      "title": "Long Short-Term Memory Spiking Networks and Their Applications",
+      "abstract": "  Recent advances in event-based neuromorphic systems have resulted in\nsignificant interest in the use and development of spiking neural networks\n(SNNs). However, the non-differentiable nature of spiking neurons makes SNNs\nincompatible with conventional backpropagation techniques. In spite of the\nsignificant progress made in training conventional deep neural networks (DNNs),\ntraining methods for SNNs still remain relatively poorly understood. In this\npaper, we present a novel framework for training recurrent SNNs. Analogous to\nthe benefits presented by recurrent neural networks (RNNs) in learning time\nseries models within DNNs, we develop SNNs based on long short-term memory\n(LSTM) networks. We show that LSTM spiking networks learn the timing of the\nspikes and temporal dependencies. We also develop a methodology for error\nbackpropagation within LSTM-based SNNs. The developed architecture and method\nfor backpropagation within LSTM-based SNNs enable them to learn long-term\ndependencies with comparable results to conventional LSTMs.\n",
+      "bm25_score": 41.54407733234229,
+      "rank": 93,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_22835",
+      "title": "Development and Evaluation of Recurrent Neural Network based Models for\n  Hourly Traffic Volume and AADT Prediction",
+      "abstract": "  The prediction of high-resolution hourly traffic volumes of a given roadway\nis essential for transportation planning. Traditionally, Automatic Traffic\nRecorders (ATR) are used to collect this hourly volume data. These large\ndatasets are time series data characterized by long-term temporal dependencies\nand missing values. Regarding the temporal dependencies, all roadways are\ncharacterized by seasonal variations that can be weekly, monthly or yearly,\ndepending on the cause of the variation. Regarding the missing data in a\ntime-series sequence, traditional time series forecasting models perform poorly\nunder the influence of seasonal variations. To address this limitation, robust,\nRecurrent Neural Network (RNN) based, multi-step ahead forecasting models are\ndeveloped for time-series in this study. The simple RNN, the Gated Recurrent\nUnit (GRU) and the Long Short-Term Memory (LSTM) units are used to develop the\nmodel and evaluate its performance. Two approaches are used to address the\nmissing value issue: masking and imputation, in conjunction with the RNN\nmodels. Six different imputation algorithms are then used to identify the best\nmodel. The analysis indicates that the LSTM model performs better than simple\nRNN and GRU models, and imputation performs better than masking to predict\nfuture traffic volume. Based on analysis using 92 ATRs, the LSTM-Median model\nis deemed the best model in all scenarios for hourly traffic volume and AADT\nprediction, with an average RMSE of 274 and MAPE of 18.91% for hourly traffic\nvolume prediction and average RMSE of 824 and MAPE of 2.10% for AADT\nprediction.\n",
+      "bm25_score": 41.44249350369145,
+      "rank": 94,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_76079",
+      "title": "Parallelizing Legendre Memory Unit Training",
+      "abstract": "  Recently, a new recurrent neural network (RNN) named the Legendre Memory Unit\n(LMU) was proposed and shown to achieve state-of-the-art performance on several\nbenchmark datasets. Here we leverage the linear time-invariant (LTI) memory\ncomponent of the LMU to construct a simplified variant that can be parallelized\nduring training (and yet executed as an RNN during inference), thus overcoming\na well known limitation of training RNNs on GPUs. We show that this\nreformulation that aids parallelizing, which can be applied generally to any\ndeep network whose recurrent components are linear, makes training up to 200\ntimes faster. Second, to validate its utility, we compare its performance\nagainst the original LMU and a variety of published LSTM and transformer\nnetworks on seven benchmarks, ranging from psMNIST to sentiment analysis to\nmachine translation. We demonstrate that our models exhibit superior\nperformance on all datasets, often using fewer parameters. For instance, our\nLMU sets a new state-of-the-art result on psMNIST, and uses half the parameters\nwhile outperforming DistilBERT and LSTM models on IMDB sentiment analysis.\n",
+      "similarity": 0.05178057452173476,
+      "distance": 18.3122615814209,
+      "rank": 95,
+      "hybrid_score": 0.008620689655172414
+    },
+    {
+      "id": "arxiv_9782",
+      "title": "A Comprehensive Study of Deep Bidirectional LSTM RNNs for Acoustic\n  Modeling in Speech Recognition",
+      "abstract": "  We present a comprehensive study of deep bidirectional long short-term memory\n(LSTM) recurrent neural network (RNN) based acoustic models for automatic\nspeech recognition (ASR). We study the effect of size and depth and train\nmodels of up to 8 layers. We investigate the training aspect and study\ndifferent variants of optimization methods, batching, truncated\nbackpropagation, different regularization techniques such as dropout and $L_2$\nregularization, and different gradient clipping variants.\n  The major part of the experimental analysis was performed on the Quaero\ncorpus. Additional experiments also were performed on the Switchboard corpus.\nOur best LSTM model has a relative improvement in word error rate of over 14\\%\ncompared to our best feed-forward neural network (FFNN) baseline on the Quaero\ntask. On this task, we get our best result with an 8 layer bidirectional LSTM\nand we show that a pretraining scheme with layer-wise construction helps for\ndeep LSTMs.\n  Finally we compare the training calculation time of many of the presented\nexperiments in relation with recognition performance.\n  All the experiments were done with RETURNN, the RWTH extensible training\nframework for universal recurrent neural networks in combination with RASR, the\nRWTH ASR toolkit.\n",
+      "bm25_score": 41.40612248917212,
+      "rank": 96,
+      "hybrid_score": 0.008620689655172414
+    },
+    {
+      "id": "arxiv_28217",
+      "title": "Dynamical Isometry and a Mean Field Theory of LSTMs and GRUs",
+      "abstract": "  Training recurrent neural networks (RNNs) on long sequence tasks is plagued\nwith difficulties arising from the exponential explosion or vanishing of\nsignals as they propagate forward or backward through the network. Many\ntechniques have been proposed to ameliorate these issues, including various\nalgorithmic and architectural modifications. Two of the most successful RNN\narchitectures, the LSTM and the GRU, do exhibit modest improvements over\nvanilla RNN cells, but they still suffer from instabilities when trained on\nvery long sequences. In this work, we develop a mean field theory of signal\npropagation in LSTMs and GRUs that enables us to calculate the time scales for\nsignal propagation as well as the spectral properties of the state-to-state\nJacobians. By optimizing these quantities in terms of the initialization\nhyperparameters, we derive a novel initialization scheme that eliminates or\nreduces training instabilities. We demonstrate the efficacy of our\ninitialization scheme on multiple sequence tasks, on which it enables\nsuccessful training while a standard initialization either fails completely or\nis orders of magnitude slower. We also observe a beneficial effect on\ngeneralization performance using this new initialization.\n",
+      "similarity": 0.051698201023140974,
+      "distance": 18.343032836914062,
+      "rank": 97,
+      "hybrid_score": 0.008547008547008548
+    },
+    {
+      "id": "arxiv_49965",
+      "title": "Predicting Coronal Mass Ejections Using SDO/HMI Vector Magnetic Data\n  Products and Recurrent Neural Networks",
+      "abstract": "  We present two recurrent neural networks (RNNs), one based on gated recurrent\nunits and the other based on long short-term memory, for predicting whether an\nactive region (AR) that produces an M- or X-class flare will also produce a\ncoronal mass ejection (CME). We model data samples in an AR as time series and\nuse the RNNs to capture temporal information of the data samples. Each data\nsample has 18 physical parameters, or features, derived from photospheric\nvector magnetic field data taken by the Helioseismic and Magnetic Imager (HMI)\non board the Solar Dynamics Observatory (SDO). We survey M- and X-class flares\nthat occurred from 2010 May to 2019 May using the Geostationary Operational\nEnvironmental Satellite's X-ray flare catalogs provided by the National Centers\nfor Environmental Information (NCEI), and select those flares with identified\nARs in the NCEI catalogs. In addition, we extract the associations of flares\nand CMEs from the Space Weather Database Of Notifications, Knowledge,\nInformation (DONKI). We use the information gathered above to build the labels\n(positive versus negative) of the data samples at hand. Experimental results\ndemonstrate the superiority of our RNNs over closely related machine learning\nmethods in predicting the labels of the data samples. We also discuss an\nextension of our approach to predict a probabilistic estimate of how likely an\nM- or X-class flare will initiate a CME, with good performance results. To our\nknowledge this is the first time that RNNs have been used for CME prediction.\n",
+      "bm25_score": 41.37832942961774,
+      "rank": 98,
+      "hybrid_score": 0.008547008547008548
+    },
+    {
+      "id": "arxiv_90332",
+      "title": "Prediction of gene expression time series and structural analysis of\n  gene regulatory networks using recurrent neural networks",
+      "abstract": "  Methods for time series prediction and classification of gene regulatory\nnetworks (GRNs) from gene expression data have been treated separately so far.\nThe recent emergence of attention-based recurrent neural networks (RNN) models\nboosted the interpretability of RNN parameters, making them appealing for the\nunderstanding of gene interactions. In this work, we generated synthetic time\nseries gene expression data from a range of archetypal GRNs and we relied on a\ndual attention RNN to predict the gene temporal dynamics. We show that the\nprediction is extremely accurate for GRNs with different architectures. Next,\nwe focused on the attention mechanism of the RNN and, using tools from graph\ntheory, we found that its graph properties allow to hierarchically distinguish\ndifferent architectures of the GRN. We show that the GRNs respond differently\nto the addition of noise in the prediction by the RNN and we relate the noise\nresponse to the analysis of the attention mechanism. In conclusion, this work\nprovides a a way to understand and exploit the attention mechanism of RNN and\nit paves the way to RNN-based methods for time series prediction and inference\nof GRNs from gene expression data.\n",
+      "similarity": 0.05169156456782083,
+      "distance": 18.345516204833984,
+      "rank": 99,
+      "hybrid_score": 0.00847457627118644
+    },
+    {
+      "id": "arxiv_80785",
+      "title": "RotLSTM: Rotating Memories in Recurrent Neural Networks",
+      "abstract": "  Long Short-Term Memory (LSTM) units have the ability to memorise and use\nlong-term dependencies between inputs to generate predictions on time series\ndata. We introduce the concept of modifying the cell state (memory) of LSTMs\nusing rotation matrices parametrised by a new set of trainable weights. This\naddition shows significant increases of performance on some of the tasks from\nthe bAbI dataset.\n",
+      "bm25_score": 41.292162677551765,
+      "rank": 100,
+      "hybrid_score": 0.00847457627118644
+    }
+  ]
+}

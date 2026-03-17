@@ -1,0 +1,861 @@
+{
+  "topic": "transfer learning and domain adaptation",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_77568",
+      "title": "Improving Generalization of Transfer Learning Across Domains Using\n  Spatio-Temporal Features in Autonomous Driving",
+      "abstract": "  Practical learning-based autonomous driving models must be capable of\ngeneralizing learned behaviors from simulated to real domains, and from\ntraining data to unseen domains with unusual image properties. In this paper,\nwe investigate transfer learning methods that achieve robustness to domain\nshifts by taking advantage of the invariance of spatio-temporal features across\ndomains. In this paper, we propose a transfer learning method to improve\ngeneralization across domains via transfer of spatio-temporal features and\nsalient data augmentation. Our model uses a CNN-LSTM network with Inception\nmodules for image feature extraction. Our method runs in two phases: Phase 1\ninvolves training on source domain data, while Phase 2 performs training on\ntarget domain data that has been supplemented by feature maps generated using\nthe Phase 1 model. Our model significantly improves performance in unseen test\ncases for both simulation-to-simulation transfer as well as simulation-to-real\ntransfer by up to +37.3\\% in test accuracy and up to +40.8\\% in steering angle\nprediction, compared to other SOTA methods across multiple datasets.\n",
+      "similarity": 0.04472748327458398,
+      "distance": 21.35761833190918,
+      "rank": 1,
+      "hybrid_score": 0.0277569392348087
+    },
+    {
+      "id": "arxiv_50895",
+      "title": "The Utility of Feature Reuse: Transfer Learning in Data-Starved Regimes",
+      "abstract": "  The use of transfer learning with deep neural networks has increasingly\nbecome widespread for deploying well-tested computer vision systems to newer\ndomains, especially those with limited datasets. We describe a transfer\nlearning use case for a domain with a data-starved regime, having fewer than\n100 labeled target samples. We evaluate the effectiveness of convolutional\nfeature extraction and fine-tuning of overparameterized models with respect to\nthe size of target training data, as well as their generalization performance\non data with covariate shift, or out-of-distribution (OOD) data. Our\nexperiments show that both overparameterization and feature reuse contribute to\nsuccessful application of transfer learning in training image classifiers in\ndata-starved regimes.\n",
+      "similarity": 0.041299647657024374,
+      "distance": 23.213281631469727,
+      "rank": 2,
+      "hybrid_score": 0.027500922849760058
+    },
+    {
+      "id": "arxiv_24952",
+      "title": "Gated Transfer Network for Transfer Learning",
+      "abstract": "  Deep neural networks have led to a series of breakthroughs in computer vision\ngiven sufficient annotated training datasets. For novel tasks with limited\nlabeled data, the prevalent approach is to transfer the knowledge learned in\nthe pre-trained models to the new tasks by fine-tuning. Classic model\nfine-tuning utilizes the fact that well trained neural networks appear to learn\ncross domain features. These features are treated equally during transfer\nlearning. In this paper, we explore the impact of feature selection in model\nfine-tuning by introducing a transfer module, which assigns weights to features\nextracted from pre-trained models. The proposed transfer module proves the\nimportance of feature selection for transferring models from source to target\ndomains. It is shown to significantly improve upon fine-tuning results with\nonly marginal extra computational cost. We also incorporate an auxiliary\nclassifier as an extra regularizer to avoid over-fitting. Finally, we build a\nGated Transfer Network (GTN) based on our transfer module and achieve\nstate-of-the-art results on six different tasks.\n",
+      "similarity": 0.04107931293883806,
+      "distance": 23.34315299987793,
+      "rank": 3,
+      "hybrid_score": 0.02662057044079516
+    },
+    {
+      "id": "arxiv_66779",
+      "title": "Towards Accurate Knowledge Transfer via Target-awareness Representation\n  Disentanglement",
+      "abstract": "  Fine-tuning deep neural networks pre-trained on large scale datasets is one\nof the most practical transfer learning paradigm given limited quantity of\ntraining samples. To obtain better generalization, using the starting point as\nthe reference (SPAR), either through weights or features, has been successfully\napplied to transfer learning as a regularizer. However, due to the domain\ndiscrepancy between the source and target task, there exists obvious risk of\nnegative transfer in a straightforward manner of knowledge preserving. In this\npaper, we propose a novel transfer learning algorithm, introducing the idea of\nTarget-awareness REpresentation Disentanglement (TRED), where the relevant\nknowledge with respect to the target task is disentangled from the original\nsource model and used as a regularizer during fine-tuning the target model.\nSpecifically, we design two alternative methods, maximizing the Maximum Mean\nDiscrepancy (Max-MMD) and minimizing the mutual information (Min-MI), for the\nrepresentation disentanglement. Experiments on various real world datasets show\nthat our method stably improves the standard fine-tuning by more than 2% in\naverage. TRED also outperforms related state-of-the-art transfer learning\nregularizers such as L2-SP, AT, DELTA, and BSS.\n",
+      "similarity": 0.040902436212037215,
+      "distance": 23.448421478271484,
+      "rank": 4,
+      "hybrid_score": 0.025274725274725275
+    },
+    {
+      "id": "arxiv_50887",
+      "title": "Supervised Domain Adaptation using Graph Embedding",
+      "abstract": "  Getting deep convolutional neural networks to perform well requires a large\namount of training data. When the available labelled data is small, it is often\nbeneficial to use transfer learning to leverage a related larger dataset\n(source) in order to improve the performance on the small dataset (target).\nAmong the transfer learning approaches, domain adaptation methods assume that\ndistributions between the two domains are shifted and attempt to realign them.\nIn this paper, we consider the domain adaptation problem from the perspective\nof dimensionality reduction and propose a generic framework based on graph\nembedding. Instead of solving the generalised eigenvalue problem, we formulate\nthe graph-preserving criterion as a loss in the neural network and learn a\ndomain-invariant feature transformation in an end-to-end fashion. We show that\nthe proposed approach leads to a powerful Domain Adaptation framework; a simple\nLDA-inspired instantiation of the framework leads to state-of-the-art\nperformance on two of the most widely used Domain Adaptation benchmarks,\nOffice31 and MNIST to USPS datasets.\n",
+      "similarity": 0.043362492099376565,
+      "distance": 22.061405181884766,
+      "rank": 5,
+      "hybrid_score": 0.024242424242424242
+    },
+    {
+      "id": "arxiv_30302",
+      "title": "To Tune or Not to Tune? Adapting Pretrained Representations to Diverse\n  Tasks",
+      "abstract": "  While most previous work has focused on different pretraining objectives and\narchitectures for transfer learning, we ask how to best adapt the pretrained\nmodel to a given target task. We focus on the two most common forms of\nadaptation, feature extraction (where the pretrained weights are frozen), and\ndirectly fine-tuning the pretrained model. Our empirical results across diverse\nNLP tasks with two state-of-the-art models show that the relative performance\nof fine-tuning vs. feature extraction depends on the similarity of the\npretraining and target tasks. We explore possible explanations for this finding\nand provide a set of adaptation guidelines for the NLP practitioner.\n",
+      "similarity": 0.03999099323943765,
+      "distance": 24.005630493164062,
+      "rank": 6,
+      "hybrid_score": 0.023697302958889763
+    },
+    {
+      "id": "arxiv_28155",
+      "title": "Human-centric Transfer Learning Explanation via Knowledge Graph\n  [Extended Abstract]",
+      "abstract": "  Transfer learning which aims at utilizing knowledge learned from one problem\n(source domain) to solve another different but related problem (target domain)\nhas attracted wide research attentions. However, the current transfer learning\nmethods are mostly uninterpretable, especially to people without ML expertise.\nIn this extended abstract, we brief introduce two knowledge graph (KG) based\nframeworks towards human understandable transfer learning explanation. The\nfirst one explains the transferability of features learned by Convolutional\nNeural Network (CNN) from one domain to another through pre-training and\nfine-tuning, while the second justifies the model of a target domain predicted\nby models from multiple source domains in zero-shot learning (ZSL). Both\nmethods utilize KG and its reasoning capability to provide rich and human\nunderstandable explanations to the transfer procedure.\n",
+      "similarity": 0.04303588641385152,
+      "distance": 22.236421585083008,
+      "rank": 7,
+      "hybrid_score": 0.022058823529411763
+    },
+    {
+      "id": "arxiv_3907",
+      "title": "Adaptive Feature Ranking for Unsupervised Transfer Learning",
+      "abstract": "  Transfer Learning is concerned with the application of knowledge gained from\nsolving a problem to a different but related problem domain. In this paper, we\npropose a method and efficient algorithm for ranking and selecting\nrepresentations from a Restricted Boltzmann Machine trained on a source domain\nto be transferred onto a target domain. Experiments carried out using the\nMNIST, ICDAR and TiCC image datasets show that the proposed adaptive feature\nranking and transfer learning method offers statistically significant\nimprovements on the training of RBMs. Our method is general in that the\nknowledge chosen by the ranking function does not depend on its relation to any\nspecific target domain, and it works with unsupervised learning and\nknowledge-based transfer.\n",
+      "similarity": 0.04221637243632131,
+      "distance": 22.68749237060547,
+      "rank": 8,
+      "hybrid_score": 0.020180180180180182
+    },
+    {
+      "id": "arxiv_32636",
+      "title": "Domain Adversarial Reinforcement Learning for Partial Domain Adaptation",
+      "abstract": "  Partial domain adaptation aims to transfer knowledge from a label-rich source\ndomain to a label-scarce target domain which relaxes the fully shared label\nspace assumption across different domains. In this more general and practical\nscenario, a major challenge is how to select source instances in the shared\nclasses across different domains for positive transfer. To address this issue,\nwe propose a Domain Adversarial Reinforcement Learning (DARL) framework to\nautomatically select source instances in the shared classes for circumventing\nnegative transfer as well as to simultaneously learn transferable features\nbetween domains by reducing the domain shift. Specifically, in this framework,\nwe employ deep Q-learning to learn policies for an agent to make selection\ndecisions by approximating the action-value function. Moreover, domain\nadversarial learning is introduced to learn domain-invariant features for the\nselected source instances by the agent and the target instances, and also to\ndetermine rewards for the agent based on how relevant the selected source\ninstances are to the target domain. Experiments on several benchmark datasets\ndemonstrate that the superior performance of our DARL method over existing\nstate of the arts for partial domain adaptation.\n",
+      "similarity": 0.0409726246899826,
+      "distance": 23.406539916992188,
+      "rank": 9,
+      "hybrid_score": 0.01786786786786787
+    },
+    {
+      "id": "arxiv_14203",
+      "title": "Wasserstein Distance Guided Representation Learning for Domain\n  Adaptation",
+      "abstract": "  Domain adaptation aims at generalizing a high-performance learner on a target\ndomain via utilizing the knowledge distilled from a source domain which has a\ndifferent but related data distribution. One solution to domain adaptation is\nto learn domain invariant feature representations while the learned\nrepresentations should also be discriminative in prediction. To learn such\nrepresentations, domain adaptation frameworks usually include a domain\ninvariant representation learning approach to measure and reduce the domain\ndiscrepancy, as well as a discriminator for classification. Inspired by\nWasserstein GAN, in this paper we propose a novel approach to learn domain\ninvariant feature representations, namely Wasserstein Distance Guided\nRepresentation Learning (WDGRL). WDGRL utilizes a neural network, denoted by\nthe domain critic, to estimate empirical Wasserstein distance between the\nsource and target samples and optimizes the feature extractor network to\nminimize the estimated Wasserstein distance in an adversarial manner. The\ntheoretical advantages of Wasserstein distance for domain adaptation lie in its\ngradient property and promising generalization bound. Empirical studies on\ncommon sentiment and image classification adaptation datasets demonstrate that\nour proposed WDGRL outperforms the state-of-the-art domain invariant\nrepresentation learning approaches.\n",
+      "similarity": 0.04069536882623037,
+      "distance": 23.57282066345215,
+      "rank": 10,
+      "hybrid_score": 0.017825585862466384
+    },
+    {
+      "id": "arxiv_17028",
+      "title": "Optimal Bayesian Transfer Learning",
+      "abstract": "  Transfer learning has recently attracted significant research attention, as\nit simultaneously learns from different source domains, which have plenty of\nlabeled data, and transfers the relevant knowledge to the target domain with\nlimited labeled data to improve the prediction performance. We propose a\nBayesian transfer learning framework where the source and target domains are\nrelated through the joint prior density of the model parameters. The modeling\nof joint prior densities enables better understanding of the \"transferability\"\nbetween domains. We define a joint Wishart density for the precision matrices\nof the Gaussian feature-label distributions in the source and target domains to\nact like a bridge that transfers the useful information of the source domain to\nhelp classification in the target domain by improving the target posteriors.\nUsing several theorems in multivariate statistics, the posteriors and posterior\npredictive densities are derived in closed forms with hypergeometric functions\nof matrix argument, leading to our novel closed-form and fast Optimal Bayesian\nTransfer Learning (OBTL) classifier. Experimental results on both synthetic and\nreal-world benchmark data confirm the superb performance of the OBTL compared\nto the other state-of-the-art transfer learning and domain adaptation methods.\n",
+      "similarity": 0.03970890878360263,
+      "distance": 24.183265686035156,
+      "rank": 11,
+      "hybrid_score": 0.016883024757040503
+    },
+    {
+      "id": "arxiv_13454",
+      "title": "An Out-of-the-box Full-network Embedding for Convolutional Neural\n  Networks",
+      "abstract": "  Transfer learning for feature extraction can be used to exploit deep\nrepresentations in contexts where there is very few training data, where there\nare limited computational resources, or when tuning the hyper-parameters needed\nfor training is not an option. While previous contributions to feature\nextraction propose embeddings based on a single layer of the network, in this\npaper we propose a full-network embedding which successfully integrates\nconvolutional and fully connected features, coming from all layers of a deep\nconvolutional neural network. To do so, the embedding normalizes features in\nthe context of the problem, and discretizes their values to reduce noise and\nregularize the embedding space. Significantly, this also reduces the\ncomputational cost of processing the resultant representations. The proposed\nmethod is shown to outperform single layer embeddings on several image\nclassification tasks, while also being more robust to the choice of the\npre-trained model used for obtaining the initial features. The performance gap\nin classification accuracy between thoroughly tuned solutions and the\nfull-network embedding is also reduced, which makes of the proposed approach a\ncompetitive solution for a large set of applications.\n",
+      "similarity": 0.045170224912031064,
+      "distance": 21.138477325439453,
+      "rank": 12,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_45159",
+      "title": "TX-Ray: Quantifying and Explaining Model-Knowledge Transfer in\n  (Un-)Supervised NLP",
+      "abstract": "  While state-of-the-art NLP explainability (XAI) methods focus on explaining\nper-sample decisions in supervised end or probing tasks, this is insufficient\nto explain and quantify model knowledge transfer during (un-)supervised\ntraining. Thus, for TX-Ray, we modify the established computer vision\nexplainability principle of 'visualizing preferred inputs of neurons' to make\nit usable transfer analysis and NLP. This allows one to analyze, track and\nquantify how self- or supervised NLP models first build knowledge abstractions\nin pretraining (1), and then transfer these abstractions to a new domain (2),\nor adapt them during supervised fine-tuning (3). TX-Ray expresses neurons as\nfeature preference distributions to quantify fine-grained knowledge transfer or\nadaptation and guide human analysis. We find that, similar to Lottery Ticket\nbased pruning, TX-Ray based pruning can improve test set generalization and\nthat it can reveal how early stages of self-supervision automatically learn\nlinguistic abstractions like parts-of-speech.\n",
+      "bm25_score": 35.74308779199421,
+      "rank": 13,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_71478",
+      "title": "Source Data-absent Unsupervised Domain Adaptation through Hypothesis\n  Transfer and Labeling Transfer",
+      "abstract": "  Unsupervised domain adaptation (UDA) aims to transfer knowledge from a\nrelated but different well-labeled source domain to a new unlabeled target\ndomain. Most existing UDA methods require access to the source data, and thus\nare not applicable when the data are confidential and not shareable due to\nprivacy concerns. This paper aims to tackle a realistic setting with only a\nclassification model available trained over, instead of accessing to, the\nsource data. To effectively utilize the source model for adaptation, we propose\na novel approach called Source HypOthesis Transfer (SHOT), which learns the\nfeature extraction module for the target domain by fitting the target data\nfeatures to the frozen source classification module (representing\nclassification hypothesis). Specifically, SHOT exploits both information\nmaximization and self-supervised learning for the feature extraction module\nlearning to ensure the target features are implicitly aligned with the features\nof unseen source data via the same hypothesis. Furthermore, we propose a new\nlabeling transfer strategy, which separates the target data into two splits\nbased on the confidence of predictions (labeling information), and then employ\nsemi-supervised learning to improve the accuracy of less-confident predictions\nin the target domain. We denote labeling transfer as SHOT++ if the predictions\nare obtained by SHOT. Extensive experiments on both digit classification and\nobject recognition tasks show that SHOT and SHOT++ achieve results surpassing\nor comparable to the state-of-the-arts, demonstrating the effectiveness of our\napproaches for various visual domain adaptation problems. Code is available at\n\\url{https://github.com/tim-learn/SHOT-plus}.\n",
+      "bm25_score": 35.28445859042573,
+      "rank": 14,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_25584",
+      "title": "Exploiting Local Feature Patterns for Unsupervised Domain Adaptation",
+      "abstract": "  Unsupervised domain adaptation methods aim to alleviate performance\ndegradation caused by domain-shift by learning domain-invariant\nrepresentations. Existing deep domain adaptation methods focus on holistic\nfeature alignment by matching source and target holistic feature distributions,\nwithout considering local features and their multi-mode statistics. We show\nthat the learned local feature patterns are more generic and transferable and a\nfurther local feature distribution matching enables fine-grained feature\nalignment. In this paper, we present a method for learning domain-invariant\nlocal feature patterns and jointly aligning holistic and local feature\nstatistics. Comparisons to the state-of-the-art unsupervised domain adaptation\nmethods on two popular benchmark datasets demonstrate the superiority of our\napproach and its effectiveness on alleviating negative transfer.\n",
+      "similarity": 0.04428234896252519,
+      "distance": 21.582361221313477,
+      "rank": 15,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_27427",
+      "title": "DART: Domain-Adversarial Residual-Transfer Networks for Unsupervised\n  Cross-Domain Image Classification",
+      "abstract": "  The accuracy of deep learning (e.g., convolutional neural networks) for an\nimage classification task critically relies on the amount of labeled training\ndata. Aiming to solve an image classification task on a new domain that lacks\nlabeled data but gains access to cheaply available unlabeled data, unsupervised\ndomain adaptation is a promising technique to boost the performance without\nincurring extra labeling cost, by assuming images from different domains share\nsome invariant characteristics. In this paper, we propose a new unsupervised\ndomain adaptation method named Domain-Adversarial Residual-Transfer (DART)\nlearning of Deep Neural Networks to tackle cross-domain image classification\ntasks. In contrast to the existing unsupervised domain adaption approaches, the\nproposed DART not only learns domain-invariant features via adversarial\ntraining, but also achieves robust domain-adaptive classification via a\nresidual-transfer strategy, all in an end-to-end training framework. We\nevaluate the performance of the proposed method for cross-domain image\nclassification tasks on several well-known benchmark data sets, in which our\nmethod clearly outperforms the state-of-the-art approaches.\n",
+      "similarity": 0.04398778952229325,
+      "distance": 21.73358154296875,
+      "rank": 16,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_83726",
+      "title": "Neural Supervised Domain Adaptation by Augmenting Pre-trained Models\n  with Random Units",
+      "abstract": "  Neural Transfer Learning (TL) is becoming ubiquitous in Natural Language\nProcessing (NLP), thanks to its high performance on many tasks, especially in\nlow-resourced scenarios. Notably, TL is widely used for neural domain\nadaptation to transfer valuable knowledge from high-resource to low-resource\ndomains. In the standard fine-tuning scheme of TL, a model is initially\npre-trained on a source domain and subsequently fine-tuned on a target domain\nand, therefore, source and target domains are trained using the same\narchitecture. In this paper, we show through interpretation methods that such\nscheme, despite its efficiency, is suffering from a main limitation. Indeed,\nalthough capable of adapting to new domains, pre-trained neurons struggle with\nlearning certain patterns that are specific to the target domain. Moreover, we\nshed light on the hidden negative transfer occurring despite the high\nrelatedness between source and target domains, which may mitigate the final\ngain brought by transfer learning. To address these problems, we propose to\naugment the pre-trained model with normalised, weighted and randomly\ninitialised units that foster a better adaptation while maintaining the\nvaluable source knowledge. We show that our approach exhibits significant\nimprovements to the standard fine-tuning scheme for neural domain adaptation\nfrom the news domain to the social media domain on four NLP tasks:\npart-of-speech tagging, chunking, named entity recognition and morphosyntactic\ntagging.\n",
+      "bm25_score": 33.70083285351232,
+      "rank": 17,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_70177",
+      "title": "An Improved Transfer Model: Randomized Transferable Machine",
+      "abstract": "  Feature-based transfer is one of the most effective methodologies for\ntransfer learning. Existing studies usually assume that the learned new feature\nrepresentation is \\emph{domain-invariant}, and thus train a transfer model\n$\\mathcal{M}$ on the source domain. In this paper, we consider a more realistic\nscenario where the new feature representation is suboptimal and small\ndivergence still exists across domains. We propose a new transfer model called\nRandomized Transferable Machine (RTM) to handle such small divergence of\ndomains. Specifically, we work on the new source and target data learned from\nexisting feature-based transfer methods. The key idea is to enlarge source\ntraining data populations by randomly corrupting the new source data using some\nnoises, and then train a transfer model $\\widetilde{\\mathcal{M}}$ that performs\nwell on all the corrupted source data populations. In principle, the more\ncorruptions are made, the higher the probability of the new target data can be\ncovered by the constructed source data populations, and thus better transfer\nperformance can be achieved by $\\widetilde{\\mathcal{M}}$. An ideal case is with\ninfinite corruptions, which however is infeasible in reality. We develop a\nmarginalized solution that enables to train an $\\widetilde{\\mathcal{M}}$\nwithout conducting any corruption but equivalent to be trained using infinite\nsource noisy data populations. We further propose two instantiations of\n$\\widetilde{\\mathcal{M}}$, which theoretically show the transfer superiority\nover the conventional transfer model $\\mathcal{M}$. More importantly, both\ninstantiations have closed-form solutions, leading to a fast and efficient\ntraining process. Experiments on various real-world transfer tasks show that\nRTM is a promising transfer model.\n",
+      "similarity": 0.043556284639482704,
+      "distance": 21.958799362182617,
+      "rank": 18,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_106356",
+      "title": "Jacobian Norm for Unsupervised Source-Free Domain Adaptation",
+      "abstract": "  Unsupervised Source (data) Free domain adaptation (USFDA) aims to transfer\nknowledge from a well-trained source model to a related but unlabeled target\ndomain. In such a scenario, all conventional adaptation methods that require\nsource data fail. To combat this challenge, existing USFDAs turn to transfer\nknowledge by aligning the target feature to the latent distribution hidden in\nthe source model. However, such information is naturally limited. Thus, the\nalignment in such a scenario is not only difficult but also insufficient, which\ndegrades the target generalization performance. To relieve this dilemma in\ncurrent USFDAs, we are motivated to explore a new perspective to boost their\nperformance. For this purpose and gaining necessary insight, we look back upon\nthe origin of the domain adaptation and first theoretically derive a new-brand\ntarget generalization error bound based on the model smoothness. Then,\nfollowing the theoretical insight, a general and model-smoothness-guided\nJacobian norm (JN) regularizer is designed and imposed on the target domain to\nmitigate this dilemma. Extensive experiments are conducted to validate its\neffectiveness. In its implementation, just with a few lines of codes added to\nthe existing USFDAs, we achieve superior results on various benchmark datasets.\n",
+      "bm25_score": 31.86601041502551,
+      "rank": 19,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_43449",
+      "title": "Feature discriminativity estimation in CNNs for transfer learning",
+      "abstract": "  The purpose of feature extraction on convolutional neural networks is to\nreuse deep representations learnt for a pre-trained model to solve a new,\npotentially unrelated problem. However, raw feature extraction from all layers\nis unfeasible given the massive size of these networks. Recently, a supervised\nmethod using complexity reduction was proposed, resulting in significant\nimprovements in performance for transfer learning tasks. This approach first\ncomputes the discriminative power of features, and then discretises them using\nthresholds computed for the task. In this paper, we analyse the behaviour of\nthese thresholds, with the purpose of finding a methodology for their\nestimation. After a comprehensive study, we find a very strong correlation\nbetween problem size and threshold value, with coefficient of determination\nabove 90%. These results allow us to propose a unified model for threshold\nestimation, with potential application to transfer learning tasks.\n",
+      "similarity": 0.03997838083165476,
+      "distance": 24.013519287109375,
+      "rank": 20,
+      "hybrid_score": 0.014945652173913044
+    },
+    {
+      "id": "arxiv_28290",
+      "title": "On Learning Invariant Representation for Domain Adaptation",
+      "abstract": "  Due to the ability of deep neural nets to learn rich representations, recent\nadvances in unsupervised domain adaptation have focused on learning\ndomain-invariant features that achieve a small error on the source domain. The\nhope is that the learnt representation, together with the hypothesis learnt\nfrom the source domain, can generalize to the target domain. In this paper, we\nfirst construct a simple counterexample showing that, contrary to common\nbelief, the above conditions are not sufficient to guarantee successful domain\nadaptation. In particular, the counterexample exhibits \\emph{conditional\nshift}: the class-conditional distributions of input features change between\nsource and target domains. To give a sufficient condition for domain\nadaptation, we propose a natural and interpretable generalization upper bound\nthat explicitly takes into account the aforementioned shift. Moreover, we shed\nnew light on the problem by proving an information-theoretic lower bound on the\njoint error of \\emph{any} domain adaptation method that attempts to learn\ninvariant representations. Our result characterizes a fundamental tradeoff\nbetween learning invariant representations and achieving small joint error on\nboth domains when the marginal label distributions differ from source to\ntarget. Finally, we conduct experiments on real-world datasets that corroborate\nour theoretical findings. We believe these insights are helpful in guiding the\nfuture design of domain adaptation and representation learning algorithms.\n",
+      "similarity": 0.04331410824759813,
+      "distance": 22.08716583251953,
+      "rank": 21,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_53690",
+      "title": "Domain Adaptive Transfer Attack (DATA)-based Segmentation Networks for\n  Building Extraction from Aerial Images",
+      "abstract": "  Semantic segmentation models based on convolutional neural networks (CNNs)\nhave gained much attention in relation to remote sensing and have achieved\nremarkable performance for the extraction of buildings from high-resolution\naerial images. However, the issue of limited generalization for unseen images\nremains. When there is a domain gap between the training and test datasets,\nCNN-based segmentation models trained by a training dataset fail to segment\nbuildings for the test dataset. In this paper, we propose segmentation networks\nbased on a domain adaptive transfer attack (DATA) scheme for building\nextraction from aerial images. The proposed system combines the domain transfer\nand adversarial attack concepts. Based on the DATA scheme, the distribution of\nthe input images can be shifted to that of the target images while turning\nimages into adversarial examples against a target network. Defending\nadversarial examples adapted to the target domain can overcome the performance\ndegradation due to the domain gap and increase the robustness of the\nsegmentation model. Cross-dataset experiments and the ablation study are\nconducted for the three different datasets: the Inria aerial image labeling\ndataset, the Massachusetts building dataset, and the WHU East Asia dataset.\nCompared to the performance of the segmentation network without the DATA\nscheme, the proposed method shows improvements in the overall IoU. Moreover, it\nis verified that the proposed method outperforms even when compared to feature\nadaptation (FA) and output space adaptation (OSA).\n",
+      "bm25_score": 30.751051762409393,
+      "rank": 22,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_1871",
+      "title": "Information-Theoretical Learning of Discriminative Clusters for\n  Unsupervised Domain Adaptation",
+      "abstract": "  We study the problem of unsupervised domain adaptation, which aims to adapt\nclassifiers trained on a labeled source domain to an unlabeled target domain.\nMany existing approaches first learn domain-invariant features and then\nconstruct classifiers with them. We propose a novel approach that jointly learn\nthe both. Specifically, while the method identifies a feature space where data\nin the source and the target domains are similarly distributed, it also learns\nthe feature space discriminatively, optimizing an information-theoretic metric\nas an proxy to the expected misclassification error on the target domain. We\nshow how this optimization can be effectively carried out with simple\ngradient-based methods and how hyperparameters can be cross-validated without\ndemanding any labeled data from the target domain. Empirical studies on\nbenchmark tasks of object recognition and sentiment analysis validated our\nmodeling assumptions and demonstrated significant improvement of our method\nover competing ones in classification accuracies.\n",
+      "similarity": 0.042991580574937606,
+      "distance": 22.26036834716797,
+      "rank": 23,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_49510",
+      "title": "Do We Really Need to Access the Source Data? Source Hypothesis Transfer\n  for Unsupervised Domain Adaptation",
+      "abstract": "  Unsupervised domain adaptation (UDA) aims to leverage the knowledge learned\nfrom a labeled source dataset to solve similar tasks in a new unlabeled domain.\nPrior UDA methods typically require to access the source data when learning to\nadapt the model, making them risky and inefficient for decentralized private\ndata. This work tackles a practical setting where only a trained source model\nis available and investigates how we can effectively utilize such a model\nwithout source data to solve UDA problems. We propose a simple yet generic\nrepresentation learning framework, named \\emph{Source HypOthesis Transfer}\n(SHOT). SHOT freezes the classifier module (hypothesis) of the source model and\nlearns the target-specific feature extraction module by exploiting both\ninformation maximization and self-supervised pseudo-labeling to implicitly\nalign representations from the target domains to the source hypothesis. To\nverify its versatility, we evaluate SHOT in a variety of adaptation cases\nincluding closed-set, partial-set, and open-set domain adaptation. Experiments\nindicate that SHOT yields state-of-the-art results among multiple domain\nadaptation benchmarks.\n",
+      "bm25_score": 29.986740524661396,
+      "rank": 24,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_10213",
+      "title": "A novel transfer learning method based on common space mapping and\n  weighted domain matching",
+      "abstract": "  In this paper, we propose a novel learning framework for the problem of\ndomain transfer learning. We map the data of two domains to one single common\nspace, and learn a classifier in this common space. Then we adapt the common\nclassifier to the two domains by adding two adaptive functions to it\nrespectively. In the common space, the target domain data points are weighted\nand matched to the target domain in term of distributions. The weighting terms\nof source domain data points and the target domain classification responses are\nalso regularized by the local reconstruction coefficients. The novel transfer\nlearning framework is evaluated over some benchmark cross-domain data sets, and\nit outperforms the existing state-of-the-art transfer learning methods.\n",
+      "similarity": 0.042715900496315864,
+      "distance": 22.410486221313477,
+      "rank": 25,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_27708",
+      "title": "Transfer Representation Learning with TSK Fuzzy System",
+      "abstract": "  Transfer learning can address the learning tasks of unlabeled data in the\ntarget domain by leveraging plenty of labeled data from a different but related\nsource domain. A core issue in transfer learning is to learn a shared feature\nspace in where the distributions of the data from two domains are matched. This\nlearning process can be named as transfer representation learning (TRL). The\nfeature transformation methods are crucial to ensure the success of TRL. The\nmost commonly used feature transformation method in TRL is kernel-based\nnonlinear mapping to the high-dimensional space followed by linear\ndimensionality reduction. But the kernel functions are lack of interpretability\nand are difficult to be selected. To this end, the TSK fuzzy system (TSK-FS) is\ncombined with transfer learning and a more intuitive and interpretable modeling\nmethod, called transfer representation learning with TSK-FS (TRL-TSK-FS) is\nproposed in this paper. Specifically, TRL-TSK-FS realizes TRL from two aspects.\nOn one hand, the data in the source and target domains are transformed into the\nfuzzy feature space in which the distribution distance of the data between two\ndomains is min-imized. On the other hand, discriminant information and\ngeo-metric properties of the data are preserved by linear discriminant analysis\nand principal component analysis. In addition, another advantage arises with\nthe proposed method, that is, the nonlinear transformation is realized by\nconstructing fuzzy mapping with the antecedent part of the TSK-FS instead of\nkernel functions which are difficult to be selected. Extensive experiments are\nconducted on the text and image datasets. The results obviously show the\nsuperiority of the proposed method.\n",
+      "similarity": 0.04266038981243645,
+      "distance": 22.440948486328125,
+      "rank": 26,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_63252",
+      "title": "What is being transferred in transfer learning?",
+      "abstract": "  One desired capability for machines is the ability to transfer their\nknowledge of one domain to another where data is (usually) scarce. Despite\nample adaptation of transfer learning in various deep learning applications, we\nyet do not understand what enables a successful transfer and which part of the\nnetwork is responsible for that. In this paper, we provide new tools and\nanalyses to address these fundamental questions. Through a series of analyses\non transferring to block-shuffled images, we separate the effect of feature\nreuse from learning low-level statistics of data and show that some benefit of\ntransfer learning comes from the latter. We present that when training from\npre-trained weights, the model stays in the same basin in the loss landscape\nand different instances of such model are similar in feature space and close in\nparameter space.\n",
+      "bm25_score": 29.12075310882196,
+      "rank": 27,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_5407",
+      "title": "Joint cross-domain classification and subspace learning for unsupervised\n  adaptation",
+      "abstract": "  Domain adaptation aims at adapting the knowledge acquired on a source domain\nto a new different but related target domain. Several approaches have\nbeenproposed for classification tasks in the unsupervised scenario, where no\nlabeled target data are available. Most of the attention has been dedicated to\nsearching a new domain-invariant representation, leaving the definition of the\nprediction function to a second stage. Here we propose to learn both jointly.\nSpecifically we learn the source subspace that best matches the target subspace\nwhile at the same time minimizing a regularized misclassification loss. We\nprovide an alternating optimization technique based on stochastic sub-gradient\ndescent to solve the learning problem and we demonstrate its performance on\nseveral domain adaptation tasks.\n",
+      "similarity": 0.04239308499025656,
+      "distance": 22.58875274658203,
+      "rank": 28,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_31206",
+      "title": "Joint Learning of Pre-Trained and Random Units for Domain Adaptation in\n  Part-of-Speech Tagging",
+      "abstract": "  Fine-tuning neural networks is widely used to transfer valuable knowledge\nfrom high-resource to low-resource domains. In a standard fine-tuning scheme,\nsource and target problems are trained using the same architecture. Although\ncapable of adapting to new domains, pre-trained units struggle with learning\nuncommon target-specific patterns. In this paper, we propose to augment the\ntarget-network with normalised, weighted and randomly initialised units that\nbeget a better adaptation while maintaining the valuable source knowledge. Our\nexperiments on POS tagging of social media texts (Tweets domain) demonstrate\nthat our method achieves state-of-the-art performances on 3 commonly used\ndatasets.\n",
+      "bm25_score": 29.07380529393722,
+      "rank": 29,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_34218",
+      "title": "Augmenting Transfer Learning with Semantic Reasoning",
+      "abstract": "  Transfer learning aims at building robust prediction models by transferring\nknowledge gained from one problem to another. In the semantic Web, learning\ntasks are enhanced with semantic representations. We exploit their semantics to\naugment transfer learning by dealing with when to transfer with semantic\nmeasurements and what to transfer with semantic embeddings. We further present\na general framework that integrates the above measurements and embeddings with\nexisting transfer learning algorithms for higher performance. It has\ndemonstrated to be robust in two real-world applications: bus delay forecasting\nand air quality forecasting.\n",
+      "similarity": 0.0422595334788928,
+      "distance": 22.663299560546875,
+      "rank": 30,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_97356",
+      "title": "Transfer learning to improve streamflow forecasts in data sparse regions",
+      "abstract": "  Effective water resource management requires information on water\navailability, both in terms of quality and quantity, spatially and temporally.\nIn this paper, we study the methodology behind Transfer Learning (TL) through\nfine-tuning and parameter transferring for better generalization performance of\nstreamflow prediction in data-sparse regions. We propose a standard recurrent\nneural network in the form of Long Short-Term Memory (LSTM) to fit on a\nsufficiently large source domain dataset and repurpose the learned weights to a\nsignificantly smaller, yet similar target domain datasets. We present a\nmethodology to implement transfer learning approaches for spatiotemporal\napplications by separating the spatial and temporal components of the model and\ntraining the model to generalize based on categorical datasets representing\nspatial variability. The framework is developed on a rich benchmark dataset\nfrom the US and evaluated on a smaller dataset collected by The Nature\nConservancy in Kenya. The LSTM model exhibits generalization performance\nthrough our TL technique. Results from this current experiment demonstrate the\neffective predictive skill of forecasting streamflow responses when knowledge\ntransferring and static descriptors are used to improve hydrologic model\ngeneralization in data-sparse regions.\n",
+      "bm25_score": 28.706964975569935,
+      "rank": 31,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_84109",
+      "title": "CARTL: Cooperative Adversarially-Robust Transfer Learning",
+      "abstract": "  Transfer learning eases the burden of training a well-performed model from\nscratch, especially when training data is scarce and computation power is\nlimited. In deep learning, a typical strategy for transfer learning is to\nfreeze the early layers of a pre-trained model and fine-tune the rest of its\nlayers on the target domain. Previous work focuses on the accuracy of the\ntransferred model but neglects the transfer of adversarial robustness. In this\nwork, we first show that transfer learning improves the accuracy on the target\ndomain but degrades the inherited robustness of the target model. To address\nsuch a problem, we propose a novel cooperative adversarially-robust transfer\nlearning (CARTL) by pre-training the model via feature distance minimization\nand fine-tuning the pre-trained model with non-expansive fine-tuning for target\ndomain tasks. Empirical results show that CARTL improves the inherited\nrobustness by about 28% at most compared with the baseline with the same degree\nof accuracy. Furthermore, we study the relationship between the batch\nnormalization (BN) layers and the robustness in the context of transfer\nlearning, and we reveal that freezing BN layers can further boost the\nrobustness transfer.\n",
+      "bm25_score": 28.641585109076555,
+      "rank": 32,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_58578",
+      "title": "Limits of Transfer Learning",
+      "abstract": "  Transfer learning involves taking information and insight from one problem\ndomain and applying it to a new problem domain. Although widely used in\npractice, theory for transfer learning remains less well-developed. To address\nthis, we prove several novel results related to transfer learning, showing the\nneed to carefully select which sets of information to transfer and the need for\ndependence between transferred information and target problems. Furthermore, we\nprove how the degree of probabilistic change in an algorithm using transfer\nlearning places an upper bound on the amount of improvement possible. These\nresults build on the algorithmic search framework for machine learning,\nallowing the results to apply to a wide range of learning problems using\ntransfer.\n",
+      "similarity": 0.04198663556343823,
+      "distance": 22.817102432250977,
+      "rank": 33,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_19224",
+      "title": "Deep Transfer Network with Joint Distribution Adaptation: A New\n  Intelligent Fault Diagnosis Framework for Industry Application",
+      "abstract": "  In recent years, an increasing popularity of deep learning model for\nintelligent condition monitoring and diagnosis as well as prognostics used for\nmechanical systems and structures has been observed. In the previous studies,\nhowever, a major assumption accepted by default, is that the training and\ntesting data are taking from same feature distribution. Unfortunately, this\nassumption is mostly invalid in real application, resulting in a certain lack\nof applicability for the traditional diagnosis approaches. Inspired by the idea\nof transfer learning that leverages the knowledge learnt from rich labeled data\nin source domain to facilitate diagnosing a new but similar target task, a new\nintelligent fault diagnosis framework, i.e., deep transfer network (DTN), which\ngeneralizes deep learning model to domain adaptation scenario, is proposed in\nthis paper. By extending the marginal distribution adaptation (MDA) to joint\ndistribution adaptation (JDA), the proposed framework can exploit the\ndiscrimination structures associated with the labeled data in source domain to\nadapt the conditional distribution of unlabeled target data, and thus guarantee\na more accurate distribution matching. Extensive empirical evaluations on three\nfault datasets validate the applicability and practicability of DTN, while\nachieving many state-of-the-art transfer results in terms of diverse operating\nconditions, fault severities and fault types.\n",
+      "bm25_score": 28.449623105733288,
+      "rank": 34,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_42636",
+      "title": "Deep causal representation learning for unsupervised domain adaptation",
+      "abstract": "  Studies show that the representations learned by deep neural networks can be\ntransferred to similar prediction tasks in other domains for which we do not\nhave enough labeled data. However, as we transition to higher layers in the\nmodel, the representations become more task-specific and less generalizable.\nRecent research on deep domain adaptation proposed to mitigate this problem by\nforcing the deep model to learn more transferable feature representations\nacross domains. This is achieved by incorporating domain adaptation methods\ninto deep learning pipeline. The majority of existing models learn the\ntransferable feature representations which are highly correlated with the\noutcome. However, correlations are not always transferable. In this paper, we\npropose a novel deep causal representation learning framework for unsupervised\ndomain adaptation, in which we propose to learn domain-invariant causal\nrepresentations of the input from the source domain. We simulate a virtual\ntarget domain using reweighted samples from the source domain and estimate the\ncausal effect of features on the outcomes. The extensive comparative study\ndemonstrates the strengths of the proposed model for unsupervised domain\nadaptation via causal representations.\n",
+      "similarity": 0.04189532290302637,
+      "distance": 22.8690128326416,
+      "rank": 35,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_38952",
+      "title": "Learning to Transfer Learn: Reinforcement Learning-Based Selection for\n  Adaptive Transfer Learning",
+      "abstract": "  We propose a novel adaptive transfer learning framework, learning to transfer\nlearn (L2TL), to improve performance on a target dataset by careful extraction\nof the related information from a source dataset. Our framework considers\ncooperative optimization of shared weights between models for source and target\ntasks, and adjusts the constituent loss weights adaptively. The adaptation of\nthe weights is based on a reinforcement learning (RL) selection policy, guided\nwith a performance metric on the target validation set. We demonstrate that\nL2TL outperforms fine-tuning baselines and other adaptive transfer learning\nmethods on eight datasets. In the regimes of small-scale target datasets and\nsignificant label mismatch between source and target datasets, L2TL shows\nparticularly large benefits.\n",
+      "bm25_score": 28.439978670530888,
+      "rank": 36,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_8465",
+      "title": "Unsupervised Transductive Domain Adaptation",
+      "abstract": "  Supervised learning with large scale labeled datasets and deep layered models\nhas made a paradigm shift in diverse areas in learning and recognition.\nHowever, this approach still suffers generalization issues under the presence\nof a domain shift between the training and the test data distribution. In this\nregard, unsupervised domain adaptation algorithms have been proposed to\ndirectly address the domain shift problem. In this paper, we approach the\nproblem from a transductive perspective. We incorporate the domain shift and\nthe transductive target inference into our framework by jointly solving for an\nasymmetric similarity metric and the optimal transductive target label\nassignment. We also show that our model can easily be extended for deep feature\nlearning in order to learn features which are discriminative in the target\ndomain. Our experiments show that the proposed method significantly outperforms\nstate-of-the-art algorithms in both object recognition and digit classification\nexperiments by a large margin.\n",
+      "similarity": 0.041802303349267954,
+      "distance": 22.92212677001953,
+      "rank": 37,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_38607",
+      "title": "Transfer Learning for Relation Extraction via Relation-Gated Adversarial\n  Learning",
+      "abstract": "  Relation extraction aims to extract relational facts from sentences. Previous\nmodels mainly rely on manually labeled datasets, seed instances or\nhuman-crafted patterns, and distant supervision. However, the human annotation\nis expensive, while human-crafted patterns suffer from semantic drift and\ndistant supervision samples are usually noisy. Domain adaptation methods enable\nleveraging labeled data from a different but related domain. However, different\ndomains usually have various textual relation descriptions and different label\nspace (the source label space is usually a superset of the target label space).\nTo solve these problems, we propose a novel model of relation-gated adversarial\nlearning for relation extraction, which extends the adversarial based domain\nadaptation. Experimental results have shown that the proposed approach\noutperforms previous domain adaptation methods regarding partial domain\nadaptation and can improve the accuracy of distance supervised relation\nextraction through fine-tuning.\n",
+      "bm25_score": 28.24296029002221,
+      "rank": 38,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_18739",
+      "title": "Domain transfer convolutional attribute embedding",
+      "abstract": "  In this paper, we study the problem of transfer learning with the attribute\ndata. In the transfer learning problem, we want to leverage the data of the\nauxiliary and the target domains to build an effective model for the\nclassification problem in the target domain. Meanwhile, the attributes are\nnaturally stable cross different domains. This strongly motives us to learn\neffective domain transfer attribute representations. To this end, we proposed\nto embed the attributes of the data to a common space by using the powerful\nconvolutional neural network (CNN) model. The convolutional representations of\nthe data points are mapped to the corresponding attributes so that they can be\neffective embedding of the attributes. We also represent the data of different\ndomains by a domain-independent CNN, ant a domain-specific CNN, and combine\ntheir outputs with the attribute embedding to build the classification model.\nAn joint learning framework is constructed to minimize the classification\nerrors, the attribute mapping error, the mismatching of the domain-independent\nrepresentations cross different domains, and to encourage the the neighborhood\nsmoothness of representations in the target domain. The minimization problem is\nsolved by an iterative algorithm based on gradient descent. Experiments over\nbenchmark data sets of person re-identification, bankruptcy prediction, and\nspam email detection, show the effectiveness of the proposed method.\n",
+      "similarity": 0.04164054972184461,
+      "distance": 23.015052795410156,
+      "rank": 39,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_20925",
+      "title": "Large Scale Fine-Grained Categorization and Domain-Specific Transfer\n  Learning",
+      "abstract": "  Transferring the knowledge learned from large scale datasets (e.g., ImageNet)\nvia fine-tuning offers an effective solution for domain-specific fine-grained\nvisual categorization (FGVC) tasks (e.g., recognizing bird species or car make\nand model). In such scenarios, data annotation often calls for specialized\ndomain knowledge and thus is difficult to scale. In this work, we first tackle\na problem in large scale FGVC. Our method won first place in iNaturalist 2017\nlarge scale species classification challenge. Central to the success of our\napproach is a training scheme that uses higher image resolution and deals with\nthe long-tailed distribution of training data. Next, we study transfer learning\nvia fine-tuning from large scale datasets to small scale, domain-specific FGVC\ndatasets. We propose a measure to estimate domain similarity via Earth Mover's\nDistance and demonstrate that transfer learning benefits from pre-training on a\nsource domain that is similar to the target domain by this measure. Our\nproposed transfer learning outperforms ImageNet pre-training and obtains\nstate-of-the-art results on multiple commonly used FGVC datasets.\n",
+      "bm25_score": 28.23128798353278,
+      "rank": 40,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_34747",
+      "title": "Transfer Learning for Nonparametric Classification: Minimax Rate and\n  Adaptive Classifier",
+      "abstract": "  Human learners have the natural ability to use knowledge gained in one\nsetting for learning in a different but related setting. This ability to\ntransfer knowledge from one task to another is essential for effective\nlearning. In this paper, we study transfer learning in the context of\nnonparametric classification based on observations from different distributions\nunder the posterior drift model, which is a general framework and arises in\nmany practical problems.\n  We first establish the minimax rate of convergence and construct a\nrate-optimal two-sample weighted $K$-NN classifier. The results characterize\nprecisely the contribution of the observations from the source distribution to\nthe classification task under the target distribution. A data-driven adaptive\nclassifier is then proposed and is shown to simultaneously attain within a\nlogarithmic factor of the optimal rate over a large collection of parameter\nspaces. Simulation studies and real data applications are carried out where the\nnumerical results further illustrate the theoretical analysis. Extensions to\nthe case of multiple source distributions are also considered.\n",
+      "similarity": 0.04160279569568243,
+      "distance": 23.036846160888672,
+      "rank": 41,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_69237",
+      "title": "A Study of Domain Generalization on Ultrasound-based Multi-Class\n  Segmentation of Arteries, Veins, Ligaments, and Nerves Using Transfer\n  Learning",
+      "abstract": "  Identifying landmarks in the femoral area is crucial for ultrasound (US)\n-based robot-guided catheter insertion, and their presentation varies when\nimaged with different scanners. As such, the performance of past deep\nlearning-based approaches is also narrowly limited to the training data\ndistribution; this can be circumvented by fine-tuning all or part of the model,\nyet the effects of fine-tuning are seldom discussed. In this work, we study the\nUS-based segmentation of multiple classes through transfer learning by\nfine-tuning different contiguous blocks within the model, and evaluating on a\ngamut of US data from different scanners and settings. We propose a simple\nmethod for predicting generalization on unseen datasets and observe\nstatistically significant differences between the fine-tuning methods while\nworking towards domain generalization.\n",
+      "bm25_score": 28.149351578928474,
+      "rank": 42,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_16928",
+      "title": "Transfer Regression via Pairwise Similarity Regularization",
+      "abstract": "  Transfer learning methods address the situation where little labeled training\ndata from the \"target\" problem exists, but much training data from a related\n\"source\" domain is available. However, the overwhelming majority of transfer\nlearning methods are designed for simple settings where the source and target\npredictive functions are almost identical, limiting the applicability of\ntransfer learning methods to real world data. We propose a novel, weaker,\nproperty of the source domain that can be transferred even when the source and\ntarget predictive functions diverge. Our method assumes the source and target\nfunctions share a Pairwise Similarity property, where if the source function\nmakes similar predictions on a pair of instances, then so will the target\nfunction. We propose Pairwise Similarity Regularization Transfer, a flexible\ngraph-based regularization framework which can incorporate this modeling\nassumption into standard supervised learning algorithms. We show how users can\nencode domain knowledge into our regularizer in the form of spatial continuity,\npairwise \"similarity constraints\" and how our method can be scaled to large\ndata sets using the Nystrom approximation. Finally, we present positive and\nnegative results on real and synthetic data sets and discuss when our Pairwise\nSimilarity transfer assumption seems to hold in practice.\n",
+      "similarity": 0.041581546665905286,
+      "distance": 23.049129486083984,
+      "rank": 43,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_99011",
+      "title": "Data-Free Knowledge Transfer: A Survey",
+      "abstract": "  In the last decade, many deep learning models have been well trained and made\na great success in various fields of machine intelligence, especially for\ncomputer vision and natural language processing. To better leverage the\npotential of these well-trained models in intra-domain or cross-domain transfer\nlearning situations, knowledge distillation (KD) and domain adaptation (DA) are\nproposed and become research highlights. They both aim to transfer useful\ninformation from a well-trained model with original training data. However, the\noriginal data is not always available in many cases due to privacy, copyright\nor confidentiality. Recently, the data-free knowledge transfer paradigm has\nattracted appealing attention as it deals with distilling valuable knowledge\nfrom well-trained models without requiring to access to the training data. In\nparticular, it mainly consists of the data-free knowledge distillation (DFKD)\nand source data-free domain adaptation (SFDA). On the one hand, DFKD aims to\ntransfer the intra-domain knowledge of original data from a cumbersome teacher\nnetwork to a compact student network for model compression and efficient\ninference. On the other hand, the goal of SFDA is to reuse the cross-domain\nknowledge stored in a well-trained source model and adapt it to a target\ndomain. In this paper, we provide a comprehensive survey on data-free knowledge\ntransfer from the perspectives of knowledge distillation and unsupervised\ndomain adaptation, to help readers have a better understanding of the current\nresearch status and ideas. Applications and challenges of the two areas are\nbriefly reviewed, respectively. Furthermore, we provide some insights to the\nsubject of future research.\n",
+      "bm25_score": 28.113372423386014,
+      "rank": 44,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_15186",
+      "title": "Why Pay More When You Can Pay Less: A Joint Learning Framework for\n  Active Feature Acquisition and Classification",
+      "abstract": "  We consider the problem of active feature acquisition, where we sequentially\nselect the subset of features in order to achieve the maximum prediction\nperformance in the most cost-effective way. In this work, we formulate this\nactive feature acquisition problem as a reinforcement learning problem, and\nprovide a novel framework for jointly learning both the RL agent and the\nclassifier (environment). We also introduce a more systematic way of encoding\nsubsets of features that can properly handle innate challenge with missing\nentries in active feature acquisition problems, that uses the orderless\nLSTM-based set encoding mechanism that readily fits in the joint learning\nframework. We evaluate our model on a carefully designed synthetic dataset for\nthe active feature acquisition as well as several real datasets such as\nelectric health record (EHR) datasets, on which it outperforms all baselines in\nterms of prediction performance as well feature acquisition cost.\n",
+      "similarity": 0.04155467334727028,
+      "distance": 23.064682006835938,
+      "rank": 45,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_38796",
+      "title": "Unsupervised Deep Feature Transfer for Low Resolution Image\n  Classification",
+      "abstract": "  In this paper, we propose a simple while effective unsupervised deep feature\ntransfer algorithm for low resolution image classification. No fine-tuning on\nconvenet filters is required in our method. We use pre-trained convenet to\nextract features for both high- and low-resolution images, and then feed them\ninto a two-layer feature transfer network for knowledge transfer. A SVM\nclassifier is learned directly using these transferred low resolution features.\nOur network can be embedded into the state-of-the-art deep neural networks as a\nplug-in feature enhancement module. It preserves data structures in feature\nspace for high resolution images, and transfers the distinguishing features\nfrom a well-structured source domain (high resolution features space) to a not\nwell-organized target domain (low resolution features space). Extensive\nexperiments on VOC2007 test set show that the proposed method achieves\nsignificant improvements over the baseline of using feature extraction.\n",
+      "bm25_score": 27.96857608227048,
+      "rank": 46,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_103933",
+      "title": "Maximizing Conditional Independence for Unsupervised Domain Adaptation",
+      "abstract": "  Unsupervised domain adaptation studies how to transfer a learner from a\nlabeled source domain to an unlabeled target domain with different\ndistributions. Existing methods mainly focus on matching the marginal\ndistributions of the source and target domains, which probably lead a\nmisalignment of samples from the same class but different domains. In this\npaper, we deal with this misalignment by achieving the class-conditioned\ntransferring from a new perspective. We aim to maximize the conditional\nindependence of feature and domain given class in the reproducing kernel\nHilbert space. The optimization of the conditional independence measure can be\nviewed as minimizing a surrogate of a certain mutual information between\nfeature and domain. An interpretable empirical estimation of the conditional\ndependence is deduced and connected with the unconditional case. Besides, we\nprovide an upper bound on the target error by taking the class-conditional\ndistribution into account, which provides a new theoretical insight for most\nclass-conditioned transferring methods. In addition to unsupervised domain\nadaptation, we extend our method to the multi-source scenario in a natural and\nelegant way. Extensive experiments on four benchmarks validate the\neffectiveness of the proposed models in both unsupervised domain adaptation and\nmultiple source domain adaptation.\n",
+      "similarity": 0.04154630601460533,
+      "distance": 23.069528579711914,
+      "rank": 47,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_96211",
+      "title": "Adaptive Transfer Learning: a simple but effective transfer learning",
+      "abstract": "  Transfer learning (TL) leverages previously obtained knowledge to learn new\ntasks efficiently and has been used to train deep learning (DL) models with\nlimited amount of data. When TL is applied to DL, pretrained (teacher) models\nare fine-tuned to build domain specific (student) models. This fine-tuning\nrelies on the fact that DL model can be decomposed to classifiers and feature\nextractors, and a line of studies showed that the same feature extractors can\nbe used to train classifiers on multiple tasks. Furthermore, recent studies\nproposed multiple algorithms that can fine-tune teacher models' feature\nextractors to train student models more efficiently. We note that regardless of\nthe fine-tuning of feature extractors, the classifiers of student models are\ntrained with final outputs of feature extractors (i.e., the outputs of\npenultimate layers). However, a recent study suggested that feature maps in\nResNets across layers could be functionally equivalent, raising the possibility\nthat feature maps inside the feature extractors can also be used to train\nstudent models' classifiers. Inspired by this study, we tested if feature maps\nin the hidden layers of the teacher models can be used to improve the student\nmodels' accuracy (i.e., TL's efficiency). Specifically, we developed 'adaptive\ntransfer learning (ATL)', which can choose an optimal set of feature maps for\nTL, and tested it in the few-shot learning setting. Our empirical evaluations\nsuggest that ATL can help DL models learn more efficiently, especially when\navailable examples are limited.\n",
+      "bm25_score": 27.950733466614917,
+      "rank": 48,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_33156",
+      "title": "Adversarially robust transfer learning",
+      "abstract": "  Transfer learning, in which a network is trained on one task and re-purposed\non another, is often used to produce neural network classifiers when data is\nscarce or full-scale training is too costly. When the goal is to produce a\nmodel that is not only accurate but also adversarially robust, data scarcity\nand computational limitations become even more cumbersome. We consider robust\ntransfer learning, in which we transfer not only performance but also\nrobustness from a source model to a target domain. We start by observing that\nrobust networks contain robust feature extractors. By training classifiers on\ntop of these feature extractors, we produce new models that inherit the\nrobustness of their parent networks. We then consider the case of fine tuning a\nnetwork by re-training end-to-end in the target domain. When using lifelong\nlearning strategies, this process preserves the robustness of the source\nnetwork while achieving high accuracy. By using such strategies, it is possible\nto produce accurate and robust models with little data, and without the cost of\nadversarial training. Additionally, we can improve the generalization of\nadversarially trained models, while maintaining their robustness.\n",
+      "similarity": 0.04144059761823744,
+      "distance": 23.13092613220215,
+      "rank": 49,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_66530",
+      "title": "Weight Squeezing: Reparameterization for Knowledge Transfer and Model\n  Compression",
+      "abstract": "  In this work, we present a novel approach for simultaneous knowledge transfer\nand model compression called Weight Squeezing. With this method, we perform\nknowledge transfer from a teacher model by learning the mapping from its\nweights to smaller student model weights.\n  We applied Weight Squeezing to a pre-trained text classification model based\non BERT-Medium model and compared our method to various other knowledge\ntransfer and model compression methods on GLUE multitask benchmark. We observed\nthat our approach produces better results while being significantly faster than\nother methods for training student models.\n  We also proposed a variant of Weight Squeezing called Gated Weight Squeezing,\nfor which we combined fine-tuning of BERT-Medium model and learning mapping\nfrom BERT-Base weights. We showed that fine-tuning with Gated Weight Squeezing\noutperforms plain fine-tuning of BERT-Medium model as well as other concurrent\nSoTA approaches while much being easier to implement.\n",
+      "bm25_score": 27.649547453896872,
+      "rank": 50,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_5890",
+      "title": "Learning Transferable Features with Deep Adaptation Networks",
+      "abstract": "  Recent studies reveal that a deep neural network can learn transferable\nfeatures which generalize well to novel tasks for domain adaptation. However,\nas deep features eventually transition from general to specific along the\nnetwork, the feature transferability drops significantly in higher layers with\nincreasing domain discrepancy. Hence, it is important to formally reduce the\ndataset bias and enhance the transferability in task-specific layers. In this\npaper, we propose a new Deep Adaptation Network (DAN) architecture, which\ngeneralizes deep convolutional neural network to the domain adaptation\nscenario. In DAN, hidden representations of all task-specific layers are\nembedded in a reproducing kernel Hilbert space where the mean embeddings of\ndifferent domain distributions can be explicitly matched. The domain\ndiscrepancy is further reduced using an optimal multi-kernel selection method\nfor mean embedding matching. DAN can learn transferable features with\nstatistical guarantees, and can scale linearly by unbiased estimate of kernel\nembedding. Extensive empirical evidence shows that the proposed architecture\nyields state-of-the-art image classification error rates on standard domain\nadaptation benchmarks.\n",
+      "similarity": 0.04136683637215193,
+      "distance": 23.173954010009766,
+      "rank": 51,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_25931",
+      "title": "Progressive Feature Alignment for Unsupervised Domain Adaptation",
+      "abstract": "  Unsupervised domain adaptation (UDA) transfers knowledge from a label-rich\nsource domain to a fully-unlabeled target domain. To tackle this task, recent\napproaches resort to discriminative domain transfer in virtue of pseudo-labels\nto enforce the class-level distribution alignment across the source and target\ndomains. These methods, however, are vulnerable to the error accumulation and\nthus incapable of preserving cross-domain category consistency, as the\npseudo-labeling accuracy is not guaranteed explicitly. In this paper, we\npropose the Progressive Feature Alignment Network (PFAN) to align the\ndiscriminative features across domains progressively and effectively, via\nexploiting the intra-class variation in the target domain. To be specific, we\nfirst develop an Easy-to-Hard Transfer Strategy (EHTS) and an Adaptive\nPrototype Alignment (APA) step to train our model iteratively and\nalternatively. Moreover, upon observing that a good domain adaptation usually\nrequires a non-saturated source classifier, we consider a simple yet efficient\nway to retard the convergence speed of the source classification loss by\nfurther involving a temperature variate into the soft-max function. The\nextensive experimental results reveal that the proposed PFAN exceeds the\nstate-of-the-art performance on three UDA datasets.\n",
+      "bm25_score": 27.627765050275265,
+      "rank": 52,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_51994",
+      "title": "Adaptive Object Detection with Dual Multi-Label Prediction",
+      "abstract": "  In this paper, we propose a novel end-to-end unsupervised deep domain\nadaptation model for adaptive object detection by exploiting multi-label object\nrecognition as a dual auxiliary task. The model exploits multi-label prediction\nto reveal the object category information in each image and then uses the\nprediction results to perform conditional adversarial global feature alignment,\nsuch that the multi-modal structure of image features can be tackled to bridge\nthe domain divergence at the global feature level while preserving the\ndiscriminability of the features. Moreover, we introduce a prediction\nconsistency regularization mechanism to assist object detection, which uses the\nmulti-label prediction results as an auxiliary regularization information to\nensure consistent object category discoveries between the object recognition\ntask and the object detection task. Experiments are conducted on a few\nbenchmark datasets and the results show the proposed model outperforms the\nstate-of-the-art comparison methods.\n",
+      "similarity": 0.0413085603412671,
+      "distance": 23.208057403564453,
+      "rank": 53,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_27104",
+      "title": "Domain Adaptation for Reinforcement Learning on the Atari",
+      "abstract": "  Deep reinforcement learning agents have recently been successful across a\nvariety of discrete and continuous control tasks; however, they can be slow to\ntrain and require a large number of interactions with the environment to learn\na suitable policy. This is borne out by the fact that a reinforcement learning\nagent has no prior knowledge of the world, no pre-existing data to depend on\nand so must devote considerable time to exploration. Transfer learning can\nalleviate some of the problems by leveraging learning done on some source task\nto help learning on some target task. Our work presents an algorithm for\ninitialising the hidden feature representation of the target task. We propose a\ndomain adaptation method to transfer state representations and demonstrate\ntransfer across domains, tasks and action spaces. We utilise adversarial domain\nadaptation ideas combined with an adversarial autoencoder architecture. We\nalign our new policies' representation space with a pre-trained source policy,\ntaking target task data generated from a random policy. We demonstrate that\nthis initialisation step provides significant improvement when learning a new\nreinforcement learning task, which highlights the wide applicability of\nadversarial adaptation methods; even as the task and label/action space also\nchanges.\n",
+      "bm25_score": 27.58524007449164,
+      "rank": 54,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_27884",
+      "title": "A review of domain adaptation without target labels",
+      "abstract": "  Domain adaptation has become a prominent problem setting in machine learning\nand related fields. This review asks the question: how can a classifier learn\nfrom a source domain and generalize to a target domain? We present a\ncategorization of approaches, divided into, what we refer to as, sample-based,\nfeature-based and inference-based methods. Sample-based methods focus on\nweighting individual observations during training based on their importance to\nthe target domain. Feature-based methods revolve around on mapping, projecting\nand representing features such that a source classifier performs well on the\ntarget domain and inference-based methods incorporate adaptation into the\nparameter estimation procedure, for instance through constraints on the\noptimization procedure. Additionally, we review a number of conditions that\nallow for formulating bounds on the cross-domain generalization error. Our\ncategorization highlights recurring ideas and raises questions important to\nfurther research.\n",
+      "similarity": 0.04120155376556479,
+      "distance": 23.27092933654785,
+      "rank": 55,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_99294",
+      "title": "Revisiting Deep Subspace Alignment for Unsupervised Domain Adaptation",
+      "abstract": "  Unsupervised domain adaptation (UDA) aims to transfer and adapt knowledge\nfrom a labeled source domain to an unlabeled target domain. Traditionally,\nsubspace-based methods form an important class of solutions to this problem.\nDespite their mathematical elegance and tractability, these methods are often\nfound to be ineffective at producing domain-invariant features with complex,\nreal-world datasets. Motivated by the recent advances in representation\nlearning with deep networks, this paper revisits the use of subspace alignment\nfor UDA and proposes a novel adaptation algorithm that consistently leads to\nimproved generalization. In contrast to existing adversarial training-based DA\nmethods, our approach isolates feature learning and distribution alignment\nsteps, and utilizes a primary-auxiliary optimization strategy to effectively\nbalance the objectives of domain invariance and model fidelity. While providing\na significant reduction in target data and computational requirements, our\nsubspace-based DA performs competitively and sometimes even outperforms\nstate-of-the-art approaches on several standard UDA benchmarks. Furthermore,\nsubspace alignment leads to intrinsically well-regularized models that\ndemonstrate strong generalization even in the challenging partial DA setting.\nFinally, the design of our UDA framework inherently supports progressive\nadaptation to new target domains at test-time, without requiring retraining of\nthe model from scratch. In summary, powered by powerful feature learners and an\neffective optimization strategy, we establish subspace-based DA as a highly\neffective approach for visual recognition.\n",
+      "bm25_score": 27.42627642420613,
+      "rank": 56,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_83658",
+      "title": "Predicting the Success of Domain Adaptation in Text Similarity",
+      "abstract": "  Transfer learning methods, and in particular domain adaptation, help exploit\nlabeled data in one domain to improve the performance of a certain task in\nanother domain. However, it is still not clear what factors affect the success\nof domain adaptation. This paper models adaptation success and selection of the\nmost suitable source domains among several candidates in text similarity. We\nuse descriptive domain information and cross-domain similarity metrics as\npredictive features. While mostly positive, the results also point to some\ndomains where adaptation success was difficult to predict.\n",
+      "similarity": 0.041169637078555164,
+      "distance": 23.289745330810547,
+      "rank": 57,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_59555",
+      "title": "Learn Faster and Forget Slower via Fast and Stable Task Adaptation",
+      "abstract": "  Training Deep Neural Networks (DNNs) is still highly time-consuming and\ncompute-intensive. It has been shown that adapting a pretrained model may\nsignificantly accelerate this process. With a focus on classification, we show\nthat current fine-tuning techniques make the pretrained models catastrophically\nforget the transferred knowledge even before anything about the new task is\nlearned. Such rapid knowledge loss undermines the merits of transfer learning\nand may result in a much slower convergence rate compared to when the maximum\namount of knowledge is exploited. We investigate the source of this problem\nfrom different perspectives and to alleviate it, introduce Fast And Stable\nTask-adaptation (FAST), an easy to apply fine-tuning algorithm. The paper\nprovides a novel geometric perspective on how the loss landscape of source and\ntarget tasks are linked in different transfer learning strategies. We\nempirically show that compared to prevailing fine-tuning practices, FAST learns\nthe target task faster and forgets the source task slower.\n",
+      "bm25_score": 27.25683552972098,
+      "rank": 58,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_40049",
+      "title": "Transfer Learning with Dynamic Distribution Adaptation",
+      "abstract": "  Transfer learning aims to learn robust classifiers for the target domain by\nleveraging knowledge from a source domain. Since the source and the target\ndomains are usually from different distributions, existing methods mainly focus\non adapting the cross-domain marginal or conditional distributions. However, in\nreal applications, the marginal and conditional distributions usually have\ndifferent contributions to the domain discrepancy. Existing methods fail to\nquantitatively evaluate the different importance of these two distributions,\nwhich will result in unsatisfactory transfer performance. In this paper, we\npropose a novel concept called Dynamic Distribution Adaptation (DDA), which is\ncapable of quantitatively evaluating the relative importance of each\ndistribution. DDA can be easily incorporated into the framework of structural\nrisk minimization to solve transfer learning problems. On the basis of DDA, we\npropose two novel learning algorithms: (1) Manifold Dynamic Distribution\nAdaptation (MDDA) for traditional transfer learning, and (2) Dynamic\nDistribution Adaptation Network (DDAN) for deep transfer learning. Extensive\nexperiments demonstrate that MDDA and DDAN significantly improve the transfer\nlearning performance and setup a strong baseline over the latest deep and\nadversarial methods on digits recognition, sentiment analysis, and image\nclassification. More importantly, it is shown that marginal and conditional\ndistributions have different contributions to the domain divergence, and our\nDDA is able to provide good quantitative evaluation of their relative\nimportance which leads to better performance. We believe this observation can\nbe helpful for future research in transfer learning.\n",
+      "bm25_score": 27.213812984163017,
+      "rank": 59,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_24215",
+      "title": "Domain Confusion with Self Ensembling for Unsupervised Adaptation",
+      "abstract": "  Data collection and annotation are time-consuming in machine learning,\nexpecially for large scale problem. A common approach for this problem is to\ntransfer knowledge from a related labeled domain to a target one. There are two\npopular ways to achieve this goal: adversarial learning and self training. In\nthis article, we first analyze the training unstablity problem and the mistaken\nconfusion issue in adversarial learning process. Then, inspired by domain\nconfusion and self-ensembling methods, we propose a combined model to learn\nfeature and class jointly invariant representation, namely Domain Confusion\nwith Self Ensembling (DCSE). The experiments verified that our proposed\napproach can offer better performance than empirical art in a variety of\nunsupervised domain adaptation benchmarks.\n",
+      "bm25_score": 27.17529763901345,
+      "rank": 60,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_62843",
+      "title": "Unsupervised Cross-domain Image Classification by Distance Metric Guided\n  Feature Alignment",
+      "abstract": "  Learning deep neural networks that are generalizable across different domains\nremains a challenge due to the problem of domain shift. Unsupervised domain\nadaptation is a promising avenue which transfers knowledge from a source domain\nto a target domain without using any labels in the target domain. Contemporary\ntechniques focus on extracting domain-invariant features using domain\nadversarial training. However, these techniques neglect to learn discriminative\nclass boundaries in the latent representation space on a target domain and\nyield limited adaptation performance. To address this problem, we propose\ndistance metric guided feature alignment (MetFA) to extract discriminative as\nwell as domain-invariant features on both source and target domains. The\nproposed MetFA method explicitly and directly learns the latent representation\nwithout using domain adversarial training. Our model integrates class\ndistribution alignment to transfer semantic knowledge from a source domain to a\ntarget domain. We evaluate the proposed method on fetal ultrasound datasets for\ncross-device image classification. Experimental results demonstrate that the\nproposed method outperforms the state-of-the-art and enables model\ngeneralization.\n",
+      "bm25_score": 27.093081297718765,
+      "rank": 61,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_49535",
+      "title": "Unsupervised Domain Adaptation via Discriminative Manifold Embedding and\n  Alignment",
+      "abstract": "  Unsupervised domain adaptation is effective in leveraging the rich\ninformation from the source domain to the unsupervised target domain. Though\ndeep learning and adversarial strategy make an important breakthrough in the\nadaptability of features, there are two issues to be further explored. First,\nthe hard-assigned pseudo labels on the target domain are risky to the intrinsic\ndata structure. Second, the batch-wise training manner in deep learning limits\nthe description of the global structure. In this paper, a Riemannian manifold\nlearning framework is proposed to achieve transferability and discriminability\nconsistently. As to the first problem, this method establishes a probabilistic\ndiscriminant criterion on the target domain via soft labels. Further, this\ncriterion is extended to a global approximation scheme for the second issue;\nsuch approximation is also memory-saving. The manifold metric alignment is\nexploited to be compatible with the embedding space. A theoretical error bound\nis derived to facilitate the alignment. Extensive experiments have been\nconducted to investigate the proposal and results of the comparison study\nmanifest the superiority of consistent manifold learning framework.\n",
+      "similarity": 0.04079236251149767,
+      "distance": 23.514392852783203,
+      "rank": 62,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_105120",
+      "title": "Multi-Source Domain Adaptation Based on Federated Knowledge Alignment",
+      "abstract": "  Federated Learning (FL) facilitates distributed model learning to protect\nusers' privacy. In the absence of labels for a new user's data, the knowledge\ntransfer in FL allows a learned global model to adapt to the new samples\nquickly. The multi-source domain adaptation in FL aims to improve the model's\ngenerality in a target domain by learning domain-invariant features from\ndifferent clients. In this paper, we propose Federated Knowledge Alignment\n(FedKA) that aligns features from different clients and those of the target\ntask. We identify two types of negative transfer arising in multi-source domain\nadaptation of FL and demonstrate how FedKA can alleviate such negative\ntransfers with the help of a global features disentangler enhanced by embedding\nmatching. To further facilitate representation learning of the target task, we\ndevise a federated voting mechanism to provide labels for samples from the\ntarget domain via a consensus from querying local models and fine-tune the\nglobal model with these labeled samples. Extensive experiments, including an\nablation study, on an image classification task of Digit-Five and a text\nsentiment classification task of Amazon Review, show that FedKA could be\naugmented to existing FL algorithms to improve the generality of the learned\nmodel for tackling a new task.\n",
+      "bm25_score": 27.080887585161296,
+      "rank": 63,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_22112",
+      "title": "Metric Embedding Autoencoders for Unsupervised Cross-Dataset Transfer\n  Learning",
+      "abstract": "  Cross-dataset transfer learning is an important problem in person\nre-identification (Re-ID). Unfortunately, not too many deep transfer Re-ID\nmodels exist for realistic settings of practical Re-ID systems. We propose a\npurely deep transfer Re-ID model consisting of a deep convolutional neural\nnetwork and an autoencoder. The latent code is divided into metric embedding\nand nuisance variables. We then utilize an unsupervised training method that\ndoes not rely on co-training with non-deep models. Our experiments show\nimprovements over both the baseline and competitors' transfer learning models.\n",
+      "similarity": 0.04077771088929022,
+      "distance": 23.52320098876953,
+      "rank": 64,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_37077",
+      "title": "Growing a Brain: Fine-Tuning by Increasing Model Capacity",
+      "abstract": "  CNNs have made an undeniable impact on computer vision through the ability to\nlearn high-capacity models with large annotated training sets. One of their\nremarkable properties is the ability to transfer knowledge from a large source\ndataset to a (typically smaller) target dataset. This is usually accomplished\nthrough fine-tuning a fixed-size network on new target data. Indeed, virtually\nevery contemporary visual recognition system makes use of fine-tuning to\ntransfer knowledge from ImageNet. In this work, we analyze what components and\nparameters change during fine-tuning, and discover that increasing model\ncapacity allows for more natural model adaptation through fine-tuning. By\nmaking an analogy to developmental learning, we demonstrate that \"growing\" a\nCNN with additional units, either by widening existing layers or deepening the\noverall network, significantly outperforms classic fine-tuning approaches. But\nin order to properly grow a network, we show that newly-added units must be\nappropriately normalized to allow for a pace of learning that is consistent\nwith existing units. We empirically validate our approach on several benchmark\ndatasets, producing state-of-the-art results.\n",
+      "bm25_score": 27.064426328543057,
+      "rank": 65,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_27761",
+      "title": "Feature Fusion for Robust Patch Matching With Compact Binary Descriptors",
+      "abstract": "  This work addresses the problem of learning compact yet discriminative patch\ndescriptors within a deep learning framework. We observe that features\nextracted by convolutional layers in the pixel domain are largely complementary\nto features extracted in a transformed domain. We propose a convolutional\nnetwork framework for learning binary patch descriptors where pixel domain\nfeatures are fused with features extracted from the transformed domain. In our\nframework, while convolutional and transformed features are distinctly\nextracted, they are fused and provided to a single classifier which thus\njointly operates on convolutional and transformed features. We experiment at\nmatching patches from three different datasets, showing that our feature fusion\napproach outperforms multiple state-of-the-art approaches in terms of accuracy,\nrate, and complexity.\n",
+      "similarity": 0.04069613642545148,
+      "distance": 23.572357177734375,
+      "rank": 66,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_22923",
+      "title": "Parameter Transfer Extreme Learning Machine based on Projective Model",
+      "abstract": "  Recent years, transfer learning has attracted much attention in the community\nof machine learning. In this paper, we mainly focus on the tasks of parameter\ntransfer under the framework of extreme learning machine (ELM). Unlike the\nexisting parameter transfer approaches, which incorporate the source model\ninformation into the target by regularizing the di erence between the source\nand target domain parameters, an intuitively appealing projective-model is\nproposed to bridge the source and target model parameters. Specifically, we\nformulate the parameter transfer in the ELM networks by the means of parameter\nprojection, and train the model by optimizing the projection matrix and\nclassifier parameters jointly. Further more, the `L2,1-norm structured sparsity\npenalty is imposed on the source domain parameters, which encourages the joint\nfeature selection and parameter transfer. To evaluate the e ectiveness of the\nproposed method, comprehensive experiments on several commonly used domain\nadaptation datasets are presented. The results show that the proposed method\nsignificantly outperforms the non-transfer ELM networks and other classical\ntransfer learning methods.\n",
+      "bm25_score": 26.80375977503003,
+      "rank": 67,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_98980",
+      "title": "Deep Transfer-Learning for patient specific model re-calibration:\n  Application to sEMG-Classification",
+      "abstract": "  Accurate decoding of surface electromyography (sEMG) is pivotal for\nmuscle-to-machine-interfaces (MMI) and their application for e.g.\nrehabilitation therapy. sEMG signals have high inter-subject variability, due\nto various factors, including skin thickness, body fat percentage, and\nelectrode placement. Therefore, obtaining high generalization quality of a\ntrained sEMG decoder is quite challenging. Usually, machine learning based sEMG\ndecoders are either trained on subject-specific data, or at least recalibrated\nfor each user, individually. Even though, deep learning algorithms produced\nseveral state of the art results for sEMG decoding,however, due to the limited\namount of availability of sEMG data, the deep learning models are prone to\noverfitting. Recently, transfer learning for domain adaptation improved\ngeneralization quality with reduced training time on various machine learning\ntasks. In this study, we investigate the effectiveness of transfer learning\nusing weight initialization for recalibration of two different pretrained deep\nlearning models on a new subjects data, and compare their performance to\nsubject-specific models. To the best of our knowledge, this is the first study\nthat thoroughly investigated weight-initialization based transfer learning for\nsEMG classification and compared transfer learning to subject-specific\nmodeling. We tested our models on three publicly available databases under\nvarious settings. On average over all settings, our transfer learning approach\nimproves 5~\\%-points on the pretrained models without fine-tuning and\n12~\\%-points on the subject-specific models, while being trained on average\n22~\\% fewer epochs. Our results indicate that transfer learning enables faster\ntraining on fewer samples than user-specific models, and improves the\nperformance of pretrained models as long as enough data is available.\n",
+      "bm25_score": 26.71238068941266,
+      "rank": 68,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_20646",
+      "title": "Transfer Learning for Illustration Classification",
+      "abstract": "  The field of image classification has shown an outstanding success thanks to\nthe development of deep learning techniques. Despite the great performance\nobtained, most of the work has focused on natural images ignoring other domains\nlike artistic depictions. In this paper, we use transfer learning techniques to\npropose a new classification network with better performance in illustration\nimages. Starting from the deep convolutional network VGG19, pre-trained with\nnatural images, we propose two novel models which learn object representations\nin the new domain. Our optimized network will learn new low-level features of\nthe images (colours, edges, textures) while keeping the knowledge of the\nobjects and shapes that it already learned from the ImageNet dataset. Thus,\nrequiring much less data for the training. We propose a novel dataset of\nillustration images labelled by content where our optimized architecture\nachieves $\\textbf{86.61\\%}$ of top-1 and $\\textbf{97.21\\%}$ of top-5 precision.\nWe additionally demonstrate that our model is still able to recognize objects\nin photographs.\n",
+      "similarity": 0.04067895924034824,
+      "distance": 23.582733154296875,
+      "rank": 69,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_18878",
+      "title": "Adversarial Teacher-Student Learning for Unsupervised Domain Adaptation",
+      "abstract": "  The teacher-student (T/S) learning has been shown effective in unsupervised\ndomain adaptation [1]. It is a form of transfer learning, not in terms of the\ntransfer of recognition decisions, but the knowledge of posteriori\nprobabilities in the source domain as evaluated by the teacher model. It learns\nto handle the speaker and environment variability inherent in and restricted to\nthe speech signal in the target domain without proactively addressing the\nrobustness to other likely conditions. Performance degradation may thus ensue.\nIn this work, we advance T/S learning by proposing adversarial T/S learning to\nexplicitly achieve condition-robust unsupervised domain adaptation. In this\nmethod, a student acoustic model and a condition classifier are jointly\noptimized to minimize the Kullback-Leibler divergence between the output\ndistributions of the teacher and student models, and simultaneously, to\nmin-maximize the condition classification loss. A condition-invariant deep\nfeature is learned in the adapted student model through this procedure. We\nfurther propose multi-factorial adversarial T/S learning which suppresses\ncondition variabilities caused by multiple factors simultaneously. Evaluated\nwith the noisy CHiME-3 test set, the proposed methods achieve relative word\nerror rate improvements of 44.60% and 5.38%, respectively, over a clean source\nmodel and a strong T/S learning baseline model.\n",
+      "bm25_score": 26.679207969483862,
+      "rank": 70,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_24371",
+      "title": "Deep Transfer Reinforcement Learning for Text Summarization",
+      "abstract": "  Deep neural networks are data hungry models and thus face difficulties when\nattempting to train on small text datasets. Transfer learning is a potential\nsolution but their effectiveness in the text domain is not as explored as in\nareas such as image analysis. In this paper, we study the problem of transfer\nlearning for text summarization and discuss why existing state-of-the-art\nmodels fail to generalize well on other (unseen) datasets. We propose a\nreinforcement learning framework based on a self-critic policy gradient\napproach which achieves good generalization and state-of-the-art results on a\nvariety of datasets. Through an extensive set of experiments, we also show the\nability of our proposed framework to fine-tune the text summarization model\nusing only a few training samples. To the best of our knowledge, this is the\nfirst work that studies transfer learning in text summarization and provides a\ngeneric solution that works well on unseen data.\n",
+      "similarity": 0.040667596801838776,
+      "distance": 23.589601516723633,
+      "rank": 71,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_48543",
+      "title": "Renofeation: A Simple Transfer Learning Method for Improved Adversarial\n  Robustness",
+      "abstract": "  Fine-tuning through knowledge transfer from a pre-trained model on a\nlarge-scale dataset is a widely spread approach to effectively build models on\nsmall-scale datasets. In this work, we show that a recent adversarial attack\ndesigned for transfer learning via re-training the last linear layer can\nsuccessfully deceive models trained with transfer learning via end-to-end\nfine-tuning. This raises security concerns for many industrial applications. In\ncontrast, models trained with random initialization without transfer are much\nmore robust to such attacks, although these models often exhibit much lower\naccuracy. To this end, we propose noisy feature distillation, a new transfer\nlearning method that trains a network from random initialization while\nachieving clean-data performance competitive with fine-tuning. Code available\nat https://github.com/cmu-enyac/Renofeation.\n",
+      "bm25_score": 26.419814658078458,
+      "rank": 72,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_32033",
+      "title": "Deep-IRT: Make Deep Learning Based Knowledge Tracing Explainable Using\n  Item Response Theory",
+      "abstract": "  Deep learning based knowledge tracing model has been shown to outperform\ntraditional knowledge tracing model without the need for human-engineered\nfeatures, yet its parameters and representations have long been criticized for\nnot being explainable. In this paper, we propose Deep-IRT which is a synthesis\nof the item response theory (IRT) model and a knowledge tracing model that is\nbased on the deep neural network architecture called dynamic key-value memory\nnetwork (DKVMN) to make deep learning based knowledge tracing explainable.\nSpecifically, we use the DKVMN model to process the student's learning\ntrajectory and estimate the student ability level and the item difficulty level\nover time. Then, we use the IRT model to estimate the probability that a\nstudent will answer an item correctly using the estimated student ability and\nthe item difficulty. Experiments show that the Deep-IRT model retains the\nperformance of the DKVMN model, while it provides a direct psychological\ninterpretation of both students and items.\n",
+      "similarity": 0.040520742488690566,
+      "distance": 23.67871856689453,
+      "rank": 73,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_31634",
+      "title": "Active Adversarial Domain Adaptation",
+      "abstract": "  We propose an active learning approach for transferring representations\nacross domains. Our approach, active adversarial domain adaptation (AADA),\nexplores a duality between two related problems: adversarial domain alignment\nand importance sampling for adapting models across domains. The former uses a\ndomain discriminative model to align domains, while the latter utilizes it to\nweigh samples to account for distribution shifts. Specifically, our importance\nweight promotes samples with large uncertainty in classification and diversity\nfrom labeled examples, thus serves as a sample selection scheme for active\nlearning. We show that these two views can be unified in one framework for\ndomain adaptation and transfer learning when the source domain has many labeled\nexamples while the target domain does not. AADA provides significant\nimprovements over fine-tuning based approaches and other sampling methods when\nthe two domains are closely related. Results on challenging domain adaptation\ntasks, e.g., object detection, demonstrate that the advantage over baseline\napproaches is retained even after hundreds of examples being actively\nannotated.\n",
+      "bm25_score": 26.38184849420015,
+      "rank": 74,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_28549",
+      "title": "Feature-Critic Networks for Heterogeneous Domain Generalization",
+      "abstract": "  The well known domain shift issue causes model performance to degrade when\ndeployed to a new target domain with different statistics to training. Domain\nadaptation techniques alleviate this, but need some instances from the target\ndomain to drive adaptation. Domain generalisation is the recently topical\nproblem of learning a model that generalises to unseen domains out of the box,\nand various approaches aim to train a domain-invariant feature extractor,\ntypically by adding some manually designed losses. In this work, we propose a\nlearning to learn approach, where the auxiliary loss that helps generalisation\nis itself learned. Beyond conventional domain generalisation, we consider a\nmore challenging setting of heterogeneous domain generalisation, where the\nunseen domains do not share label space with the seen ones, and the goal is to\ntrain a feature representation that is useful off-the-shelf for novel data and\nnovel categories. Experimental evaluation demonstrates that our method\noutperforms state-of-the-art solutions in both settings.\n",
+      "similarity": 0.040515090497235784,
+      "distance": 23.682161331176758,
+      "rank": 75,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_93224",
+      "title": "A Variational Bayesian Approach to Learning Latent Variables for\n  Acoustic Knowledge Transfer",
+      "abstract": "  We propose a variational Bayesian (VB) approach to learning distributions of\nlatent variables in deep neural network (DNN) models for cross-domain knowledge\ntransfer, to address acoustic mismatches between training and testing\nconditions. Instead of carrying out point estimation in conventional maximum a\nposteriori estimation with a risk of having a curse of dimensionality in\nestimating a huge number of model parameters, we focus our attention on\nestimating a manageable number of latent variables of DNNs via a VB inference\nframework. To accomplish model transfer, knowledge learnt from a source domain\nis encoded in prior distributions of latent variables and optimally combined,\nin a Bayesian sense, with a small set of adaptation data from a target domain\nto approximate the corresponding posterior distributions. Experimental results\non device adaptation in acoustic scene classification show that our proposed VB\napproach can obtain good improvements on target devices, and consistently\noutperforms 13 state-of-the-art knowledge transfer algorithms.\n",
+      "bm25_score": 26.365457619972414,
+      "rank": 76,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_50255",
+      "title": "DROCC: Deep Robust One-Class Classification",
+      "abstract": "  Classical approaches for one-class problems such as one-class SVM and\nisolation forest require careful feature engineering when applied to structured\ndomains like images. State-of-the-art methods aim to leverage deep learning to\nlearn appropriate features via two main approaches. The first approach based on\npredicting transformations (Golan & El-Yaniv, 2018; Hendrycks et al., 2019a)\nwhile successful in some domains, crucially depends on an appropriate\ndomain-specific set of transformations that are hard to obtain in general. The\nsecond approach of minimizing a classical one-class loss on the learned final\nlayer representations, e.g., DeepSVDD (Ruff et al., 2018) suffers from the\nfundamental drawback of representation collapse. In this work, we propose Deep\nRobust One-Class Classification (DROCC) that is both applicable to most\nstandard domains without requiring any side-information and robust to\nrepresentation collapse. DROCC is based on the assumption that the points from\nthe class of interest lie on a well-sampled, locally linear low dimensional\nmanifold. Empirical evaluation demonstrates that DROCC is highly effective in\ntwo different one-class problem settings and on a range of real-world datasets\nacross different domains: tabular data, images (CIFAR and ImageNet), audio, and\ntime-series, offering up to 20% increase in accuracy over the state-of-the-art\nin anomaly detection. Code is available at https://github.com/microsoft/EdgeML.\n",
+      "similarity": 0.04041986741702501,
+      "distance": 23.74030876159668,
+      "rank": 77,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_10155",
+      "title": "Multi-task Domain Adaptation for Sequence Tagging",
+      "abstract": "  Many domain adaptation approaches rely on learning cross domain shared\nrepresentations to transfer the knowledge learned in one domain to other\ndomains. Traditional domain adaptation only considers adapting for one task. In\nthis paper, we explore multi-task representation learning under the domain\nadaptation scenario. We propose a neural network framework that supports domain\nadaptation for multiple tasks simultaneously, and learns shared representations\nthat better generalize for domain adaptation. We apply the proposed framework\nto domain adaptation for sequence tagging problems considering two tasks:\nChinese word segmentation and named entity recognition. Experiments show that\nmulti-task domain adaptation works better than disjoint domain adaptation for\neach task, and achieves the state-of-the-art results for both tasks in the\nsocial media domain.\n",
+      "bm25_score": 26.34234493623115,
+      "rank": 78,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_115005",
+      "title": "Variational Transfer Learning using Cross-Domain Latent Modulation",
+      "abstract": "To successfully apply trained neural network models to new domains, powerful\ntransfer learning solutions are essential. We propose to introduce a novel\ncross-domain latent modulation mechanism to a variational autoencoder framework\nso as to achieve effective transfer learning. Our key idea is to procure deep\nrepresentations from one data domain and use it to influence the\nreparameterization of the latent variable of another domain. Specifically, deep\nrepresentations of the source and target domains are first extracted by a\nunified inference model and aligned by employing gradient reversal. The learned\ndeep representations are then cross-modulated to the latent encoding of the\nalternative domain, where consistency constraints are also applied. In the\nempirical validation that includes a number of transfer learning benchmark\ntasks for unsupervised domain adaptation and image-to-image translation, our\nmodel demonstrates competitive performance, which is also supported by evidence\nobtained from visualization.",
+      "similarity": 0.04033269426256408,
+      "distance": 23.793781280517578,
+      "rank": 79,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_104124",
+      "title": "Multi-Agent Policy Transfer via Task Relationship Modeling",
+      "abstract": "  Team adaptation to new cooperative tasks is a hallmark of human intelligence,\nwhich has yet to be fully realized in learning agents. Previous work on\nmulti-agent transfer learning accommodate teams of different sizes, heavily\nrelying on the generalization ability of neural networks for adapting to unseen\ntasks. We believe that the relationship among tasks provides the key\ninformation for policy adaptation. In this paper, we try to discover and\nexploit common structures among tasks for more efficient transfer, and propose\nto learn effect-based task representations as a common space of tasks, using an\nalternatively fixed training scheme. We demonstrate that the task\nrepresentation can capture the relationship among tasks, and can generalize to\nunseen tasks. As a result, the proposed method can help transfer learned\ncooperation knowledge to new tasks after training on a few source tasks. We\nalso find that fine-tuning the transferred policies help solve tasks that are\nhard to learn from scratch.\n",
+      "bm25_score": 26.156887434469382,
+      "rank": 80,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_110468",
+      "title": "Variational Transfer Learning using Cross-Domain Latent Modulation",
+      "abstract": "  To successfully apply trained neural network models to new domains, powerful\ntransfer learning solutions are essential. We propose to introduce a novel\ncross-domain latent modulation mechanism to a variational autoencoder framework\nso as to achieve effective transfer learning. Our key idea is to procure deep\nrepresentations from one data domain and use it to influence the\nreparameterization of the latent variable of another domain. Specifically, deep\nrepresentations of the source and target domains are first extracted by a\nunified inference model and aligned by employing gradient reversal. The learned\ndeep representations are then cross-modulated to the latent encoding of the\nalternative domain, where consistency constraints are also applied. In the\nempirical validation that includes a number of transfer learning benchmark\ntasks for unsupervised domain adaptation and image-to-image translation, our\nmodel demonstrates competitive performance, which is also supported by evidence\nobtained from visualization.\n",
+      "similarity": 0.04033269426256408,
+      "distance": 23.793781280517578,
+      "rank": 81,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_74424",
+      "title": "Learning domain-agnostic visual representation for computational\n  pathology using medically-irrelevant style transfer augmentation",
+      "abstract": "  Suboptimal generalization of machine learning models on unseen data is a key\nchallenge which hampers the clinical applicability of such models to medical\nimaging. Although various methods such as domain adaptation and domain\ngeneralization have evolved to combat this challenge, learning robust and\ngeneralizable representations is core to medical image understanding, and\ncontinues to be a problem. Here, we propose STRAP (Style TRansfer Augmentation\nfor histoPathology), a form of data augmentation based on random style transfer\nfrom non-medical style source such as artistic paintings, for learning\ndomain-agnostic visual representations in computational pathology. Style\ntransfer replaces the low-level texture content of an image with the\nuninformative style of randomly selected style source image, while preserving\nthe original high-level semantic content. This improves robustness to domain\nshift and can be used as a simple yet powerful tool for learning\ndomain-agnostic representations. We demonstrate that STRAP leads to\nstate-of-the-art performance, particularly in the presence of domain shifts, on\ntwo particular classification tasks in computational pathology.\n",
+      "bm25_score": 26.15226800309307,
+      "rank": 82,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_25761",
+      "title": "Domain Adaptive Transfer Learning with Specialist Models",
+      "abstract": "  Transfer learning is a widely used method to build high performing computer\nvision models. In this paper, we study the efficacy of transfer learning by\nexamining how the choice of data impacts performance. We find that more\npre-training data does not always help, and transfer performance depends on a\njudicious choice of pre-training data. These findings are important given the\ncontinued increase in dataset sizes. We further propose domain adaptive\ntransfer learning, a simple and effective pre-training method using importance\nweights computed based on the target dataset. Our method to compute importance\nweights follow from ideas in domain adaptation, and we show a novel application\nto transfer learning. Our methods achieve state-of-the-art results on multiple\nfine-grained classification datasets and are well-suited for use in practice.\n",
+      "similarity": 0.040309452671521494,
+      "distance": 23.808076858520508,
+      "rank": 83,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_11818",
+      "title": "Heterogeneous domain adaptation: An unsupervised approach",
+      "abstract": "  Domain adaptation leverages the knowledge in one domain - the source domain -\nto improve learning efficiency in another domain - the target domain. Existing\nheterogeneous domain adaptation research is relatively well-progressed, but\nonly in situations where the target domain contains at least a few labeled\ninstances. In contrast, heterogeneous domain adaptation with an unlabeled\ntarget domain has not been well-studied. To contribute to the research in this\nemerging field, this paper presents: (1) an unsupervised knowledge transfer\ntheorem that guarantees the correctness of transferring knowledge; and (2) a\nprincipal angle-based metric to measure the distance between two pairs of\ndomains: one pair comprises the original source and target domains and the\nother pair comprises two homogeneous representations of two domains. The\ntheorem and the metric have been implemented in an innovative transfer model,\ncalled a Grassmann-Linear monotonic maps-geodesic flow kernel (GLG), that is\nspecifically designed for heterogeneous unsupervised domain adaptation (HeUDA).\nThe linear monotonic maps meet the conditions of the theorem and are used to\nconstruct homogeneous representations of the heterogeneous domains. The metric\nshows the extent to which the homogeneous representations have preserved the\ninformation in the original source and target domains. By minimizing the\nproposed metric, the GLG model learns the homogeneous representations of\nheterogeneous domains and transfers knowledge through these learned\nrepresentations via a geodesic flow kernel. To evaluate the model, five public\ndatasets were reorganized into ten HeUDA tasks across three applications:\ncancer detection, credit assessment, and text classification. The experiments\ndemonstrate that the proposed model delivers superior performance over the\nexisting baselines.\n",
+      "bm25_score": 25.86650206496904,
+      "rank": 84,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_46208",
+      "title": "Exploiting the potential of deep reinforcement learning for\n  classification tasks in high-dimensional and unstructured data",
+      "abstract": "  This paper presents a framework for efficiently learning feature selection\npolicies which use less features to reach a high classification precision on\nlarge unstructured data. It uses a Deep Convolutional Autoencoder (DCAE) for\nlearning compact feature spaces, in combination with recently-proposed\nReinforcement Learning (RL) algorithms as Double DQN and Retrace.\n",
+      "similarity": 0.04026102766955038,
+      "distance": 23.837915420532227,
+      "rank": 85,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_103715",
+      "title": "What Makes Transfer Learning Work For Medical Images: Feature Reuse &\n  Other Factors",
+      "abstract": "  Transfer learning is a standard technique to transfer knowledge from one\ndomain to another. For applications in medical imaging, transfer from ImageNet\nhas become the de-facto approach, despite differences in the tasks and image\ncharacteristics between the domains. However, it is unclear what factors\ndetermine whether - and to what extent - transfer learning to the medical\ndomain is useful. The long-standing assumption that features from the source\ndomain get reused has recently been called into question. Through a series of\nexperiments on several medical image benchmark datasets, we explore the\nrelationship between transfer learning, data size, the capacity and inductive\nbias of the model, as well as the distance between the source and target\ndomain. Our findings suggest that transfer learning is beneficial in most\ncases, and we characterize the important role feature reuse plays in its\nsuccess.\n",
+      "bm25_score": 25.84515449023038,
+      "rank": 86,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_17320",
+      "title": "Document Image Classification with Intra-Domain Transfer Learning and\n  Stacked Generalization of Deep Convolutional Neural Networks",
+      "abstract": "  In this work, a region-based Deep Convolutional Neural Network framework is\nproposed for document structure learning. The contribution of this work\ninvolves efficient training of region based classifiers and effective\nensembling for document image classification. A primary level of `inter-domain'\ntransfer learning is used by exporting weights from a pre-trained VGG16\narchitecture on the ImageNet dataset to train a document classifier on whole\ndocument images. Exploiting the nature of region based influence modelling, a\nsecondary level of `intra-domain' transfer learning is used for rapid training\nof deep learning models for image segments. Finally, stacked generalization\nbased ensembling is utilized for combining the predictions of the base deep\nneural network models. The proposed method achieves state-of-the-art accuracy\nof 92.2% on the popular RVL-CDIP document image dataset, exceeding benchmarks\nset by existing algorithms.\n",
+      "similarity": 0.0402408519620071,
+      "distance": 23.85036849975586,
+      "rank": 87,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_41674",
+      "title": "Federated Transfer Reinforcement Learning for Autonomous Driving",
+      "abstract": "  Reinforcement learning (RL) is widely used in autonomous driving tasks and\ntraining RL models typically involves in a multi-step process: pre-training RL\nmodels on simulators, uploading the pre-trained model to real-life robots, and\nfine-tuning the weight parameters on robot vehicles. This sequential process is\nextremely time-consuming and more importantly, knowledge from the fine-tuned\nmodel stays local and can not be re-used or leveraged collaboratively. To\ntackle this problem, we present an online federated RL transfer process for\nreal-time knowledge extraction where all the participant agents make\ncorresponding actions with the knowledge learned by others, even when they are\nacting in very different environments. To validate the effectiveness of the\nproposed approach, we constructed a real-life collision avoidance system with\nMicrosoft Airsim simulator and NVIDIA JetsonTX2 car agents, which cooperatively\nlearn from scratch to avoid collisions in indoor environment with obstacle\nobjects. We demonstrate that with the proposed framework, the simulator car\nagents can transfer knowledge to the RC cars in real-time, with 27% increase in\nthe average distance with obstacles and 42% decrease in the collision counts.\n",
+      "bm25_score": 25.800888115946684,
+      "rank": 88,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_60264",
+      "title": "Adversarially-Trained Deep Nets Transfer Better: Illustration on Image\n  Classification",
+      "abstract": "  Transfer learning has emerged as a powerful methodology for adapting\npre-trained deep neural networks on image recognition tasks to new domains.\nThis process consists of taking a neural network pre-trained on a large\nfeature-rich source dataset, freezing the early layers that encode essential\ngeneric image properties, and then fine-tuning the last few layers in order to\ncapture specific information related to the target situation. This approach is\nparticularly useful when only limited or weakly labeled data are available for\nthe new task. In this work, we demonstrate that adversarially-trained models\ntransfer better than non-adversarially-trained models, especially if only\nlimited data are available for the new domain task. Further, we observe that\nadversarial training biases the learnt representations to retaining shapes, as\nopposed to textures, which impacts the transferability of the source models.\nFinally, through the lens of influence functions, we discover that transferred\nadversarially-trained models contain more human-identifiable semantic\ninformation, which explains -- at least partly -- why adversarially-trained\nmodels transfer better.\n",
+      "similarity": 0.04022111301570585,
+      "distance": 23.862564086914062,
+      "rank": 89,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_47240",
+      "title": "Domain Adaption for Knowledge Tracing",
+      "abstract": "  With the rapid development of online education system, knowledge tracing\nwhich aims at predicting students' knowledge state is becoming a critical and\nfundamental task in personalized education. Traditionally, existing methods are\ndomain-specified. However, there are a larger number of domains (e.g.,\nsubjects, schools) in the real world and the lacking of data in some domains,\nhow to utilize the knowledge and information in other domains to help train a\nknowledge tracing model for target domains is increasingly important. We refer\nto this problem as domain adaptation for knowledge tracing (DAKT) which\ncontains two aspects: (1) how to achieve great knowledge tracing performance in\neach domain. (2) how to transfer good performed knowledge tracing model between\ndomains. To this end, in this paper, we propose a novel adaptable framework,\nnamely adaptable knowledge tracing (AKT) to address the DAKT problem.\nSpecifically, for the first aspect, we incorporate the educational\ncharacteristics (e.g., slip, guess, question texts) based on the deep knowledge\ntracing (DKT) to obtain a good performed knowledge tracing model. For the\nsecond aspect, we propose and adopt three domain adaptation processes. First,\nwe pre-train an auto-encoder to select useful source instances for target model\ntraining. Second, we minimize the domain-specific knowledge state distribution\ndiscrepancy under maximum mean discrepancy (MMD) measurement to achieve domain\nadaptation. Third, we adopt fine-tuning to deal with the problem that the\noutput dimension of source and target domain are different to make the model\nsuitable for target domains. Extensive experimental results on two private\ndatasets and seven public datasets clearly prove the effectiveness of AKT for\ngreat knowledge tracing performance and its superior transferable ability.\n",
+      "bm25_score": 25.785176584466317,
+      "rank": 90,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_64954",
+      "title": "Deep Adversarial Transition Learning using Cross-Grafted Generative\n  Stacks",
+      "abstract": "  Current deep domain adaptation methods used in computer vision have mainly\nfocused on learning discriminative and domain-invariant features across\ndifferent domains. In this paper, we present a novel \"deep adversarial\ntransition learning\" (DATL) framework that bridges the domain gap by projecting\nthe source and target domains into intermediate, transitional spaces through\nthe employment of adjustable, cross-grafted generative network stacks and\neffective adversarial learning between transitions. Specifically, we construct\nvariational auto-encoders (VAE) for the two domains, and form bidirectional\ntransitions by cross-grafting the VAEs' decoder stacks. Furthermore, generative\nadversarial networks (GAN) are employed for domain adaptation, mapping the\ntarget domain data to the known label space of the source domain. The overall\nadaptation process hence consists of three phases: feature representation\nlearning by VAEs, transitions generation, and transitions alignment by GANs.\nExperimental results demonstrate that our method outperforms the state-of-the\nart on a number of unsupervised domain adaptation benchmarks.\n",
+      "similarity": 0.040220681037712716,
+      "distance": 23.862831115722656,
+      "rank": 91,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_89348",
+      "title": "A Framework for Supervised Heterogeneous Transfer Learning using Dynamic\n  Distribution Adaptation and Manifold Regularization",
+      "abstract": "  Transfer learning aims to learn classifiers for a target domain by\ntransferring knowledge from a source domain. However, due to two main issues:\nfeature discrepancy and distribution divergence, transfer learning can be a\nvery difficult problem in practice. In this paper, we present a framework\ncalled TLF that builds a classifier for the target domain having only few\nlabeled training records by transferring knowledge from the source domain\nhaving many labeled records. While existing methods often focus on one issue\nand leave the other one for the further work, TLF is capable of handling both\nissues simultaneously. In TLF, we alleviate feature discrepancy by identifying\nshared label distributions that act as the pivots to bridge the domains. We\nhandle distribution divergence by simultaneously optimizing the structural risk\nfunctional, joint distributions between domains, and the manifold consistency\nunderlying marginal distributions. Moreover, for the manifold consistency we\nexploit its intrinsic properties by identifying k nearest neighbors of a\nrecord, where the value of k is determined automatically in TLF. Furthermore,\nsince negative transfer is not desired, we consider only the source records\nthat are belonging to the source pivots during the knowledge transfer. We\nevaluate TLF on seven publicly available natural datasets and compare the\nperformance of TLF against the performance of eleven state-of-the-art\ntechniques. We also evaluate the effectiveness of TLF in some challenging\nsituations. Our experimental results, including statistical sign test and\nNemenyi test analyses, indicate a clear superiority of the proposed framework\nover the state-of-the-art techniques.\n",
+      "bm25_score": 25.76271847079414,
+      "rank": 92,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_19845",
+      "title": "Learning Sampling Policies for Domain Adaptation",
+      "abstract": "  We address the problem of semi-supervised domain adaptation of classification\nalgorithms through deep Q-learning. The core idea is to consider the\npredictions of a source domain network on target domain data as noisy labels,\nand learn a policy to sample from this data so as to maximize classification\naccuracy on a small annotated reward partition of the target domain. Our\nexperiments show that learned sampling policies construct labeled sets that\nimprove accuracies of visual classifiers over baselines.\n",
+      "similarity": 0.04018257084974785,
+      "distance": 23.886411666870117,
+      "rank": 93,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_77201",
+      "title": "Learning Invariant Representations across Domains and Tasks",
+      "abstract": "  Being expensive and time-consuming to collect massive COVID-19 image samples\nto train deep classification models, transfer learning is a promising approach\nby transferring knowledge from the abundant typical pneumonia datasets for\nCOVID-19 image classification. However, negative transfer may deteriorate the\nperformance due to the feature distribution divergence between two datasets and\ntask semantic difference in diagnosing pneumonia and COVID-19 that rely on\ndifferent characteristics. It is even more challenging when the target dataset\nhas no labels available, i.e., unsupervised task transfer learning. In this\npaper, we propose a novel Task Adaptation Network (TAN) to solve this\nunsupervised task transfer problem. In addition to learning transferable\nfeatures via domain-adversarial training, we propose a novel task semantic\nadaptor that uses the learning-to-learn strategy to adapt the task semantics.\nExperiments on three public COVID-19 datasets demonstrate that our proposed\nmethod achieves superior performance. Especially on COVID-DA dataset, TAN\nsignificantly increases the recall and F1 score by 5.0% and 7.8% compared to\nrecently strong baselines. Moreover, we show that TAN also achieves superior\nperformance on several public domain adaptation benchmarks.\n",
+      "bm25_score": 25.714972147518438,
+      "rank": 94,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_10836",
+      "title": "Kernel Alignment for Unsupervised Transfer Learning",
+      "abstract": "  The ability of a human being to extrapolate previously gained knowledge to\nother domains inspired a new family of methods in machine learning called\ntransfer learning. Transfer learning is often based on the assumption that\nobjects in both target and source domains share some common feature and/or data\nspace. In this paper, we propose a simple and intuitive approach that minimizes\niteratively the distance between source and target task distributions by\noptimizing the kernel target alignment (KTA). We show that this procedure is\nsuitable for transfer learning by relating it to Hilbert-Schmidt Independence\nCriterion (HSIC) and Quadratic Mutual Information (QMI) maximization. We run\nour method on benchmark computer vision data sets and show that it can\noutperform some state-of-art methods.\n",
+      "similarity": 0.0401347910692496,
+      "distance": 23.916038513183594,
+      "rank": 95,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_48371",
+      "title": "Few-Shot Learning as Domain Adaptation: Algorithm and Analysis",
+      "abstract": "  To recognize the unseen classes with only few samples, few-shot learning\n(FSL) uses prior knowledge learned from the seen classes. A major challenge for\nFSL is that the distribution of the unseen classes is different from that of\nthose seen, resulting in poor generalization even when a model is meta-trained\non the seen classes. This class-difference-caused distribution shift can be\nconsidered as a special case of domain shift. In this paper, for the first\ntime, we propose a domain adaptation prototypical network with attention\n(DAPNA) to explicitly tackle such a domain shift problem in a meta-learning\nframework. Specifically, armed with a set transformer based attention module,\nwe construct each episode with two sub-episodes without class overlap on the\nseen classes to simulate the domain shift between the seen and unseen classes.\nTo align the feature distributions of the two sub-episodes with limited\ntraining samples, a feature transfer network is employed together with a margin\ndisparity discrepancy (MDD) loss. Importantly, theoretical analysis is provided\nto give the learning bound of our DAPNA. Extensive experiments show that our\nDAPNA outperforms the state-of-the-art FSL alternatives, often by significant\nmargins.\n",
+      "bm25_score": 25.71411981097357,
+      "rank": 96,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_60483",
+      "title": "Transfer learning extensions for the probabilistic classification vector\n  machine",
+      "abstract": "  Transfer learning is focused on the reuse of supervised learning models in a\nnew context. Prominent applications can be found in robotics, image processing\nor web mining. In these fields, the learning scenarios are naturally changing\nbut often remain related to each other motivating the reuse of existing\nsupervised models. Current transfer learning models are neither sparse nor\ninterpretable. Sparsity is very desirable if the methods have to be used in\ntechnically limited environments and interpretability is getting more critical\ndue to privacy regulations. In this work, we propose two transfer learning\nextensions integrated into the sparse and interpretable probabilistic\nclassification vector machine. They are compared to standard benchmarks in the\nfield and show their relevance either by sparsity or performance improvements.\n",
+      "similarity": 0.040113553871371714,
+      "distance": 23.929229736328125,
+      "rank": 97,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_99508",
+      "title": "Head2Toe: Utilizing Intermediate Representations for Better Transfer\n  Learning",
+      "abstract": "  Transfer-learning methods aim to improve performance in a data-scarce target\ndomain using a model pretrained on a data-rich source domain. A cost-efficient\nstrategy, linear probing, involves freezing the source model and training a new\nclassification head for the target domain. This strategy is outperformed by a\nmore costly but state-of-the-art method -- fine-tuning all parameters of the\nsource model to the target domain -- possibly because fine-tuning allows the\nmodel to leverage useful information from intermediate layers which is\notherwise discarded by the later pretrained layers. We explore the hypothesis\nthat these intermediate layers might be directly exploited. We propose a\nmethod, Head-to-Toe probing (Head2Toe), that selects features from all layers\nof the source model to train a classification head for the target-domain. In\nevaluations on the VTAB-1k, Head2Toe matches performance obtained with\nfine-tuning on average while reducing training and storage cost hundred folds\nor more, but critically, for out-of-distribution transfer, Head2Toe outperforms\nfine-tuning.\n",
+      "similarity": 0.04009714392129675,
+      "distance": 23.93943214416504,
+      "rank": 98,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_9979",
+      "title": "Deep Reconstruction-Classification Networks for Unsupervised Domain\n  Adaptation",
+      "abstract": "  In this paper, we propose a novel unsupervised domain adaptation algorithm\nbased on deep learning for visual object recognition. Specifically, we design a\nnew model called Deep Reconstruction-Classification Network (DRCN), which\njointly learns a shared encoding representation for two tasks: i) supervised\nclassification of labeled source data, and ii) unsupervised reconstruction of\nunlabeled target data.In this way, the learnt representation not only preserves\ndiscriminability, but also encodes useful information from the target domain.\nOur new DRCN model can be optimized by using backpropagation similarly as the\nstandard neural networks.\n  We evaluate the performance of DRCN on a series of cross-domain object\nrecognition tasks, where DRCN provides a considerable improvement (up to ~8% in\naccuracy) over the prior state-of-the-art algorithms. Interestingly, we also\nobserve that the reconstruction pipeline of DRCN transforms images from the\nsource domain into images whose appearance resembles the target dataset. This\nsuggests that DRCN's performance is due to constructing a single composite\nrepresentation that encodes information about both the structure of target\nimages and the classification of source images. Finally, we provide a formal\nanalysis to justify the algorithm's objective in domain adaptation context.\n",
+      "similarity": 0.04007558506304501,
+      "distance": 23.952848434448242,
+      "rank": 99,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_21367",
+      "title": "Balanced Distribution Adaptation for Transfer Learning",
+      "abstract": "  Transfer learning has achieved promising results by leveraging knowledge from\nthe source domain to annotate the target domain which has few or none labels.\nExisting methods often seek to minimize the distribution divergence between\ndomains, such as the marginal distribution, the conditional distribution or\nboth. However, these two distances are often treated equally in existing\nalgorithms, which will result in poor performance in real applications.\nMoreover, existing methods usually assume that the dataset is balanced, which\nalso limits their performances on imbalanced tasks that are quite common in\nreal problems. To tackle the distribution adaptation problem, in this paper, we\npropose a novel transfer learning approach, named as Balanced Distribution\n\\underline{A}daptation~(BDA), which can adaptively leverage the importance of\nthe marginal and conditional distribution discrepancies, and several existing\nmethods can be treated as special cases of BDA. Based on BDA, we also propose a\nnovel Weighted Balanced Distribution Adaptation~(W-BDA) algorithm to tackle the\nclass imbalance issue in transfer learning. W-BDA not only considers the\ndistribution adaptation between domains but also adaptively changes the weight\nof each class. To evaluate the proposed methods, we conduct extensive\nexperiments on several transfer learning tasks, which demonstrate the\neffectiveness of our proposed algorithms over several state-of-the-art methods.\n",
+      "bm25_score": 25.489445575960644,
+      "rank": 100,
+      "hybrid_score": 0.008928571428571428
+    }
+  ]
+}

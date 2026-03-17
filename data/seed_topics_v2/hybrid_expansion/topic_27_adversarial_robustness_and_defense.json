@@ -1,0 +1,866 @@
+{
+  "topic": "adversarial robustness and defense",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_24140",
+      "title": "Efficient Two-Step Adversarial Defense for Deep Neural Networks",
+      "abstract": "  In recent years, deep neural networks have demonstrated outstanding\nperformance in many machine learning tasks. However, researchers have\ndiscovered that these state-of-the-art models are vulnerable to adversarial\nexamples: legitimate examples added by small perturbations which are\nunnoticeable to human eyes. Adversarial training, which augments the training\ndata with adversarial examples during the training process, is a well known\ndefense to improve the robustness of the model against adversarial attacks.\nHowever, this robustness is only effective to the same attack method used for\nadversarial training. Madry et al.(2017) suggest that effectiveness of\niterative multi-step adversarial attacks and particularly that projected\ngradient descent (PGD) may be considered the universal first order adversary\nand applying the adversarial training with PGD implies resistance against many\nother first order attacks. However, the computational cost of the adversarial\ntraining with PGD and other multi-step adversarial examples is much higher than\nthat of the adversarial training with other simpler attack techniques. In this\npaper, we show how strong adversarial examples can be generated only at a cost\nsimilar to that of two runs of the fast gradient sign method (FGSM), allowing\ndefense against adversarial attacks with a robustness level comparable to that\nof the adversarial training with multi-step adversarial examples. We\nempirically demonstrate the effectiveness of the proposed two-step defense\napproach against different attack methods and its improvements over existing\ndefense strategies.\n",
+      "similarity": 0.052479043436185806,
+      "distance": 18.055225372314453,
+      "rank": 1,
+      "hybrid_score": 0.03009207275993712
+    },
+    {
+      "id": "arxiv_67625",
+      "title": "Are Adversarial Examples Created Equal? A Learnable Weighted Minimax\n  Risk for Robustness under Non-uniform Attacks",
+      "abstract": "  Adversarial Training is proved to be an efficient method to defend against\nadversarial examples, being one of the few defenses that withstand strong\nattacks. However, traditional defense mechanisms assume a uniform attack over\nthe examples according to the underlying data distribution, which is apparently\nunrealistic as the attacker could choose to focus on more vulnerable examples.\nWe present a weighted minimax risk optimization that defends against\nnon-uniform attacks, achieving robustness against adversarial examples under\nperturbed test data distributions. Our modified risk considers importance\nweights of different adversarial examples and focuses adaptively on harder\nexamples that are wrongly classified or at higher risk of being classified\nincorrectly. The designed risk allows the training process to learn a strong\ndefense through optimizing the importance weights. The experiments show that\nour model significantly improves state-of-the-art adversarial accuracy under\nnon-uniform attacks without a significant drop under uniform attacks.\n",
+      "similarity": 0.052851357170852396,
+      "distance": 17.920989990234375,
+      "rank": 2,
+      "hybrid_score": 0.027783137179239824
+    },
+    {
+      "id": "arxiv_32942",
+      "title": "On Norm-Agnostic Robustness of Adversarial Training",
+      "abstract": "  Adversarial examples are carefully perturbed in-puts for fooling machine\nlearning models. A well-acknowledged defense method against such examples is\nadversarial training, where adversarial examples are injected into training\ndata to increase robustness. In this paper, we propose a new attack to unveil\nan undesired property of the state-of-the-art adversarial training, that is it\nfails to obtain robustness against perturbations in $\\ell_2$ and $\\ell_\\infty$\nnorms simultaneously. We discuss a possible solution to this issue and its\nlimitations as well.\n",
+      "similarity": 0.04806308573356325,
+      "distance": 19.805988311767578,
+      "rank": 3,
+      "hybrid_score": 0.024634009009009007
+    },
+    {
+      "id": "arxiv_102726",
+      "title": "Transferring Adversarial Robustness Through Robust Representation\n  Matching",
+      "abstract": "  With the widespread use of machine learning, concerns over its security and\nreliability have become prevalent. As such, many have developed defenses to\nharden neural networks against adversarial examples, imperceptibly perturbed\ninputs that are reliably misclassified. Adversarial training in which\nadversarial examples are generated and used during training is one of the few\nknown defenses able to reliably withstand such attacks against neural networks.\nHowever, adversarial training imposes a significant training overhead and\nscales poorly with model complexity and input dimension. In this paper, we\npropose Robust Representation Matching (RRM), a low-cost method to transfer the\nrobustness of an adversarially trained model to a new model being trained for\nthe same task irrespective of architectural differences. Inspired by\nstudent-teacher learning, our method introduces a novel training loss that\nencourages the student to learn the teacher's robust representations. Compared\nto prior works, RRM is superior with respect to both model performance and\nadversarial training time. On CIFAR-10, RRM trains a robust model $\\sim\n1.8\\times$ faster than the state-of-the-art. Furthermore, RRM remains effective\non higher-dimensional datasets. On Restricted-ImageNet, RRM trains a ResNet50\nmodel $\\sim 18\\times$ faster than standard adversarial training.\n",
+      "similarity": 0.053714983801124404,
+      "distance": 17.616779327392578,
+      "rank": 4,
+      "hybrid_score": 0.024606872451951076
+    },
+    {
+      "id": "arxiv_64828",
+      "title": "Semantics-Preserving Adversarial Training",
+      "abstract": "  Adversarial training is a defense technique that improves adversarial\nrobustness of a deep neural network (DNN) by including adversarial examples in\nthe training data. In this paper, we identify an overlooked problem of\nadversarial training in that these adversarial examples often have different\nsemantics than the original data, introducing unintended biases into the model.\nWe hypothesize that such non-semantics-preserving (and resultingly ambiguous)\nadversarial data harm the robustness of the target models. To mitigate such\nunintended semantic changes of adversarial examples, we propose\nsemantics-preserving adversarial training (SPAT) which encourages perturbation\non the pixels that are shared among all classes when generating adversarial\nexamples in the training stage. Experiment results show that SPAT improves\nadversarial robustness and achieves state-of-the-art results in CIFAR-10 and\nCIFAR-100.\n",
+      "similarity": 0.04842416065330057,
+      "distance": 19.650848388671875,
+      "rank": 5,
+      "hybrid_score": 0.024540757749712976
+    },
+    {
+      "id": "arxiv_43952",
+      "title": "Self-supervised Adversarial Training",
+      "abstract": "  Recent work has demonstrated that neural networks are vulnerable to\nadversarial examples. To escape from the predicament, many works try to harden\nthe model in various ways, in which adversarial training is an effective way\nwhich learns robust feature representation so as to resist adversarial attacks.\nMeanwhile, the self-supervised learning aims to learn robust and semantic\nembedding from data itself. With these views, we introduce self-supervised\nlearning to against adversarial examples in this paper. Specifically, the\nself-supervised representation coupled with k-Nearest Neighbour is proposed for\nclassification. To further strengthen the defense ability, self-supervised\nadversarial training is proposed, which maximizes the mutual information\nbetween the representations of original examples and the corresponding\nadversarial examples. Experimental results show that the self-supervised\nrepresentation outperforms its supervised version in respect of robustness and\nself-supervised adversarial training can further improve the defense ability\nefficiently.\n",
+      "similarity": 0.04984163060678892,
+      "distance": 19.063549041748047,
+      "rank": 6,
+      "hybrid_score": 0.024184149184149184
+    },
+    {
+      "id": "arxiv_103642",
+      "title": "Enhancing Adversarial Robustness for Deep Metric Learning",
+      "abstract": "  Owing to security implications of adversarial vulnerability, adversarial\nrobustness of deep metric learning models has to be improved. In order to avoid\nmodel collapse due to excessively hard examples, the existing defenses dismiss\nthe min-max adversarial training, but instead learn from a weak adversary\ninefficiently. Conversely, we propose Hardness Manipulation to efficiently\nperturb the training triplet till a specified level of hardness for adversarial\ntraining, according to a harder benign triplet or a pseudo-hardness function.\nIt is flexible since regular training and min-max adversarial training are its\nboundary cases. Besides, Gradual Adversary, a family of pseudo-hardness\nfunctions is proposed to gradually increase the specified hardness level during\ntraining for a better balance between performance and robustness. Additionally,\nan Intra-Class Structure loss term among benign and adversarial examples\nfurther improves model robustness and efficiency. Comprehensive experimental\nresults suggest that the proposed method, although simple in its form,\noverwhelmingly outperforms the state-of-the-art defenses in terms of\nrobustness, training efficiency, as well as performance on benign examples.\n",
+      "similarity": 0.05105125339878845,
+      "distance": 18.588157653808594,
+      "rank": 7,
+      "hybrid_score": 0.0238230289279637
+    },
+    {
+      "id": "arxiv_74373",
+      "title": "Recent Advances in Adversarial Training for Adversarial Robustness",
+      "abstract": "  Adversarial training is one of the most effective approaches defending\nagainst adversarial examples for deep learning models. Unlike other defense\nstrategies, adversarial training aims to promote the robustness of models\nintrinsically. During the last few years, adversarial training has been studied\nand discussed from various aspects. A variety of improvements and developments\nof adversarial training are proposed, which were, however, neglected in\nexisting surveys. For the first time in this survey, we systematically review\nthe recent progress on adversarial training for adversarial robustness with a\nnovel taxonomy. Then we discuss the generalization problems in adversarial\ntraining from three perspectives. Finally, we highlight the challenges which\nare not fully tackled and present potential future directions.\n",
+      "similarity": 0.04781201886515945,
+      "distance": 19.91524314880371,
+      "rank": 8,
+      "hybrid_score": 0.023214285714285715
+    },
+    {
+      "id": "arxiv_39720",
+      "title": "Towards Model-Agnostic Adversarial Defenses using Adversarially Trained\n  Autoencoders",
+      "abstract": "  Adversarial machine learning is a well-studied field of research where an\nadversary causes predictable errors in a machine learning algorithm through\nprecise manipulation of the input. Numerous techniques have been proposed to\nharden machine learning algorithms and mitigate the effect of adversarial\nattacks. Of these techniques, adversarial training, which augments the training\ndata with adversarial samples, has proven to be an effective defense with\nrespect to a certain class of attacks. However, adversarial training is\ncomputationally expensive and its improvements are limited to a single model.\nIn this work, we take a first step toward creating a model-agnostic adversarial\ndefense. We propose Adversarially-Trained Autoencoder Augmentation (AAA), the\nfirst model-agnostic adversarial defense that is robust against certain\nadaptive adversaries. We show that AAA allows us to achieve a partially\nmodel-agnostic defense by training a single autoencoder to protect multiple\npre-trained classifiers; achieving adversarial performance on par or better\nthan adversarial training without modifying the classifiers. Furthermore, we\ndemonstrate that AAA can be used to create a fully model-agnostic defense for\nMNIST and Fashion MNIST datasets by improving the adversarial performance of a\nnever before seen pre-trained classifier by at least 45% with no additional\ntraining. Finally, using a natural image corruption dataset, we show that our\napproach improves robustness to naturally corrupted images,which has been\nidentified as strongly indicative of true adversarial robustness.\n",
+      "similarity": 0.054380770569196005,
+      "distance": 17.388853073120117,
+      "rank": 9,
+      "hybrid_score": 0.022670312143996355
+    },
+    {
+      "id": "arxiv_101567",
+      "title": "On The Empirical Effectiveness of Unrealistic Adversarial Hardening\n  Against Realistic Adversarial Attacks",
+      "abstract": "  While the literature on security attacks and defense of Machine Learning (ML)\nsystems mostly focuses on unrealistic adversarial examples, recent research has\nraised concern about the under-explored field of realistic adversarial attacks\nand their implications on the robustness of real-world systems. Our paper paves\nthe way for a better understanding of adversarial robustness against realistic\nattacks and makes two major contributions. First, we conduct a study on three\nreal-world use cases (text classification, botnet detection, malware\ndetection)) and five datasets in order to evaluate whether unrealistic\nadversarial examples can be used to protect models against realistic examples.\nOur results reveal discrepancies across the use cases, where unrealistic\nexamples can either be as effective as the realistic ones or may offer only\nlimited improvement. Second, to explain these results, we analyze the latent\nrepresentation of the adversarial examples generated with realistic and\nunrealistic attacks. We shed light on the patterns that discriminate which\nunrealistic examples can be used for effective hardening. We release our code,\ndatasets and models to support future research in exploring how to reduce the\ngap between unrealistic and realistic adversarial attacks.\n",
+      "similarity": 0.047632982693377485,
+      "distance": 19.99385643005371,
+      "rank": 10,
+      "hybrid_score": 0.022134203168685928
+    },
+    {
+      "id": "arxiv_82338",
+      "title": "Deep Repulsive Prototypes for Adversarial Robustness",
+      "abstract": "  While many defences against adversarial examples have been proposed, finding\nrobust machine learning models is still an open problem. The most compelling\ndefence to date is adversarial training and consists of complementing the\ntraining data set with adversarial examples. Yet adversarial training severely\nimpacts training time and depends on finding representative adversarial\nsamples. In this paper we propose to train models on output spaces with large\nclass separation in order to gain robustness without adversarial training. We\nintroduce a method to partition the output space into class prototypes with\nlarge separation and train models to preserve it. Experimental results shows\nthat models trained with these prototypes -- which we call deep repulsive\nprototypes -- gain robustness competitive with adversarial training, while also\npreserving more accuracy on natural samples. Moreover, the models are more\nresilient to large perturbation sizes. For example, we obtained over 50%\nrobustness for CIFAR-10, with 92% accuracy on natural samples and over 20%\nrobustness for CIFAR-100, with 71% accuracy on natural samples without\nadversarial training. For both data sets, the models preserved robustness\nagainst large perturbations better than adversarially trained models.\n",
+      "similarity": 0.05161716651204791,
+      "distance": 18.37339973449707,
+      "rank": 11,
+      "hybrid_score": 0.020861028735044484
+    },
+    {
+      "id": "arxiv_54751",
+      "title": "Class-Aware Domain Adaptation for Improving Adversarial Robustness",
+      "abstract": "  Recent works have demonstrated convolutional neural networks are vulnerable\nto adversarial examples, i.e., inputs to machine learning models that an\nattacker has intentionally designed to cause the models to make a mistake. To\nimprove the adversarial robustness of neural networks, adversarial training has\nbeen proposed to train networks by injecting adversarial examples into the\ntraining data. However, adversarial training could overfit to a specific type\nof adversarial attack and also lead to standard accuracy drop on clean images.\nTo this end, we propose a novel Class-Aware Domain Adaptation (CADA) method for\nadversarial defense without directly applying adversarial training.\nSpecifically, we propose to learn domain-invariant features for adversarial\nexamples and clean images via a domain discriminator. Furthermore, we introduce\na class-aware component into the discriminator to increase the discriminative\npower of the network for adversarial examples. We evaluate our newly proposed\napproach using multiple benchmark datasets. The results demonstrate that our\nmethod can significantly improve the state-of-the-art of adversarial robustness\nfor various attacks and maintain high performances on clean images.\n",
+      "similarity": 0.04599571106277001,
+      "distance": 20.74115753173828,
+      "rank": 12,
+      "hybrid_score": 0.02046783625730994
+    },
+    {
+      "id": "arxiv_93148",
+      "title": "Model-Agnostic Meta-Attack: Towards Reliable Evaluation of Adversarial\n  Robustness",
+      "abstract": "  The vulnerability of deep neural networks to adversarial examples has\nmotivated an increasing number of defense strategies for promoting model\nrobustness. However, the progress is usually hampered by insufficient\nrobustness evaluations. As the de facto standard to evaluate adversarial\nrobustness, adversarial attacks typically solve an optimization problem of\ncrafting adversarial examples with an iterative process. In this work, we\npropose a Model-Agnostic Meta-Attack (MAMA) approach to discover stronger\nattack algorithms automatically. Our method learns the optimizer in adversarial\nattacks parameterized by a recurrent neural network, which is trained over a\nclass of data samples and defenses to produce effective update directions\nduring adversarial example generation. Furthermore, we develop a model-agnostic\ntraining algorithm to improve the generalization ability of the learned\noptimizer when attacking unseen defenses. Our approach can be flexibly\nincorporated with various attacks and consistently improves the performance\nwith little extra computational cost. Extensive experiments demonstrate the\neffectiveness of the learned attacks by MAMA compared to the state-of-the-art\nattacks on different defenses, leading to a more reliable evaluation of\nadversarial robustness.\n",
+      "similarity": 0.0506547589027559,
+      "distance": 18.74148178100586,
+      "rank": 13,
+      "hybrid_score": 0.020379338175948343
+    },
+    {
+      "id": "arxiv_24774",
+      "title": "Evading classifiers in discrete domains with provable optimality\n  guarantees",
+      "abstract": "  Machine-learning models for security-critical applications such as bot,\nmalware, or spam detection, operate in constrained discrete domains. These\napplications would benefit from having provable guarantees against adversarial\nexamples. The existing literature on provable adversarial robustness of models,\nhowever, exclusively focuses on robustness to gradient-based attacks in domains\nsuch as images. These attacks model the adversarial cost, e.g., amount of\ndistortion applied to an image, as a $p$-norm. We argue that this approach is\nnot well-suited to model adversarial costs in constrained domains where not all\nexamples are feasible.\n  We introduce a graphical framework that (1) generalizes existing attacks in\ndiscrete domains, (2) can accommodate complex cost functions beyond $p$-norms,\nincluding financial cost incurred when attacking a classifier, and (3)\nefficiently produces valid adversarial examples with guarantees of minimal\nadversarial cost. These guarantees directly translate into a notion of\nadversarial robustness that takes into account domain constraints and the\nadversary's capabilities. We show how our framework can be used to evaluate\nsecurity by crafting adversarial examples that evade a Twitter-bot detection\nclassifier with provably minimal number of changes; and to build privacy\ndefenses by crafting adversarial examples that evade a privacy-invasive\nwebsite-fingerprinting classifier.\n",
+      "similarity": 0.04898386746715656,
+      "distance": 19.414884567260742,
+      "rank": 14,
+      "hybrid_score": 0.020368072787427628
+    },
+    {
+      "id": "arxiv_41704",
+      "title": "Confidence-Calibrated Adversarial Training: Generalizing to Unseen\n  Attacks",
+      "abstract": "  Adversarial training yields robust models against a specific threat model,\ne.g., $L_\\infty$ adversarial examples. Typically robustness does not generalize\nto previously unseen threat models, e.g., other $L_p$ norms, or larger\nperturbations. Our confidence-calibrated adversarial training (CCAT) tackles\nthis problem by biasing the model towards low confidence predictions on\nadversarial examples. By allowing to reject examples with low confidence,\nrobustness generalizes beyond the threat model employed during training. CCAT,\ntrained only on $L_\\infty$ adversarial examples, increases robustness against\nlarger $L_\\infty$, $L_2$, $L_1$ and $L_0$ attacks, adversarial frames, distal\nadversarial examples and corrupted examples and yields better clean accuracy\ncompared to adversarial training. For thorough evaluation we developed novel\nwhite- and black-box attacks directly attacking CCAT by maximizing confidence.\nFor each threat model, we use $7$ attacks with up to $50$ restarts and $5000$\niterations and report worst-case robust test error, extended to our\nconfidence-thresholded setting, across all attacks.\n",
+      "similarity": 0.05013519504309067,
+      "distance": 18.946067810058594,
+      "rank": 15,
+      "hybrid_score": 0.019558769002595476
+    },
+    {
+      "id": "arxiv_30618",
+      "title": "Improving Adversarial Robustness via Guided Complement Entropy",
+      "abstract": "  Adversarial robustness has emerged as an important topic in deep learning as\ncarefully crafted attack samples can significantly disturb the performance of a\nmodel. Many recent methods have proposed to improve adversarial robustness by\nutilizing adversarial training or model distillation, which adds additional\nprocedures to model training. In this paper, we propose a new training paradigm\ncalled Guided Complement Entropy (GCE) that is capable of achieving\n\"adversarial defense for free,\" which involves no additional procedures in the\nprocess of improving adversarial robustness. In addition to maximizing model\nprobabilities on the ground-truth class like cross-entropy, we neutralize its\nprobabilities on the incorrect classes along with a \"guided\" term to balance\nbetween these two terms. We show in the experiments that our method achieves\nbetter model robustness with even better performance compared to the commonly\nused cross-entropy training objective. We also show that our method can be used\northogonal to adversarial training across well-known methods with noticeable\nrobustness gain. To the best of our knowledge, our approach is the first one\nthat improves model robustness without compromising performance.\n",
+      "similarity": 0.04737395623334182,
+      "distance": 20.108644485473633,
+      "rank": 16,
+      "hybrid_score": 0.017653890824622535
+    },
+    {
+      "id": "arxiv_30845",
+      "title": "Adversarial Robustness vs Model Compression, or Both?",
+      "abstract": "  It is well known that deep neural networks (DNNs) are vulnerable to\nadversarial attacks, which are implemented by adding crafted perturbations onto\nbenign examples. Min-max robust optimization based adversarial training can\nprovide a notion of security against adversarial attacks. However, adversarial\nrobustness requires a significantly larger capacity of the network than that\nfor the natural training with only benign examples. This paper proposes a\nframework of concurrent adversarial training and weight pruning that enables\nmodel compression while still preserving the adversarial robustness and\nessentially tackles the dilemma of adversarial training. Furthermore, this work\nstudies two hypotheses about weight pruning in the conventional setting and\nfinds that weight pruning is essential for reducing the network model size in\nthe adversarial setting, training a small model from scratch even with\ninherited initialization from the large model cannot achieve both adversarial\nrobustness and high standard accuracy. Code is available at\nhttps://github.com/yeshaokai/Robustness-Aware-Pruning-ADMM.\n",
+      "similarity": 0.046611092431476216,
+      "distance": 20.454120635986328,
+      "rank": 17,
+      "hybrid_score": 0.0172992700729927
+    },
+    {
+      "id": "arxiv_53751",
+      "title": "Improved Adversarial Training via Learned Optimizer",
+      "abstract": "  Adversarial attack has recently become a tremendous threat to deep learning\nmodels. To improve the robustness of machine learning models, adversarial\ntraining, formulated as a minimax optimization problem, has been recognized as\none of the most effective defense mechanisms. However, the non-convex and\nnon-concave property poses a great challenge to the minimax training. In this\npaper, we empirically demonstrate that the commonly used PGD attack may not be\noptimal for inner maximization, and improved inner optimizer can lead to a more\nrobust model. Then we leverage a learning-to-learn (L2L) framework to train an\noptimizer with recurrent neural networks, providing update directions and steps\nadaptively for the inner problem. By co-training optimizer's parameters and\nmodel's weights, the proposed framework consistently improves the model\nrobustness over PGD-based adversarial training and TRADES.\n",
+      "similarity": 0.04852418499623404,
+      "distance": 19.608280181884766,
+      "rank": 18,
+      "hybrid_score": 0.016606642657062826
+    },
+    {
+      "id": "arxiv_62403",
+      "title": "Learning to Learn from Mistakes: Robust Optimization for Adversarial\n  Noise",
+      "abstract": "  Sensitivity to adversarial noise hinders deployment of machine learning\nalgorithms in security-critical applications. Although many adversarial\ndefenses have been proposed, robustness to adversarial noise remains an open\nproblem. The most compelling defense, adversarial training, requires a\nsubstantial increase in processing time and it has been shown to overfit on the\ntraining data. In this paper, we aim to overcome these limitations by training\nrobust models in low data regimes and transfer adversarial knowledge between\ndifferent models. We train a meta-optimizer which learns to robustly optimize a\nmodel using adversarial examples and is able to transfer the knowledge learned\nto new models, without the need to generate new adversarial examples.\nExperimental results show the meta-optimizer is consistent across different\narchitectures and data sets, suggesting it is possible to automatically patch\nadversarial vulnerabilities.\n",
+      "similarity": 0.058557275642765416,
+      "distance": 16.07729721069336,
+      "rank": 19,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_89307",
+      "title": "Understanding the Logit Distributions of Adversarially-Trained Deep\n  Neural Networks",
+      "abstract": "  Adversarial defenses train deep neural networks to be invariant to the input\nperturbations from adversarial attacks. Almost all defense strategies achieve\nthis invariance through adversarial training i.e. training on inputs with\nadversarial perturbations. Although adversarial training is successful at\nmitigating adversarial attacks, the behavioral differences between\nadversarially-trained (AT) models and standard models are still poorly\nunderstood. Motivated by a recent study on learning robustness without input\nperturbations by distilling an AT model, we explore what is learned during\nadversarial training by analyzing the distribution of logits in AT models. We\nidentify three logit characteristics essential to learning adversarial\nrobustness. First, we provide a theoretical justification for the finding that\nadversarial training shrinks two important characteristics of the logit\ndistribution: the max logit values and the \"logit gaps\" (difference between the\nlogit max and next largest values) are on average lower for AT models. Second,\nwe show that AT and standard models differ significantly on which samples are\nhigh or low confidence, then illustrate clear qualitative differences by\nvisualizing samples with the largest confidence difference. Finally, we find\nlearning information about incorrect classes to be essential to learning\nrobustness by manipulating the non-max logit information during distillation\nand measuring the impact on the student's robustness. Our results indicate that\nlearning some adversarial robustness without input perturbations requires a\nmodel to learn specific sample-wise confidences and incorrect class orderings\nthat follow complex distributions.\n",
+      "similarity": 0.05811095289624281,
+      "distance": 16.208459854125977,
+      "rank": 20,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_22861",
+      "title": "MULDEF: Multi-model-based Defense Against Adversarial Examples for\n  Neural Networks",
+      "abstract": "  Despite being popularly used in many applications, neural network models have\nbeen found to be vulnerable to adversarial examples, i.e., carefully crafted\nexamples aiming to mislead machine learning models. Adversarial examples can\npose potential risks on safety and security critical applications. However,\nexisting defense approaches are still vulnerable to attacks, especially in a\nwhite-box attack scenario. To address this issue, we propose a new defense\napproach, named MulDef, based on robustness diversity. Our approach consists of\n(1) a general defense framework based on multiple models and (2) a technique\nfor generating these multiple models to achieve high defense capability. In\nparticular, given a target model, our framework includes multiple models\n(constructed from the target model) to form a model family. The model family is\ndesigned to achieve robustness diversity (i.e., an adversarial example\nsuccessfully attacking one model cannot succeed in attacking other models in\nthe family). At runtime, a model is randomly selected from the family to be\napplied on each input example. Our general framework can inspire rich future\nresearch to construct a desirable model family achieving higher robustness\ndiversity. Our evaluation results show that MulDef (with only up to 5 models in\nthe family) can substantially improve the target model's accuracy on\nadversarial examples by 22-74% in a white-box attack scenario, while\nmaintaining similar accuracy on legitimate examples.\n",
+      "bm25_score": 45.37598117886971,
+      "rank": 21,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_104711",
+      "title": "Robustness through Cognitive Dissociation Mitigation in Contrastive\n  Adversarial Training",
+      "abstract": "  In this paper, we introduce a novel neural network training framework that\nincreases model's adversarial robustness to adversarial attacks while\nmaintaining high clean accuracy by combining contrastive learning (CL) with\nadversarial training (AT). We propose to improve model robustness to\nadversarial attacks by learning feature representations that are consistent\nunder both data augmentations and adversarial perturbations. We leverage\ncontrastive learning to improve adversarial robustness by considering an\nadversarial example as another positive example, and aim to maximize the\nsimilarity between random augmentations of data samples and their adversarial\nexample, while constantly updating the classification head in order to avoid a\ncognitive dissociation between the classification head and the embedding space.\nThis dissociation is caused by the fact that CL updates the network up to the\nembedding space, while freezing the classification head which is used to\ngenerate new positive adversarial examples. We validate our method, Contrastive\nLearning with Adversarial Features(CLAF), on the CIFAR-10 dataset on which it\noutperforms both robust accuracy and clean accuracy over alternative supervised\nand self-supervised adversarial learning methods.\n",
+      "similarity": 0.058018024398448984,
+      "distance": 16.23602294921875,
+      "rank": 22,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_93111",
+      "title": "Adversarial Attacks on ML Defense Models Competition",
+      "abstract": "  Due to the vulnerability of deep neural networks (DNNs) to adversarial\nexamples, a large number of defense techniques have been proposed to alleviate\nthis problem in recent years. However, the progress of building more robust\nmodels is usually hampered by the incomplete or incorrect robustness\nevaluation. To accelerate the research on reliable evaluation of adversarial\nrobustness of the current defense models in image classification, the TSAIL\ngroup at Tsinghua University and the Alibaba Security group organized this\ncompetition along with a CVPR 2021 workshop on adversarial machine learning\n(https://aisecure-workshop.github.io/amlcvpr2021/). The purpose of this\ncompetition is to motivate novel attack algorithms to evaluate adversarial\nrobustness more effectively and reliably. The participants were encouraged to\ndevelop stronger white-box attack algorithms to find the worst-case robustness\nof different defenses. This competition was conducted on an adversarial\nrobustness evaluation platform -- ARES (https://github.com/thu-ml/ares), and is\nheld on the TianChi platform\n(https://tianchi.aliyun.com/competition/entrance/531847/introduction) as one of\nthe series of AI Security Challengers Program. After the competition, we\nsummarized the results and established a new adversarial robustness benchmark\nat https://ml.cs.tsinghua.edu.cn/ares-bench/, which allows users to upload\nadversarial attack algorithms and defense models for evaluation.\n",
+      "bm25_score": 44.805779134218575,
+      "rank": 23,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_15568",
+      "title": "Boosting Adversarial Attacks with Momentum",
+      "abstract": "  Deep neural networks are vulnerable to adversarial examples, which poses\nsecurity concerns on these algorithms due to the potentially severe\nconsequences. Adversarial attacks serve as an important surrogate to evaluate\nthe robustness of deep learning models before they are deployed. However, most\nof existing adversarial attacks can only fool a black-box model with a low\nsuccess rate. To address this issue, we propose a broad class of momentum-based\niterative algorithms to boost adversarial attacks. By integrating the momentum\nterm into the iterative process for attacks, our methods can stabilize update\ndirections and escape from poor local maxima during the iterations, resulting\nin more transferable adversarial examples. To further improve the success rates\nfor black-box attacks, we apply momentum iterative algorithms to an ensemble of\nmodels, and show that the adversarially trained models with a strong defense\nability are also vulnerable to our black-box attacks. We hope that the proposed\nmethods will serve as a benchmark for evaluating the robustness of various deep\nmodels and defense methods. With this method, we won the first places in NIPS\n2017 Non-targeted Adversarial Attack and Targeted Adversarial Attack\ncompetitions.\n",
+      "similarity": 0.04612139079540943,
+      "distance": 20.681913375854492,
+      "rank": 24,
+      "hybrid_score": 0.015639980824544583
+    },
+    {
+      "id": "arxiv_72321",
+      "title": "Robustness, Privacy, and Generalization of Adversarial Training",
+      "abstract": "  Adversarial training can considerably robustify deep neural networks to\nresist adversarial attacks. However, some works suggested that adversarial\ntraining might comprise the privacy-preserving and generalization abilities.\nThis paper establishes and quantifies the privacy-robustness trade-off and\ngeneralization-robustness trade-off in adversarial training from both\ntheoretical and empirical aspects. We first define a notion, {\\it robustified\nintensity} to measure the robustness of an adversarial training algorithm. This\nmeasure can be approximate empirically by an asymptotically consistent\nempirical estimator, {\\it empirical robustified intensity}. Based on the\nrobustified intensity, we prove that (1) adversarial training is $(\\varepsilon,\n\\delta)$-differentially private, where the magnitude of the differential\nprivacy has a positive correlation with the robustified intensity; and (2) the\ngeneralization error of adversarial training can be upper bounded by an\n$\\mathcal O(\\sqrt{\\log N}/N)$ on-average bound and an $\\mathcal O(1/\\sqrt{N})$\nhigh-probability bound, both of which have positive correlations with the\nrobustified intensity. Additionally, our generalization bounds do not\nexplicitly rely on the parameter size which would be prohibitively large in\ndeep learning. Systematic experiments on standard datasets, CIFAR-10 and\nCIFAR-100, are in full agreement with our theories. The source code package is\navailable at \\url{https://github.com/fshp971/RPG}.\n",
+      "similarity": 0.05629949741642426,
+      "distance": 16.762147903442383,
+      "rank": 25,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_113108",
+      "title": "Existence and Minimax Theorems for Adversarial Surrogate Risks in Binary Classification",
+      "abstract": "Adversarial training is one of the most popular methods for training methods\nrobust to adversarial attacks, however, it is not well-understood from a\ntheoretical perspective. We prove and existence, regularity, and minimax\ntheorems for adversarial surrogate risks. Our results explain some empirical\nobservations on adversarial robustness from prior work and suggest new\ndirections in algorithm development. Furthermore, our results extend previously\nknown existence and minimax theorems for the adversarial classification risk to\nsurrogate risks.",
+      "similarity": 0.05578943862494561,
+      "distance": 16.92453956604004,
+      "rank": 26,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_113812",
+      "title": "Defending Adversarial Examples by Negative Correlation Ensemble",
+      "abstract": "The security issues in DNNs, such as adversarial examples, have attracted\nmuch attention. Adversarial examples refer to the examples which are capable to\ninduce the DNNs return completely predictions by introducing carefully designed\nperturbations. Obviously, adversarial examples bring great security risks to\nthe development of deep learning. Recently, Some defense approaches against\nadversarial examples have been proposed, however, in our opinion, the\nperformance of these approaches are still limited. In this paper, we propose a\nnew ensemble defense approach named the Negative Correlation Ensemble (NCEn),\nwhich achieves compelling results by introducing gradient directions and\ngradient magnitudes of each member in the ensemble negatively correlated and at\nthe same time, reducing the transferability of adversarial examples among them.\nExtensive experiments have been conducted, and the results demonstrate that\nNCEn can improve the adversarial robustness of ensembles effectively.",
+      "bm25_score": 43.45077003685436,
+      "rank": 27,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_59706",
+      "title": "Adversarial Machine Learning Attacks and Defense Methods in the Cyber\n  Security Domain",
+      "abstract": "  In recent years machine learning algorithms, and more specifically deep\nlearning algorithms, have been widely used in many fields, including cyber\nsecurity. However, machine learning systems are vulnerable to adversarial\nattacks, and this limits the application of machine learning, especially in\nnon-stationary, adversarial environments, such as the cyber security domain,\nwhere actual adversaries (e.g., malware developers) exist. This paper\ncomprehensively summarizes the latest research on adversarial attacks against\nsecurity solutions based on machine learning techniques and illuminates the\nrisks they pose. First, the adversarial attack methods are characterized based\non their stage of occurrence, and the attacker's goals and capabilities. Then,\nwe categorize the applications of adversarial attack and defense methods in the\ncyber security domain. Finally, we highlight some characteristics identified in\nrecent research and discuss the impact of recent advancements in other\nadversarial learning domains on future research directions in the cyber\nsecurity domain. This paper is the first to discuss the unique challenges of\nimplementing end-to-end adversarial attacks in the cyber security domain, map\nthem in a unified taxonomy, and use the taxonomy to highlight future research\ndirections.\n",
+      "similarity": 0.047610593640412195,
+      "distance": 20.00372886657715,
+      "rank": 28,
+      "hybrid_score": 0.015258417942981703
+    },
+    {
+      "id": "arxiv_76957",
+      "title": "Towards Evaluating the Robustness of Deep Diagnostic Models by\n  Adversarial Attack",
+      "abstract": "  Deep learning models (with neural networks) have been widely used in\nchallenging tasks such as computer-aided disease diagnosis based on medical\nimages. Recent studies have shown deep diagnostic models may not be robust in\nthe inference process and may pose severe security concerns in clinical\npractice. Among all the factors that make the model not robust, the most\nserious one is adversarial examples. The so-called \"adversarial example\" is a\nwell-designed perturbation that is not easily perceived by humans but results\nin a false output of deep diagnostic models with high confidence. In this\npaper, we evaluate the robustness of deep diagnostic models by adversarial\nattack. Specifically, we have performed two types of adversarial attacks to\nthree deep diagnostic models in both single-label and multi-label\nclassification tasks, and found that these models are not reliable when\nattacked by adversarial example. We have further explored how adversarial\nexamples attack the models, by analyzing their quantitative classification\nresults, intermediate features, discriminability of features and correlation of\nestimated labels for both original/clean images and those adversarial ones. We\nhave also designed two new defense methods to handle adversarial examples in\ndeep diagnostic models, i.e., Multi-Perturbations Adversarial Training (MPAdvT)\nand Misclassification-Aware Adversarial Training (MAAdvT). The experimental\nresults have shown that the use of defense methods can significantly improve\nthe robustness of deep diagnostic models against adversarial attacks.\n",
+      "bm25_score": 43.27016136259324,
+      "rank": 29,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_88807",
+      "title": "Revisiting Adversarial Robustness Distillation: Robust Soft Labels Make\n  Student Better",
+      "abstract": "  Adversarial training is one effective approach for training robust deep\nneural networks against adversarial attacks. While being able to bring reliable\nrobustness, adversarial training (AT) methods in general favor high capacity\nmodels, i.e., the larger the model the better the robustness. This tends to\nlimit their effectiveness on small models, which are more preferable in\nscenarios where storage or computing resources are very limited (e.g., mobile\ndevices). In this paper, we leverage the concept of knowledge distillation to\nimprove the robustness of small models by distilling from adversarially trained\nlarge models. We first revisit several state-of-the-art AT methods from a\ndistillation perspective and identify one common technique that can lead to\nimproved robustness: the use of robust soft labels -- predictions of a robust\nmodel. Following this observation, we propose a novel adversarial robustness\ndistillation method called Robust Soft Label Adversarial Distillation (RSLAD)\nto train robust small student models. RSLAD fully exploits the robust soft\nlabels produced by a robust (adversarially-trained) large teacher model to\nguide the student's learning on both natural and adversarial examples in all\nloss terms. We empirically demonstrate the effectiveness of our RSLAD approach\nover existing adversarial training and distillation methods in improving the\nrobustness of small models against state-of-the-art attacks including the\nAutoAttack. We also provide a set of understandings on our RSLAD and the\nimportance of robust soft labels for adversarial robustness distillation.\n",
+      "similarity": 0.054025574476675164,
+      "distance": 17.50975227355957,
+      "rank": 30,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_25880",
+      "title": "Lightweight Lipschitz Margin Training for Certified Defense against\n  Adversarial Examples",
+      "abstract": "  How can we make machine learning provably robust against adversarial examples\nin a scalable way? Since certified defense methods, which ensure\n$\\epsilon$-robust, consume huge resources, they can only achieve small degree\nof robustness in practice. Lipschitz margin training (LMT) is a scalable\ncertified defense, but it can also only achieve small robustness due to\nover-regularization. How can we make certified defense more efficiently? We\npresent LC-LMT, a light weight Lipschitz margin training which solves the above\nproblem. Our method has the following properties; (a) efficient: it can achieve\n$\\epsilon$-robustness at early epoch, and (b) robust: it has a potential to get\nhigher robustness than LMT. In the evaluation, we demonstrate the benefits of\nthe proposed method. LC-LMT can achieve required robustness more than 30 epoch\nearlier than LMT in MNIST, and shows more than 90 $\\%$ accuracy against both\nlegitimate and adversarial inputs.\n",
+      "bm25_score": 42.49945837174883,
+      "rank": 31,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_55879",
+      "title": "Stochastic Security: Adversarial Defense Using Long-Run Dynamics of\n  Energy-Based Models",
+      "abstract": "  The vulnerability of deep networks to adversarial attacks is a central\nproblem for deep learning from the perspective of both cognition and security.\nThe current most successful defense method is to train a classifier using\nadversarial images created during learning. Another defense approach involves\ntransformation or purification of the original input to remove adversarial\nsignals before the image is classified. We focus on defending naturally-trained\nclassifiers using Markov Chain Monte Carlo (MCMC) sampling with an Energy-Based\nModel (EBM) for adversarial purification. In contrast to adversarial training,\nour approach is intended to secure pre-existing and highly vulnerable\nclassifiers.\n  The memoryless behavior of long-run MCMC sampling will eventually remove\nadversarial signals, while metastable behavior preserves consistent appearance\nof MCMC samples after many steps to allow accurate long-run prediction.\nBalancing these factors can lead to effective purification and robust\nclassification. We evaluate adversarial defense with an EBM using the strongest\nknown attacks against purification. Our contributions are 1) an improved method\nfor training EBM's with realistic long-run MCMC samples, 2) an\nExpectation-Over-Transformation (EOT) defense that resolves theoretical\nambiguities for stochastic defenses and from which the EOT attack naturally\nfollows, and 3) state-of-the-art adversarial defense for naturally-trained\nclassifiers and competitive defense compared to adversarially-trained\nclassifiers on Cifar-10, SVHN, and Cifar-100. Code and pre-trained models are\navailable at https://github.com/point0bar1/ebm-defense.\n",
+      "similarity": 0.05327456569514992,
+      "distance": 17.77068328857422,
+      "rank": 32,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_89903",
+      "title": "Adversarial Parameter Defense by Multi-Step Risk Minimization",
+      "abstract": "  Previous studies demonstrate DNNs' vulnerability to adversarial examples and\nadversarial training can establish a defense to adversarial examples. In\naddition, recent studies show that deep neural networks also exhibit\nvulnerability to parameter corruptions. The vulnerability of model parameters\nis of crucial value to the study of model robustness and generalization. In\nthis work, we introduce the concept of parameter corruption and propose to\nleverage the loss change indicators for measuring the flatness of the loss\nbasin and the parameter robustness of neural network parameters. On such basis,\nwe analyze parameter corruptions and propose the multi-step adversarial\ncorruption algorithm. To enhance neural networks, we propose the adversarial\nparameter defense algorithm that minimizes the average risk of multiple\nadversarial parameter corruptions. Experimental results show that the proposed\nalgorithm can improve both the parameter robustness and accuracy of neural\nnetworks.\n",
+      "bm25_score": 41.86258917415833,
+      "rank": 33,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_84709",
+      "title": "Adversarial Visual Robustness by Causal Intervention",
+      "abstract": "  Adversarial training is the de facto most promising defense against\nadversarial examples. Yet, its passive nature inevitably prevents it from being\nimmune to unknown attackers. To achieve a proactive defense, we need a more\nfundamental understanding of adversarial examples, beyond the popular bounded\nthreat model. In this paper, we provide a causal viewpoint of adversarial\nvulnerability: the cause is the spurious correlation ubiquitously existing in\nlearning, i.e., the confounding effect, where attackers are precisely\nexploiting these effects. Therefore, a fundamental solution for adversarial\nrobustness is by causal intervention. As these visual confounders are\nimperceptible in general, we propose to use the instrumental variable that\nachieves causal intervention without the need for confounder observation. We\nterm our robust training method as Causal intervention by instrumental Variable\n(CiiV). It's a causal regularization that 1) augments the image with multiple\nretinotopic centers and 2) encourages the model to learn causal features,\nrather than local confounding patterns, by favoring features linearly\nresponding to spatial interpolations. Extensive experiments on a wide spectrum\nof attackers and settings applied in CIFAR-10, CIFAR-100, and mini-ImageNet\ndemonstrate that CiiV is robust to adaptive attacks, including the recent\nAutoAttack. Besides, as a general causal regularization, it can be easily\nplugged into other methods to further boost the robustness.\n",
+      "similarity": 0.05302933065500258,
+      "distance": 17.85748863220215,
+      "rank": 34,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_64252",
+      "title": "Robust Deep Learning Ensemble against Deception",
+      "abstract": "  Deep neural network (DNN) models are known to be vulnerable to maliciously\ncrafted adversarial examples and to out-of-distribution inputs drawn\nsufficiently far away from the training data. How to protect a machine learning\nmodel against deception of both types of destructive inputs remains an open\nchallenge. This paper presents XEnsemble, a diversity ensemble verification\nmethodology for enhancing the adversarial robustness of DNN models against\ndeception caused by either adversarial examples or out-of-distribution inputs.\nXEnsemble by design has three unique capabilities. First, XEnsemble builds\ndiverse input denoising verifiers by leveraging different data cleaning\ntechniques. Second, XEnsemble develops a disagreement-diversity ensemble\nlearning methodology for guarding the output of the prediction model against\ndeception. Third, XEnsemble provides a suite of algorithms to combine input\nverification and output verification to protect the DNN prediction models from\nboth adversarial examples and out of distribution inputs. Evaluated using\neleven popular adversarial attacks and two representative out-of-distribution\ndatasets, we show that XEnsemble achieves a high defense success rate against\nadversarial examples and a high detection success rate against\nout-of-distribution data inputs, and outperforms existing representative\ndefense methods with respect to robustness and defensibility.\n",
+      "bm25_score": 41.282462956259074,
+      "rank": 35,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_33722",
+      "title": "Adversarial Example Detection and Classification With Asymmetrical\n  Adversarial Training",
+      "abstract": "  The vulnerabilities of deep neural networks against adversarial examples have\nbecome a significant concern for deploying these models in sensitive domains.\nDevising a definitive defense against such attacks is proven to be challenging,\nand the methods relying on detecting adversarial samples are only valid when\nthe attacker is oblivious to the detection mechanism. In this paper we first\npresent an adversarial example detection method that provides performance\nguarantee to norm constrained adversaries. The method is based on the idea of\ntraining adversarial robust subspace detectors using asymmetrical adversarial\ntraining (AAT). The novel AAT objective presents a minimax problem similar to\nthat of GANs; it has the same convergence property, and consequently supports\nthe learning of class conditional distributions. We first demonstrate that the\nminimax problem could be reasonably solved by PGD attack, and then use the\nlearned class conditional generative models to define generative\ndetection/classification models that are both robust and more interpretable. We\nprovide comprehensive evaluations of the above methods, and demonstrate their\ncompetitive performances and compelling properties on adversarial detection and\nrobust classification problems.\n",
+      "similarity": 0.052634807372575525,
+      "distance": 17.99883460998535,
+      "rank": 36,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_107696",
+      "title": "Adversarial Fine-tune with Dynamically Regulated Adversary",
+      "abstract": "  Adversarial training is an effective method to boost model robustness to\nmalicious, adversarial attacks. However, such improvement in model robustness\noften leads to a significant sacrifice of standard performance on clean images.\nIn many real-world applications such as health diagnosis and autonomous\nsurgical robotics, the standard performance is more valued over model\nrobustness against such extremely malicious attacks. This leads to the\nquestion: To what extent we can boost model robustness without sacrificing\nstandard performance? This work tackles this problem and proposes a simple yet\neffective transfer learning-based adversarial training strategy that\ndisentangles the negative effects of adversarial samples on model's standard\nperformance. In addition, we introduce a training-friendly adversarial attack\nalgorithm, which facilitates the boost of adversarial robustness without\nintroducing significant training complexity. Extensive experimentation\nindicates that the proposed method outperforms previous adversarial training\nalgorithms towards the target: to improve model robustness while preserving\nmodel's standard performance on clean data.\n",
+      "similarity": 0.05232515955646651,
+      "distance": 18.111265182495117,
+      "rank": 37,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_25340",
+      "title": "MixTrain: Scalable Training of Verifiably Robust Neural Networks",
+      "abstract": "  Making neural networks robust against adversarial inputs has resulted in an\narms race between new defenses and attacks. The most promising defenses,\nadversarially robust training and verifiably robust training, have limitations\nthat restrict their practical applications. The adversarially robust training\nonly makes the networks robust against a subclass of attackers and we reveal\nsuch weaknesses by developing a new attack based on interval gradients. By\ncontrast, verifiably robust training provides protection against any L-p\nnorm-bounded attacker but incurs orders of magnitude more computational and\nmemory overhead than adversarially robust training.\n  We propose two novel techniques, stochastic robust approximation and dynamic\nmixed training, to drastically improve the efficiency of verifiably robust\ntraining without sacrificing verified robustness. We leverage two critical\ninsights: (1) instead of over the entire training set, sound\nover-approximations over randomly subsampled training data points are\nsufficient for efficiently guiding the robust training process; and (2) We\nobserve that the test accuracy and verifiable robustness often conflict after\ncertain training epochs. Therefore, we use a dynamic loss function to\nadaptively balance them for each epoch.\n  We designed and implemented our techniques as part of MixTrain and evaluated\nit on six networks trained on three popular datasets including MNIST, CIFAR,\nand ImageNet-200. Our evaluations show that MixTrain can achieve up to $95.2\\%$\nverified robust accuracy against $L_\\infty$ norm-bounded attackers while taking\n$15$ and $3$ times less training time than state-of-the-art verifiably robust\ntraining and adversarially robust training schemes, respectively. Furthermore,\nMixTrain easily scales to larger networks like the one trained on ImageNet-200,\nsignificantly outperforming the existing verifiably robust training methods.\n",
+      "similarity": 0.05215407839206977,
+      "distance": 18.1739559173584,
+      "rank": 38,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_52440",
+      "title": "Approximate Manifold Defense Against Multiple Adversarial Perturbations",
+      "abstract": "  Existing defenses against adversarial attacks are typically tailored to a\nspecific perturbation type. Using adversarial training to defend against\nmultiple types of perturbation requires expensive adversarial examples from\ndifferent perturbation types at each training step. In contrast, manifold-based\ndefense incorporates a generative network to project an input sample onto the\nclean data manifold. This approach eliminates the need to generate expensive\nadversarial examples while achieving robustness against multiple perturbation\ntypes. However, the success of this approach relies on whether the generative\nnetwork can capture the complete clean data manifold, which remains an open\nproblem for complex input domain. In this work, we devise an approximate\nmanifold defense mechanism, called RBF-CNN, for image classification. Instead\nof capturing the complete data manifold, we use an RBF layer to learn the\ndensity of small image patches. RBF-CNN also utilizes a reconstruction layer\nthat mitigates any minor adversarial perturbations. Further, incorporating our\nproposed reconstruction process for training improves the adversarial\nrobustness of our RBF-CNN models. Experiment results on MNIST and CIFAR-10\ndatasets indicate that RBF-CNN offers robustness for multiple perturbations\nwithout the need for expensive adversarial training.\n",
+      "bm25_score": 40.69520248084744,
+      "rank": 39,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_35322",
+      "title": "Robust or Private? Adversarial Training Makes Models More Vulnerable to\n  Privacy Attacks",
+      "abstract": "  Adversarial training was introduced as a way to improve the robustness of\ndeep learning models to adversarial attacks. This training method improves\nrobustness against adversarial attacks, but increases the models vulnerability\nto privacy attacks. In this work we demonstrate how model inversion attacks,\nextracting training data directly from the model, previously thought to be\nintractable become feasible when attacking a robustly trained model. The input\nspace for a traditionally trained model is dominated by adversarial examples -\ndata points that strongly activate a certain class but lack semantic meaning -\nthis makes it difficult to successfully conduct model inversion attacks. We\ndemonstrate this effect using the CIFAR-10 dataset under three different model\ninversion attacks, a vanilla gradient descent method, gradient based method at\ndifferent scales, and a generative adversarial network base attacks.\n",
+      "similarity": 0.05174762020147785,
+      "distance": 18.324560165405273,
+      "rank": 40,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_55332",
+      "title": "On Intrinsic Dataset Properties for Adversarial Machine Learning",
+      "abstract": "  Deep neural networks (DNNs) have played a key role in a wide range of machine\nlearning applications. However, DNN classifiers are vulnerable to\nhuman-imperceptible adversarial perturbations, which can cause them to\nmisclassify inputs with high confidence. Thus, creating robust DNNs which can\ndefend against malicious examples is critical in applications where security\nplays a major role. In this paper, we study the effect of intrinsic dataset\nproperties on the performance of adversarial attack and defense methods,\ntesting on five popular image classification datasets - MNIST, Fashion-MNIST,\nCIFAR10/CIFAR100, and ImageNet. We find that input size and image contrast play\nkey roles in attack and defense success. Our discoveries highlight that dataset\ndesign and data preprocessing steps are important to boost the adversarial\nrobustness of DNNs. To our best knowledge, this is the first comprehensive work\nthat studies the effect of intrinsic dataset properties on adversarial machine\nlearning.\n",
+      "bm25_score": 40.39550126826171,
+      "rank": 41,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_98103",
+      "title": "On the Convergence and Robustness of Adversarial Training",
+      "abstract": "  Improving the robustness of deep neural networks (DNNs) to adversarial\nexamples is an important yet challenging problem for secure deep learning.\nAcross existing defense techniques, adversarial training with Projected\nGradient Decent (PGD) is amongst the most effective. Adversarial training\nsolves a min-max optimization problem, with the \\textit{inner maximization}\ngenerating adversarial examples by maximizing the classification loss, and the\n\\textit{outer minimization} finding model parameters by minimizing the loss on\nadversarial examples generated from the inner maximization. A criterion that\nmeasures how well the inner maximization is solved is therefore crucial for\nadversarial training. In this paper, we propose such a criterion, namely\nFirst-Order Stationary Condition for constrained optimization (FOSC), to\nquantitatively evaluate the convergence quality of adversarial examples found\nin the inner maximization. With FOSC, we find that to ensure better robustness,\nit is essential to use adversarial examples with better convergence quality at\nthe \\textit{later stages} of training. Yet at the early stages, high\nconvergence quality adversarial examples are not necessary and may even lead to\npoor robustness. Based on these observations, we propose a \\textit{dynamic}\ntraining strategy to gradually increase the convergence quality of the\ngenerated adversarial examples, which significantly improves the robustness of\nadversarial training. Our theoretical and empirical results show the\neffectiveness of the proposed method.\n",
+      "bm25_score": 40.336568316345456,
+      "rank": 42,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_78740",
+      "title": "Domain Invariant Adversarial Learning",
+      "abstract": "  The phenomenon of adversarial examples illustrates one of the most basic\nvulnerabilities of deep neural networks. Among the variety of techniques\nintroduced to surmount this inherent weakness, adversarial training has emerged\nas the most effective strategy to achieve robustness. Typically, this is\nachieved by balancing robust and natural objectives. In this work, we aim to\nfurther optimize the trade-off between robust and standard accuracy by\nenforcing a domain-invariant feature representation. We present a new\nadversarial training method, Domain Invariant Adversarial Learning (DIAL),\nwhich learns a feature representation that is both robust and domain invariant.\nDIAL uses a variant of Domain Adversarial Neural Network (DANN) on the natural\ndomain and its corresponding adversarial domain. In the case where the source\ndomain consists of natural examples and the target domain is the adversarially\nperturbed examples, our method learns a feature representation constrained not\nto discriminate between the natural and adversarial examples, and can therefore\nachieve a more robust representation. Our experiments indicate that our method\nimproves both robustness and standard accuracy, when compared to other\nstate-of-the-art adversarial training methods.\n",
+      "similarity": 0.05149930956144923,
+      "distance": 18.417736053466797,
+      "rank": 43,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_111236",
+      "title": "Adaptive Regularization for Adversarial Training",
+      "abstract": "  Adversarial training, which is to enhance robustness against adversarial\nattacks, has received much attention because it is easy to generate\nhuman-imperceptible perturbations of data to deceive a given deep neural\nnetwork. In this paper, we propose a new adversarial training algorithm that is\ntheoretically well motivated and empirically superior to other existing\nalgorithms. A novel feature of the proposed algorithm is to use a data-adaptive\nregularization for robustifying a prediction model. We apply more\nregularization to data which are more vulnerable to adversarial attacks and\nvice versa. Even though the idea of data-adaptive regularization is not new,\nour data-adaptive regularization has a firm theoretical base of reducing an\nupper bound of the robust risk. Numerical experiments illustrate that our\nproposed algorithm improves the generalization (accuracy on clean samples) and\nrobustness (accuracy on adversarial attacks) simultaneously to achieve the\nstate-of-the-art performance.\n",
+      "similarity": 0.051322663169767274,
+      "distance": 18.484569549560547,
+      "rank": 44,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_40098",
+      "title": "Training Robust Deep Neural Networks via Adversarial Noise Propagation",
+      "abstract": "  In practice, deep neural networks have been found to be vulnerable to various\ntypes of noise, such as adversarial examples and corruption. Various\nadversarial defense methods have accordingly been developed to improve\nadversarial robustness for deep models. However, simply training on data mixed\nwith adversarial examples, most of these models still fail to defend against\nthe generalized types of noise. Motivated by the fact that hidden layers play a\nhighly important role in maintaining a robust model, this paper proposes a\nsimple yet powerful training algorithm, named \\emph{Adversarial Noise\nPropagation} (ANP), which injects noise into the hidden layers in a layer-wise\nmanner. ANP can be implemented efficiently by exploiting the nature of the\nbackward-forward training style. Through thorough investigations, we determine\nthat different hidden layers make different contributions to model robustness\nand clean accuracy, while shallow layers are comparatively more critical than\ndeep layers. Moreover, our framework can be easily combined with other\nadversarial training methods to further improve model robustness by exploiting\nthe potential of hidden layers. Extensive experiments on MNIST, CIFAR-10,\nCIFAR-10-C, CIFAR-10-P, and ImageNet demonstrate that ANP enables the strong\nrobustness for deep models against both adversarial and corrupted ones, and\nalso significantly outperforms various adversarial defense methods.\n",
+      "bm25_score": 39.94999726040107,
+      "rank": 45,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_114219",
+      "title": "Adaptive Regularization for Adversarial Training",
+      "abstract": "Adversarial training, which is to enhance robustness against adversarial\nattacks, has received much attention because it is easy to generate\nhuman-imperceptible perturbations of data to deceive a given deep neural\nnetwork. In this paper, we propose a new adversarial training algorithm that is\ntheoretically well motivated and empirically superior to other existing\nalgorithms. A novel feature of the proposed algorithm is to use a data-adaptive\nregularization for robustifying a prediction model. We apply more\nregularization to data which are more vulnerable to adversarial attacks and\nvice versa. Even though the idea of data-adaptive regularization is not new,\nour data-adaptive regularization has a firm theoretical base of reducing an\nupper bound of the robust risk. Numerical experiments illustrate that our\nproposed algorithm improves the generalization (accuracy on clean samples) and\nrobustness (accuracy on adversarial attacks) simultaneously to achieve the\nstate-of-the-art performance.",
+      "similarity": 0.051322663169767274,
+      "distance": 18.484569549560547,
+      "rank": 46,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_77513",
+      "title": "Learning Defense Transformers for Counterattacking Adversarial Examples",
+      "abstract": "  Deep neural networks (DNNs) are vulnerable to adversarial examples with small\nperturbations. Adversarial defense thus has been an important means which\nimproves the robustness of DNNs by defending against adversarial examples.\nExisting defense methods focus on some specific types of adversarial examples\nand may fail to defend well in real-world applications. In practice, we may\nface many types of attacks where the exact type of adversarial examples in\nreal-world applications can be even unknown. In this paper, motivated by that\nadversarial examples are more likely to appear near the classification\nboundary, we study adversarial examples from a new perspective that whether we\ncan defend against adversarial examples by pulling them back to the original\nclean distribution. We theoretically and empirically verify the existence of\ndefense affine transformations that restore adversarial examples. Relying on\nthis, we learn a defense transformer to counterattack the adversarial examples\nby parameterizing the affine transformations and exploiting the boundary\ninformation of DNNs. Extensive experiments on both toy and real-world datasets\ndemonstrate the effectiveness and generalization of our defense transformer.\n",
+      "bm25_score": 39.818070131237086,
+      "rank": 47,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_41249",
+      "title": "Directional Adversarial Training for Cost Sensitive Deep Learning\n  Classification Applications",
+      "abstract": "  In many real-world applications of Machine Learning it is of paramount\nimportance not only to provide accurate predictions, but also to ensure certain\nlevels of robustness. Adversarial Training is a training procedure aiming at\nproviding models that are robust to worst-case perturbations around predefined\npoints. Unfortunately, one of the main issues in adversarial training is that\nrobustness w.r.t. gradient-based attackers is always achieved at the cost of\nprediction accuracy. In this paper, a new algorithm, called Wasserstein\nProjected Gradient Descent (WPGD), for adversarial training is proposed. WPGD\nprovides a simple way to obtain cost-sensitive robustness, resulting in a finer\ncontrol of the robustness-accuracy trade-off. Moreover, WPGD solves an optimal\ntransport problem on the output space of the network and it can efficiently\ndiscover directions where robustness is required, allowing to control the\ndirectional trade-off between accuracy and robustness. The proposed WPGD is\nvalidated in this work on image recognition tasks with different benchmark\ndatasets and architectures. Moreover, real world-like datasets are often\nunbalanced: this paper shows that when dealing with such type of datasets, the\nperformance of adversarial training are mainly affected in term of standard\naccuracy.\n",
+      "similarity": 0.051246772689214196,
+      "distance": 18.513423919677734,
+      "rank": 48,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_77592",
+      "title": "Improving Adversarial Robustness via Channel-wise Activation Suppressing",
+      "abstract": "  The study of adversarial examples and their activation has attracted\nsignificant attention for secure and robust learning with deep neural networks\n(DNNs). Different from existing works, in this paper, we highlight two new\ncharacteristics of adversarial examples from the channel-wise activation\nperspective: 1) the activation magnitudes of adversarial examples are higher\nthan that of natural examples; and 2) the channels are activated more uniformly\nby adversarial examples than natural examples. We find that the\nstate-of-the-art defense adversarial training has addressed the first issue of\nhigh activation magnitudes via training on adversarial examples, while the\nsecond issue of uniform activation remains. This motivates us to suppress\nredundant activation from being activated by adversarial perturbations via a\nChannel-wise Activation Suppressing (CAS) strategy. We show that CAS can train\na model that inherently suppresses adversarial activation, and can be easily\napplied to existing defense methods to further improve their robustness. Our\nwork provides a simple but generic training strategy for robustifying the\nintermediate layer activation of DNNs.\n",
+      "bm25_score": 39.493395018997205,
+      "rank": 49,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_51855",
+      "title": "Challenging the adversarial robustness of DNNs based on error-correcting\n  output codes",
+      "abstract": "  The existence of adversarial examples and the easiness with which they can be\ngenerated raise several security concerns with regard to deep learning systems,\npushing researchers to develop suitable defense mechanisms. The use of networks\nadopting error-correcting output codes (ECOC) has recently been proposed to\ncounter the creation of adversarial examples in a white-box setting. In this\npaper, we carry out an in-depth investigation of the adversarial robustness\nachieved by the ECOC approach. We do so by proposing a new adversarial attack\nspecifically designed for multi-label classification architectures, like the\nECOC-based one, and by applying two existing attacks. In contrast to previous\nfindings, our analysis reveals that ECOC-based networks can be attacked quite\neasily by introducing a small adversarial perturbation. Moreover, the\nadversarial examples can be generated in such a way to achieve high\nprobabilities for the predicted target class, hence making it difficult to use\nthe prediction confidence to detect them. Our findings are proven by means of\nexperimental results obtained on MNIST, CIFAR-10 and GTSRB classification\ntasks.\n",
+      "bm25_score": 39.445445295588755,
+      "rank": 50,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_33557",
+      "title": "Purifying Adversarial Perturbation with Adversarially Trained\n  Auto-encoders",
+      "abstract": "  Machine learning models are vulnerable to adversarial examples. Iterative\nadversarial training has shown promising results against strong white-box\nattacks. However, adversarial training is very expensive, and every time a\nmodel needs to be protected, such expensive training scheme needs to be\nperformed. In this paper, we propose to apply iterative adversarial training\nscheme to an external auto-encoder, which once trained can be used to protect\nother models directly. We empirically show that our model outperforms other\npurifying-based methods against white-box attacks, and transfers well to\ndirectly protect other base models with different architectures.\n",
+      "similarity": 0.0508252875892044,
+      "distance": 18.67524528503418,
+      "rank": 51,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_37947",
+      "title": "Improved Adversarial Robustness by Reducing Open Space Risk via Tent\n  Activations",
+      "abstract": "  Adversarial examples contain small perturbations that can remain\nimperceptible to human observers but alter the behavior of even the best\nperforming deep learning models and yield incorrect outputs. Since their\ndiscovery, adversarial examples have drawn significant attention in machine\nlearning: researchers try to reveal the reasons for their existence and improve\nthe robustness of machine learning models to adversarial perturbations. The\nstate-of-the-art defense is the computationally expensive and very time\nconsuming adversarial training via projected gradient descent (PGD). We\nhypothesize that adversarial attacks exploit the open space risk of classic\nmonotonic activation functions. This paper introduces the tent activation\nfunction with bounded open space risk and shows that tents make deep learning\nmodels more robust to adversarial attacks. We demonstrate on the MNIST dataset\nthat a classifier with tents yields an average accuracy of 91.8% against six\nwhite-box adversarial attacks, which is more than 15 percentage points above\nthe state of the art. On the CIFAR-10 dataset, our approach improves the\naverage accuracy against the six white-box adversarial attacks to 73.5% from\n41.8% achieved by adversarial training via PGD.\n",
+      "bm25_score": 39.400561635233835,
+      "rank": 52,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_44699",
+      "title": "Playing it Safe: Adversarial Robustness with an Abstain Option",
+      "abstract": "  We explore adversarial robustness in the setting in which it is acceptable\nfor a classifier to abstain---that is, output no class---on adversarial\nexamples. Adversarial examples are small perturbations of normal inputs to a\nclassifier that cause the classifier to give incorrect output; they present\nsecurity and safety challenges for machine learning systems. In many\nsafety-critical applications, it is less costly for a classifier to abstain on\nadversarial examples than to give incorrect output for them. We first introduce\na novel objective function for adversarial robustness with an abstain option\nwhich characterizes an explicit tradeoff between robustness and accuracy. We\nthen present a simple baseline in which an adversarially-trained classifier\nabstains on all inputs within a certain distance of the decision boundary,\nwhich we theoretically and experimentally evaluate. Finally, we propose\nCombined Abstention Robustness Learning (CARL), a method for jointly learning a\nclassifier and the region of the input space on which it should abstain. We\nexplore different variations of the PGD and DeepFool adversarial attacks on\nCARL in the abstain setting. Evaluating against these attacks, we demonstrate\nthat training with CARL results in a more accurate, robust, and efficient\nclassifier than the baseline.\n",
+      "bm25_score": 39.279803932814445,
+      "rank": 53,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_67674",
+      "title": "Asymptotic Behavior of Adversarial Training in Binary Classification",
+      "abstract": "  It has been consistently reported that many machine learning models are\nsusceptible to adversarial attacks i.e., small additive adversarial\nperturbations applied to data points can cause misclassification. Adversarial\ntraining using empirical risk minimization is considered to be the\nstate-of-the-art method for defense against adversarial attacks. Despite being\nsuccessful in practice, several problems in understanding generalization\nperformance of adversarial training remain open. In this paper, we derive\nprecise theoretical predictions for the performance of adversarial training in\nbinary classification. We consider the high-dimensional regime where the\ndimension of data grows with the size of the training data-set at a constant\nratio. Our results provide exact asymptotics for standard and adversarial test\nerrors of the estimators obtained by adversarial training with $\\ell_q$-norm\nbounded perturbations ($q \\ge 1$) for both discriminative binary models and\ngenerative Gaussian-mixture models with correlated features. Furthermore, we\nuse these sharp predictions to uncover several intriguing observations on the\nrole of various parameters including the over-parameterization ratio, the data\nmodel, and the attack budget on the adversarial and standard errors.\n",
+      "similarity": 0.05048896839422242,
+      "distance": 18.806306838989258,
+      "rank": 54,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_46507",
+      "title": "Efficient Adversarial Training with Transferable Adversarial Examples",
+      "abstract": "  Adversarial training is an effective defense method to protect classification\nmodels against adversarial attacks. However, one limitation of this approach is\nthat it can require orders of magnitude additional training time due to high\ncost of generating strong adversarial examples during training. In this paper,\nwe first show that there is high transferability between models from\nneighboring epochs in the same training process, i.e., adversarial examples\nfrom one epoch continue to be adversarial in subsequent epochs. Leveraging this\nproperty, we propose a novel method, Adversarial Training with Transferable\nAdversarial Examples (ATTA), that can enhance the robustness of trained models\nand greatly improve the training efficiency by accumulating adversarial\nperturbations through epochs. Compared to state-of-the-art adversarial training\nmethods, ATTA enhances adversarial accuracy by up to 7.2% on CIFAR10 and\nrequires 12~14x less training time on MNIST and CIFAR10 datasets with\ncomparable model robustness.\n",
+      "bm25_score": 39.19135873000499,
+      "rank": 55,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_104748",
+      "title": "On the Properties of Adversarially-Trained CNNs",
+      "abstract": "  Adversarial Training has proved to be an effective training paradigm to\nenforce robustness against adversarial examples in modern neural network\narchitectures. Despite many efforts, explanations of the foundational\nprinciples underpinning the effectiveness of Adversarial Training are limited\nand far from being widely accepted by the Deep Learning community. In this\npaper, we describe surprising properties of adversarially-trained models,\nshedding light on mechanisms through which robustness against adversarial\nattacks is implemented. Moreover, we highlight limitations and failure modes\naffecting these models that were not discussed by prior works. We conduct\nextensive analyses on a wide range of architectures and datasets, performing a\ndeep comparison between robust and natural models.\n",
+      "similarity": 0.05024519892446171,
+      "distance": 18.90239906311035,
+      "rank": 56,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_79075",
+      "title": "On the Robustness of Vision Transformers to Adversarial Examples",
+      "abstract": "  Recent advances in attention-based networks have shown that Vision\nTransformers can achieve state-of-the-art or near state-of-the-art results on\nmany image classification tasks. This puts transformers in the unique position\nof being a promising alternative to traditional convolutional neural networks\n(CNNs). While CNNs have been carefully studied with respect to adversarial\nattacks, the same cannot be said of Vision Transformers. In this paper, we\nstudy the robustness of Vision Transformers to adversarial examples. Our\nanalyses of transformer security is divided into three parts. First, we test\nthe transformer under standard white-box and black-box attacks. Second, we\nstudy the transferability of adversarial examples between CNNs and\ntransformers. We show that adversarial examples do not readily transfer between\nCNNs and transformers. Based on this finding, we analyze the security of a\nsimple ensemble defense of CNNs and transformers. By creating a new attack, the\nself-attention blended gradient attack, we show that such an ensemble is not\nsecure under a white-box adversary. However, under a black-box adversary, we\nshow that an ensemble can achieve unprecedented robustness without sacrificing\nclean accuracy. Our analysis for this work is done using six types of white-box\nattacks and two types of black-box attacks. Our study encompasses multiple\nVision Transformers, Big Transfer Models and CNN architectures trained on\nCIFAR-10, CIFAR-100 and ImageNet.\n",
+      "bm25_score": 38.80830283076817,
+      "rank": 57,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_76356",
+      "title": "Understanding Robustness in Teacher-Student Setting: A New Perspective",
+      "abstract": "  Adversarial examples have appeared as a ubiquitous property of machine\nlearning models where bounded adversarial perturbation could mislead the models\nto make arbitrarily incorrect predictions. Such examples provide a way to\nassess the robustness of machine learning models as well as a proxy for\nunderstanding the model training process. Extensive studies try to explain the\nexistence of adversarial examples and provide ways to improve model robustness\n(e.g. adversarial training). While they mostly focus on models trained on\ndatasets with predefined labels, we leverage the teacher-student framework and\nassume a teacher model, or oracle, to provide the labels for given instances.\nWe extend Tian (2019) in the case of low-rank input data and show that student\nspecialization (trained student neuron is highly correlated with certain\nteacher neuron at the same layer) still happens within the input subspace, but\nthe teacher and student nodes could differ wildly out of the data subspace,\nwhich we conjecture leads to adversarial examples. Extensive experiments show\nthat student specialization correlates strongly with model robustness in\ndifferent scenarios, including student trained via standard training,\nadversarial training, confidence-calibrated adversarial training, and training\nwith robust feature dataset. Our studies could shed light on the future\nexploration about adversarial examples, and enhancing model robustness via\nprincipled data augmentation.\n",
+      "bm25_score": 38.712046628153374,
+      "rank": 58,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_100911",
+      "title": "Can Adversarial Training Be Manipulated By Non-Robust Features?",
+      "abstract": "  Adversarial training, originally designed to resist test-time adversarial\nexamples, has shown to be promising in mitigating training-time availability\nattacks. This defense ability, however, is challenged in this paper. We\nidentify a novel threat model named stability attacks, which aims to hinder\nrobust availability by slightly manipulating the training data. Under this\nthreat, we show that adversarial training using a conventional defense budget\n$\\epsilon$ provably fails to provide test robustness in a simple statistical\nsetting, where the non-robust features of the training data can be reinforced\nby $\\epsilon$-bounded perturbation. Further, we analyze the necessity of\nenlarging the defense budget to counter stability attacks. Finally,\ncomprehensive experiments demonstrate that stability attacks are harmful on\nbenchmark datasets, and thus the adaptive defense is necessary to maintain\nrobustness.\n",
+      "similarity": 0.04964022557989168,
+      "distance": 19.14495277404785,
+      "rank": 59,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_72263",
+      "title": "Improving the Certified Robustness of Neural Networks via Consistency\n  Regularization",
+      "abstract": "  A range of defense methods have been proposed to improve the robustness of\nneural networks on adversarial examples, among which provable defense methods\nhave been demonstrated to be effective to train neural networks that are\ncertifiably robust to the attacker. However, most of these provable defense\nmethods treat all examples equally during training process, which ignore the\ninconsistent constraint of certified robustness between correctly classified\n(natural) and misclassified examples. In this paper, we explore this\ninconsistency caused by misclassified examples and add a novel consistency\nregularization term to make better use of the misclassified examples.\nSpecifically, we identified that the certified robustness of network can be\nsignificantly improved if the constraint of certified robustness on\nmisclassified examples and correctly classified examples is consistent.\nMotivated by this discovery, we design a new defense regularization term called\nMisclassification Aware Adversarial Regularization (MAAR), which constrains the\noutput probability distributions of all examples in the certified region of the\nmisclassified example. Experimental results show that our proposed MAAR\nachieves the best certified robustness and comparable accuracy on CIFAR-10 and\nMNIST datasets in comparison with several state-of-the-art methods.\n",
+      "bm25_score": 38.69643296557367,
+      "rank": 60,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_34794",
+      "title": "POBA-GA: Perturbation Optimized Black-Box Adversarial Attacks via\n  Genetic Algorithm",
+      "abstract": "  Most deep learning models are easily vulnerable to adversarial attacks.\nVarious adversarial attacks are designed to evaluate the robustness of models\nand develop defense model. Currently, adversarial attacks are brought up to\nattack their own target model with their own evaluation metrics. And most of\nthe black-box adversarial attack algorithms cannot achieve the expected success\nrate compared with white-box attacks. In this paper, comprehensive evaluation\nmetrics are brought up for different adversarial attack methods. A novel\nperturbation optimized black-box adversarial attack based on genetic algorithm\n(POBA-GA) is proposed for achieving white-box comparable attack performances.\nApproximate optimal adversarial examples are evolved through evolutionary\noperations including initialization, selection, crossover and mutation. Fitness\nfunction is specifically designed to evaluate the example individual in both\naspects of attack ability and perturbation control. Population diversity\nstrategy is brought up in evolutionary process to promise the approximate\noptimal perturbations obtained. Comprehensive experiments are carried out to\ntestify POBA-GA's performances. Both simulation and application results prove\nthat our method is better than current state-of-art black-box attack methods in\naspects of attack capability and perturbation control.\n",
+      "similarity": 0.04959407226124822,
+      "distance": 19.163700103759766,
+      "rank": 61,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_70739",
+      "title": "Towards Natural Robustness Against Adversarial Examples",
+      "abstract": "  Recent studies have shown that deep neural networks are vulnerable to\nadversarial examples, but most of the methods proposed to defense adversarial\nexamples cannot solve this problem fundamentally. In this paper, we\ntheoretically prove that there is an upper bound for neural networks with\nidentity mappings to constrain the error caused by adversarial noises. However,\nin actual computations, this kind of neural network no longer holds any upper\nbound and is therefore susceptible to adversarial examples. Following similar\nprocedures, we explain why adversarial examples can fool other deep neural\nnetworks with skip connections. Furthermore, we demonstrate that a new family\nof deep neural networks called Neural ODEs (Chen et al., 2018) holds a weaker\nupper bound. This weaker upper bound prevents the amount of change in the\nresult from being too large. Thus, Neural ODEs have natural robustness against\nadversarial examples. We evaluate the performance of Neural ODEs compared with\nResNet under three white-box adversarial attacks (FGSM, PGD, DI2-FGSM) and one\nblack-box adversarial attack (Boundary Attack). Finally, we show that the\nnatural robustness of Neural ODEs is even better than the robustness of neural\nnetworks that are trained with adversarial training methods, such as TRADES and\nYOPO.\n",
+      "bm25_score": 38.26930603259167,
+      "rank": 62,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_32160",
+      "title": "Adversarial Training for Free!",
+      "abstract": "  Adversarial training, in which a network is trained on adversarial examples,\nis one of the few defenses against adversarial attacks that withstands strong\nattacks. Unfortunately, the high cost of generating strong adversarial examples\nmakes standard adversarial training impractical on large-scale problems like\nImageNet. We present an algorithm that eliminates the overhead cost of\ngenerating adversarial examples by recycling the gradient information computed\nwhen updating model parameters. Our \"free\" adversarial training algorithm\nachieves comparable robustness to PGD adversarial training on the CIFAR-10 and\nCIFAR-100 datasets at negligible additional cost compared to natural training,\nand can be 7 to 30 times faster than other strong adversarial training methods.\nUsing a single workstation with 4 P100 GPUs and 2 days of runtime, we can train\na robust model for the large-scale ImageNet classification task that maintains\n40% accuracy against PGD attacks. The code is available at\nhttps://github.com/ashafahi/free_adv_train.\n",
+      "similarity": 0.04958800720220103,
+      "distance": 19.166166305541992,
+      "rank": 63,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_29735",
+      "title": "Towards Understanding Adversarial Examples Systematically: Exploring\n  Data Size, Task and Model Factors",
+      "abstract": "  Most previous works usually explained adversarial examples from several\nspecific perspectives, lacking relatively integral comprehension about this\nproblem. In this paper, we present a systematic study on adversarial examples\nfrom three aspects: the amount of training data, task-dependent and\nmodel-specific factors. Particularly, we show that adversarial generalization\n(i.e. test accuracy on adversarial examples) for standard training requires\nmore data than standard generalization (i.e. test accuracy on clean examples);\nand uncover the global relationship between generalization and robustness with\nrespect to the data size especially when data is augmented by generative\nmodels. This reveals the trade-off correlation between standard generalization\nand robustness in limited training data regime and their consistency when data\nsize is large enough. Furthermore, we explore how different task-dependent and\nmodel-specific factors influence the vulnerability of deep neural networks by\nextensive empirical analysis. Relevant recommendations on defense against\nadversarial attacks are provided as well. Our results outline a potential path\ntowards the luminous and systematic understanding of adversarial examples.\n",
+      "bm25_score": 38.267413847443635,
+      "rank": 64,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_72925",
+      "title": "The Effect of Prior Lipschitz Continuity on the Adversarial Robustness\n  of Bayesian Neural Networks",
+      "abstract": "  It is desirable, and often a necessity, for machine learning models to be\nrobust against adversarial attacks. This is particularly true for Bayesian\nmodels, as they are well-suited for safety-critical applications, in which\nadversarial attacks can have catastrophic outcomes. In this work, we take a\ndeeper look at the adversarial robustness of Bayesian Neural Networks (BNNs).\nIn particular, we consider whether the adversarial robustness of a BNN can be\nincreased by model choices, particularly the Lipschitz continuity induced by\nthe prior. Conducting in-depth analysis on the case of i.i.d., zero-mean\nGaussian priors and posteriors approximated via mean-field variational\ninference, we find evidence that adversarial robustness is indeed sensitive to\nthe prior variance.\n",
+      "similarity": 0.049022335921487664,
+      "distance": 19.39886474609375,
+      "rank": 65,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_95351",
+      "title": "MixACM: Mixup-Based Robustness Transfer via Distillation of Activated\n  Channel Maps",
+      "abstract": "  Deep neural networks are susceptible to adversarially crafted, small and\nimperceptible changes in the natural inputs. The most effective defense\nmechanism against these examples is adversarial training which constructs\nadversarial examples during training by iterative maximization of loss. The\nmodel is then trained to minimize the loss on these constructed examples. This\nmin-max optimization requires more data, larger capacity models, and additional\ncomputing resources. It also degrades the standard generalization performance\nof a model. Can we achieve robustness more efficiently? In this work, we\nexplore this question from the perspective of knowledge transfer. First, we\ntheoretically show the transferability of robustness from an adversarially\ntrained teacher model to a student model with the help of mixup augmentation.\nSecond, we propose a novel robustness transfer method called Mixup-Based\nActivated Channel Maps (MixACM) Transfer. MixACM transfers robustness from a\nrobust teacher to a student by matching activated channel maps generated\nwithout expensive adversarial perturbations. Finally, extensive experiments on\nmultiple datasets and different learning scenarios show our method can transfer\nrobustness while also improving generalization on natural images.\n",
+      "bm25_score": 38.210859294149515,
+      "rank": 66,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_26191",
+      "title": "Adversarial Machine Learning And Speech Emotion Recognition: Utilizing\n  Generative Adversarial Networks For Robustness",
+      "abstract": "  Deep learning has undoubtedly offered tremendous improvements in the\nperformance of state-of-the-art speech emotion recognition (SER) systems.\nHowever, recent research on adversarial examples poses enormous challenges on\nthe robustness of SER systems by showing the susceptibility of deep neural\nnetworks to adversarial examples as they rely only on small and imperceptible\nperturbations. In this study, we evaluate how adversarial examples can be used\nto attack SER systems and propose the first black-box adversarial attack on SER\nsystems. We also explore potential defenses including adversarial training and\ngenerative adversarial network (GAN) to enhance robustness. Experimental\nevaluations suggest various interesting aspects of the effective utilization of\nadversarial examples useful for achieving robustness for SER systems opening up\nopportunities for researchers to further innovate in this space.\n",
+      "bm25_score": 38.08367477244808,
+      "rank": 67,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_36448",
+      "title": "Adversarial Robustness through Local Linearization",
+      "abstract": "  Adversarial training is an effective methodology for training deep neural\nnetworks that are robust against adversarial, norm-bounded perturbations.\nHowever, the computational cost of adversarial training grows prohibitively as\nthe size of the model and number of input dimensions increase. Further,\ntraining against less expensive and therefore weaker adversaries produces\nmodels that are robust against weak attacks but break down under attacks that\nare stronger. This is often attributed to the phenomenon of gradient\nobfuscation; such models have a highly non-linear loss surface in the vicinity\nof training examples, making it hard for gradient-based attacks to succeed even\nthough adversarial examples still exist. In this work, we introduce a novel\nregularizer that encourages the loss to behave linearly in the vicinity of the\ntraining data, thereby penalizing gradient obfuscation while encouraging\nrobustness. We show via extensive experiments on CIFAR-10 and ImageNet, that\nmodels trained with our regularizer avoid gradient obfuscation and can be\ntrained significantly faster than adversarial training. Using this regularizer,\nwe exceed current state of the art and achieve 47% adversarial accuracy for\nImageNet with l-infinity adversarial perturbations of radius 4/255 under an\nuntargeted, strong, white-box attack. Additionally, we match state of the art\nresults for CIFAR-10 at 8/255.\n",
+      "similarity": 0.0489643289081069,
+      "distance": 19.423030853271484,
+      "rank": 68,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_50743",
+      "title": "Defense against adversarial attacks on spoofing countermeasures of ASV",
+      "abstract": "  Various forefront countermeasure methods for automatic speaker verification\n(ASV) with considerable performance in anti-spoofing are proposed in the\nASVspoof 2019 challenge. However, previous work has shown that countermeasure\nmodels are vulnerable to adversarial examples indistinguishable from natural\ndata. A good countermeasure model should not only be robust against spoofing\naudio, including synthetic, converted, and replayed audios; but counteract\ndeliberately generated examples by malicious adversaries. In this work, we\nintroduce a passive defense method, spatial smoothing, and a proactive defense\nmethod, adversarial training, to mitigate the vulnerability of ASV spoofing\ncountermeasure models against adversarial examples. This paper is among the\nfirst to use defense methods to improve the robustness of ASV spoofing\ncountermeasure models under adversarial attacks. The experimental results show\nthat these two defense methods positively help spoofing countermeasure models\ncounter adversarial examples.\n",
+      "bm25_score": 38.076549529202275,
+      "rank": 69,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_39667",
+      "title": "Feedback Learning for Improving the Robustness of Neural Networks",
+      "abstract": "  Recent research studies revealed that neural networks are vulnerable to\nadversarial attacks. State-of-the-art defensive techniques add various\nadversarial examples in training to improve models' adversarial robustness.\nHowever, these methods are not universal and can't defend unknown or\nnon-adversarial evasion attacks. In this paper, we analyze the model robustness\nin the decision space. A feedback learning method is then proposed, to\nunderstand how well a model learns and to facilitate the retraining process of\nremedying the defects. The evaluations according to a set of distance-based\ncriteria show that our method can significantly improve models' accuracy and\nrobustness against different types of evasion attacks. Moreover, we observe the\nexistence of inter-class inequality and propose to compensate it by changing\nthe proportions of examples generated in different classes.\n",
+      "similarity": 0.048959623867928695,
+      "distance": 19.42499351501465,
+      "rank": 70,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_73774",
+      "title": "Error Diffusion Halftoning Against Adversarial Examples",
+      "abstract": "  Adversarial examples contain carefully crafted perturbations that can fool\ndeep neural networks (DNNs) into making wrong predictions. Enhancing the\nadversarial robustness of DNNs has gained considerable interest in recent\nyears. Although image transformation-based defenses were widely considered at\nan earlier time, most of them have been defeated by adaptive attacks. In this\npaper, we propose a new image transformation defense based on error diffusion\nhalftoning, and combine it with adversarial training to defend against\nadversarial examples. Error diffusion halftoning projects an image into a 1-bit\nspace and diffuses quantization error to neighboring pixels. This process can\nremove adversarial perturbations from a given image while maintaining\nacceptable image quality in the meantime in favor of recognition. Experimental\nresults demonstrate that the proposed method is able to improve adversarial\nrobustness even under advanced adaptive attacks, while most of the other image\ntransformation-based defenses do not. We show that a proper image\ntransformation can still be an effective defense approach. Code:\nhttps://github.com/shaoyuanlo/Halftoning-Defense\n",
+      "bm25_score": 38.04910306053958,
+      "rank": 71,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_71907",
+      "title": "Adversarially Robust Estimate and Risk Analysis in Linear Regression",
+      "abstract": "  Adversarially robust learning aims to design algorithms that are robust to\nsmall adversarial perturbations on input variables. Beyond the existing studies\non the predictive performance to adversarial samples, our goal is to understand\nstatistical properties of adversarially robust estimates and analyze\nadversarial risk in the setup of linear regression models. By discovering the\nstatistical minimax rate of convergence of adversarially robust estimators, we\nemphasize the importance of incorporating model information, e.g., sparsity, in\nadversarially robust learning. Further, we reveal an explicit connection of\nadversarial and standard estimates, and propose a straightforward two-stage\nadversarial learning framework, which facilitates to utilize model structure\ninformation to improve adversarial robustness. In theory, the consistency of\nthe adversarially robust estimator is proven and its Bahadur representation is\nalso developed for the statistical inference purpose. The proposed estimator\nconverges in a sharp rate under either low-dimensional or sparse scenario.\nMoreover, our theory confirms two phenomena in adversarially robust learning:\nadversarial robustness hurts generalization, and unlabeled data help improve\nthe generalization. In the end, we conduct numerical simulations to verify our\ntheory.\n",
+      "similarity": 0.04881106992999831,
+      "distance": 19.48715591430664,
+      "rank": 72,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_17538",
+      "title": "Certified Robustness to Adversarial Examples with Differential Privacy",
+      "abstract": "  Adversarial examples that fool machine learning models, particularly deep\nneural networks, have been a topic of intense research interest, with attacks\nand defenses being developed in a tight back-and-forth. Most past defenses are\nbest effort and have been shown to be vulnerable to sophisticated attacks.\nRecently a set of certified defenses have been introduced, which provide\nguarantees of robustness to norm-bounded attacks, but they either do not scale\nto large datasets or are limited in the types of models they can support. This\npaper presents the first certified defense that both scales to large networks\nand datasets (such as Google's Inception network for ImageNet) and applies\nbroadly to arbitrary model types. Our defense, called PixelDP, is based on a\nnovel connection between robustness against adversarial examples and\ndifferential privacy, a cryptographically-inspired formalism, that provides a\nrigorous, generic, and flexible foundation for defense.\n",
+      "bm25_score": 38.008268167606396,
+      "rank": 73,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_23844",
+      "title": "Improving the Generalization of Adversarial Training with Domain\n  Adaptation",
+      "abstract": "  By injecting adversarial examples into training data, adversarial training is\npromising for improving the robustness of deep learning models. However, most\nexisting adversarial training approaches are based on a specific type of\nadversarial attack. It may not provide sufficiently representative samples from\nthe adversarial domain, leading to a weak generalization ability on adversarial\nexamples from other attacks. Moreover, during the adversarial training,\nadversarial perturbations on inputs are usually crafted by fast single-step\nadversaries so as to scale to large datasets. This work is mainly focused on\nthe adversarial training yet efficient FGSM adversary. In this scenario, it is\ndifficult to train a model with great generalization due to the lack of\nrepresentative adversarial samples, aka the samples are unable to accurately\nreflect the adversarial domain. To alleviate this problem, we propose a novel\nAdversarial Training with Domain Adaptation (ATDA) method. Our intuition is to\nregard the adversarial training on FGSM adversary as a domain adaption task\nwith limited number of target domain samples. The main idea is to learn a\nrepresentation that is semantically meaningful and domain invariant on the\nclean domain as well as the adversarial domain. Empirical evaluations on\nFashion-MNIST, SVHN, CIFAR-10 and CIFAR-100 demonstrate that ATDA can greatly\nimprove the generalization of adversarial training and the smoothness of the\nlearned models, and outperforms state-of-the-art methods on standard benchmark\ndatasets. To show the transfer ability of our method, we also extend ATDA to\nthe adversarial training on iterative attacks such as PGD-Adversial Training\n(PAT) and the defense performance is improved considerably.\n",
+      "similarity": 0.04880303693458903,
+      "distance": 19.490528106689453,
+      "rank": 74,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_15793",
+      "title": "Certifying Some Distributional Robustness with Principled Adversarial\n  Training",
+      "abstract": "  Neural networks are vulnerable to adversarial examples and researchers have\nproposed many heuristic attack and defense mechanisms. We address this problem\nthrough the principled lens of distributionally robust optimization, which\nguarantees performance under adversarial input perturbations. By considering a\nLagrangian penalty formulation of perturbing the underlying data distribution\nin a Wasserstein ball, we provide a training procedure that augments model\nparameter updates with worst-case perturbations of training data. For smooth\nlosses, our procedure provably achieves moderate levels of robustness with\nlittle computational or statistical cost relative to empirical risk\nminimization. Furthermore, our statistical guarantees allow us to efficiently\ncertify robustness for the population loss. For imperceptible perturbations,\nour method matches or outperforms heuristic approaches.\n",
+      "bm25_score": 37.958641944778975,
+      "rank": 75,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_65540",
+      "title": "Efficient Robust Training via Backward Smoothing",
+      "abstract": "  Adversarial training is so far the most effective strategy in defending\nagainst adversarial examples. However, it suffers from high computational costs\ndue to the iterative adversarial attacks in each training step. Recent studies\nshow that it is possible to achieve fast Adversarial Training by performing a\nsingle-step attack with random initialization. However, such an approach still\nlags behind state-of-the-art adversarial training algorithms on both stability\nand model robustness. In this work, we develop a new understanding towards Fast\nAdversarial Training, by viewing random initialization as performing randomized\nsmoothing for better optimization of the inner maximization problem. Following\nthis new perspective, we also propose a new initialization strategy, backward\nsmoothing, to further improve the stability and model robustness over\nsingle-step robust training methods. Experiments on multiple benchmarks\ndemonstrate that our method achieves similar model robustness as the original\nTRADES method while using much less training time ($\\sim$3x improvement with\nthe same training schedule).\n",
+      "similarity": 0.04879220929814854,
+      "distance": 19.495075225830078,
+      "rank": 76,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_33455",
+      "title": "Privacy Risks of Securing Machine Learning Models against Adversarial\n  Examples",
+      "abstract": "  The arms race between attacks and defenses for machine learning models has\ncome to a forefront in recent years, in both the security community and the\nprivacy community. However, one big limitation of previous research is that the\nsecurity domain and the privacy domain have typically been considered\nseparately. It is thus unclear whether the defense methods in one domain will\nhave any unexpected impact on the other domain.\n  In this paper, we take a step towards resolving this limitation by combining\nthe two domains. In particular, we measure the success of membership inference\nattacks against six state-of-the-art defense methods that mitigate the risk of\nadversarial examples (i.e., evasion attacks). Membership inference attacks\ndetermine whether or not an individual data record has been part of a model's\ntraining set. The accuracy of such attacks reflects the information leakage of\ntraining algorithms about individual members of the training set. Adversarial\ndefense methods against adversarial examples influence the model's decision\nboundaries such that model predictions remain unchanged for a small area around\neach input. However, this objective is optimized on training data. Thus,\nindividual data records in the training set have a significant influence on\nrobust models. This makes the models more vulnerable to inference attacks.\n  To perform the membership inference attacks, we leverage the existing\ninference methods that exploit model predictions. We also propose two new\ninference methods that exploit structural properties of robust models on\nadversarially perturbed data. Our experimental evaluation demonstrates that\ncompared with the natural training (undefended) approach, adversarial defense\nmethods can indeed increase the target model's risk against membership\ninference attacks.\n",
+      "bm25_score": 37.73247623654102,
+      "rank": 77,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_36215",
+      "title": "Comment on \"Adv-BNN: Improved Adversarial Defense through Robust\n  Bayesian Neural Network\"",
+      "abstract": "  A recent paper by Liu et al. combines the topics of adversarial training and\nBayesian Neural Networks (BNN) and suggests that adversarially trained BNNs are\nmore robust against adversarial attacks than their non-Bayesian counterparts.\nHere, I analyze the proposed defense and suggest that one needs to adjust the\nadversarial attack to incorporate the stochastic nature of a Bayesian network\nto perform an accurate evaluation of its robustness. Using this new type of\nattack I show that there appears to be no strong evidence for higher robustness\nof the adversarially trained BNNs.\n",
+      "similarity": 0.048785553413726965,
+      "distance": 19.49787139892578,
+      "rank": 78,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_80045",
+      "title": "Adversarial Training for Deep Learning-based Intrusion Detection Systems",
+      "abstract": "  Nowadays, Deep Neural Networks (DNNs) report state-of-the-art results in many\nmachine learning areas, including intrusion detection. Nevertheless, recent\nstudies in computer vision have shown that DNNs can be vulnerable to\nadversarial attacks that are capable of deceiving them into misclassification\nby injecting specially crafted data. In security-critical areas, such attacks\ncan cause serious damage; therefore, in this paper, we examine the effect of\nadversarial attacks on deep learning-based intrusion detection. In addition, we\ninvestigate the effectiveness of adversarial training as a defense against such\nattacks. Experimental results show that with sufficient distortion, adversarial\nexamples are able to mislead the detector and that the use of adversarial\ntraining can improve the robustness of intrusion detection.\n",
+      "bm25_score": 37.631413363929525,
+      "rank": 79,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_75826",
+      "title": "Fortify Machine Learning Production Systems: Detect and Classify\n  Adversarial Attacks",
+      "abstract": "  Production machine learning systems are consistently under attack by\nadversarial actors. Various deep learning models must be capable of accurately\ndetecting fake or adversarial input while maintaining speed. In this work, we\npropose one piece of the production protection system: detecting an incoming\nadversarial attack and its characteristics. Detecting types of adversarial\nattacks has two primary effects: the underlying model can be trained in a\nstructured manner to be robust from those attacks and the attacks can be\npotentially filtered out in real-time before causing any downstream damage. The\nadversarial image classification space is explored for models commonly used in\ntransfer learning.\n",
+      "similarity": 0.0487758815560895,
+      "distance": 19.501935958862305,
+      "rank": 80,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_34811",
+      "title": "Robustness for Non-Parametric Classification: A Generic Attack and\n  Defense",
+      "abstract": "  Adversarially robust machine learning has received much recent attention.\nHowever, prior attacks and defenses for non-parametric classifiers have been\ndeveloped in an ad-hoc or classifier-specific basis. In this work, we take a\nholistic look at adversarial examples for non-parametric classifiers, including\nnearest neighbors, decision trees, and random forests. We provide a general\ndefense method, adversarial pruning, that works by preprocessing the dataset to\nbecome well-separated. To test our defense, we provide a novel attack that\napplies to a wide range of non-parametric classifiers. Theoretically, we derive\nan optimally robust classifier, which is analogous to the Bayes Optimal. We\nshow that adversarial pruning can be viewed as a finite sample approximation to\nthis optimal classifier. We empirically show that our defense and attack are\neither better than or competitive with prior work on non-parametric\nclassifiers. Overall, our results provide a strong and broadly-applicable\nbaseline for future work on robust non-parametrics. Code available at\nhttps://github.com/yangarbiter/adversarial-nonparametrics/ .\n",
+      "similarity": 0.0487505876611977,
+      "distance": 19.5125732421875,
+      "rank": 81,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_60042",
+      "title": "Evaluation of Adversarial Training on Different Types of Neural Networks\n  in Deep Learning-based IDSs",
+      "abstract": "  Network security applications, including intrusion detection systems of deep\nneural networks, are increasing rapidly to make detection task of anomaly\nactivities more accurate and robust. With the rapid increase of using DNN and\nthe volume of data traveling through systems, different growing types of\nadversarial attacks to defeat them create a severe challenge. In this paper, we\nfocus on investigating the effectiveness of different evasion attacks and how\nto train a resilience deep learning-based IDS using different Neural networks,\ne.g., convolutional neural networks (CNN) and recurrent neural networks (RNN).\nWe use the min-max approach to formulate the problem of training robust IDS\nagainst adversarial examples using two benchmark datasets. Our experiments on\ndifferent deep learning algorithms and different benchmark datasets demonstrate\nthat defense using an adversarial training-based min-max approach improves the\nrobustness against the five well-known adversarial attack methods.\n",
+      "bm25_score": 37.5230016968426,
+      "rank": 82,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_85782",
+      "title": "Single-Step Adversarial Training for Semantic Segmentation",
+      "abstract": "  Even though deep neural networks succeed on many different tasks including\nsemantic segmentation, they lack on robustness against adversarial examples. To\ncounteract this exploit, often adversarial training is used. However, it is\nknown that adversarial training with weak adversarial attacks (e.g. using the\nFast Gradient Method) does not improve the robustness against stronger attacks.\nRecent research shows that it is possible to increase the robustness of such\nsingle-step methods by choosing an appropriate step size during the training.\nFinding such a step size, without increasing the computational effort of\nsingle-step adversarial training, is still an open challenge. In this work we\naddress the computationally particularly demanding task of semantic\nsegmentation and propose a new step size control algorithm that increases the\nrobustness of single-step adversarial training. The proposed algorithm does not\nincrease the computational effort of single-step adversarial training\nconsiderably and also simplifies training, because it is free of\nmeta-parameter. We show that the robustness of our approach can compete with\nmulti-step adversarial training on two popular benchmarks for semantic\nsegmentation.\n",
+      "similarity": 0.048488310193191914,
+      "distance": 19.62352752685547,
+      "rank": 83,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_58568",
+      "title": "Perceptual Adversarial Robustness: Defense Against Unseen Threat Models",
+      "abstract": "  A key challenge in adversarial robustness is the lack of a precise\nmathematical characterization of human perception, used in the very definition\nof adversarial attacks that are imperceptible to human eyes. Most current\nattacks and defenses try to avoid this issue by considering restrictive\nadversarial threat models such as those bounded by $L_2$ or $L_\\infty$\ndistance, spatial perturbations, etc. However, models that are robust against\nany of these restrictive threat models are still fragile against other threat\nmodels. To resolve this issue, we propose adversarial training against the set\nof all imperceptible adversarial examples, approximated using deep neural\nnetworks. We call this threat model the neural perceptual threat model (NPTM);\nit includes adversarial examples with a bounded neural perceptual distance (a\nneural network-based approximation of the true perceptual distance) to natural\nimages. Through an extensive perceptual study, we show that the neural\nperceptual distance correlates well with human judgements of perceptibility of\nadversarial examples, validating our threat model.\n  Under the NPTM, we develop novel perceptual adversarial attacks and defenses.\nBecause the NPTM is very broad, we find that Perceptual Adversarial Training\n(PAT) against a perceptual attack gives robustness against many other types of\nadversarial attacks. We test PAT on CIFAR-10 and ImageNet-100 against five\ndiverse adversarial attacks. We find that PAT achieves state-of-the-art\nrobustness against the union of these five attacks, more than doubling the\naccuracy over the next best model, without training against any of them. That\nis, PAT generalizes well to unforeseen perturbation types. This is vital in\nsensitive applications where a particular threat model cannot be assumed, and\nto the best of our knowledge, PAT is the first adversarial training defense\nwith this property.\n",
+      "bm25_score": 37.270580713600516,
+      "rank": 84,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_88949",
+      "title": "ASAT: Adaptively Scaled Adversarial Training in Time Series",
+      "abstract": "  Adversarial training is a method for enhancing neural networks to improve the\nrobustness against adversarial examples. Besides the security concerns of\npotential adversarial examples, adversarial training can also improve the\nperformance of the neural networks, train robust neural networks, and provide\ninterpretability for neural networks. In this work, we take the first step to\nintroduce adversarial training in time series analysis by taking the finance\nfield as an example. Rethinking existing researches of adversarial training, we\npropose the adaptively scaled adversarial training (ASAT) in time series\nanalysis, by treating data at different time slots with time-dependent\nimportance weights. Experimental results show that the proposed ASAT can\nimprove both the accuracy and the adversarial robustness of neural networks.\nBesides enhancing neural networks, we also propose the dimension-wise\nadversarial sensitivity indicator to probe the sensitivities and importance of\ninput dimensions. With the proposed indicator, we can explain the decision\nbases of black box neural networks.\n",
+      "similarity": 0.04835758462217593,
+      "distance": 19.679279327392578,
+      "rank": 85,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_21316",
+      "title": "Adversarial Examples in Deep Learning: Characterization and Divergence",
+      "abstract": "  The burgeoning success of deep learning has raised the security and privacy\nconcerns as more and more tasks are accompanied with sensitive data.\nAdversarial attacks in deep learning have emerged as one of the dominating\nsecurity threat to a range of mission-critical deep learning systems and\napplications. This paper takes a holistic and principled approach to perform\nstatistical characterization of adversarial examples in deep learning. We\nprovide a general formulation of adversarial examples and elaborate on the\nbasic principle for adversarial attack algorithm design. We introduce easy and\nhard categorization of adversarial attacks to analyze the effectiveness of\nadversarial examples in terms of attack success rate, degree of change in\nadversarial perturbation, average entropy of prediction qualities, and fraction\nof adversarial examples that lead to successful attacks. We conduct extensive\nexperimental study on adversarial behavior in easy and hard attacks under deep\nlearning models with different hyperparameters and different deep learning\nframeworks. We show that the same adversarial attack behaves differently under\ndifferent hyperparameters and across different frameworks due to the different\nfeatures learned under different deep learning model training process. Our\nstatistical characterization with strong empirical evidence provides a\ntransformative enlightenment on mitigation strategies towards effective\ncountermeasures against present and future adversarial attacks.\n",
+      "similarity": 0.04831876256899498,
+      "distance": 19.695894241333008,
+      "rank": 86,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_36970",
+      "title": "Latent Adversarial Defence with Boundary-guided Generation",
+      "abstract": "  Deep Neural Networks (DNNs) have recently achieved great success in many\ntasks, which encourages DNNs to be widely used as a machine learning service in\nmodel sharing scenarios. However, attackers can easily generate adversarial\nexamples with a small perturbation to fool the DNN models to predict wrong\nlabels. To improve the robustness of shared DNN models against adversarial\nattacks, we propose a novel method called Latent Adversarial Defence (LAD). The\nproposed LAD method improves the robustness of a DNN model through adversarial\ntraining on generated adversarial examples. Different from popular attack\nmethods which are carried in the input space and only generate adversarial\nexamples of repeating patterns, LAD generates myriad of adversarial examples\nthrough adding perturbations to latent features along the normal of the\ndecision boundary which is constructed by an SVM with an attention mechanism.\nOnce adversarial examples are generated, we adversarially train the model\nthrough augmenting the training data with generated adversarial examples.\nExtensive experiments on the MNIST, SVHN, and CelebA dataset demonstrate the\neffectiveness of our model in defending against different types of adversarial\nattacks.\n",
+      "bm25_score": 37.21251760345617,
+      "rank": 87,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_67608",
+      "title": "ATRO: Adversarial Training with a Rejection Option",
+      "abstract": "  This paper proposes a classification framework with a rejection option to\nmitigate the performance deterioration caused by adversarial examples. While\nrecent machine learning algorithms achieve high prediction performance, they\nare empirically vulnerable to adversarial examples, which are slightly\nperturbed data samples that are wrongly classified. In real-world applications,\nadversarial attacks using such adversarial examples could cause serious\nproblems. To this end, various methods are proposed to obtain a classifier that\nis robust against adversarial examples. Adversarial training is one of them,\nwhich trains a classifier to minimize the worst-case loss under adversarial\nattacks. In this paper, in order to acquire a more reliable classifier against\nadversarial attacks, we propose the method of Adversarial Training with a\nRejection Option (ATRO). Applying the adversarial training objective to both a\nclassifier and a rejection function simultaneously, classifiers trained by ATRO\ncan choose to abstain from classification when it has insufficient confidence\nto classify a test data point. We examine the feasibility of the framework\nusing the surrogate maximum hinge loss and establish a generalization bound for\nlinear models. Furthermore, we empirically confirmed the effectiveness of ATRO\nusing various models and real-world datasets.\n",
+      "similarity": 0.04828337306542063,
+      "distance": 19.711063385009766,
+      "rank": 88,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_64869",
+      "title": "Adversarial robustness via stochastic regularization of neural\n  activation sensitivity",
+      "abstract": "  Recent works have shown that the input domain of any machine learning\nclassifier is bound to contain adversarial examples. Thus we can no longer hope\nto immune classifiers against adversarial examples and instead can only aim to\nachieve the following two defense goals: 1) making adversarial examples harder\nto find, or 2) weakening their adversarial nature by pushing them further away\nfrom correctly classified data points. Most if not all the previously suggested\ndefense mechanisms attend to just one of those two goals, and as such, could be\nbypassed by adaptive attacks that take the defense mechanism into\nconsideration. In this work we suggest a novel defense mechanism that\nsimultaneously addresses both defense goals: We flatten the gradients of the\nloss surface, making adversarial examples harder to find, using a novel\nstochastic regularization term that explicitly decreases the sensitivity of\nindividual neurons to small input perturbations. In addition, we push the\ndecision boundary away from correctly classified inputs by leveraging Jacobian\nregularization. We present a solid theoretical basis and an empirical testing\nof our suggested approach, demonstrate its superiority over previously\nsuggested defense mechanisms, and show that it is effective against a wide\nrange of adaptive attacks.\n",
+      "bm25_score": 37.19724609753289,
+      "rank": 89,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_59442",
+      "title": "Opportunities and Challenges in Deep Learning Adversarial Robustness: A\n  Survey",
+      "abstract": "  As we seek to deploy machine learning models beyond virtual and controlled\ndomains, it is critical to analyze not only the accuracy or the fact that it\nworks most of the time, but if such a model is truly robust and reliable. This\npaper studies strategies to implement adversary robustly trained algorithms\ntowards guaranteeing safety in machine learning algorithms. We provide a\ntaxonomy to classify adversarial attacks and defenses, formulate the Robust\nOptimization problem in a min-max setting and divide it into 3 subcategories,\nnamely: Adversarial (re)Training, Regularization Approach, and Certified\nDefenses. We survey the most recent and important results in adversarial\nexample generation, defense mechanisms with adversarial (re)Training as their\nmain defense against perturbations. We also survey mothods that add\nregularization terms that change the behavior of the gradient, making it harder\nfor attackers to achieve their objective. Alternatively, we've surveyed methods\nwhich formally derive certificates of robustness by exactly solving the\noptimization problem or by approximations using upper or lower bounds. In\naddition, we discuss the challenges faced by most of the recent algorithms\npresenting future research perspectives.\n",
+      "similarity": 0.04825441658127075,
+      "distance": 19.723491668701172,
+      "rank": 90,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_102625",
+      "title": "Exploring Adversarially Robust Training for Unsupervised Domain\n  Adaptation",
+      "abstract": "  Unsupervised Domain Adaptation (UDA) methods aim to transfer knowledge from a\nlabeled source domain to an unlabeled target domain. UDA has been extensively\nstudied in the computer vision literature. Deep networks have been shown to be\nvulnerable to adversarial attacks. However, very little focus is devoted to\nimproving the adversarial robustness of deep UDA models, causing serious\nconcerns about model reliability. Adversarial Training (AT) has been considered\nto be the most successful adversarial defense approach. Nevertheless,\nconventional AT requires ground-truth labels to generate adversarial examples\nand train models, which limits its effectiveness in the unlabeled target\ndomain. In this paper, we aim to explore AT to robustify UDA models: How to\nenhance the unlabeled data robustness via AT while learning domain-invariant\nfeatures for UDA? To answer this, we provide a systematic study into multiple\nAT variants that potentially apply to UDA. Moreover, we propose a novel\nAdversarially Robust Training method for UDA accordingly, referred to as\nARTUDA. Extensive experiments on multiple attacks and benchmarks show that\nARTUDA consistently improves the adversarial robustness of UDA models.\n",
+      "bm25_score": 37.1750434519131,
+      "rank": 91,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_50102",
+      "title": "Learning Adversarially Robust Representations via Worst-Case Mutual\n  Information Maximization",
+      "abstract": "  Training machine learning models that are robust against adversarial inputs\nposes seemingly insurmountable challenges. To better understand adversarial\nrobustness, we consider the underlying problem of learning robust\nrepresentations. We develop a notion of representation vulnerability that\ncaptures the maximum change of mutual information between the input and output\ndistributions, under the worst-case input perturbation. Then, we prove a\ntheorem that establishes a lower bound on the minimum adversarial risk that can\nbe achieved for any downstream classifier based on its representation\nvulnerability. We propose an unsupervised learning method for obtaining\nintrinsically robust representations by maximizing the worst-case mutual\ninformation between the input and output distributions. Experiments on\ndownstream classification tasks support the robustness of the representations\nfound using unsupervised learning with our training principle.\n",
+      "similarity": 0.04821723654374469,
+      "distance": 19.739471435546875,
+      "rank": 92,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_33786",
+      "title": "Improving the Robustness of Deep Neural Networks via Adversarial\n  Training with Triplet Loss",
+      "abstract": "  Recent studies have highlighted that deep neural networks (DNNs) are\nvulnerable to adversarial examples. In this paper, we improve the robustness of\nDNNs by utilizing techniques of Distance Metric Learning. Specifically, we\nincorporate Triplet Loss, one of the most popular Distance Metric Learning\nmethods, into the framework of adversarial training. Our proposed algorithm,\nAdversarial Training with Triplet Loss (AT$^2$L), substitutes the adversarial\nexample against the current model for the anchor of triplet loss to effectively\nsmooth the classification boundary. Furthermore, we propose an ensemble version\nof AT$^2$L, which aggregates different attack methods and model structures for\nbetter defense effects. Our empirical studies verify that the proposed approach\ncan significantly improve the robustness of DNNs without sacrificing accuracy.\nFinally, we demonstrate that our specially designed triplet loss can also be\nused as a regularization term to enhance other defense methods.\n",
+      "bm25_score": 37.138128718752,
+      "rank": 93,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_53559",
+      "title": "How to compare adversarial robustness of classifiers from a global\n  perspective",
+      "abstract": "  Adversarial robustness of machine learning models has attracted considerable\nattention over recent years. Adversarial attacks undermine the reliability of\nand trust in machine learning models, but the construction of more robust\nmodels hinges on a rigorous understanding of adversarial robustness as a\nproperty of a given model. Point-wise measures for specific threat models are\ncurrently the most popular tool for comparing the robustness of classifiers and\nare used in most recent publications on adversarial robustness. In this work,\nwe use recently proposed robustness curves to show that point-wise measures\nfail to capture important global properties that are essential to reliably\ncompare the robustness of different classifiers. We introduce new ways in which\nrobustness curves can be used to systematically uncover these properties and\nprovide concrete recommendations for researchers and practitioners when\nassessing and comparing the robustness of trained models. Furthermore, we\ncharacterize scale as a way to distinguish small and large perturbations, and\nrelate it to inherent properties of data sets, demonstrating that robustness\nthresholds must be chosen accordingly. We release code to reproduce all\nexperiments presented in this paper, which includes a Python module to\ncalculate robustness curves for arbitrary data sets and classifiers, supporting\na number of frameworks, including TensorFlow, PyTorch and JAX.\n",
+      "similarity": 0.04819288183208105,
+      "distance": 19.74995231628418,
+      "rank": 94,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_22084",
+      "title": "Evaluating and Understanding the Robustness of Adversarial Logit Pairing",
+      "abstract": "  We evaluate the robustness of Adversarial Logit Pairing, a recently proposed\ndefense against adversarial examples. We find that a network trained with\nAdversarial Logit Pairing achieves 0.6% accuracy in the threat model in which\nthe defense is considered. We provide a brief overview of the defense and the\nthreat models/claims considered, as well as a discussion of the methodology and\nresults of our attack, which may offer insights into the reasons underlying the\nvulnerability of ALP to adversarial attack.\n",
+      "bm25_score": 37.083101715892596,
+      "rank": 95,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_58907",
+      "title": "Smooth Adversarial Training",
+      "abstract": "  It is commonly believed that networks cannot be both accurate and robust,\nthat gaining robustness means losing accuracy. It is also generally believed\nthat, unless making networks larger, network architectural elements would\notherwise matter little in improving adversarial robustness. Here we present\nevidence to challenge these common beliefs by a careful study about adversarial\ntraining. Our key observation is that the widely-used ReLU activation function\nsignificantly weakens adversarial training due to its non-smooth nature. Hence\nwe propose smooth adversarial training (SAT), in which we replace ReLU with its\nsmooth approximations to strengthen adversarial training. The purpose of smooth\nactivation functions in SAT is to allow it to find harder adversarial examples\nand compute better gradient updates during adversarial training.\n  Compared to standard adversarial training, SAT improves adversarial\nrobustness for \"free\", i.e., no drop in accuracy and no increase in\ncomputational cost. For example, without introducing additional computations,\nSAT significantly enhances ResNet-50's robustness from 33.0% to 42.3%, while\nalso improving accuracy by 0.9% on ImageNet. SAT also works well with larger\nnetworks: it helps EfficientNet-L1 to achieve 82.2% accuracy and 58.6%\nrobustness on ImageNet, outperforming the previous state-of-the-art defense by\n9.5% for accuracy and 11.6% for robustness. Models are available at\nhttps://github.com/cihangxie/SmoothAdversarialTraining.\n",
+      "bm25_score": 37.03920722113027,
+      "rank": 96,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_23992",
+      "title": "Improved Generalization Bounds for Robust Learning",
+      "abstract": "  We consider a model of robust learning in an adversarial environment. The\nlearner gets uncorrupted training data with access to possible corruptions that\nmay be effected by the adversary during testing. The learner's goal is to build\na robust classifier, which will be tested on future adversarial examples. The\nadversary is limited to $k$ possible corruptions for each input. We model the\nlearner-adversary interaction as a zero-sum game. This model is closely related\nto the adversarial examples model of Schmidt et al. (2018); Madry et al.\n(2017). Our main results consist of generalization bounds for the binary and\nmulticlass classification, as well as the real-valued case (regression). For\nthe binary classification setting, we both tighten the generalization bound of\nFeige, Mansour, and Schapire (2015), and are also able to handle infinite\nhypothesis classes. The sample complexity is improved from\n$O(\\frac{1}{\\epsilon^4}\\log(\\frac{|\\mathcal{H}|}{\\delta}))$ to\n$O\\big(\\frac{1}{\\epsilon^2}(\\sqrt{k\n\\mathrm{VC}(\\mathcal{H})}\\log^{\\frac{3}{2}+\\alpha}(k\\mathrm{VC}(\\mathcal{H}))+\\log(\\frac{1}{\\delta})\\big)$\nfor any $\\alpha > 0$. Additionally, we extend the algorithm and generalization\nbound from the binary to the multiclass and real-valued cases. Along the way,\nwe obtain results on fat-shattering dimension and Rademacher complexity of\n$k$-fold maxima over function classes; these may be of independent interest.\n  For binary classification, the algorithm of Feige et al. (2015) uses a regret\nminimization algorithm and an ERM oracle as a black box; we adapt it for the\nmulticlass and regression settings. The algorithm provides us with near-optimal\npolicies for the players on a given training sample.\n",
+      "similarity": 0.047800288504091154,
+      "distance": 19.92037582397461,
+      "rank": 97,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_43956",
+      "title": "On Model Robustness Against Adversarial Examples",
+      "abstract": "  We study the model robustness against adversarial examples, referred to as\nsmall perturbed input data that may however fool many state-of-the-art deep\nlearning models. Unlike previous research, we establish a novel theory\naddressing the robustness issue from the perspective of stability of the loss\nfunction in the small neighborhood of natural examples. We propose to exploit\nan energy function to describe the stability and prove that reducing such\nenergy guarantees the robustness against adversarial examples. We also show\nthat the traditional training methods including adversarial training with the\n$l_2$ norm constraint (AT) and Virtual Adversarial Training (VAT) tend to\nminimize the lower bound of our proposed energy function. We make an analysis\nshowing that minimization of such lower bound can however lead to insufficient\nrobustness within the neighborhood around the input sample. Furthermore, we\ndesign a more rational method with the energy regularization which proves to\nachieve better robustness than previous methods. Through a series of\nexperiments, we demonstrate the superiority of our model on both supervised\ntasks and semi-supervised tasks. In particular, our proposed adversarial\nframework achieves the best performance compared with previous adversarial\ntraining methods on benchmark datasets MNIST, CIFAR-10, and SVHN. Importantly,\nthey demonstrate much better robustness against adversarial examples than all\nthe other comparison methods.\n",
+      "bm25_score": 36.910804570642924,
+      "rank": 98,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_87475",
+      "title": "Adversarial training may be a double-edged sword",
+      "abstract": "  Adversarial training has been shown as an effective approach to improve the\nrobustness of image classifiers against white-box attacks. However, its\neffectiveness against black-box attacks is more nuanced. In this work, we\ndemonstrate that some geometric consequences of adversarial training on the\ndecision boundary of deep networks give an edge to certain types of black-box\nattacks. In particular, we define a metric called robustness gain to show that\nwhile adversarial training is an effective method to dramatically improve the\nrobustness in white-box scenarios, it may not provide such a good robustness\ngain against the more realistic decision-based black-box attacks. Moreover, we\nshow that even the minimal perturbation white-box attacks can converge faster\nagainst adversarially-trained neural networks compared to the regular ones.\n",
+      "similarity": 0.04778791923283093,
+      "distance": 19.925790786743164,
+      "rank": 99,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_80374",
+      "title": "Launching Adversarial Attacks against Network Intrusion Detection\n  Systems for IoT",
+      "abstract": "  As the internet continues to be populated with new devices and emerging\ntechnologies, the attack surface grows exponentially. Technology is shifting\ntowards a profit-driven Internet of Things market where security is an\nafterthought. Traditional defending approaches are no longer sufficient to\ndetect both known and unknown attacks to high accuracy. Machine learning\nintrusion detection systems have proven their success in identifying unknown\nattacks with high precision. Nevertheless, machine learning models are also\nvulnerable to attacks. Adversarial examples can be used to evaluate the\nrobustness of a designed model before it is deployed. Further, using\nadversarial examples is critical to creating a robust model designed for an\nadversarial environment. Our work evaluates both traditional machine learning\nand deep learning models' robustness using the Bot-IoT dataset. Our methodology\nincluded two main approaches. First, label poisoning, used to cause incorrect\nclassification by the model. Second, the fast gradient sign method, used to\nevade detection measures. The experiments demonstrated that an attacker could\nmanipulate or circumvent detection with significant probability.\n",
+      "bm25_score": 36.84113954189315,
+      "rank": 100,
+      "hybrid_score": 0.008771929824561403
+    }
+  ]
+}

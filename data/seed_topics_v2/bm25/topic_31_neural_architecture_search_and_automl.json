@@ -1,0 +1,706 @@
+{
+  "topic": "neural architecture search and automl",
+  "method": "bm25",
+  "papers": [
+    {
+      "id": "arxiv_18342",
+      "title": "Transfer Learning with Neural AutoML",
+      "abstract": "  We reduce the computational cost of Neural AutoML with transfer learning.\nAutoML relieves human effort by automating the design of ML algorithms. Neural\nAutoML has become popular for the design of deep learning architectures,\nhowever, this method has a high computation cost. To address this we propose\nTransfer Neural AutoML that uses knowledge from prior tasks to speed up network\ndesign. We extend RL-based architecture search methods to support parallel\ntraining on multiple tasks and then transfer the search strategy to new tasks.\nOn language and image classification tasks, Transfer Neural AutoML reduces\nconvergence time over single-task training by over an order of magnitude on\nmany tasks.\n",
+      "bm25_score": 24.289585380437956,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_50464",
+      "title": "RandomNet: Towards Fully Automatic Neural Architecture Design for\n  Multimodal Learning",
+      "abstract": "  Almost all neural architecture search methods are evaluated in terms of\nperformance (i.e. test accuracy) of the model structures that it finds. Should\nit be the only metric for a good autoML approach? To examine aspects beyond\nperformance, we propose a set of criteria aimed at evaluating the core of\nautoML problem: the amount of human intervention required to deploy these\nmethods into real world scenarios. Based on our proposed evaluation checklist,\nwe study the effectiveness of a random search strategy for fully automated\nmultimodal neural architecture search. Compared to traditional methods that\nrely on manually crafted feature extractors, our method selects each modality\nfrom a large search space with minimal human supervision. We show that our\nproposed random search strategy performs close to the state of the art on the\nAV-MNIST dataset while meeting the desirable characteristics for a fully\nautomated design process.\n",
+      "bm25_score": 22.018813912326696,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_33054",
+      "title": "AutoDispNet: Improving Disparity Estimation With AutoML",
+      "abstract": "  Much research work in computer vision is being spent on optimizing existing\nnetwork architectures to obtain a few more percentage points on benchmarks.\nRecent AutoML approaches promise to relieve us from this effort. However, they\nare mainly designed for comparatively small-scale classification tasks. In this\nwork, we show how to use and extend existing AutoML techniques to efficiently\noptimize large-scale U-Net-like encoder-decoder architectures. In particular,\nwe leverage gradient-based neural architecture search and Bayesian optimization\nfor hyperparameter search. The resulting optimization does not require a\nlarge-scale compute cluster. We show results on disparity estimation that\nclearly outperform the manually optimized baseline and reach state-of-the-art\nperformance.\n",
+      "bm25_score": 20.251789713341186,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_21234",
+      "title": "Auto-Keras: An Efficient Neural Architecture Search System",
+      "abstract": "  Neural architecture search (NAS) has been proposed to automatically tune deep\nneural networks, but existing search algorithms, e.g., NASNet, PNAS, usually\nsuffer from expensive computational cost. Network morphism, which keeps the\nfunctionality of a neural network while changing its neural architecture, could\nbe helpful for NAS by enabling more efficient training during the search. In\nthis paper, we propose a novel framework enabling Bayesian optimization to\nguide the network morphism for efficient neural architecture search. The\nframework develops a neural network kernel and a tree-structured acquisition\nfunction optimization algorithm to efficiently explores the search space.\nIntensive experiments on real-world benchmark datasets have been done to\ndemonstrate the superior performance of the developed framework over the\nstate-of-the-art methods. Moreover, we build an open-source AutoML system based\non our method, namely Auto-Keras. The system runs in parallel on CPU and GPU,\nwith an adaptive search strategy for different GPU memory limits.\n",
+      "bm25_score": 19.973590611990335,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_39810",
+      "title": "Neural Architecture Search for Class-incremental Learning",
+      "abstract": "  In class-incremental learning, a model learns continuously from a sequential\ndata stream in which new classes occur. Existing methods often rely on static\narchitectures that are manually crafted. These methods can be prone to capacity\nsaturation because a neural network's ability to generalize to new concepts is\nlimited by its fixed capacity. To understand how to expand a continual learner,\nwe focus on the neural architecture design problem in the context of\nclass-incremental learning: at each time step, the learner must optimize its\nperformance on all classes observed so far by selecting the most competitive\nneural architecture. To tackle this problem, we propose Continual Neural\nArchitecture Search (CNAS): an autoML approach that takes advantage of the\nsequential nature of class-incremental learning to efficiently and adaptively\nidentify strong architectures in a continual learning setting. We employ a task\nnetwork to perform the classification task and a reinforcement learning agent\nas the meta-controller for architecture search. In addition, we apply network\ntransformations to transfer weights from previous learning step and to reduce\nthe size of the architecture search space, thus saving a large amount of\ncomputational resources. We evaluate CNAS on the CIFAR-100 dataset under varied\nincremental learning scenarios with limited computational power (1 GPU).\nExperimental results demonstrate that CNAS outperforms architectures that are\noptimized for the entire dataset. In addition, CNAS is at least an order of\nmagnitude more efficient than naively using existing autoML methods.\n",
+      "bm25_score": 19.957176529696312,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_60108",
+      "title": "GAMA: a General Automated Machine learning Assistant",
+      "abstract": "  The General Automated Machine learning Assistant (GAMA) is a modular AutoML\nsystem developed to empower users to track and control how AutoML algorithms\nsearch for optimal machine learning pipelines, and facilitate AutoML research\nitself. In contrast to current, often black-box systems, GAMA allows users to\nplug in different AutoML and post-processing techniques, logs and visualizes\nthe search process, and supports easy benchmarking. It currently features three\nAutoML search algorithms, two model post-processing steps, and is designed to\nallow for more components to be added.\n",
+      "bm25_score": 19.505280423268893,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_52289",
+      "title": "Deep-n-Cheap: An Automated Search Framework for Low Complexity Deep\n  Learning",
+      "abstract": "  We present Deep-n-Cheap -- an open-source AutoML framework to search for deep\nlearning models. This search includes both architecture and training\nhyperparameters, and supports convolutional neural networks and multi-layer\nperceptrons. Our framework is targeted for deployment on both benchmark and\ncustom datasets, and as a result, offers a greater degree of search space\ncustomizability as compared to a more limited search over only pre-existing\nmodels from literature. We also introduce the technique of 'search transfer',\nwhich demonstrates the generalization capabilities of the models found by our\nframework to multiple datasets.\n  Deep-n-Cheap includes a user-customizable complexity penalty which trades off\nperformance with training time or number of parameters. Specifically, our\nframework results in models offering performance comparable to state-of-the-art\nwhile taking 1-2 orders of magnitude less time to train than models from other\nAutoML and model search frameworks. Additionally, this work investigates and\ndevelops various insights regarding the search process. In particular, we show\nthe superiority of a greedy strategy and justify our choice of Bayesian\noptimization as the primary search methodology over random / grid search.\n",
+      "bm25_score": 19.37519330196298,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_106919",
+      "title": "Efficient Architecture Search for Diverse Tasks",
+      "abstract": "  While neural architecture search (NAS) has enabled automated machine learning\n(AutoML) for well-researched areas, its application to tasks beyond computer\nvision is still under-explored. As less-studied domains are precisely those\nwhere we expect AutoML to have the greatest impact, in this work we study NAS\nfor efficiently solving diverse problems. Seeking an approach that is fast,\nsimple, and broadly applicable, we fix a standard convolutional network (CNN)\ntopology and propose to search for the right kernel sizes and dilations its\noperations should take on. This dramatically expands the model's capacity to\nextract features at multiple resolutions for different types of data while only\nrequiring search over the operation space. To overcome the efficiency\nchallenges of naive weight-sharing in this search space, we introduce DASH, a\ndifferentiable NAS algorithm that computes the mixture-of-operations using the\nFourier diagonalization of convolution, achieving both a better asymptotic\ncomplexity and an up-to-10x search time speedup in practice. We evaluate DASH\non ten tasks spanning a variety of application domains such as PDE solving,\nprotein folding, and heart disease detection. DASH outperforms state-of-the-art\nAutoML methods in aggregate, attaining the best-known automated performance on\nseven tasks. Meanwhile, on six of the ten tasks, the combined search and\nretraining time is less than 2x slower than simply training a CNN backbone that\nis far less accurate.\n",
+      "bm25_score": 19.27364144739865,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_94559",
+      "title": "A Scalable AutoML Approach Based on Graph Neural Networks",
+      "abstract": "  AutoML systems build machine learning models automatically by performing a\nsearch over valid data transformations and learners, along with hyper-parameter\noptimization for each learner. Many AutoML systems use meta-learning to guide\nsearch for optimal pipelines. In this work, we present a novel meta-learning\nsystem called KGpip which, (1) builds a database of datasets and corresponding\npipelines by mining thousands of scripts with program analysis, (2) uses\ndataset embeddings to find similar datasets in the database based on its\ncontent instead of metadata-based features, (3) models AutoML pipeline creation\nas a graph generation problem, to succinctly characterize the diverse pipelines\nseen for a single dataset. KGpip's meta-learning is a sub-component for AutoML\nsystems. We demonstrate this by integrating KGpip with two AutoML systems. Our\ncomprehensive evaluation using 126 datasets, including those used by the\nstate-of-the-art systems, shows that KGpip significantly outperforms these\nsystems.\n",
+      "bm25_score": 19.117657360124817,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_63275",
+      "title": "NASirt: AutoML based learning with instance-level complexity information",
+      "abstract": "  Designing adequate and precise neural architectures is a challenging task,\noften done by highly specialized personnel. AutoML is a machine learning field\nthat aims to generate good performing models in an automated way. Spectral data\nsuch as those obtained from biological analysis have generally a lot of\nimportant information, and these data are specifically well suited to\nConvolutional Neural Networks (CNN) due to their image-like shape. In this work\nwe present NASirt, an AutoML methodology based on Neural Architecture Search\n(NAS) that finds high accuracy CNN architectures for spectral datasets. The\nproposed methodology relies on the Item Response Theory (IRT) for obtaining\ncharacteristics from an instance level, such as discrimination and difficulty,\nand it is able to define a rank of top performing submodels. Several\nexperiments are performed in order to demonstrate the methodology's performance\nwith different spectral datasets. Accuracy results are compared to other\nbenchmarks methods, such as a high performing, manually crafted CNN and the\nAuto-Keras AutoML tool. The results show that our method performs, in most\ncases, better than the benchmarks, achieving average accuracy as high as\n97.40%.\n",
+      "bm25_score": 19.0782822148895,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_87098",
+      "title": "VolcanoML: Speeding up End-to-End AutoML via Scalable Search Space\n  Decomposition",
+      "abstract": "  End-to-end AutoML has attracted intensive interests from both academia and\nindustry, which automatically searches for ML pipelines in a space induced by\nfeature engineering, algorithm/model selection, and hyper-parameter tuning.\nExisting AutoML systems, however, suffer from scalability issues when applying\nto application domains with large, high-dimensional search spaces. We present\nVolcanoML, a scalable and extensible framework that facilitates systematic\nexploration of large AutoML search spaces. VolcanoML introduces and implements\nbasic building blocks that decompose a large search space into smaller ones,\nand allows users to utilize these building blocks to compose an execution plan\nfor the AutoML problem at hand. VolcanoML further supports a Volcano-style\nexecution model - akin to the one supported by modern database systems - to\nexecute the plan constructed. Our evaluation demonstrates that, not only does\nVolcanoML raise the level of expressiveness for search space decomposition in\nAutoML, it also leads to actual findings of decomposition strategies that are\nsignificantly more efficient than the ones employed by state-of-the-art AutoML\nsystems such as auto-sklearn.\n",
+      "bm25_score": 18.953339943056214,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_113030",
+      "title": "Efficient End-to-End AutoML via Scalable Search Space Decomposition",
+      "abstract": "End-to-end AutoML has attracted intensive interests from both academia and\nindustry which automatically searches for ML pipelines in a space induced by\nfeature engineering, algorithm/model selection, and hyper-parameter tuning.\nExisting AutoML systems, however, suffer from scalability issues when applying\nto application domains with large, high-dimensional search spaces. We present\nVolcanoML, a scalable and extensible framework that facilitates systematic\nexploration of large AutoML search spaces. VolcanoML introduces and implements\nbasic building blocks that decompose a large search space into smaller ones,\nand allows users to utilize these building blocks to compose an execution plan\nfor the AutoML problem at hand. VolcanoML further supports a Volcano-style\nexecution model -- akin to the one supported by modern database systems -- to\nexecute the plan constructed. Our evaluation demonstrates that, not only does\nVolcanoML raise the level of expressiveness for search space decomposition in\nAutoML, it also leads to actual findings of decomposition strategies that are\nsignificantly more efficient than the ones employed by state-of-the-art AutoML\nsystems such as auto-sklearn. This paper is the extended version of the initial\nVolcanoML paper appeared in VLDB 2021.",
+      "bm25_score": 18.735499319880514,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_68688",
+      "title": "FDNAS: Improving Data Privacy and Model Diversity in AutoML",
+      "abstract": "  To prevent the leakage of private information while enabling automated\nmachine intelligence, there is an emerging trend to integrate federated\nlearning and Neural Architecture Search (NAS). Although promising as it may\nseem, the coupling of difficulties from both two tenets makes the algorithm\ndevelopment quite challenging. In particular, how to efficiently search the\noptimal neural architecture directly from massive non-iid data of clients in a\nfederated manner remains to be a hard nut to crack. To tackle this challenge,\nin this paper, by leveraging the advances in proxy-less NAS, we propose a\nFederated Direct Neural Architecture Search (FDNAS) framework that allows\nhardware-aware NAS from decentralized non-iid data of clients. To further adapt\nfor various data distributions of clients, inspired by meta-learning, a cluster\nFederated Direct Neural Architecture Search (CFDNAS) framework is proposed to\nachieve client-aware NAS, in the sense that each client can learn a tailored\ndeep learning model for its particular data distribution. Extensive experiments\non real-world non-iid datasets show state-of-the-art accuracy-efficiency\ntrade-offs for various hardware and data distributions of clients. Our codes\nwill be released publicly upon paper acceptance.\n",
+      "bm25_score": 18.713872176134025,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_112581",
+      "title": "HANF: Hyperparameter And Neural Architecture Search in Federated Learning",
+      "abstract": "Automated machine learning (AutoML) is an important step to make machine\nlearning models being widely applied to solve real world problems. Despite\nnumerous research advancement, machine learning methods are not fully utilized\nby industries mainly due to their data privacy and security regulations, high\ncost involved in storing and computing increasing amount of data at central\nlocation and most importantly lack of expertise. Hence, we introduce a novel\nframework, HANF - $\\textbf{H}$yperparameter $\\textbf{A}$nd $\\textbf{N}$eural\narchitecture search in $\\textbf{F}$ederated learning as a step towards building\nan AutoML framework for data distributed across several data owner servers\nwithout any need for bringing the data to a central location. HANF jointly\noptimizes a neural architecture and non-architectural hyperparameters of a\nlearning algorithm using gradient-based neural architecture search and\n$n$-armed bandit approach respectively in data distributed setting. We show\nthat HANF efficiently finds the optimized neural architecture and also tunes\nthe hyperparameters on data owner servers. Additionally, HANF can be applied in\nboth, federated and non-federated settings. Empirically, we show that HANF\nconverges towards well-suited architectures and non-architectural\nhyperparameter-sets using image-classification tasks.",
+      "bm25_score": 18.615427689934762,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_71791",
+      "title": "Joint Search of Data Augmentation Policies and Network Architectures",
+      "abstract": "  The common pipeline of training deep neural networks consists of several\nbuilding blocks such as data augmentation and network architecture selection.\nAutoML is a research field that aims at automatically designing those parts,\nbut most methods explore each part independently because it is more challenging\nto simultaneously search all the parts. In this paper, we propose a joint\noptimization method for data augmentation policies and network architectures to\nbring more automation to the design of training pipeline. The core idea of our\napproach is to make the whole part differentiable. The proposed method combines\ndifferentiable methods for augmentation policy search and network architecture\nsearch to jointly optimize them in the end-to-end manner. The experimental\nresults show our method achieves competitive or superior performance to the\nindependently searched results.\n",
+      "bm25_score": 18.564082684592705,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_109898",
+      "title": "Concurrent Neural Tree and Data Preprocessing AutoML for Image\n  Classification",
+      "abstract": "  Deep Neural Networks (DNN's) are a widely-used solution for a variety of\nmachine learning problems. However, it is often necessary to invest a\nsignificant amount of a data scientist's time to pre-process input data, test\ndifferent neural network architectures, and tune hyper-parameters for optimal\nperformance. Automated machine learning (autoML) methods automatically search\nthe architecture and hyper-parameter space for optimal neural networks.\nHowever, current state-of-the-art (SOTA) methods do not include traditional\nmethods for manipulating input data as part of the algorithmic search space. We\nadapt the Evolutionary Multi-objective Algorithm Design Engine (EMADE), a\nmulti-objective evolutionary search framework for traditional machine learning\nmethods, to perform neural architecture search. We also integrate EMADE's\nsignal processing and image processing primitives. These primitives allow EMADE\nto manipulate input data before ingestion into the simultaneously evolved DNN.\nWe show that including these methods as part of the search space shows\npotential to provide benefits to performance on the CIFAR-10 image\nclassification benchmark dataset.\n",
+      "bm25_score": 18.520616287610867,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_115585",
+      "title": "Concurrent Neural Tree and Data Preprocessing AutoML for Image Classification",
+      "abstract": "Deep Neural Networks (DNN's) are a widely-used solution for a variety of\nmachine learning problems. However, it is often necessary to invest a\nsignificant amount of a data scientist's time to pre-process input data, test\ndifferent neural network architectures, and tune hyper-parameters for optimal\nperformance. Automated machine learning (autoML) methods automatically search\nthe architecture and hyper-parameter space for optimal neural networks.\nHowever, current state-of-the-art (SOTA) methods do not include traditional\nmethods for manipulating input data as part of the algorithmic search space. We\nadapt the Evolutionary Multi-objective Algorithm Design Engine (EMADE), a\nmulti-objective evolutionary search framework for traditional machine learning\nmethods, to perform neural architecture search. We also integrate EMADE's\nsignal processing and image processing primitives. These primitives allow EMADE\nto manipulate input data before ingestion into the simultaneously evolved DNN.\nWe show that including these methods as part of the search space shows\npotential to provide benefits to performance on the CIFAR-10 image\nclassification benchmark dataset.",
+      "bm25_score": 18.520616287610867,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_68181",
+      "title": "AgEBO-Tabular: Joint Neural Architecture and Hyperparameter Search with\n  Autotuned Data-Parallel Training for Tabular Data",
+      "abstract": "  Developing high-performing predictive models for large tabular data sets is a\nchallenging task. The state-of-the-art methods are based on expert-developed\nmodel ensembles from different supervised learning methods. Recently, automated\nmachine learning (AutoML) is emerging as a promising approach to automate\npredictive model development. Neural architecture search (NAS) is an AutoML\napproach that generates and evaluates multiple neural network architectures\nconcurrently and improves the accuracy of the generated models iteratively. A\nkey issue in NAS, particularly for large data sets, is the large computation\ntime required to evaluate each generated architecture. While data-parallel\ntraining is a promising approach that can address this issue, its use within\nNAS is difficult. For different data sets, the data-parallel training settings\nsuch as the number of parallel processes, learning rate, and batch size need to\nbe adapted to achieve high accuracy and reduction in training time. To that\nend, we have developed AgEBO-Tabular, an approach to combine aging evolution\n(AgE), a parallel NAS method that searches over neural architecture space, and\nan asynchronous Bayesian optimization method for tuning the hyperparameters of\nthe data-parallel training simultaneously. We demonstrate the efficacy of the\nproposed method to generate high-performing neural network models for large\ntabular benchmark data sets. Furthermore, we demonstrate that the automatically\ndiscovered neural network models using our method outperform the\nstate-of-the-art AutoML ensemble models in inference speed by two orders of\nmagnitude while reaching similar accuracy values.\n",
+      "bm25_score": 18.397853346614863,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_85137",
+      "title": "MONCAE: Multi-Objective Neuroevolution of Convolutional Autoencoders",
+      "abstract": "  In this paper, we present a novel neuroevolutionary method to identify the\narchitecture and hyperparameters of convolutional autoencoders. Remarkably, we\nused a hypervolume indicator in the context of neural architecture search for\nautoencoders, for the first time to our current knowledge. Results show that\nimages were compressed by a factor of more than 10, while still retaining\nenough information to achieve image classification for the majority of the\ntasks. Thus, this new approach can be used to speed up the AutoML pipeline for\nimage compression.\n",
+      "bm25_score": 18.252598656222293,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_73698",
+      "title": "PyGlove: Symbolic Programming for Automated Machine Learning",
+      "abstract": "  Neural networks are sensitive to hyper-parameter and architecture choices.\nAutomated Machine Learning (AutoML) is a promising paradigm for automating\nthese choices. Current ML software libraries, however, are quite limited in\nhandling the dynamic interactions among the components of AutoML. For example,\nefficientNAS algorithms, such as ENAS and DARTS, typically require an\nimplementation coupling between the search space and search algorithm, the two\nkey components in AutoML. Furthermore, implementing a complex search flow, such\nas searching architectures within a loop of searching hardware configurations,\nis difficult. To summarize, changing the search space, search algorithm, or\nsearch flow in current ML libraries usually requires a significant change in\nthe program logic. In this paper, we introduce a new way of programming AutoML\nbased on symbolic programming. Under this paradigm, ML programs are mutable,\nthus can be manipulated easily by another program. As a result, AutoML can be\nreformulated as an automated process of symbolic manipulation. With this\nformulation, we decouple the triangle of the search algorithm, the search space\nand the child program. This decoupling makes it easy to change the search space\nand search algorithm (without and with weight sharing), as well as to add\nsearch capabilities to existing code and implement complex search flows. We\nthen introduce PyGlove, a new Python library that implements this paradigm.\nThrough case studies on ImageNet and NAS-Bench-101, we show that with PyGlove\nusers can easily convert a static program into a search space, quickly iterate\non the search spaces and search algorithms, and craft complex search flows to\nachieve better results.\n",
+      "bm25_score": 18.0485339161789,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_76572",
+      "title": "Automated Machine Learning on Graphs: A Survey",
+      "abstract": "  Machine learning on graphs has been extensively studied in both academic and\nindustry. However, as the literature on graph learning booms with a vast number\nof emerging methods and techniques, it becomes increasingly difficult to\nmanually design the optimal machine learning algorithm for different\ngraph-related tasks. To solve this critical challenge, automated machine\nlearning (AutoML) on graphs which combines the strength of graph machine\nlearning and AutoML together, is gaining attention from the research community.\nTherefore, we comprehensively survey AutoML on graphs in this paper, primarily\nfocusing on hyper-parameter optimization (HPO) and neural architecture search\n(NAS) for graph machine learning. We further overview libraries related to\nautomated graph machine learning and in-depth discuss AutoGL, the first\ndedicated open-source library for AutoML on graphs. In the end, we share our\ninsights on future research directions for automated graph machine learning.\nThis paper is the first systematic and comprehensive review of automated\nmachine learning on graphs to the best of our knowledge.\n",
+      "bm25_score": 18.03512639491627,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_50718",
+      "title": "Accelerator-aware Neural Network Design using AutoML",
+      "abstract": "  While neural network hardware accelerators provide a substantial amount of\nraw compute throughput, the models deployed on them must be co-designed for the\nunderlying hardware architecture to obtain the optimal system performance. We\npresent a class of computer vision models designed using hardware-aware neural\narchitecture search and customized to run on the Edge TPU, Google's neural\nnetwork hardware accelerator for low-power, edge devices. For the Edge TPU in\nCoral devices, these models enable real-time image classification performance\nwhile achieving accuracy typically seen only with larger, compute-heavy models\nrunning in data centers. On Pixel 4's Edge TPU, these models improve the\naccuracy-latency tradeoff over existing SoTA mobile models.\n",
+      "bm25_score": 18.01600017109394,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_37746",
+      "title": "AutoML: A Survey of the State-of-the-Art",
+      "abstract": "  Deep learning (DL) techniques have penetrated all aspects of our lives and\nbrought us great convenience. However, building a high-quality DL system for a\nspecific task highly relies on human expertise, hindering the applications of\nDL to more areas. Automated machine learning (AutoML) becomes a promising\nsolution to build a DL system without human assistance, and a growing number of\nresearchers focus on AutoML. In this paper, we provide a comprehensive and\nup-to-date review of the state-of-the-art (SOTA) in AutoML. First, we introduce\nAutoML methods according to the pipeline, covering data preparation, feature\nengineering, hyperparameter optimization, and neural architecture search (NAS).\nWe focus more on NAS, as it is currently very hot sub-topic of AutoML. We\nsummarize the performance of the representative NAS algorithms on the CIFAR-10\nand ImageNet datasets and further discuss several worthy studying directions of\nNAS methods: one/two-stage NAS, one-shot NAS, and joint hyperparameter and\narchitecture optimization. Finally, we discuss some open problems of the\nexisting AutoML methods for future research.\n",
+      "bm25_score": 17.557945904710518,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_71186",
+      "title": "Ensemble Squared: A Meta AutoML System",
+      "abstract": "  There are currently many barriers that prevent non-experts from exploiting\nmachine learning solutions ranging from the lack of intuition on statistical\nlearning techniques to the trickiness of hyperparameter tuning. Such barriers\nhave led to an explosion of interest in automated machine learning (AutoML),\nwhereby an off-the-shelf system can take care of many of the steps for\nend-users without the need for expertise in machine learning. This paper\npresents Ensemble Squared (Ensemble$^2$), an AutoML system that ensembles the\nresults of state-of-the-art open-source AutoML systems. Ensemble$^2$ exploits\nthe diversity of existing AutoML systems by leveraging the differences in their\nmodel search space and heuristics. Empirically, we show that diversity of each\nAutoML system is sufficient to justify ensembling at the AutoML system level.\nIn demonstrating this, we also establish new state-of-the-art AutoML results on\nthe OpenML tabular classification benchmark.\n",
+      "bm25_score": 17.036004965941274,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_29134",
+      "title": "ATMSeer: Increasing Transparency and Controllability in Automated\n  Machine Learning",
+      "abstract": "  To relieve the pain of manually selecting machine learning algorithms and\ntuning hyperparameters, automated machine learning (AutoML) methods have been\ndeveloped to automatically search for good models. Due to the huge model search\nspace, it is impossible to try all models. Users tend to distrust automatic\nresults and increase the search budget as much as they can, thereby undermining\nthe efficiency of AutoML. To address these issues, we design and implement\nATMSeer, an interactive visualization tool that supports users in refining the\nsearch space of AutoML and analyzing the results. To guide the design of\nATMSeer, we derive a workflow of using AutoML based on interviews with machine\nlearning experts. A multi-granularity visualization is proposed to enable users\nto monitor the AutoML process, analyze the searched models, and refine the\nsearch space in real time. We demonstrate the utility and usability of ATMSeer\nthrough two case studies, expert interviews, and a user study with 13 end\nusers.\n",
+      "bm25_score": 17.02878768555427,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_58776",
+      "title": "Auto-PyTorch Tabular: Multi-Fidelity MetaLearning for Efficient and\n  Robust AutoDL",
+      "abstract": "  While early AutoML frameworks focused on optimizing traditional ML pipelines\nand their hyperparameters, a recent trend in AutoML is to focus on neural\narchitecture search. In this paper, we introduce Auto-PyTorch, which brings the\nbest of these two worlds together by jointly and robustly optimizing the\narchitecture of networks and the training hyperparameters to enable fully\nautomated deep learning (AutoDL). Auto-PyTorch achieves state-of-the-art\nperformance on several tabular benchmarks by combining multi-fidelity\noptimization with portfolio construction for warmstarting and ensembling of\ndeep neural networks (DNNs) and common baselines for tabular data. To\nthoroughly study our assumptions on how to design such an AutoDL system, we\nadditionally introduce a new benchmark on learning curves for DNNs, dubbed\nLCBench, and run extensive ablation studies of the full Auto-PyTorch on typical\nAutoML benchmarks, eventually showing that Auto-PyTorch performs better than\nseveral state-of-the-art competitors on average.\n",
+      "bm25_score": 16.91070006076493,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_41285",
+      "title": "AutoML using Metadata Language Embeddings",
+      "abstract": "  As a human choosing a supervised learning algorithm, it is natural to begin\nby reading a text description of the dataset and documentation for the\nalgorithms you might use. We demonstrate that the same idea improves the\nperformance of automated machine learning methods. We use language embeddings\nfrom modern NLP to improve state-of-the-art AutoML systems by augmenting their\nrecommendations with vector embeddings of datasets and of algorithms. We use\nthese embeddings in a neural architecture to learn the distance between\nbest-performing pipelines. The resulting (meta-)AutoML framework improves on\nthe performance of existing AutoML frameworks. Our zero-shot AutoML system\nusing dataset metadata embeddings provides good solutions instantaneously,\nrunning in under one second of computation. Performance is competitive with\nAutoML systems OBOE, AutoSklearn, AlphaD3M, and TPOT when each framework is\nallocated a minute of computation. We make our data, models, and code publicly\navailable.\n",
+      "bm25_score": 16.90173132314232,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_34265",
+      "title": "Automated Machine Learning with Monte-Carlo Tree Search",
+      "abstract": "  The AutoML task consists of selecting the proper algorithm in a machine\nlearning portfolio, and its hyperparameter values, in order to deliver the best\nperformance on the dataset at hand. Mosaic, a Monte-Carlo tree search (MCTS)\nbased approach, is presented to handle the AutoML hybrid structural and\nparametric expensive black-box optimization problem. Extensive empirical\nstudies are conducted to independently assess and compare: i) the optimization\nprocesses based on Bayesian optimization or MCTS; ii) its warm-start\ninitialization; iii) the ensembling of the solutions gathered along the search.\nMosaic is assessed on the OpenML 100 benchmark and the Scikit-learn portfolio,\nwith statistically significant gains over Auto-Sklearn, winner of former\ninternational AutoML challenges.\n",
+      "bm25_score": 16.778025382997015,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_36559",
+      "title": "ShrinkML: End-to-End ASR Model Compression Using Reinforcement Learning",
+      "abstract": "  End-to-end automatic speech recognition (ASR) models are increasingly large\nand complex to achieve the best possible accuracy. In this paper, we build an\nAutoML system that uses reinforcement learning (RL) to optimize the per-layer\ncompression ratios when applied to a state-of-the-art attention based\nend-to-end ASR model composed of several LSTM layers. We use singular value\ndecomposition (SVD) low-rank matrix factorization as the compression method.\nFor our RL-based AutoML system, we focus on practical considerations such as\nthe choice of the reward/punishment functions, the formation of an effective\nsearch space, and the creation of a representative but small data set for quick\nevaluation between search steps. Finally, we present accuracy results on\nLibriSpeech of the model compressed by our AutoML system, and we compare it to\nmanually-compressed models. Our results show that in the absence of retraining\nour RL-based search is an effective and practical method to compress a\nproduction-grade ASR system. When retraining is possible, we show that our\nAutoML system can select better highly-compressed seed models compared to\nmanually hand-crafted rank selection, thus allowing for more compression than\npreviously possible.\n",
+      "bm25_score": 16.70553808700799,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_55191",
+      "title": "A Robust Experimental Evaluation of Automated Multi-Label Classification\n  Methods",
+      "abstract": "  Automated Machine Learning (AutoML) has emerged to deal with the selection\nand configuration of algorithms for a given learning task. With the progression\nof AutoML, several effective methods were introduced, especially for\ntraditional classification and regression problems. Apart from the AutoML\nsuccess, several issues remain open. One issue, in particular, is the lack of\nability of AutoML methods to deal with different types of data. Based on this\nscenario, this paper approaches AutoML for multi-label classification (MLC)\nproblems. In MLC, each example can be simultaneously associated to several\nclass labels, unlike the standard classification task, where an example is\nassociated to just one class label. In this work, we provide a general\ncomparison of five automated multi-label classification methods -- two\nevolutionary methods, one Bayesian optimization method, one random search and\none greedy search -- on 14 datasets and three designed search spaces. Overall,\nwe observe that the most prominent method is the one based on a canonical\ngrammar-based genetic programming (GGP) search method, namely\nAuto-MEKA$_{GGP}$. Auto-MEKA$_{GGP}$ presented the best average results in our\ncomparison and was statistically better than all the other methods in different\nsearch spaces and evaluated measures, except when compared to the greedy search\nmethod.\n",
+      "bm25_score": 16.419347698887208,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_48917",
+      "title": "Best of Both Worlds: AutoML Codesign of a CNN and its Hardware\n  Accelerator",
+      "abstract": "  Neural architecture search (NAS) has been very successful at outperforming\nhuman-designed convolutional neural networks (CNN) in accuracy, and when\nhardware information is present, latency as well. However, NAS-designed CNNs\ntypically have a complicated topology, therefore, it may be difficult to design\na custom hardware (HW) accelerator for such CNNs. We automate HW-CNN codesign\nusing NAS by including parameters from both the CNN model and the HW\naccelerator, and we jointly search for the best model-accelerator pair that\nboosts accuracy and efficiency. We call this Codesign-NAS. In this paper we\nfocus on defining the Codesign-NAS multiobjective optimization problem,\ndemonstrating its effectiveness, and exploring different ways of navigating the\ncodesign search space. For CIFAR-10 image classification, we enumerate close to\n4 billion model-accelerator pairs, and find the Pareto frontier within that\nlarge search space. This allows us to evaluate three different\nreinforcement-learning-based search strategies. Finally, compared to ResNet on\nits most optimal HW accelerator from within our HW design space, we improve on\nCIFAR-100 classification accuracy by 1.3% while simultaneously increasing\nperformance/area by 41% in just~1000 GPU-hours of running Codesign-NAS.\n",
+      "bm25_score": 16.376543260676375,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_36059",
+      "title": "Efficient Neural Interaction Function Search for Collaborative Filtering",
+      "abstract": "  In collaborative filtering (CF), interaction function (IFC) plays the\nimportant role of capturing interactions among items and users. The most\npopular IFC is the inner product, which has been successfully used in low-rank\nmatrix factorization. However, interactions in real-world applications can be\nhighly complex. Thus, other operations (such as plus and concatenation), which\nmay potentially offer better performance, have been proposed. Nevertheless, it\nis still hard for existing IFCs to have consistently good performance across\ndifferent application scenarios. Motivated by the recent success of automated\nmachine learning (AutoML), we propose in this paper the search for simple\nneural interaction functions (SIF) in CF. By examining and generalizing\nexisting CF approaches, an expressive SIF search space is designed and\nrepresented as a structured multi-layer perceptron. We propose an one-shot\nsearch algorithm that simultaneously updates both the architecture and learning\nparameters. Experimental results demonstrate that the proposed method can be\nmuch more efficient than popular AutoML approaches, can obtain much better\nprediction performance than state-of-the-art CF approaches, and can discover\ndistinct IFCs for different data sets and tasks\n",
+      "bm25_score": 16.256008225213943,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_90324",
+      "title": "DHA: End-to-End Joint Optimization of Data Augmentation Policy,\n  Hyper-parameter and Architecture",
+      "abstract": "  Automated machine learning (AutoML) usually involves several crucial\ncomponents, such as Data Augmentation (DA) policy, Hyper-Parameter Optimization\n(HPO), and Neural Architecture Search (NAS). Although many strategies have been\ndeveloped for automating these components in separation, joint optimization of\nthese components remains challenging due to the largely increased search\ndimension and the variant input types of each component. Meanwhile, conducting\nthese components in a sequence often requires careful coordination by human\nexperts and may lead to sub-optimal results. In parallel to this, the common\npractice of searching for the optimal architecture first and then retraining it\nbefore deployment in NAS often suffers from low performance correlation between\nthe search and retraining stages. An end-to-end solution that integrates the\nAutoML components and returns a ready-to-use model at the end of the search is\ndesirable. In view of these, we propose DHA, which achieves joint optimization\nof Data augmentation policy, Hyper-parameter and Architecture. Specifically,\nend-to-end NAS is achieved in a differentiable manner by optimizing a\ncompressed lower-dimensional feature space, while DA policy and HPO are updated\ndynamically at the same time. Experiments show that DHA achieves\nstate-of-the-art (SOTA) results on various datasets, especially 77.4\\% accuracy\non ImageNet with cell based search space, which is higher than current SOTA by\n0.5\\%. To the best of our knowledge, we are the first to efficiently and\njointly optimize DA policy, NAS, and HPO in an end-to-end manner without\nretraining.\n",
+      "bm25_score": 16.235784124276474,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_67082",
+      "title": "AutoBSS: An Efficient Algorithm for Block Stacking Style Search",
+      "abstract": "  Neural network architecture design mostly focuses on the new convolutional\noperator or special topological structure of network block, little attention is\ndrawn to the configuration of stacking each block, called Block Stacking Style\n(BSS). Recent studies show that BSS may also have an unneglectable impact on\nnetworks, thus we design an efficient algorithm to search it automatically. The\nproposed method, AutoBSS, is a novel AutoML algorithm based on Bayesian\noptimization by iteratively refining and clustering Block Stacking Style Code\n(BSSC), which can find optimal BSS in a few trials without biased evaluation.\nOn ImageNet classification task, ResNet50/MobileNetV2/EfficientNet-B0 with our\nsearched BSS achieve 79.29%/74.5%/77.79%, which outperform the original\nbaselines by a large margin. More importantly, experimental results on model\ncompression, object detection and instance segmentation show the strong\ngeneralizability of the proposed AutoBSS, and further verify the unneglectable\nimpact of BSS on neural networks.\n",
+      "bm25_score": 16.158550226941152,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_77835",
+      "title": "Naive Automated Machine Learning -- A Late Baseline for AutoML",
+      "abstract": "  Automated Machine Learning (AutoML) is the problem of automatically finding\nthe pipeline with the best generalization performance on some given dataset.\nAutoML has received enormous attention in the last decade and has been\naddressed with sophisticated black-box optimization techniques such as Bayesian\nOptimization, Grammar-Based Genetic Algorithms, and tree search algorithms. In\ncontrast to those approaches, we present Naive AutoML, a very simple solution\nto AutoML that exploits important meta-knowledge about machine learning\nproblems and makes simplifying, yet, effective assumptions to quickly come to\nhigh-quality solutions. While Naive AutoML can be considered a baseline for the\nhighly sophisticated black-box solvers, we empirically show that those solvers\nare not able to outperform Naive AutoML; sometimes the contrary is true. On the\nother hand, Naive AutoML comes with strong advantages such as interpretability\nand flexibility and poses a strong challenge to current tools.\n",
+      "bm25_score": 16.10468135019496,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_63715",
+      "title": "HyperTendril: Visual Analytics for User-Driven Hyperparameter\n  Optimization of Deep Neural Networks",
+      "abstract": "  To mitigate the pain of manually tuning hyperparameters of deep neural\nnetworks, automated machine learning (AutoML) methods have been developed to\nsearch for an optimal set of hyperparameters in large combinatorial search\nspaces. However, the search results of AutoML methods significantly depend on\ninitial configurations, making it a non-trivial task to find a proper\nconfiguration. Therefore, human intervention via a visual analytic approach\nbears huge potential in this task. In response, we propose HyperTendril, a\nweb-based visual analytics system that supports user-driven hyperparameter\ntuning processes in a model-agnostic environment. HyperTendril takes a novel\napproach to effectively steering hyperparameter optimization through an\niterative, interactive tuning procedure that allows users to refine the search\nspaces and the configuration of the AutoML method based on their own insights\nfrom given results. Using HyperTendril, users can obtain insights into the\ncomplex behaviors of various hyperparameter search algorithms and diagnose\ntheir configurations. In addition, HyperTendril supports variable importance\nanalysis to help the users refine their search spaces based on the analysis of\nrelative importance of different hyperparameters and their interaction effects.\nWe present the evaluation demonstrating how HyperTendril helps users steer\ntheir tuning processes via a longitudinal user study based on the analysis of\ninteraction logs and in-depth interviews while we deploy our system in a\nprofessional industrial environment.\n",
+      "bm25_score": 16.024634447201617,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_106265",
+      "title": "Bridging the Gap of AutoGraph between Academia and Industry: Analysing\n  AutoGraph Challenge at KDD Cup 2020",
+      "abstract": "  Graph structured data is ubiquitous in daily life and scientific areas and\nhas attracted increasing attention. Graph Neural Networks (GNNs) have been\nproved to be effective in modeling graph structured data and many variants of\nGNN architectures have been proposed. However, much human effort is often\nneeded to tune the architecture depending on different datasets. Researchers\nnaturally adopt Automated Machine Learning on Graph Learning, aiming to reduce\nthe human effort and achieve generally top-performing GNNs, but their methods\nfocus more on the architecture search. To understand GNN practitioners'\nautomated solutions, we organized AutoGraph Challenge at KDD Cup 2020,\nemphasizing on automated graph neural networks for node classification. We\nreceived top solutions especially from industrial tech companies like Meituan,\nAlibaba and Twitter, which are already open sourced on Github. After detailed\ncomparisons with solutions from academia, we quantify the gaps between academia\nand industry on modeling scope, effectiveness and efficiency, and show that (1)\nacademia AutoML for Graph solutions focus on GNN architecture search while\nindustrial solutions, especially the winning ones in the KDD Cup, tend to\nobtain an overall solution (2) by neural architecture search only, academia\nsolutions achieve on average 97.3% accuracy of industrial solutions (3)\nacademia solutions are cheap to obtain with several GPU hours while industrial\nsolutions take a few months' labors. Academic solutions also contain much fewer\nparameters.\n",
+      "bm25_score": 15.929108587739098,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_114276",
+      "title": "SubStrat: A Subset-Based Strategy for Faster AutoML",
+      "abstract": "Automated machine learning (AutoML) frameworks have become important tools in\nthe data scientists' arsenal, as they dramatically reduce the manual work\ndevoted to the construction of ML pipelines. Such frameworks intelligently\nsearch among millions of possible ML pipelines - typically containing feature\nengineering, model selection and hyper parameters tuning steps - and finally\noutput an optimal pipeline in terms of predictive accuracy. However, when the\ndataset is large, each individual configuration takes longer to execute,\ntherefore the overall AutoML running times become increasingly high. To this\nend, we present SubStrat, an AutoML optimization strategy that tackles the data\nsize, rather than configuration space. It wraps existing AutoML tools, and\ninstead of executing them directly on the entire dataset, SubStrat uses a\ngenetic-based algorithm to find a small yet representative data subset which\npreserves a particular characteristic of the full data. It then employs the\nAutoML tool on the small subset, and finally, it refines the resulted pipeline\nby executing a restricted, much shorter, AutoML process on the large dataset.\nOur experimental results, performed on two popular AutoML frameworks,\nAuto-Sklearn and TPOT, show that SubStrat reduces their running times by 79%\n(on average), with less than 2% average loss in the accuracy of the resulted ML\npipeline.",
+      "bm25_score": 15.7961879570494,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_111177",
+      "title": "SubStrat: A Subset-Based Strategy for Faster AutoML",
+      "abstract": "  Automated machine learning (AutoML) frameworks have become important tools in\nthe data scientists' arsenal, as they dramatically reduce the manual work\ndevoted to the construction of ML pipelines. Such frameworks intelligently\nsearch among millions of possible ML pipelines - typically containing feature\nengineering, model selection and hyper parameters tuning steps - and finally\noutput an optimal pipeline in terms of predictive accuracy. However, when the\ndataset is large, each individual configuration takes longer to execute,\ntherefore the overall AutoML running times become increasingly high. To this\nend, we present SubStrat, an AutoML optimization strategy that tackles the data\nsize, rather than configuration space. It wraps existing AutoML tools, and\ninstead of executing them directly on the entire dataset, SubStrat uses a\ngenetic-based algorithm to find a small yet representative data subset which\npreserves a particular characteristic of the full data. It then employs the\nAutoML tool on the small subset, and finally, it refines the resulted pipeline\nby executing a restricted, much shorter, AutoML process on the large dataset.\nOur experimental results, performed on two popular AutoML frameworks,\nAuto-Sklearn and TPOT, show that SubStrat reduces their running times by 79%\n(on average), with less than 2% average loss in the accuracy of the resulted ML\npipeline.\n",
+      "bm25_score": 15.7961879570494,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_85768",
+      "title": "Exploring Robust Architectures for Deep Artificial Neural Networks",
+      "abstract": "  The architectures of deep artificial neural networks (DANNs) are routinely\nstudied to improve their predictive performance. However, the relationship\nbetween the architecture of a DANN and its robustness to noise and adversarial\nattacks is less explored. We investigate how the robustness of DANNs relates to\ntheir underlying graph architectures or structures. This study: (1) starts by\nexploring the design space of architectures of DANNs using graph-theoretic\nrobustness measures; (2) transforms the graphs to DANN architectures to\ntrain/validate/test on various image classification tasks; (3) explores the\nrelationship between the robustness of trained DANNs against noise and\nadversarial attacks and the robustness of their underlying architectures\nestimated via graph-theoretic measures. We show that the topological entropy\nand Olivier-Ricci curvature of the underlying graphs can quantify the\nrobustness performance of DANNs. The said relationship is stronger for complex\ntasks and large DANNs. Our work will allow autoML and neural architecture\nsearch community to explore design spaces of robust and accurate DANNs.\n",
+      "bm25_score": 15.71147913059309,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_73326",
+      "title": "Robusta: Robust AutoML for Feature Selection via Reinforcement Learning",
+      "abstract": "  Several AutoML approaches have been proposed to automate the machine learning\n(ML) process, such as searching for the ML model architectures and\nhyper-parameters. However, these AutoML pipelines only focus on improving the\nlearning accuracy of benign samples while ignoring the ML model robustness\nunder adversarial attacks. As ML systems are increasingly being used in a\nvariety of mission-critical applications, improving the robustness of ML\nsystems has become of utmost importance. In this paper, we propose the first\nrobust AutoML framework, Robusta--based on reinforcement learning (RL)--to\nperform feature selection, aiming to select features that lead to both accurate\nand robust ML systems. We show that a variation of the 0-1 robust loss can be\ndirectly optimized via an RL-based combinatorial search in the feature\nselection scenario. In addition, we employ heuristics to accelerate the search\nprocedure based on feature scoring metrics, which are mutual information\nscores, tree-based classifiers feature importance scores, F scores, and\nIntegrated Gradient (IG) scores, as well as their combinations. We conduct\nextensive experiments and show that the proposed framework is able to improve\nthe model robustness by up to 22% while maintaining competitive accuracy on\nbenign samples compared with other feature selection methods.\n",
+      "bm25_score": 15.61769288151996,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_50781",
+      "title": "AutoML-Zero: Evolving Machine Learning Algorithms From Scratch",
+      "abstract": "  Machine learning research has advanced in multiple aspects, including model\nstructures and learning methods. The effort to automate such research, known as\nAutoML, has also made significant progress. However, this progress has largely\nfocused on the architecture of neural networks, where it has relied on\nsophisticated expert-designed layers as building blocks---or similarly\nrestrictive search spaces. Our goal is to show that AutoML can go further: it\nis possible today to automatically discover complete machine learning\nalgorithms just using basic mathematical operations as building blocks. We\ndemonstrate this by introducing a novel framework that significantly reduces\nhuman bias through a generic search space. Despite the vastness of this space,\nevolutionary search can still discover two-layer neural networks trained by\nbackpropagation. These simple neural networks can then be surpassed by evolving\ndirectly on tasks of interest, e.g. CIFAR-10 variants, where modern techniques\nemerge in the top algorithms, such as bilinear interactions, normalized\ngradients, and weight averaging. Moreover, evolution adapts algorithms to\ndifferent task types: e.g., dropout-like techniques appear when little data is\navailable. We believe these preliminary successes in discovering machine\nlearning algorithms from scratch indicate a promising new direction for the\nfield.\n",
+      "bm25_score": 15.596403371683824,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_68197",
+      "title": "Resource-Aware Pareto-Optimal Automated Machine Learning Platform",
+      "abstract": "  In this study, we introduce a novel platform Resource-Aware AutoML\n(RA-AutoML) which enables flexible and generalized algorithms to build machine\nlearning models subjected to multiple objectives, as well as resource and\nhard-ware constraints. RA-AutoML intelligently conducts Hyper-Parameter\nSearch(HPS) as well as Neural Architecture Search (NAS) to build models\noptimizing predefined objectives. RA-AutoML is a versatile framework that\nallows user to prescribe many resource/hardware constraints along with\nobjectives demanded by the problem at hand or business requirements. At its\ncore, RA-AutoML relies on our in-house search-engine algorithm,MOBOGA, which\ncombines a modified constraint-aware Bayesian Optimization and Genetic\nAlgorithm to construct Pareto optimal candidates. Our experiments on CIFAR-10\ndataset shows very good accuracy compared to results obtained by state-of-art\nneural network models, while subjected to resource constraints in the form of\nmodel size.\n",
+      "bm25_score": 15.459909082832228,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_43685",
+      "title": "FLAML: A Fast and Lightweight AutoML Library",
+      "abstract": "  We study the problem of using low computational cost to automate the choices\nof learners and hyperparameters for an ad-hoc training dataset and error\nmetric, by conducting trials of different configurations on the given training\ndata. We investigate the joint impact of multiple factors on both trial cost\nand model error, and propose several design guidelines. Following them, we\nbuild a fast and lightweight library FLAML which optimizes for low\ncomputational resource in finding accurate models. FLAML integrates several\nsimple but effective search strategies into an adaptive system. It\nsignificantly outperforms top-ranked AutoML libraries on a large open source\nAutoML benchmark under equal, or sometimes orders of magnitude smaller budget\nconstraints.\n",
+      "bm25_score": 15.420255212548378,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_73964",
+      "title": "Incremental Search Space Construction for Machine Learning Pipeline\n  Synthesis",
+      "abstract": "  Automated machine learning (AutoML) aims for constructing machine learning\n(ML) pipelines automatically. Many studies have investigated efficient methods\nfor algorithm selection and hyperparameter optimization. However, methods for\nML pipeline synthesis and optimization considering the impact of complex\npipeline structures containing multiple preprocessing and classification\nalgorithms have not been studied thoroughly. In this paper, we propose a\ndata-centric approach based on meta-features for pipeline construction and\nhyperparameter optimization inspired by human behavior. By expanding the\npipeline search space incrementally in combination with meta-features of\nintermediate data sets, we are able to prune the pipeline structure search\nspace efficiently. Consequently, flexible and data set specific ML pipelines\ncan be constructed. We prove the effectiveness and competitiveness of our\napproach on 28 data sets used in well-established AutoML benchmarks in\ncomparison with state-of-the-art AutoML frameworks.\n",
+      "bm25_score": 15.376919406032748,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_57159",
+      "title": "Adaptation Strategies for Automated Machine Learning on Evolving Data",
+      "abstract": "  Automated Machine Learning (AutoML) systems have been shown to efficiently\nbuild good models for new datasets. However, it is often not clear how well\nthey can adapt when the data evolves over time. The main goal of this study is\nto understand the effect of data stream challenges such as concept drift on the\nperformance of AutoML methods, and which adaptation strategies can be employed\nto make them more robust. To that end, we propose 6 concept drift adaptation\nstrategies and evaluate their effectiveness on different AutoML approaches. We\ndo this for a variety of AutoML approaches for building machine learning\npipelines, including those that leverage Bayesian optimization, genetic\nprogramming, and random search with automated stacking. These are evaluated\nempirically on real-world and synthetic data streams with different types of\nconcept drift. Based on this analysis, we propose ways to develop more\nsophisticated and robust AutoML techniques.\n",
+      "bm25_score": 15.329154416776833,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_56654",
+      "title": "Efficient AutoML Pipeline Search with Matrix and Tensor Factorization",
+      "abstract": "  Data scientists seeking a good supervised learning model on a new dataset\nhave many choices to make: they must preprocess the data, select features,\npossibly reduce the dimension, select an estimation algorithm, and choose\nhyperparameters for each of these pipeline components. With new pipeline\ncomponents comes a combinatorial explosion in the number of choices! In this\nwork, we design a new AutoML system to address this challenge: an automated\nsystem to design a supervised learning pipeline. Our system uses matrix and\ntensor factorization as surrogate models to model the combinatorial pipeline\nsearch space. Under these models, we develop greedy experiment design protocols\nto efficiently gather information about a new dataset. Experiments on large\ncorpora of real-world classification problems demonstrate the effectiveness of\nour approach.\n",
+      "bm25_score": 14.885795071651746,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_87150",
+      "title": "Incorporating domain knowledge into neural-guided search",
+      "abstract": "  Many AutoML problems involve optimizing discrete objects under a black-box\nreward. Neural-guided search provides a flexible means of searching these\ncombinatorial spaces using an autoregressive recurrent neural network. A major\nbenefit of this approach is that builds up objects sequentially--this provides\nan opportunity to incorporate domain knowledge into the search by directly\nmodifying the logits emitted during sampling. In this work, we formalize a\nframework for incorporating such in situ priors and constraints into\nneural-guided search, and provide sufficient conditions for enforcing\nconstraints. We integrate several priors and constraints from existing works\ninto this framework, propose several new ones, and demonstrate their efficacy\nin informing the task of symbolic regression.\n",
+      "bm25_score": 14.735700446984026,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_57282",
+      "title": "Does Unsupervised Architecture Representation Learning Help Neural\n  Architecture Search?",
+      "abstract": "  Existing Neural Architecture Search (NAS) methods either encode neural\narchitectures using discrete encodings that do not scale well, or adopt\nsupervised learning-based methods to jointly learn architecture representations\nand optimize architecture search on such representations which incurs search\nbias. Despite the widespread use, architecture representations learned in NAS\nare still poorly understood. We observe that the structural properties of\nneural architectures are hard to preserve in the latent space if architecture\nrepresentation learning and search are coupled, resulting in less effective\nsearch performance. In this work, we find empirically that pre-training\narchitecture representations using only neural architectures without their\naccuracies as labels considerably improve the downstream architecture search\nefficiency. To explain these observations, we visualize how unsupervised\narchitecture representation learning better encourages neural architectures\nwith similar connections and operators to cluster together. This helps to map\nneural architectures with similar performance to the same regions in the latent\nspace and makes the transition of architectures in the latent space relatively\nsmooth, which considerably benefits diverse downstream search strategies.\n",
+      "bm25_score": 14.68716831186026,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_98038",
+      "title": "Network Graph Based Neural Architecture Search",
+      "abstract": "  Neural architecture search enables automation of architecture design. Despite\nits success, it is computationally costly and does not provide an insight on\nhow to design a desirable architecture. Here we propose a new way of searching\nneural network where we search neural architecture by rewiring the\ncorresponding graph and predict the architecture performance by graph\nproperties. Because we do not perform machine learning over the entire graph\nspace and use predicted architecture performance to search architecture, the\nsearching process is remarkably efficient. We find graph based search can give\na reasonably good prediction of desirable architecture. In addition, we find\ngraph properties that are effective to predict architecture performance. Our\nwork proposes a new way of searching neural architecture and provides insights\non neural architecture design.\n",
+      "bm25_score": 14.642462627942965,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_116826",
+      "title": "Deep Architecture Connectivity Matters for Its Convergence: A Fine-Grained Analysis",
+      "abstract": "Advanced deep neural networks (DNNs), designed by either human or AutoML\nalgorithms, are growing increasingly complex. Diverse operations are connected\nby complicated connectivity patterns, e.g., various types of skip connections.\nThose topological compositions are empirically effective and observed to smooth\nthe loss landscape and facilitate the gradient flow in general. However, it\nremains elusive to derive any principled understanding of their effects on the\nDNN capacity or trainability, and to understand why or in which aspect one\nspecific connectivity pattern is better than another. In this work, we\ntheoretically characterize the impact of connectivity patterns on the\nconvergence of DNNs under gradient descent training in fine granularity. By\nanalyzing a wide network's Neural Network Gaussian Process (NNGP), we are able\nto depict how the spectrum of an NNGP kernel propagates through a particular\nconnectivity pattern, and how that affects the bound of convergence rates. As\none practical implication of our results, we show that by a simple filtration\non \"unpromising\" connectivity patterns, we can trim down the number of models\nto evaluate, and significantly accelerate the large-scale neural architecture\nsearch without any overhead. Codes will be released at\nhttps://github.com/chenwydj/architecture_convergence.",
+      "bm25_score": 14.60969628441666,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_108617",
+      "title": "Deep Architecture Connectivity Matters for Its Convergence: A\n  Fine-Grained Analysis",
+      "abstract": "  Advanced deep neural networks (DNNs), designed by either human or AutoML\nalgorithms, are growing increasingly complex. Diverse operations are connected\nby complicated connectivity patterns, e.g., various types of skip connections.\nThose topological compositions are empirically effective and observed to smooth\nthe loss landscape and facilitate the gradient flow in general. However, it\nremains elusive to derive any principled understanding of their effects on the\nDNN capacity or trainability, and to understand why or in which aspect one\nspecific connectivity pattern is better than another. In this work, we\ntheoretically characterize the impact of connectivity patterns on the\nconvergence of DNNs under gradient descent training in fine granularity. By\nanalyzing a wide network's Neural Network Gaussian Process (NNGP), we are able\nto depict how the spectrum of an NNGP kernel propagates through a particular\nconnectivity pattern, and how that affects the bound of convergence rates. As\none practical implication of our results, we show that by a simple filtration\non \"unpromising\" connectivity patterns, we can trim down the number of models\nto evaluate, and significantly accelerate the large-scale neural architecture\nsearch without any overhead. Codes will be released at\nhttps://github.com/chenwydj/architecture_convergence.\n",
+      "bm25_score": 14.60969628441666,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_57786",
+      "title": "Reusing Trained Layers of Convolutional Neural Networks to Shorten\n  Hyperparameters Tuning Time",
+      "abstract": "  Hyperparameters tuning is a time-consuming approach, particularly when the\narchitecture of the neural network is decided as part of this process. For\ninstance, in convolutional neural networks (CNNs), the selection of the number\nand the characteristics of the hidden (convolutional) layers may be decided.\nThis implies that the search process involves the training of all these\ncandidate network architectures.\n  This paper describes a proposal to reuse the weights of hidden\n(convolutional) layers among different trainings to shorten this process. The\nrationale is that if a set of convolutional layers have been trained to solve a\ngiven problem, the weights calculated in this training may be useful when a new\nconvolutional layer is added to the network architecture.\n  This idea has been tested using the CIFAR-10 dataset, testing different CNNs\narchitectures with up to 3 convolutional layers and up to 3 fully connected\nlayers. The experiments compare the training time and the validation loss when\nreusing and not reusing convolutional layers. They confirm that this strategy\nreduces the training time while it even increases the accuracy of the resulting\nneural network. This finding opens up the future possibility of integrating\nthis strategy in existing AutoML methods with the purpose of reducing the total\nsearch time.\n",
+      "bm25_score": 14.489058492687953,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_58131",
+      "title": "Differentially-private Federated Neural Architecture Search",
+      "abstract": "  Neural architecture search, which aims to automatically search for\narchitectures (e.g., convolution, max pooling) of neural networks that maximize\nvalidation performance, has achieved remarkable progress recently. In many\napplication scenarios, several parties would like to collaboratively search for\na shared neural architecture by leveraging data from all parties. However, due\nto privacy concerns, no party wants its data to be seen by other parties. To\naddress this problem, we propose federated neural architecture search (FNAS),\nwhere different parties collectively search for a differentiable architecture\nby exchanging gradients of architecture variables without exposing their data\nto other parties. To further preserve privacy, we study differentially-private\nFNAS (DP-FNAS), which adds random noise to the gradients of architecture\nvariables. We provide theoretical guarantees of DP-FNAS in achieving\ndifferential privacy. Experiments show that DP-FNAS can search\nhighly-performant neural architectures while protecting the privacy of\nindividual parties. The code is available at\nhttps://github.com/UCSD-AI4H/DP-FNAS\n",
+      "bm25_score": 14.364638884611937,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_92225",
+      "title": "Conceptual Expansion Neural Architecture Search (CENAS)",
+      "abstract": "  Architecture search optimizes the structure of a neural network for some task\ninstead of relying on manual authoring. However, it is slow, as each potential\narchitecture is typically trained from scratch. In this paper we present an\napproach called Conceptual Expansion Neural Architecture Search (CENAS) that\ncombines a sample-efficient, computational creativity-inspired transfer\nlearning approach with neural architecture search. This approach finds models\nfaster than naive architecture search via transferring existing weights to\napproximate the parameters of the new model. It outperforms standard transfer\nlearning by allowing for the addition of features instead of only modifying\nexisting features. We demonstrate that our approach outperforms standard neural\narchitecture search and transfer learning methods in terms of efficiency,\nperformance, and parameter counts on a variety of transfer learning tasks.\n",
+      "bm25_score": 14.362231684725826,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_65130",
+      "title": "Disentangled Neural Architecture Search",
+      "abstract": "  Neural architecture search has shown its great potential in various areas\nrecently. However, existing methods rely heavily on a black-box controller to\nsearch architectures, which suffers from the serious problem of lacking\ninterpretability. In this paper, we propose disentangled neural architecture\nsearch (DNAS) which disentangles the hidden representation of the controller\ninto semantically meaningful concepts, making the neural architecture search\nprocess interpretable. Based on systematical study, we discover the correlation\nbetween network architecture and its performance, and propose a dense-sampling\nstrategy to conduct a targeted search in promising regions that may generate\nwell-performing architectures. We show that: 1) DNAS successfully disentangles\nthe architecture representations, including operation selection, skip\nconnections, and number of layers. 2) Benefiting from interpretability, DNAS\ncan find excellent architectures under different FLOPS restrictions flexibly.\n3) Dense-sampling leads to neural architecture search with higher efficiency\nand better performance. On the NASBench-101 dataset, DNAS achieves\nstate-of-the-art performance of 94.21% using less than 1/13 computational cost\nof baseline methods. On ImageNet dataset, DNAS discovers the competitive\narchitectures that achieves 22.7% test error. our method provides a new\nperspective of understanding neural architecture search.\n",
+      "bm25_score": 14.329540360052864,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_36682",
+      "title": "EPNAS: Efficient Progressive Neural Architecture Search",
+      "abstract": "  In this paper, we propose Efficient Progressive Neural Architecture Search\n(EPNAS), a neural architecture search (NAS) that efficiently handles large\nsearch space through a novel progressive search policy with performance\nprediction based on REINFORCE~\\cite{Williams.1992.PG}. EPNAS is designed to\nsearch target networks in parallel, which is more scalable on parallel systems\nsuch as GPU/TPU clusters. More importantly, EPNAS can be generalized to\narchitecture search with multiple resource constraints, \\eg, model size,\ncompute complexity or intensity, which is crucial for deployment in widespread\nplatforms such as mobile and cloud. We compare EPNAS against other\nstate-of-the-art (SoTA) network architectures (\\eg,\nMobileNetV2~\\cite{mobilenetv2}) and efficient NAS algorithms (\\eg,\nENAS~\\cite{pham2018efficient}, and PNAS~\\cite{Liu2017b}) on image recognition\ntasks using CIFAR10 and ImageNet. On both datasets, EPNAS is superior \\wrt\narchitecture searching speed and recognition accuracy.\n",
+      "bm25_score": 14.14715669278742,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_114457",
+      "title": "Search Space Adaptation for Differentiable Neural Architecture Search in Image Classification",
+      "abstract": "As deep neural networks achieve unprecedented performance in various tasks,\nneural architecture search (NAS), a research field for designing neural network\narchitectures with automated processes, is actively underway. More recently,\ndifferentiable NAS has a great impact by reducing the search cost to the level\nof training a single network. Besides, the search space that defines candidate\narchitectures to be searched directly affects the performance of the final\narchitecture. In this paper, we propose an adaptation scheme of the search\nspace by introducing a search scope. The effectiveness of proposed method is\ndemonstrated with ProxylessNAS for the image classification task. Furthermore,\nwe visualize the trajectory of architecture parameter updates and provide\ninsights to improve the architecture search.",
+      "bm25_score": 14.122168083114644,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_110988",
+      "title": "Search Space Adaptation for Differentiable Neural Architecture Search in\n  Image Classification",
+      "abstract": "  As deep neural networks achieve unprecedented performance in various tasks,\nneural architecture search (NAS), a research field for designing neural network\narchitectures with automated processes, is actively underway. More recently,\ndifferentiable NAS has a great impact by reducing the search cost to the level\nof training a single network. Besides, the search space that defines candidate\narchitectures to be searched directly affects the performance of the final\narchitecture. In this paper, we propose an adaptation scheme of the search\nspace by introducing a search scope. The effectiveness of proposed method is\ndemonstrated with ProxylessNAS for the image classification task. Furthermore,\nwe visualize the trajectory of architecture parameter updates and provide\ninsights to improve the architecture search.\n",
+      "bm25_score": 14.122168083114644,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_36223",
+      "title": "Single-Path Mobile AutoML: Efficient ConvNet Design and NAS\n  Hyperparameter Optimization",
+      "abstract": "  Can we reduce the search cost of Neural Architecture Search (NAS) from days\ndown to only few hours? NAS methods automate the design of Convolutional\nNetworks (ConvNets) under hardware constraints and they have emerged as key\ncomponents of AutoML frameworks. However, the NAS problem remains challenging\ndue to the combinatorially large design space and the significant search time\n(at least 200 GPU-hours). In this work, we alleviate the NAS search cost down\nto less than 3 hours, while achieving state-of-the-art image classification\nresults under mobile latency constraints. We propose a novel differentiable NAS\nformulation, namely Single-Path NAS, that uses one single-path\nover-parameterized ConvNet to encode all architectural decisions based on\nshared convolutional kernel parameters, hence drastically decreasing the search\noverhead. Single-Path NAS achieves state-of-the-art top-1 ImageNet accuracy\n(75.62%), hence outperforming existing mobile NAS methods in similar latency\nsettings (~80ms). In particular, we enhance the accuracy-runtime trade-off in\ndifferentiable NAS by treating the Squeeze-and-Excitation path as a fully\nsearchable operation with our novel single-path encoding. Our method has an\noverall cost of only 8 epochs (24 TPU-hours), which is up to 5,000x faster\ncompared to prior work. Moreover, we study how different NAS formulation\nchoices affect the performance of the designed ConvNets. Furthermore, we\nexploit the efficiency of our method to answer an interesting question: instead\nof empirically tuning the hyperparameters of the NAS solver (as in prior work),\ncan we automatically find the hyperparameter values that yield the desired\naccuracy-runtime trade-off? We open-source our entire codebase at:\nhttps://github.com/dstamoulis/single-path-nas.\n",
+      "bm25_score": 14.10836610001717,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_97430",
+      "title": "GraphPAS: Parallel Architecture Search for Graph Neural Networks",
+      "abstract": "  Graph neural architecture search has received a lot of attention as Graph\nNeural Networks (GNNs) has been successfully applied on the non-Euclidean data\nrecently. However, exploring all possible GNNs architectures in the huge search\nspace is too time-consuming or impossible for big graph data. In this paper, we\npropose a parallel graph architecture search (GraphPAS) framework for graph\nneural networks. In GraphPAS, we explore the search space in parallel by\ndesigning a sharing-based evolution learning, which can improve the search\nefficiency without losing the accuracy. Additionally, architecture information\nentropy is adopted dynamically for mutation selection probability, which can\nreduce space exploration. The experimental result shows that GraphPAS\noutperforms state-of-art models with efficiency and accuracy simultaneously.\n",
+      "bm25_score": 14.023812201030326,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_39866",
+      "title": "Pose Neural Fabrics Search",
+      "abstract": "  Neural Architecture Search (NAS) technologies have emerged in many domains to\njointly learn the architectures and weights of the neural network. However,\nmost existing NAS works claim they are task-specific and focus only on\noptimizing a single architecture to replace a human-designed neural network, in\nfact, their search processes are almost independent of domain knowledge of the\ntasks. In this paper, we propose Pose Neural Fabrics Search (PoseNFS). We\nexplore a new solution for NAS and human pose estimation task: part-specific\nneural architecture search, which can be seen as a variant of multi-task\nlearning. Firstly, we design a new neural architecture search space, Cell-based\nNeural Fabric (CNF), to learn micro as well as macro neural architecture using\na differentiable search strategy. Then, we view locating human keypoints as\nmultiple disentangled prediction sub-tasks, and then use prior knowledge of\nbody structure as guidance to search for multiple part-specific neural\narchitectures for different human parts. After search, all these part-specific\nCNFs have distinct micro and macro architecture parameters. The results show\nthat such knowledge-guided NAS-based architectures have obvious performance\nimprovements to a hand-designed part-based baseline model. The experiments on\nMPII and MS-COCO datasets demonstrate that PoseNFS\\footnote{Code is available\nat \\url{https://github.com/yangsenius/PoseNFS}} can achieve comparable\nperformance to some efficient and state-of-the-art methods.\n",
+      "bm25_score": 13.991366836724424,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_67800",
+      "title": "Task-Aware Neural Architecture Search",
+      "abstract": "  The design of handcrafted neural networks requires a lot of time and\nresources. Recent techniques in Neural Architecture Search (NAS) have proven to\nbe competitive or better than traditional handcrafted design, although they\nrequire domain knowledge and have generally used limited search spaces. In this\npaper, we propose a novel framework for neural architecture search, utilizing a\ndictionary of models of base tasks and the similarity between the target task\nand the atoms of the dictionary; hence, generating an adaptive search space\nbased on the base models of the dictionary. By introducing a gradient-based\nsearch algorithm, we can evaluate and discover the best architecture in the\nsearch space without fully training the networks. The experimental results show\nthe efficacy of our proposed task-aware approach.\n",
+      "bm25_score": 13.96838229767614,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_79301",
+      "title": "Direct Differentiable Augmentation Search",
+      "abstract": "  Data augmentation has been an indispensable tool to improve the performance\nof deep neural networks, however the augmentation can hardly transfer among\ndifferent tasks and datasets. Consequently, a recent trend is to adopt AutoML\ntechnique to learn proper augmentation policy without extensive hand-crafted\ntuning. In this paper, we propose an efficient differentiable search algorithm\ncalled Direct Differentiable Augmentation Search (DDAS). It exploits\nmeta-learning with one-step gradient update and continuous relaxation to the\nexpected training loss for efficient search. Our DDAS can achieve efficient\naugmentation search without relying on approximations such as Gumbel Softmax or\nsecond order gradient approximation. To further reduce the adverse effect of\nimproper augmentations, we organize the search space into a two level\nhierarchy, in which we first decide whether to apply augmentation, and then\ndetermine the specific augmentation policy. On standard image classification\nbenchmarks, our DDAS achieves state-of-the-art performance and efficiency\ntradeoff while reducing the search cost dramatically, e.g. 0.15 GPU hours for\nCIFAR-10. In addition, we also use DDAS to search augmentation for object\ndetection task and achieve comparable performance with AutoAugment, while being\n1000x faster.\n",
+      "bm25_score": 13.890906866777287,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_93249",
+      "title": "NeuralArTS: Structuring Neural Architecture Search with Type Theory",
+      "abstract": "  Neural Architecture Search (NAS) algorithms automate the task of finding\noptimal deep learning architectures given an initial search space of possible\noperations. Developing these search spaces is usually a manual affair with\npre-optimized search spaces being more efficient, rather than searching from\nscratch. In this paper we present a new framework called Neural Architecture\nType System (NeuralArTS) that categorizes the infinite set of network\noperations in a structured type system. We further demonstrate how NeuralArTS\ncan be applied to convolutional layers and propose several future directions.\n",
+      "bm25_score": 13.821711311361966,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_38890",
+      "title": "Multi-Objective Automatic Machine Learning with AutoxgboostMC",
+      "abstract": "  AutoML systems are currently rising in popularity, as they can build powerful\nmodels without human oversight. They often combine techniques from many\ndifferent sub-fields of machine learning in order to find a model or set of\nmodels that optimize a user-supplied criterion, such as predictive performance.\nThe ultimate goal of such systems is to reduce the amount of time spent on\nmenial tasks, or tasks that can be solved better by algorithms while leaving\ndecisions that require human intelligence to the end-user. In recent years, the\nimportance of other criteria, such as fairness and interpretability, and many\nothers have become more and more apparent. Current AutoML frameworks either do\nnot allow to optimize such secondary criteria or only do so by limiting the\nsystem's choice of models and preprocessing steps. We propose to optimize\nadditional criteria defined by the user directly to guide the search towards an\noptimal machine learning pipeline. In order to demonstrate the need and\nusefulness of our approach, we provide a simple multi-criteria AutoML system\nand showcase an exemplary application.\n",
+      "bm25_score": 13.815400816871726,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_89705",
+      "title": "Edge-featured Graph Neural Architecture Search",
+      "abstract": "  Graph neural networks (GNNs) have been successfully applied to learning\nrepresentation on graphs in many relational tasks. Recently, researchers study\nneural architecture search (NAS) to reduce the dependence of human expertise\nand explore better GNN architectures, but they over-emphasize entity features\nand ignore latent relation information concealed in the edges. To solve this\nproblem, we incorporate edge features into graph search space and propose\nEdge-featured Graph Neural Architecture Search to find the optimal GNN\narchitecture. Specifically, we design rich entity and edge updating operations\nto learn high-order representations, which convey more generic message passing\nmechanisms. Moreover, the architecture topology in our search space allows to\nexplore complex feature dependence of both entities and edges, which can be\nefficiently optimized by differentiable search strategy. Experiments at three\ngraph tasks on six datasets show EGNAS can search better GNNs with higher\nperformance than current state-of-the-art human-designed and searched-based\nGNNs.\n",
+      "bm25_score": 13.793351298487165,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_26033",
+      "title": "Evolutionary-Neural Hybrid Agents for Architecture Search",
+      "abstract": "  Neural Architecture Search has shown potential to automate the design of\nneural networks. Deep Reinforcement Learning based agents can learn complex\narchitectural patterns, as well as explore a vast and compositional search\nspace. On the other hand, evolutionary algorithms offer higher sample\nefficiency, which is critical for such a resource intensive application. In\norder to capture the best of both worlds, we propose a class of\nEvolutionary-Neural hybrid agents (Evo-NAS). We show that the Evo-NAS agent\noutperforms both neural and evolutionary agents when applied to architecture\nsearch for a suite of text and image classification benchmarks. On a\nhigh-complexity architecture search space for image classification, the Evo-NAS\nagent surpasses the accuracy achieved by commonly used agents with only 1/3 of\nthe search cost.\n",
+      "bm25_score": 13.789552504713301,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_89860",
+      "title": "Going Beyond Neural Architecture Search with Sampling-based Neural\n  Ensemble Search",
+      "abstract": "  Recently, Neural Architecture Search (NAS) has been widely applied to\nautomate the design of deep neural networks. Various NAS algorithms have been\nproposed to reduce the search cost and improve the generalization performance\nof those final selected architectures. However, these NAS algorithms aim to\nselect only a single neural architecture from the search spaces and thus have\noverlooked the capability of other candidate architectures in helping improve\nthe performance of their final selected architecture. To this end, we present\ntwo novel sampling algorithms under our Neural Ensemble Search via Sampling\n(NESS) framework that can effectively and efficiently select a well-performing\nensemble of neural architectures from NAS search space. Compared with\nstate-of-the-art NAS algorithms and other well-known ensemble search baselines,\nour NESS algorithms are shown to be able to achieve improved performance in\nboth classification and adversarial defense tasks on various benchmark datasets\nwhile incurring a comparable search cost to these NAS algorithms.\n",
+      "bm25_score": 13.78436636337171,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_45023",
+      "title": "SGAS: Sequential Greedy Architecture Search",
+      "abstract": "  Architecture design has become a crucial component of successful deep\nlearning. Recent progress in automatic neural architecture search (NAS) shows a\nlot of promise. However, discovered architectures often fail to generalize in\nthe final evaluation. Architectures with a higher validation accuracy during\nthe search phase may perform worse in the evaluation. Aiming to alleviate this\ncommon issue, we introduce sequential greedy architecture search (SGAS), an\nefficient method for neural architecture search. By dividing the search\nprocedure into sub-problems, SGAS chooses and prunes candidate operations in a\ngreedy fashion. We apply SGAS to search architectures for Convolutional Neural\nNetworks (CNN) and Graph Convolutional Networks (GCN). Extensive experiments\nshow that SGAS is able to find state-of-the-art architectures for tasks such as\nimage classification, point cloud classification and node classification in\nprotein-protein interaction graphs with minimal computational cost. Please\nvisit https://www.deepgcns.org/auto/sgas for more information about SGAS.\n",
+      "bm25_score": 13.766567299751866,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_91253",
+      "title": "L$^{2}$NAS: Learning to Optimize Neural Architectures via\n  Continuous-Action Reinforcement Learning",
+      "abstract": "  Neural architecture search (NAS) has achieved remarkable results in deep\nneural network design. Differentiable architecture search converts the search\nover discrete architectures into a hyperparameter optimization problem which\ncan be solved by gradient descent. However, questions have been raised\nregarding the effectiveness and generalizability of gradient methods for\nsolving non-convex architecture hyperparameter optimization problems. In this\npaper, we propose L$^{2}$NAS, which learns to intelligently optimize and update\narchitecture hyperparameters via an actor neural network based on the\ndistribution of high-performing architectures in the search history. We\nintroduce a quantile-driven training procedure which efficiently trains\nL$^{2}$NAS in an actor-critic framework via continuous-action reinforcement\nlearning. Experiments show that L$^{2}$NAS achieves state-of-the-art results on\nNAS-Bench-201 benchmark as well as DARTS search space and Once-for-All\nMobileNetV3 search space. We also show that search policies generated by\nL$^{2}$NAS are generalizable and transferable across different training\ndatasets with minimal fine-tuning.\n",
+      "bm25_score": 13.762235168004016,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_102785",
+      "title": "SapientML: Synthesizing Machine Learning Pipelines by Learning from\n  Human-Written Solutions",
+      "abstract": "  Automatic machine learning, or AutoML, holds the promise of truly\ndemocratizing the use of machine learning (ML), by substantially automating the\nwork of data scientists. However, the huge combinatorial search space of\ncandidate pipelines means that current AutoML techniques, generate sub-optimal\npipelines, or none at all, especially on large, complex datasets. In this work\nwe propose an AutoML technique SapientML, that can learn from a corpus of\nexisting datasets and their human-written pipelines, and efficiently generate a\nhigh-quality pipeline for a predictive task on a new dataset. To combat the\nsearch space explosion of AutoML, SapientML employs a novel divide-and-conquer\nstrategy realized as a three-stage program synthesis approach, that reasons on\nsuccessively smaller search spaces. The first stage uses a machine-learned\nmodel to predict a set of plausible ML components to constitute a pipeline. In\nthe second stage, this is then refined into a small pool of viable concrete\npipelines using syntactic constraints derived from the corpus and the\nmachine-learned model. Dynamically evaluating these few pipelines, in the third\nstage, provides the best solution. We instantiate SapientML as part of a fully\nautomated tool-chain that creates a cleaned, labeled learning corpus by mining\nKaggle, learns from it, and uses the learned models to then synthesize\npipelines for new predictive tasks. We have created a training corpus of 1094\npipelines spanning 170 datasets, and evaluated SapientML on a set of 41\nbenchmark datasets, including 10 new, large, real-world datasets from Kaggle,\nand against 3 state-of-the-art AutoML tools and 2 baselines. Our evaluation\nshows that SapientML produces the best or comparable accuracy on 27 of the\nbenchmarks while the second best tool fails to even produce a pipeline on 9 of\nthe instances.\n",
+      "bm25_score": 13.761585558735275,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_63247",
+      "title": "Simplifying Architecture Search for Graph Neural Network",
+      "abstract": "  Recent years have witnessed the popularity of Graph Neural Networks (GNN) in\nvarious scenarios. To obtain optimal data-specific GNN architectures,\nresearchers turn to neural architecture search (NAS) methods, which have made\nimpressive progress in discovering effective architectures in convolutional\nneural networks. Two preliminary works, GraphNAS and Auto-GNN, have made first\nattempt to apply NAS methods to GNN. Despite the promising results, there are\nseveral drawbacks in expressive capability and search efficiency of GraphNAS\nand Auto-GNN due to the designed search space. To overcome these drawbacks, we\npropose the SNAG framework (Simplified Neural Architecture search for Graph\nneural networks), consisting of a novel search space and a reinforcement\nlearning based search algorithm. Extensive experiments on real-world datasets\ndemonstrate the effectiveness of the SNAG framework compared to human-designed\nGNNs and NAS methods, including GraphNAS and Auto-GNN.\n",
+      "bm25_score": 13.759875037847266,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_65226",
+      "title": "MS-RANAS: Multi-Scale Resource-Aware Neural Architecture Search",
+      "abstract": "  Neural Architecture Search (NAS) has proved effective in offering\noutperforming alternatives to handcrafted neural networks. In this paper we\nanalyse the benefits of NAS for image classification tasks under strict\ncomputational constraints. Our aim is to automate the design of highly\nefficient deep neural networks, capable of offering fast and accurate\npredictions and that could be deployed on a low-memory, low-power\nsystem-on-chip. The task thus becomes a three-party trade-off between accuracy,\ncomputational complexity, and memory requirements. To address this concern, we\npropose Multi-Scale Resource-Aware Neural Architecture Search (MS-RANAS). We\nemploy a one-shot architecture search approach in order to obtain a reduced\nsearch cost and we focus on an anytime prediction setting. Through the usage of\nmultiple-scaled features and early classifiers, we achieved state-of-the-art\nresults in terms of accuracy-speed trade-off.\n",
+      "bm25_score": 13.758438772084654,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_39335",
+      "title": "Auto-GNN: Neural Architecture Search of Graph Neural Networks",
+      "abstract": "  Graph neural networks (GNN) has been successfully applied to operate on the\ngraph-structured data. Given a specific scenario, rich human expertise and\ntremendous laborious trials are usually required to identify a suitable GNN\narchitecture. It is because the performance of a GNN architecture is\nsignificantly affected by the choice of graph convolution components, such as\naggregate function and hidden dimension. Neural architecture search (NAS) has\nshown its potential in discovering effective deep architectures for learning\ntasks in image and language modeling. However, existing NAS algorithms cannot\nbe directly applied to the GNN search problem. First, the search space of GNN\nis different from the ones in existing NAS work. Second, the representation\nlearning capacity of GNN architecture changes obviously with slight\narchitecture modifications. It affects the search efficiency of traditional\nsearch methods. Third, widely used techniques in NAS such as parameter sharing\nmight become unstable in GNN.\n  To bridge the gap, we propose the automated graph neural networks (AGNN)\nframework, which aims to find an optimal GNN architecture within a predefined\nsearch space. A reinforcement learning based controller is designed to greedily\nvalidate architectures via small steps. AGNN has a novel parameter sharing\nstrategy that enables homogeneous architectures to share parameters, based on a\ncarefully-designed homogeneity definition. Experiments on real-world benchmark\ndatasets demonstrate that the GNN architecture identified by AGNN achieves the\nbest performance, comparing with existing handcrafted models and tradistional\nsearch methods.\n",
+      "bm25_score": 13.709282534185446,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_50493",
+      "title": "ADWPNAS: Architecture-Driven Weight Prediction for Neural Architecture\n  Search",
+      "abstract": "  How to discover and evaluate the true strength of models quickly and\naccurately is one of the key challenges in Neural Architecture Search (NAS). To\ncope with this problem, we propose an Architecture-Driven Weight Prediction\n(ADWP) approach for neural architecture search (NAS). In our approach, we first\ndesign an architecture-intensive search space and then train a HyperNetwork by\ninputting stochastic encoding architecture parameters. In the trained\nHyperNetwork, weights of convolution kernels can be well predicted for neural\narchitectures in the search space. Consequently, the target architectures can\nbe evaluated efficiently without any finetuning, thus enabling us to search\nfortheoptimalarchitectureinthespaceofgeneralnetworks (macro-search). Through\nreal experiments, we evaluate the performance of the models discovered by the\nproposed AD-WPNAS and results show that one search procedure can be completed\nin 4.0 GPU hours on CIFAR-10. Moreover, the discovered model obtains a test\nerror of 2.41% with only 1.52M parameters which is superior to the best\nexisting models.\n",
+      "bm25_score": 13.667748743117222,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_78100",
+      "title": "BossNAS: Exploring Hybrid CNN-transformers with Block-wisely\n  Self-supervised Neural Architecture Search",
+      "abstract": "  A myriad of recent breakthroughs in hand-crafted neural architectures for\nvisual recognition have highlighted the urgent need to explore hybrid\narchitectures consisting of diversified building blocks. Meanwhile, neural\narchitecture search methods are surging with an expectation to reduce human\nefforts. However, whether NAS methods can efficiently and effectively handle\ndiversified search spaces with disparate candidates (e.g. CNNs and\ntransformers) is still an open question. In this work, we present Block-wisely\nSelf-supervised Neural Architecture Search (BossNAS), an unsupervised NAS\nmethod that addresses the problem of inaccurate architecture rating caused by\nlarge weight-sharing space and biased supervision in previous methods. More\nspecifically, we factorize the search space into blocks and utilize a novel\nself-supervised training scheme, named ensemble bootstrapping, to train each\nblock separately before searching them as a whole towards the population\ncenter. Additionally, we present HyTra search space, a fabric-like hybrid\nCNN-transformer search space with searchable down-sampling positions. On this\nchallenging search space, our searched model, BossNet-T, achieves up to 82.5%\naccuracy on ImageNet, surpassing EfficientNet by 2.4% with comparable compute\ntime. Moreover, our method achieves superior architecture rating accuracy with\n0.78 and 0.76 Spearman correlation on the canonical MBConv search space with\nImageNet and on NATS-Bench size search space with CIFAR-100, respectively,\nsurpassing state-of-the-art NAS methods. Code:\nhttps://github.com/changlin31/BossNAS\n",
+      "bm25_score": 13.646396395316549,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_27725",
+      "title": "Auto-DeepLab: Hierarchical Neural Architecture Search for Semantic Image\n  Segmentation",
+      "abstract": "  Recently, Neural Architecture Search (NAS) has successfully identified neural\nnetwork architectures that exceed human designed ones on large-scale image\nclassification. In this paper, we study NAS for semantic image segmentation.\nExisting works often focus on searching the repeatable cell structure, while\nhand-designing the outer network structure that controls the spatial resolution\nchanges. This choice simplifies the search space, but becomes increasingly\nproblematic for dense image prediction which exhibits a lot more network level\narchitectural variations. Therefore, we propose to search the network level\nstructure in addition to the cell level structure, which forms a hierarchical\narchitecture search space. We present a network level search space that\nincludes many popular designs, and develop a formulation that allows efficient\ngradient-based architecture search (3 P100 GPU days on Cityscapes images). We\ndemonstrate the effectiveness of the proposed method on the challenging\nCityscapes, PASCAL VOC 2012, and ADE20K datasets. Auto-DeepLab, our\narchitecture searched specifically for semantic image segmentation, attains\nstate-of-the-art performance without any ImageNet pretraining.\n",
+      "bm25_score": 13.642520900543387,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_24324",
+      "title": "Graph HyperNetworks for Neural Architecture Search",
+      "abstract": "  Neural architecture search (NAS) automatically finds the best task-specific\nneural network topology, outperforming many manual architecture designs.\nHowever, it can be prohibitively expensive as the search requires training\nthousands of different networks, while each can last for hours. In this work,\nwe propose the Graph HyperNetwork (GHN) to amortize the search cost: given an\narchitecture, it directly generates the weights by running inference on a graph\nneural network. GHNs model the topology of an architecture and therefore can\npredict network performance more accurately than regular hypernetworks and\npremature early stopping. To perform NAS, we randomly sample architectures and\nuse the validation accuracy of networks with GHN generated weights as the\nsurrogate search signal. GHNs are fast -- they can search nearly 10 times\nfaster than other random search methods on CIFAR-10 and ImageNet. GHNs can be\nfurther extended to the anytime prediction setting, where they have found\nnetworks with better speed-accuracy tradeoff than the state-of-the-art manual\ndesigns.\n",
+      "bm25_score": 13.64100141278255,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_92776",
+      "title": "On the Security Risks of AutoML",
+      "abstract": "  Neural Architecture Search (NAS) represents an emerging machine learning (ML)\nparadigm that automatically searches for models tailored to given tasks, which\ngreatly simplifies the development of ML systems and propels the trend of ML\ndemocratization. Yet, little is known about the potential security risks\nincurred by NAS, which is concerning given the increasing use of NAS-generated\nmodels in critical domains.\n  This work represents a solid initial step towards bridging the gap. Through\nan extensive empirical study of 10 popular NAS methods, we show that compared\nwith their manually designed counterparts, NAS-generated models tend to suffer\ngreater vulnerability to various malicious attacks (e.g., adversarial evasion,\nmodel poisoning, and functionality stealing). Further, with both empirical and\nanalytical evidence, we provide possible explanations for such phenomena: given\nthe prohibitive search space and training cost, most NAS methods favor models\nthat converge fast at early training stages; this preference results in\narchitectural properties associated with attack vulnerability (e.g., high loss\nsmoothness and low gradient variance). Our findings not only reveal the\nrelationships between model characteristics and attack vulnerability but also\nsuggest the inherent connections underlying different attacks. Finally, we\ndiscuss potential remedies to mitigate such drawbacks, including increasing\ncell depth and suppressing skip connects, which lead to several promising\nresearch directions.\n",
+      "bm25_score": 13.622376862695546,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_107019",
+      "title": "AutoMLBench: A Comprehensive Experimental Evaluation of Automated\n  Machine Learning Frameworks",
+      "abstract": "  Nowadays, machine learning is playing a crucial role in harnessing the power\nof the massive amounts of data that we are currently producing every day in our\ndigital world. With the booming demand for machine learning applications, it\nhas been recognized that the number of knowledgeable data scientists can not\nscale with the growing data volumes and application needs in our digital world.\nIn response to this demand, several automated machine learning (AutoML)\ntechniques and frameworks have been developed to fill the gap of human\nexpertise by automating the process of building machine learning pipelines. In\nthis study, we present a comprehensive evaluation and comparison of the\nperformance characteristics of six popular AutoML frameworks, namely,\nAuto-Weka, AutoSKlearn, TPOT, Recipe, ATM, and SmartML across 100 data sets\nfrom established AutoML benchmark suites. Our experimental evaluation considers\ndifferent aspects for its comparison including the performance impact of\nseveral design decisions including time budget, size of search space,\nmeta-learning, and ensemble construction. The results of our study reveal\nvarious interesting insights that can significantly guide and impact the design\nof AutoML frameworks.\n",
+      "bm25_score": 13.611943400811018,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_52085",
+      "title": "DHP: Differentiable Meta Pruning via HyperNetworks",
+      "abstract": "  Network pruning has been the driving force for the acceleration of neural\nnetworks and the alleviation of model storage/transmission burden. With the\nadvent of AutoML and neural architecture search (NAS), pruning has become\ntopical with automatic mechanism and searching based architecture optimization.\nYet, current automatic designs rely on either reinforcement learning or\nevolutionary algorithm. Due to the non-differentiability of those algorithms,\nthe pruning algorithm needs a long searching stage before reaching the\nconvergence.\n  To circumvent this problem, this paper introduces a differentiable pruning\nmethod via hypernetworks for automatic network pruning. The specifically\ndesigned hypernetworks take latent vectors as input and generate the weight\nparameters of the backbone network. The latent vectors control the output\nchannels of the convolutional layers in the backbone network and act as a\nhandle for the pruning of the layers. By enforcing $\\ell_1$ sparsity\nregularization to the latent vectors and utilizing proximal gradient solver,\nsparse latent vectors can be obtained. Passing the sparsified latent vectors\nthrough the hypernetworks, the corresponding slices of the generated weight\nparameters can be removed, achieving the effect of network pruning. The latent\nvectors of all the layers are pruned together, resulting in an automatic layer\nconfiguration. Extensive experiments are conducted on various networks for\nimage classification, single image super-resolution, and denoising. And the\nexperimental results validate the proposed method.\n",
+      "bm25_score": 13.59754182414354,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_59985",
+      "title": "Auto-Sklearn 2.0: Hands-free AutoML via Meta-Learning",
+      "abstract": "  Automated Machine Learning (AutoML) supports practitioners and researchers\nwith the tedious task of designing machine learning pipelines and has recently\nachieved substantial success. In this paper we introduce new AutoML approaches\nmotivated by our winning submission to the second ChaLearn AutoML challenge. We\ndevelop PoSH Auto-sklearn, which enables AutoML systems to work well on large\ndatasets under rigid time limits using a new, simple and meta-feature-free\nmeta-learning technique and employs a successful bandit strategy for budget\nallocation. However, PoSH Auto-sklearn introduces even more ways of running\nAutoML and might make it harder for users to set it up correctly. Therefore, we\nalso go one step further and study the design space of AutoML itself, proposing\na solution towards truly hands-free AutoML. Together, these changes give rise\nto the next generation of our AutoML system, Auto-sklearn 2.0 . We verify the\nimprovements by these additions in a large experimental study on 39 AutoML\nbenchmark datasets and conclude the paper by comparing to other popular AutoML\nframeworks and Auto-sklearn 1.0 , reducing the relative error by up to a factor\nof 4.5, and yielding a performance in 10 minutes that is substantially better\nthan what Auto-sklearn 1.0 achieves within an hour.\n",
+      "bm25_score": 13.587885063042386,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_78531",
+      "title": "Rethinking Neural Operations for Diverse Tasks",
+      "abstract": "  An important goal of AutoML is to automate-away the design of neural networks\non new tasks in under-explored domains. Motivated by this goal, we study the\nproblem of enabling users to discover the right neural operations given data\nfrom their specific domain. We introduce a search space of operations called\nXD-Operations that mimic the inductive bias of standard multi-channel\nconvolutions while being much more expressive: we prove that it includes many\nnamed operations across multiple application areas. Starting with any standard\nbackbone such as ResNet, we show how to transform it into a search space over\nXD-operations and how to traverse the space using a simple weight-sharing\nscheme. On a diverse set of tasks -- solving PDEs, distance prediction for\nprotein folding, and music modeling -- our approach consistently yields models\nwith lower error than baseline networks and often even lower error than\nexpert-designed domain-specific approaches.\n",
+      "bm25_score": 13.58322490706446,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_78347",
+      "title": "Rethinking Graph Neural Architecture Search from Message-passing",
+      "abstract": "  Graph neural networks (GNNs) emerged recently as a standard toolkit for\nlearning from data on graphs. Current GNN designing works depend on immense\nhuman expertise to explore different message-passing mechanisms, and require\nmanual enumeration to determine the proper message-passing depth. Inspired by\nthe strong searching capability of neural architecture search (NAS) in CNN,\nthis paper proposes Graph Neural Architecture Search (GNAS) with novel-designed\nsearch space. The GNAS can automatically learn better architecture with the\noptimal depth of message passing on the graph. Specifically, we design Graph\nNeural Architecture Paradigm (GAP) with tree-topology computation procedure and\ntwo types of fine-grained atomic operations (feature filtering and neighbor\naggregation) from message-passing mechanism to construct powerful graph network\nsearch space. Feature filtering performs adaptive feature selection, and\nneighbor aggregation captures structural information and calculates neighbors'\nstatistics. Experiments show that our GNAS can search for better GNNs with\nmultiple message-passing mechanisms and optimal message-passing depth. The\nsearched network achieves remarkable improvement over state-of-the-art manual\ndesigned and search-based GNNs on five large-scale datasets at three classical\ngraph tasks. Codes can be found at https://github.com/phython96/GNAS-MP.\n",
+      "bm25_score": 13.578570322252691,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_27293",
+      "title": "SNAS: Stochastic Neural Architecture Search",
+      "abstract": "  We propose Stochastic Neural Architecture Search (SNAS), an economical\nend-to-end solution to Neural Architecture Search (NAS) that trains neural\noperation parameters and architecture distribution parameters in same round of\nback-propagation, while maintaining the completeness and differentiability of\nthe NAS pipeline. In this work, NAS is reformulated as an optimization problem\non parameters of a joint distribution for the search space in a cell. To\nleverage the gradient information in generic differentiable loss for\narchitecture search, a novel search gradient is proposed. We prove that this\nsearch gradient optimizes the same objective as reinforcement-learning-based\nNAS, but assigns credits to structural decisions more efficiently. This credit\nassignment is further augmented with locally decomposable reward to enforce a\nresource-efficient constraint. In experiments on CIFAR-10, SNAS takes less\nepochs to find a cell architecture with state-of-the-art accuracy than\nnon-differentiable evolution-based and reinforcement-learning-based NAS, which\nis also transferable to ImageNet. It is also shown that child networks of SNAS\ncan maintain the validation accuracy in searching, with which attention-based\nNAS requires parameter retraining to compete, exhibiting potentials to stride\ntowards efficient NAS on big datasets. We have released our implementation at\nhttps://github.com/SNAS-Series/SNAS-Series.\n",
+      "bm25_score": 13.570857650896826,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_40951",
+      "title": "ReNAS:Relativistic Evaluation of Neural Architecture Search",
+      "abstract": "  An effective and efficient architecture performance evaluation scheme is\nessential for the success of Neural Architecture Search (NAS). To save\ncomputational cost, most of existing NAS algorithms often train and evaluate\nintermediate neural architectures on a small proxy dataset with limited\ntraining epochs. But it is difficult to expect an accurate performance\nestimation of an architecture in such a coarse evaluation way. This paper\nadvocates a new neural architecture evaluation scheme, which aims to determine\nwhich architecture would perform better instead of accurately predict the\nabsolute architecture performance. Therefore, we propose a\n\\textbf{relativistic} architecture performance predictor in NAS (ReNAS). We\nencode neural architectures into feature tensors, and further refining the\nrepresentations with the predictor. The proposed relativistic performance\npredictor can be deployed in discrete searching methods to search for the\ndesired architectures without additional evaluation. Experimental results on\nNAS-Bench-101 dataset suggests that, sampling 424 ($0.1\\%$ of the entire search\nspace) neural architectures and their corresponding validation performance is\nalready enough for learning an accurate architecture performance predictor. The\naccuracies of our searched neural architectures on NAS-Bench-101 and\nNAS-Bench-201 datasets are higher than that of the state-of-the-art methods and\nshow the priority of the proposed method.\n",
+      "bm25_score": 13.569310138179482,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_85282",
+      "title": "Evaluation of Representation Models for Text Classification with AutoML\n  Tools",
+      "abstract": "  Automated Machine Learning (AutoML) has gained increasing success on tabular\ndata in recent years. However, processing unstructured data like text is a\nchallenge and not widely supported by open-source AutoML tools. This work\ncompares three manually created text representations and text embeddings\nautomatically created by AutoML tools. Our benchmark includes four popular\nopen-source AutoML tools and eight datasets for text classification purposes.\nThe results show that straightforward text representations perform better than\nAutoML tools with automatically created text embeddings.\n",
+      "bm25_score": 13.566035046652164,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_35468",
+      "title": "A Study of the Learning Progress in Neural Architecture Search\n  Techniques",
+      "abstract": "  In neural architecture search, the structure of the neural network to best\nmodel a given dataset is determined by an automated search process. Efficient\nNeural Architecture Search (ENAS), proposed by Pham et al. (2018), has recently\nreceived considerable attention due to its ability to find excellent\narchitectures within a comparably short search time. In this work, which is\nmotivated by the quest to further improve the learning speed of architecture\nsearch, we evaluate the learning progress of the controller which generates the\narchitectures in ENAS. We measure the progress by comparing the architectures\ngenerated by it at different controller training epochs, where architectures\nare evaluated after having re-trained them from scratch. As a surprising\nresult, we find that the learning curves are completely flat, i.e., there is no\nobservable progress of the controller in terms of the performance of its\ngenerated architectures. This observation is consistent across the CIFAR-10 and\nCIFAR-100 datasets and two different search spaces. We conclude that the high\nquality of the models generated by ENAS is a result of the search space design\nrather than the controller training, and our results indicate that one-shot\narchitecture design is an efficient alternative to architecture search by ENAS.\n",
+      "bm25_score": 13.558167299951304,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_63529",
+      "title": "Neural Architecture Search For Keyword Spotting",
+      "abstract": "  Deep neural networks have recently become a popular solution to keyword\nspotting systems, which enable the control of smart devices via voice. In this\npaper, we apply neural architecture search to search for convolutional neural\nnetwork models that can help boost the performance of keyword spotting based on\nfeatures extracted from acoustic signals while maintaining an acceptable memory\nfootprint. Specifically, we use differentiable architecture search techniques\nto search for operators and their connections in a predefined cell search\nspace. The found cells are then scaled up in both depth and width to achieve\ncompetitive performance. We evaluated the proposed method on Google's Speech\nCommands Dataset and achieved a state-of-the-art accuracy of over 97% on the\nsetting of 12-class utterance classification commonly reported in the\nliterature.\n",
+      "bm25_score": 13.550133621931739,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_57909",
+      "title": "Fine-Grained Stochastic Architecture Search",
+      "abstract": "  State-of-the-art deep networks are often too large to deploy on mobile\ndevices and embedded systems. Mobile neural architecture search (NAS) methods\nautomate the design of small models but state-of-the-art NAS methods are\nexpensive to run. Differentiable neural architecture search (DNAS) methods\nreduce the search cost but explore a limited subspace of candidate\narchitectures. In this paper, we introduce Fine-Grained Stochastic Architecture\nSearch (FiGS), a differentiable search method that searches over a much larger\nset of candidate architectures. FiGS simultaneously selects and modifies\noperators in the search space by applying a structured sparse regularization\npenalty based on the Logistic-Sigmoid distribution. We show results across 3\nexisting search spaces, matching or outperforming the original search\nalgorithms and producing state-of-the-art parameter-efficient models on\nImageNet (e.g., 75.4% top-1 with 2.6M params). Using our architectures as\nbackbones for object detection with SSDLite, we achieve significantly higher\nmAP on COCO (e.g., 25.8 with 3.0M params) than MobileNetV3 and MnasNet.\n",
+      "bm25_score": 13.532587337062232,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_81579",
+      "title": "Neighborhood-Aware Neural Architecture Search",
+      "abstract": "  Existing neural architecture search (NAS) methods often return an\narchitecture with good search performance but generalizes poorly to the test\nsetting. To achieve better generalization, we propose a novel\nneighborhood-aware NAS formulation to identify flat-minima architectures in the\nsearch space, with the assumption that flat minima generalize better than sharp\nminima. The phrase ``flat-minima architecture'' refers to architectures whose\nperformance is stable under small perturbations in the architecture (e.g.,\nreplacing a convolution with a skip connection). Our formulation takes the\n``flatness'' of an architecture into account by aggregating the performance\nover the neighborhood of this architecture. We demonstrate a principled way to\napply our formulation to existing search algorithms, including sampling-based\nalgorithms and gradient-based algorithms. To facilitate the application to\ngradient-based algorithms, we also propose a differentiable representation for\nthe neighborhood of architectures. Based on our formulation, we propose\nneighborhood-aware random search (NA-RS) and neighborhood-aware differentiable\narchitecture search (NA-DARTS). Notably, by simply augmenting DARTS with our\nformulation, NA-DARTS outperforms DARTS and achieves state-of-the-art\nperformance on established benchmarks, including CIFAR-10, CIFAR-100 and\nImageNet.\n",
+      "bm25_score": 13.504710123487863,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_91254",
+      "title": "Profiling Neural Blocks and Design Spaces for Mobile Neural Architecture\n  Search",
+      "abstract": "  Neural architecture search automates neural network design and has achieved\nstate-of-the-art results in many deep learning applications. While recent\nliterature has focused on designing networks to maximize accuracy, little work\nhas been conducted to understand the compatibility of architecture design\nspaces to varying hardware. In this paper, we analyze the neural blocks used to\nbuild Once-for-All (MobileNetV3), ProxylessNAS and ResNet families, in order to\nunderstand their predictive power and inference latency on various devices,\nincluding Huawei Kirin 9000 NPU, RTX 2080 Ti, AMD Threadripper 2990WX, and\nSamsung Note10. We introduce a methodology to quantify the friendliness of\nneural blocks to hardware and the impact of their placement in a macro network\non overall network performance via only end-to-end measurements. Based on\nextensive profiling results, we derive design insights and apply them to\nhardware-specific search space reduction. We show that searching in the reduced\nsearch space generates better accuracy-latency Pareto frontiers than searching\nin the original search spaces, customizing architecture search according to the\nhardware. Moreover, insights derived from measurements lead to notably higher\nImageNet top-1 scores on all search spaces investigated.\n",
+      "bm25_score": 13.488103109314428,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_59583",
+      "title": "Self-supervised Neural Architecture Search",
+      "abstract": "  Neural Architecture Search (NAS) has been used recently to achieve improved\nperformance in various tasks and most prominently in image classification. Yet,\ncurrent search strategies rely on large labeled datasets, which limit their\nusage in the case where only a smaller fraction of the data is annotated.\nSelf-supervised learning has shown great promise in training neural networks\nusing unlabeled data. In this work, we propose a self-supervised neural\narchitecture search (SSNAS) that allows finding novel network models without\nthe need for labeled data. We show that such a search leads to comparable\nresults to supervised training with a \"fully labeled\" NAS and that it can\nimprove the performance of self-supervised learning. Moreover, we demonstrate\nthe advantage of the proposed approach when the number of labels in the search\nis relatively small.\n",
+      "bm25_score": 13.482204886715914,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_39396",
+      "title": "Neural Architecture Search in Embedding Space",
+      "abstract": "  The neural architecture search (NAS) algorithm with reinforcement learning\ncan be a powerful and novel framework for the automatic discovering process of\nneural architectures. However, its application is restricted by noncontinuous\nand high-dimensional search spaces, which result in difficulty in optimization.\nTo resolve these problems, we proposed NAS in embedding space (NASES), which is\na novel framework. Unlike other NAS with reinforcement learning approaches that\nsearch over a discrete and high-dimensional architecture space, this approach\nenables reinforcement learning to search in an embedding space by using\narchitecture encoders and decoders. The current experiment demonstrated that\nthe performance of the final architecture network using the NASES procedure is\ncomparable with that of other popular NAS approaches for the image\nclassification task on CIFAR-10. The results of the experiment were efficient\nand indicated that NASES was highly efficient to discover final architecture\nonly in $<$3.5 GPU hours. The beneficial-performance and effectiveness of NASES\nwas impressive when the architecture-embedding searching and weight\ninitialization were applied.\n",
+      "bm25_score": 13.465296192705448,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_73400",
+      "title": "Towards Searching Efficient and Accurate Neural Network Architectures in\n  Binary Classification Problems",
+      "abstract": "  In recent years, deep neural networks have had great success in machine\nlearning and pattern recognition. Architecture size for a neural network\ncontributes significantly to the success of any neural network. In this study,\nwe optimize the selection process by investigating different search algorithms\nto find a neural network architecture size that yields the highest accuracy. We\napply binary search on a very well-defined binary classification network search\nspace and compare the results to those of linear search. We also propose how to\nrelax some of the assumptions regarding the dataset so that our solution can be\ngeneralized to any binary classification problem. We report a 100-fold running\ntime improvement over the naive linear search when we apply the binary search\nmethod to our datasets in order to find the best architecture candidate. By\nfinding the optimal architecture size for any binary classification problem\nquickly, we hope that our research contributes to discovering intelligent\nalgorithms for optimizing architecture size selection in machine learning.\n",
+      "bm25_score": 13.453713090022699,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_27364",
+      "title": "Neural Architecture Search Over a Graph Search Space",
+      "abstract": "  Neural Architecture Search (NAS) enabled the discovery of state-of-the-art\narchitectures in many domains. However, the success of NAS depends on the\ndefinition of the search space. Current search spaces are defined as a static\nsequence of decisions and a set of available actions for each decision. Each\npossible sequence of actions defines an architecture. We propose a more\nexpressive class of search space: directed graphs. In our formalism, each\ndecision is a vertex and each action is an edge. This allows us to model\niterative and branching architecture design decisions. We demonstrate in\nsimulation, and on image classification experiments, basic iterative and\nbranching search structures, and show that the graph representation improves\nsample efficiency.\n",
+      "bm25_score": 13.445745218396906,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_55582",
+      "title": "An Introduction to Neural Architecture Search for Convolutional Networks",
+      "abstract": "  Neural Architecture Search (NAS) is a research field concerned with utilizing\noptimization algorithms to design optimal neural network architectures. There\nare many approaches concerning the architectural search spaces, optimization\nalgorithms, as well as candidate architecture evaluation methods. As the field\nis growing at a continuously increasing pace, it is difficult for a beginner to\ndiscern between major, as well as emerging directions the field has followed.\nIn this work, we provide an introduction to the basic concepts of NAS for\nconvolutional networks, along with the major advances in search spaces,\nalgorithms and evaluation techniques.\n",
+      "bm25_score": 13.38767513075041,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_33035",
+      "title": "EENA: Efficient Evolution of Neural Architecture",
+      "abstract": "  Latest algorithms for automatic neural architecture search perform remarkable\nbut are basically directionless in search space and computational expensive in\ntraining of every intermediate architecture. In this paper, we propose a method\nfor efficient architecture search called EENA (Efficient Evolution of Neural\nArchitecture). Due to the elaborately designed mutation and crossover\noperations, the evolution process can be guided by the information have already\nbeen learned. Therefore, less computational effort will be required while the\nsearching and training time can be reduced significantly. On CIFAR-10\nclassification, EENA using minimal computational resources (0.65 GPU-days) can\ndesign highly effective neural architecture which achieves 2.56% test error\nwith 8.47M parameters. Furthermore, the best architecture discovered is also\ntransferable for CIFAR-100.\n",
+      "bm25_score": 13.3798318627929,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_59761",
+      "title": "Multi-Objective Neural Architecture Search Based on Diverse Structures\n  and Adaptive Recommendation",
+      "abstract": "  The search space of neural architecture search (NAS) for convolutional neural\nnetwork (CNN) is huge. To reduce searching cost, most NAS algorithms use fixed\nouter network level structure, and search the repeatable cell structure only.\nSuch kind of fixed architecture performs well when enough cells and channels\nare used. However, when the architecture becomes more lightweight, the\nperformance decreases significantly. To obtain better lightweight\narchitectures, more flexible and diversified neural architectures are in\ndemand, and more efficient methods should be designed for larger search space.\nMotivated by this, we propose MoARR algorithm, which utilizes the existing\nresearch results and historical information to quickly find architectures that\nare both lightweight and accurate. We use the discovered high-performance cells\nto construct network architectures. This method increases the network\narchitecture diversity while also reduces the search space of cell structure\ndesign. In addition, we designs a novel multi-objective method to effectively\nanalyze the historical evaluation information, so as to efficiently search for\nthe Pareto optimal architectures with high accuracy and small parameter number.\nExperimental results show that our MoARR can achieve a powerful and lightweight\nmodel (with 1.9% error rate and 2.3M parameters) on CIFAR-10 in 6 GPU hours,\nwhich is better than the state-of-the-arts. The explored architecture is\ntransferable to ImageNet and achieves 76.0% top-1 accuracy with 4.9M\nparameters.\n",
+      "bm25_score": 13.372325100889823,
+      "rank": 100
+    }
+  ]
+}

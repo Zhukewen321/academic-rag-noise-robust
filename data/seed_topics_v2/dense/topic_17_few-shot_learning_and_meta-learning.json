@@ -1,0 +1,806 @@
+{
+  "topic": "few-shot learning and meta-learning",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_81220",
+      "title": "MetaKernel: Learning Variational Random Features with Limited Labels",
+      "abstract": "  Few-shot learning deals with the fundamental and challenging problem of\nlearning from a few annotated samples, while being able to generalize well on\nnew tasks. The crux of few-shot learning is to extract prior knowledge from\nrelated tasks to enable fast adaptation to a new task with a limited amount of\ndata. In this paper, we propose meta-learning kernels with random Fourier\nfeatures for few-shot learning, we call MetaKernel. Specifically, we propose\nlearning variational random features in a data-driven manner to obtain\ntask-specific kernels by leveraging the shared knowledge provided by related\ntasks in a meta-learning setting. We treat the random feature basis as the\nlatent variable, which is estimated by variational inference. The shared\nknowledge from related tasks is incorporated into a context inference of the\nposterior, which we achieve via a long-short term memory module. To establish\nmore expressive kernels, we deploy conditional normalizing flows based on\ncoupling layers to achieve a richer posterior distribution over random Fourier\nbases. The resultant kernels are more informative and discriminative, which\nfurther improves the few-shot learning. To evaluate our method, we conduct\nextensive experiments on both few-shot image classification and regression\ntasks. A thorough ablation study demonstrates that the effectiveness of each\nintroduced component in our method. The benchmark results on fourteen datasets\ndemonstrate MetaKernel consistently delivers at least comparable and often\nbetter performance than state-of-the-art alternatives.\n",
+      "similarity": 0.04867794526646516,
+      "distance": 19.543184280395508,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_74010",
+      "title": "Combat Data Shift in Few-shot Learning with Knowledge Graph",
+      "abstract": "  Many few-shot learning approaches have been designed under the meta-learning\nframework, which learns from a variety of learning tasks and generalizes to new\ntasks. These meta-learning approaches achieve the expected performance in the\nscenario where all samples are drawn from the same distributions (i.i.d.\nobservations). However, in real-world applications, few-shot learning paradigm\noften suffers from data shift, i.e., samples in different tasks, even in the\nsame task, could be drawn from various data distributions. Most existing\nfew-shot learning approaches are not designed with the consideration of data\nshift, and thus show downgraded performance when data distribution shifts.\nHowever, it is non-trivial to address the data shift problem in few-shot\nlearning, due to the limited number of labeled samples in each task. Targeting\nat addressing this problem, we propose a novel metric-based meta-learning\nframework to extract task-specific representations and task-shared\nrepresentations with the help of knowledge graph. The data shift within/between\ntasks can thus be combated by the combination of task-shared and task-specific\nrepresentations. The proposed model is evaluated on popular benchmarks and two\nconstructed new challenging datasets. The evaluation results demonstrate its\nremarkable performance.\n",
+      "similarity": 0.04801479508624224,
+      "distance": 19.826913833618164,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_60233",
+      "title": "Towards Cross-Granularity Few-Shot Learning: Coarse-to-Fine\n  Pseudo-Labeling with Visual-Semantic Meta-Embedding",
+      "abstract": "  Few-shot learning aims at rapidly adapting to novel categories with only a\nhandful of samples at test time, which has been predominantly tackled with the\nidea of meta-learning. However, meta-learning approaches essentially learn\nacross a variety of few-shot tasks and thus still require large-scale training\ndata with fine-grained supervision to derive a generalized model, thereby\ninvolving prohibitive annotation cost. In this paper, we advance the few-shot\nclassification paradigm towards a more challenging scenario, i.e.,\ncross-granularity few-shot classification, where the model observes only coarse\nlabels during training while is expected to perform fine-grained classification\nduring testing. This task largely relieves the annotation cost since\nfine-grained labeling usually requires strong domain-specific expertise. To\nbridge the cross-granularity gap, we approximate the fine-grained data\ndistribution by greedy clustering of each coarse-class into pseudo-fine-classes\naccording to the similarity of image embeddings. We then propose a\nmeta-embedder that jointly optimizes the visual- and semantic-discrimination,\nin both instance-wise and coarse class-wise, to obtain a good feature space for\nthis coarse-to-fine pseudo-labeling process. Extensive experiments and ablation\nstudies are conducted to demonstrate the effectiveness and robustness of our\napproach on three representative datasets.\n",
+      "similarity": 0.047637998892934075,
+      "distance": 19.99164581298828,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_51809",
+      "title": "Rethinking Few-Shot Image Classification: a Good Embedding Is All You\n  Need?",
+      "abstract": "  The focus of recent meta-learning research has been on the development of\nlearning algorithms that can quickly adapt to test time tasks with limited data\nand low computational cost. Few-shot learning is widely used as one of the\nstandard benchmarks in meta-learning. In this work, we show that a simple\nbaseline: learning a supervised or self-supervised representation on the\nmeta-training set, followed by training a linear classifier on top of this\nrepresentation, outperforms state-of-the-art few-shot learning methods. An\nadditional boost can be achieved through the use of self-distillation. This\ndemonstrates that using a good learned embedding model can be more effective\nthan sophisticated meta-learning algorithms. We believe that our findings\nmotivate a rethinking of few-shot image classification benchmarks and the\nassociated role of meta-learning algorithms. Code is available at:\nhttp://github.com/WangYueFt/rfs/.\n",
+      "similarity": 0.04531254618433355,
+      "distance": 21.06894302368164,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_55562",
+      "title": "A Concise Review of Recent Few-shot Meta-learning Methods",
+      "abstract": "  Few-shot meta-learning has been recently reviving with expectations to mimic\nhumanity's fast adaption to new concepts based on prior knowledge. In this\nshort communication, we give a concise review on recent representative methods\nin few-shot meta-learning, which are categorized into four branches according\nto their technical characteristics. We conclude this review with some vital\ncurrent challenges and future prospects in few-shot meta-learning.\n",
+      "similarity": 0.04483551539831191,
+      "distance": 21.303747177124023,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_41078",
+      "title": "Transductive Episodic-Wise Adaptive Metric for Few-Shot Learning",
+      "abstract": "  Few-shot learning, which aims at extracting new concepts rapidly from\nextremely few examples of novel classes, has been featured into the\nmeta-learning paradigm recently. Yet, the key challenge of how to learn a\ngeneralizable classifier with the capability of adapting to specific tasks with\nseverely limited data still remains in this domain. To this end, we propose a\nTransductive Episodic-wise Adaptive Metric (TEAM) framework for few-shot\nlearning, by integrating the meta-learning paradigm with both deep metric\nlearning and transductive inference. With exploring the pairwise constraints\nand regularization prior within each task, we explicitly formulate the\nadaptation procedure into a standard semi-definite programming problem. By\nsolving the problem with its closed-form solution on the fly with the setup of\ntransduction, our approach efficiently tailors an episodic-wise metric for each\ntask to adapt all features from a shared task-agnostic embedding space into a\nmore discriminative task-specific metric space. Moreover, we further leverage\nan attention-based bi-directional similarity strategy for extracting the more\nrobust relationship between queries and prototypes. Extensive experiments on\nthree benchmark datasets show that our framework is superior to other existing\napproaches and achieves the state-of-the-art performance in the few-shot\nliterature.\n",
+      "similarity": 0.04437272725272281,
+      "distance": 21.536365509033203,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_55891",
+      "title": "Looking back to lower-level information in few-shot learning",
+      "abstract": "  Humans are capable of learning new concepts from small numbers of examples.\nIn contrast, supervised deep learning models usually lack the ability to\nextract reliable predictive rules from limited data scenarios when attempting\nto classify new examples. This challenging scenario is commonly known as\nfew-shot learning. Few-shot learning has garnered increased attention in recent\nyears due to its significance for many real-world problems. Recently, new\nmethods relying on meta-learning paradigms combined with graph-based\nstructures, which model the relationship between examples, have shown promising\nresults on a variety of few-shot classification tasks. However, existing work\non few-shot learning is only focused on the feature embeddings produced by the\nlast layer of the neural network. In this work, we propose the utilization of\nlower-level, supporting information, namely the feature embeddings of the\nhidden neural network layers, to improve classifier accuracy. Based on a\ngraph-based meta-learning framework, we develop a method called Looking-Back,\nwhere such lower-level information is used to construct additional graphs for\nlabel propagation in limited data settings. Our experiments on two popular\nfew-shot learning datasets, miniImageNet and tieredImageNet, show that our\nmethod can utilize the lower-level information in the network to improve\nstate-of-the-art classification performance.\n",
+      "similarity": 0.04423899798696561,
+      "distance": 21.604490280151367,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_50944",
+      "title": "Meta-Baseline: Exploring Simple Meta-Learning for Few-Shot Learning",
+      "abstract": "  Meta-learning has been the most common framework for few-shot learning in\nrecent years. It learns the model from collections of few-shot classification\ntasks, which is believed to have a key advantage of making the training\nobjective consistent with the testing objective. However, some recent works\nreport that by training for whole-classification, i.e. classification on the\nwhole label-set, it can get comparable or even better embedding than many\nmeta-learning algorithms. The edge between these two lines of works has yet\nbeen underexplored, and the effectiveness of meta-learning in few-shot learning\nremains unclear. In this paper, we explore a simple process: meta-learning over\na whole-classification pre-trained model on its evaluation metric. We observe\nthis simple method achieves competitive performance to state-of-the-art methods\non standard benchmarks. Our further analysis shed some light on understanding\nthe trade-offs between the meta-learning objective and the whole-classification\nobjective in few-shot learning.\n",
+      "similarity": 0.04411923726081512,
+      "distance": 21.665849685668945,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_14543",
+      "title": "Meta-SGD: Learning to Learn Quickly for Few-Shot Learning",
+      "abstract": "  Few-shot learning is challenging for learning algorithms that learn each task\nin isolation and from scratch. In contrast, meta-learning learns from many\nrelated tasks a meta-learner that can learn a new task more accurately and\nfaster with fewer examples, where the choice of meta-learners is crucial. In\nthis paper, we develop Meta-SGD, an SGD-like, easily trainable meta-learner\nthat can initialize and adapt any differentiable learner in just one step, on\nboth supervised learning and reinforcement learning. Compared to the popular\nmeta-learner LSTM, Meta-SGD is conceptually simpler, easier to implement, and\ncan be learned more efficiently. Compared to the latest meta-learner MAML,\nMeta-SGD has a much higher capacity by learning to learn not just the learner\ninitialization, but also the learner update direction and learning rate, all in\na single meta-learning process. Meta-SGD shows highly competitive performance\nfor few-shot learning on regression, classification, and reinforcement\nlearning.\n",
+      "similarity": 0.043555155688530724,
+      "distance": 21.959394454956055,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_50581",
+      "title": "Meta Cyclical Annealing Schedule: A Simple Approach to Avoiding\n  Meta-Amortization Error",
+      "abstract": "  The ability to learn new concepts with small amounts of data is a crucial\naspect of intelligence that has proven challenging for deep learning methods.\nMeta-learning for few-shot learning offers a potential solution to this\nproblem: by learning to learn across data from many previous tasks, few-shot\nlearning algorithms can discover the structure among tasks to enable fast\nlearning of new tasks. However, a critical challenge in few-shot learning is\ntask ambiguity: even when a powerful prior can be meta-learned from a large\nnumber of prior tasks, a small dataset for a new task can simply be very\nambiguous to acquire a single model for that task. The Bayesian meta-learning\nmodels can naturally resolve this problem by putting a sophisticated prior\ndistribution and let the posterior well regularized through Bayesian decision\ntheory. However, currently known Bayesian meta-learning procedures such as\nVERSA suffer from the so-called {\\it information preference problem}, that is,\nthe posterior distribution is degenerated to one point and is far from the\nexact one. To address this challenge, we design a novel meta-regularization\nobjective using {\\it cyclical annealing schedule} and {\\it maximum mean\ndiscrepancy} (MMD) criterion. The cyclical annealing schedule is quite\neffective at avoiding such degenerate solutions. This procedure includes a\ndifficult KL-divergence estimation, but we resolve the issue by employing MMD\ninstead of KL-divergence. The experimental results show that our approach\nsubstantially outperforms standard meta-learning algorithms.\n",
+      "similarity": 0.04330308958055749,
+      "distance": 22.093040466308594,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_40711",
+      "title": "Meta-learning algorithms for Few-Shot Computer Vision",
+      "abstract": "  Few-Shot Learning is the challenge of training a model with only a small\namount of data. Many solutions to this problem use meta-learning algorithms,\ni.e. algorithms that learn to learn. By sampling few-shot tasks from a larger\ndataset, we can teach these algorithms to solve new, unseen tasks. This\ndocument reports my work on meta-learning algorithms for Few-Shot Computer\nVision. This work was done during my internship at Sicara, a French company\nbuilding image recognition solutions for businesses. It contains: 1. an\nextensive review of the state-of-the-art in few-shot computer vision; 2. a\nbenchmark of meta-learning algorithms for few-shot image classification; 3. the\nintroduction to a novel meta-learning algorithm for few-shot object detection,\nwhich is still in development.\n",
+      "similarity": 0.0432811190773968,
+      "distance": 22.10476303100586,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_45937",
+      "title": "A Broader Study of Cross-Domain Few-Shot Learning",
+      "abstract": "  Recent progress on few-shot learning largely relies on annotated data for\nmeta-learning: base classes sampled from the same domain as the novel classes.\nHowever, in many applications, collecting data for meta-learning is infeasible\nor impossible. This leads to the cross-domain few-shot learning problem, where\nthere is a large shift between base and novel class domains. While\ninvestigations of the cross-domain few-shot scenario exist, these works are\nlimited to natural images that still contain a high degree of visual\nsimilarity. No work yet exists that examines few-shot learning across different\nimaging methods seen in real world scenarios, such as aerial and medical\nimaging. In this paper, we propose the Broader Study of Cross-Domain Few-Shot\nLearning (BSCD-FSL) benchmark, consisting of image data from a diverse\nassortment of image acquisition methods. This includes natural images, such as\ncrop disease images, but additionally those that present with an increasing\ndissimilarity to natural images, such as satellite images, dermatology images,\nand radiology images. Extensive experiments on the proposed benchmark are\nperformed to evaluate state-of-art meta-learning approaches, transfer learning\napproaches, and newer methods for cross-domain few-shot learning. The results\ndemonstrate that state-of-art meta-learning methods are surprisingly\noutperformed by earlier meta-learning approaches, and all meta-learning methods\nunderperform in relation to simple fine-tuning by 12.8% average accuracy.\nPerformance gains previously observed with methods specialized for cross-domain\nfew-shot learning vanish in this more challenging benchmark. Finally, accuracy\nof all methods tend to correlate with dataset similarity to natural images,\nverifying the value of the benchmark to better represent the diversity of data\nseen in practice and guiding future research.\n",
+      "similarity": 0.04317274483327429,
+      "distance": 22.162761688232422,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_35135",
+      "title": "Boosting Few-Shot Visual Learning with Self-Supervision",
+      "abstract": "  Few-shot learning and self-supervised learning address different facets of\nthe same problem: how to train a model with little or no labeled data. Few-shot\nlearning aims for optimization methods and models that can learn efficiently to\nrecognize patterns in the low data regime. Self-supervised learning focuses\ninstead on unlabeled data and looks into it for the supervisory signal to feed\nhigh capacity deep neural networks. In this work we exploit the complementarity\nof these two domains and propose an approach for improving few-shot learning\nthrough self-supervision. We use self-supervision as an auxiliary task in a\nfew-shot learning pipeline, enabling feature extractors to learn richer and\nmore transferable visual representations while still using few annotated\nsamples. Through self-supervision, our approach can be naturally extended\ntowards using diverse unlabeled data from other datasets in the few-shot\nsetting. We report consistent improvements across an array of architectures,\ndatasets and self-supervision techniques.\n",
+      "similarity": 0.04264692233551703,
+      "distance": 22.44835090637207,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_61021",
+      "title": "Complementing Representation Deficiency in Few-shot Image\n  Classification: A Meta-Learning Approach",
+      "abstract": "  Few-shot learning is a challenging problem that has attracted more and more\nattention recently since abundant training samples are difficult to obtain in\npractical applications. Meta-learning has been proposed to address this issue,\nwhich focuses on quickly adapting a predictor as a base-learner to new tasks,\ngiven limited labeled samples. However, a critical challenge for meta-learning\nis the representation deficiency since it is hard to discover common\ninformation from a small number of training samples or even one, as is the\nrepresentation of key features from such little information. As a result, a\nmeta-learner cannot be trained well in a high-dimensional parameter space to\ngeneralize to new tasks. Existing methods mostly resort to extracting less\nexpressive features so as to avoid the representation deficiency. Aiming at\nlearning better representations, we propose a meta-learning approach with\ncomplemented representations network (MCRNet) for few-shot image\nclassification. In particular, we embed a latent space, where latent codes are\nreconstructed with extra representation information to complement the\nrepresentation deficiency. Furthermore, the latent space is established with\nvariational inference, collaborating well with different base-learners, and can\nbe extended to other models. Finally, our end-to-end framework achieves the\nstate-of-the-art performance in image classification on three standard few-shot\nlearning datasets.\n",
+      "similarity": 0.04257889966230903,
+      "distance": 22.485811233520508,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_94541",
+      "title": "Domain Agnostic Few-Shot Learning For Document Intelligence",
+      "abstract": "  Few-shot learning aims to generalize to novel classes with only a few samples\nwith class labels. Research in few-shot learning has borrowed techniques from\ntransfer learning, metric learning, meta-learning, and Bayesian methods. These\nmethods also aim to train models from limited training samples, and while\nencouraging performance has been achieved, they often fail to generalize to\nnovel domains. Many of the existing meta-learning methods rely on training data\nfor which the base classes are sampled from the same domain as the novel\nclasses used for meta-testing. However, in many applications in the industry,\nsuch as document classification, collecting large samples of data for\nmeta-learning is infeasible or impossible. While research in the field of the\ncross-domain few-shot learning exists, it is mostly limited to computer vision.\nTo our knowledge, no work yet exists that examines the use of few-shot learning\nfor classification of semi-structured documents (scans of paper documents)\ngenerated as part of a business workflow (forms, letters, bills, etc.). Here\nthe domain shift is significant, going from natural images to the\nsemi-structured documents of interest. In this work, we address the problem of\nfew-shot document image classification under domain shift. We evaluate our work\nby extensive comparisons with existing methods. Experimental results\ndemonstrate that the proposed method shows consistent improvements on the\nfew-shot classification performance under domain shift.\n",
+      "similarity": 0.04218094050444507,
+      "distance": 22.70738983154297,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_31144",
+      "title": "A Hybrid Approach with Optimization and Metric-based Meta-Learner for\n  Few-Shot Learning",
+      "abstract": "  Few-shot learning aims to learn classifiers for new classes with only a few\ntraining examples per class. Most existing few-shot learning approaches belong\nto either metric-based meta-learning or optimization-based meta-learning\ncategory, both of which have achieved successes in the simplified \"$k$-shot\n$N$-way\" image classification settings. Specifically, the optimization-based\napproaches train a meta-learner to predict the parameters of the task-specific\nclassifiers. The task-specific classifiers are required to be\nhomogeneous-structured to ease the parameter prediction, so the meta-learning\napproaches could only handle few-shot learning problems where the tasks share a\nuniform number of classes. The metric-based approaches learn one task-invariant\nmetric for all the tasks. Even though the metric-learning approaches allow\ndifferent numbers of classes, they require the tasks all coming from a similar\ndomain such that there exists a uniform metric that could work across tasks. In\nthis work, we propose a hybrid meta-learning model called Meta-Metric-Learner\nwhich combines the merits of both optimization- and metric-based approaches.\nOur meta-metric-learning approach consists of two components, a task-specific\nmetric-based learner as a base model, and a meta-learner that learns and\nspecifies the base model. Thus our model is able to handle flexible numbers of\nclasses as well as generate more generalized metrics for classification across\ntasks. We test our approach in the standard \"$k$-shot $N$-way\" few-shot\nlearning setting following previous works and a new realistic few-shot setting\nwith flexible class numbers in both single-source form and multi-source forms.\nExperiments show that our approach can obtain superior performance in all\nsettings.\n",
+      "similarity": 0.04200327269304182,
+      "distance": 22.807668685913086,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_40635",
+      "title": "Meta R-CNN : Towards General Solver for Instance-level Few-shot Learning",
+      "abstract": "  Resembling the rapid learning capability of human, few-shot learning empowers\nvision systems to understand new concepts by training with few samples. Leading\napproaches derived from meta-learning on images with a single visual object.\nObfuscated by a complex background and multiple objects in one image, they are\nhard to promote the research of few-shot object detection/segmentation. In this\nwork, we present a flexible and general methodology to achieve these tasks. Our\nwork extends Faster /Mask R-CNN by proposing meta-learning over RoI\n(Region-of-Interest) features instead of a full image feature. This simple\nspirit disentangles multi-object information merged with the background,\nwithout bells and whistles, enabling Faster /Mask R-CNN turn into a\nmeta-learner to achieve the tasks. Specifically, we introduce a Predictor-head\nRemodeling Network (PRN) that shares its main backbone with Faster /Mask R-CNN.\nPRN receives images containing few-shot objects with their bounding boxes or\nmasks to infer their class attentive vectors. The vectors take channel-wise\nsoft-attention on RoI features, remodeling those R-CNN predictor heads to\ndetect or segment the objects that are consistent with the classes these\nvectors represent. In our experiments, Meta R-CNN yields the state of the art\nin few-shot object detection and improves few-shot object segmentation by Mask\nR-CNN.\n",
+      "similarity": 0.04182484966681752,
+      "distance": 22.909231185913086,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_46543",
+      "title": "Unsupervised Few-shot Learning via Self-supervised Training",
+      "abstract": "  Learning from limited exemplars (few-shot learning) is a fundamental,\nunsolved problem that has been laboriously explored in the machine learning\ncommunity. However, current few-shot learners are mostly supervised and rely\nheavily on a large amount of labeled examples. Unsupervised learning is a more\nnatural procedure for cognitive mammals and has produced promising results in\nmany machine learning tasks. In the current study, we develop a method to learn\nan unsupervised few-shot learner via self-supervised training (UFLST), which\ncan effectively generalize to novel but related classes. The proposed model\nconsists of two alternate processes, progressive clustering and episodic\ntraining. The former generates pseudo-labeled training examples for\nconstructing episodic tasks; and the later trains the few-shot learner using\nthe generated episodic tasks which further optimizes the feature\nrepresentations of data. The two processes facilitate with each other, and\neventually produce a high quality few-shot learner. Using the benchmark dataset\nOmniglot and Mini-ImageNet, we show that our model outperforms other\nunsupervised few-shot learning methods. Using the benchmark dataset Market1501,\nwe further demonstrate the feasibility of our model to a real-world application\non person re-identification.\n",
+      "similarity": 0.04079451450226441,
+      "distance": 23.513099670410156,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_88341",
+      "title": "The Role of Global Labels in Few-Shot Classification and How to Infer\n  Them",
+      "abstract": "  Few-shot learning is a central problem in meta-learning, where learners must\nquickly adapt to new tasks given limited training data. Recently, feature\npre-training has become a ubiquitous component in state-of-the-art\nmeta-learning methods and is shown to provide significant performance\nimprovement. However, there is limited theoretical understanding of the\nconnection between pre-training and meta-learning. Further, pre-training\nrequires global labels shared across tasks, which may be unavailable in\npractice. In this paper, we show why exploiting pre-training is theoretically\nadvantageous for meta-learning, and in particular the critical role of global\nlabels. This motivates us to propose Meta Label Learning (MeLa), a novel\nmeta-learning framework that automatically infers global labels to obtains\nrobust few-shot models. Empirically, we demonstrate that MeLa is competitive\nwith existing methods and provide extensive ablation experiments to highlight\nits key properties.\n",
+      "similarity": 0.040581287813136344,
+      "distance": 23.64189910888672,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_40784",
+      "title": "Revisiting Fine-tuning for Few-shot Learning",
+      "abstract": "  Few-shot learning is the process of learning novel classes using only a few\nexamples and it remains a challenging task in machine learning. Many\nsophisticated few-shot learning algorithms have been proposed based on the\nnotion that networks can easily overfit to novel examples if they are simply\nfine-tuned using only a few examples. In this study, we show that in the\ncommonly used low-resolution mini-ImageNet dataset, the fine-tuning method\nachieves higher accuracy than common few-shot learning algorithms in the 1-shot\ntask and nearly the same accuracy as that of the state-of-the-art algorithm in\nthe 5-shot task. We then evaluate our method with more practical tasks, namely\nthe high-resolution single-domain and cross-domain tasks. With both tasks, we\nshow that our method achieves higher accuracy than common few-shot learning\nalgorithms. We further analyze the experimental results and show that: 1) the\nretraining process can be stabilized by employing a low learning rate, 2) using\nadaptive gradient optimizers during fine-tuning can increase test accuracy, and\n3) test accuracy can be improved by updating the entire network when a large\ndomain-shift exists between base and novel classes.\n",
+      "similarity": 0.040278457039349645,
+      "distance": 23.827167510986328,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_80345",
+      "title": "Demystification of Few-shot and One-shot Learning",
+      "abstract": "  Few-shot and one-shot learning have been the subject of active and intensive\nresearch in recent years, with mounting evidence pointing to successful\nimplementation and exploitation of few-shot learning algorithms in practice.\nClassical statistical learning theories do not fully explain why few- or\none-shot learning is at all possible since traditional generalisation bounds\nnormally require large training and testing samples to be meaningful. This\nsharply contrasts with numerous examples of successful one- and few-shot\nlearning systems and applications.\n  In this work we present mathematical foundations for a theory of one-shot and\nfew-shot learning and reveal conditions specifying when such learning schemes\nare likely to succeed. Our theory is based on intrinsic properties of\nhigh-dimensional spaces. We show that if the ambient or latent decision space\nof a learning machine is sufficiently high-dimensional than a large class of\nobjects in this space can indeed be easily learned from few examples provided\nthat certain data non-concentration conditions are met.\n",
+      "similarity": 0.04025046604243109,
+      "distance": 23.844432830810547,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_113369",
+      "title": "Lifelong Wandering: A realistic few-shot online continual learning setting",
+      "abstract": "Online few-shot learning describes a setting where models are trained and\nevaluated on a stream of data while learning emerging classes. While prior work\nin this setting has achieved very promising performance on instance\nclassification when learning from data-streams composed of a single indoor\nenvironment, we propose to extend this setting to consider object\nclassification on a series of several indoor environments, which is likely to\noccur in applications such as robotics. Importantly, our setting, which we\nrefer to as online few-shot continual learning, injects the well-studied issue\nof catastrophic forgetting into the few-shot online learning paradigm. In this\nwork, we benchmark several existing methods and adapted baselines within our\nsetting, and show there exists a trade-off between catastrophic forgetting and\nonline performance. Our findings motivate the need for future work in this\nsetting, which can achieve better online performance without catastrophic\nforgetting.",
+      "similarity": 0.04008625432057213,
+      "distance": 23.94620704650879,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_112114",
+      "title": "Lifelong Wandering: A realistic few-shot online continual learning\n  setting",
+      "abstract": "  Online few-shot learning describes a setting where models are trained and\nevaluated on a stream of data while learning emerging classes. While prior work\nin this setting has achieved very promising performance on instance\nclassification when learning from data-streams composed of a single indoor\nenvironment, we propose to extend this setting to consider object\nclassification on a series of several indoor environments, which is likely to\noccur in applications such as robotics. Importantly, our setting, which we\nrefer to as online few-shot continual learning, injects the well-studied issue\nof catastrophic forgetting into the few-shot online learning paradigm. In this\nwork, we benchmark several existing methods and adapted baselines within our\nsetting, and show there exists a trade-off between catastrophic forgetting and\nonline performance. Our findings motivate the need for future work in this\nsetting, which can achieve better online performance without catastrophic\nforgetting.\n",
+      "similarity": 0.04008625432057213,
+      "distance": 23.94620704650879,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_86818",
+      "title": "Finding Significant Features for Few-Shot Learning using Dimensionality\n  Reduction",
+      "abstract": "  Few-shot learning is a relatively new technique that specializes in problems\nwhere we have little amounts of data. The goal of these methods is to classify\ncategories that have not been seen before with just a handful of samples.\nRecent approaches, such as metric learning, adopt the meta-learning strategy in\nwhich we have episodic tasks conformed by support (training) data and query\n(test) data. Metric learning methods have demonstrated that simple models can\nachieve good performance by learning a similarity function to compare the\nsupport and the query data. However, the feature space learned by a given\nmetric learning approach may not exploit the information given by a specific\nfew-shot task. In this work, we explore the use of dimension reduction\ntechniques as a way to find task-significant features helping to make better\npredictions. We measure the performance of the reduced features by assigning a\nscore based on the intra-class and inter-class distance, and selecting a\nfeature reduction method in which instances of different classes are far away\nand instances of the same class are close. This module helps to improve the\naccuracy performance by allowing the similarity function, given by the metric\nlearning method, to have more discriminative features for the classification.\nOur method outperforms the metric learning baselines in the miniImageNet\ndataset by around 2% in accuracy performance.\n",
+      "similarity": 0.040067318916104926,
+      "distance": 23.957996368408203,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_58290",
+      "title": "Self-Supervised Prototypical Transfer Learning for Few-Shot\n  Classification",
+      "abstract": "  Most approaches in few-shot learning rely on costly annotated data related to\nthe goal task domain during (pre-)training. Recently, unsupervised\nmeta-learning methods have exchanged the annotation requirement for a reduction\nin few-shot classification performance. Simultaneously, in settings with\nrealistic domain shift, common transfer learning has been shown to outperform\nsupervised meta-learning. Building on these insights and on advances in\nself-supervised learning, we propose a transfer learning approach which\nconstructs a metric embedding that clusters unlabeled prototypical samples and\ntheir augmentations closely together. This pre-trained embedding is a starting\npoint for few-shot classification by summarizing class clusters and\nfine-tuning. We demonstrate that our self-supervised prototypical transfer\nlearning approach ProtoTransfer outperforms state-of-the-art unsupervised\nmeta-learning methods on few-shot tasks from the mini-ImageNet dataset. In\nfew-shot experiments with domain shift, our approach even has comparable\nperformance to supervised methods, but requires orders of magnitude fewer\nlabels.\n",
+      "similarity": 0.0400317420879761,
+      "distance": 23.98017692565918,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_62548",
+      "title": "An Overview of Deep Learning Architectures in Few-Shot Learning Domain",
+      "abstract": "  Since 2012, Deep learning has revolutionized Artificial Intelligence and has\nachieved state-of-the-art outcomes in different domains, ranging from Image\nClassification to Speech Generation. Though it has many potentials, our current\narchitectures come with the pre-requisite of large amounts of data. Few-Shot\nLearning (also known as one-shot learning) is a sub-field of machine learning\nthat aims to create such models that can learn the desired objective with less\ndata, similar to how humans learn. In this paper, we have reviewed some of the\nwell-known deep learning-based approaches towards few-shot learning. We have\ndiscussed the recent achievements, challenges, and possibilities of improvement\nof few-shot learning based deep learning architectures. Our aim for this paper\nis threefold: (i) Give a brief introduction to deep learning architectures for\nfew-shot learning with pointers to core references. (ii) Indicate how deep\nlearning has been applied to the low-data regime, from data preparation to\nmodel training. and, (iii) Provide a starting point for people interested in\nexperimenting and perhaps contributing to the field of few-shot learning by\npointing out some useful resources and open-source code. Our code is available\nat Github: https://github.com/shruti-jadon/Hands-on-One-Shot-Learning.\n",
+      "similarity": 0.040028911873528035,
+      "distance": 23.981943130493164,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_65033",
+      "title": "A Primal-Dual Subgradient Approachfor Fair Meta Learning",
+      "abstract": "  The problem of learning to generalize to unseen classes during training,\nknown as few-shot classification, has attracted considerable attention.\nInitialization based methods, such as the gradient-based model agnostic\nmeta-learning (MAML), tackle the few-shot learning problem by \"learning to\nfine-tune\". The goal of these approaches is to learn proper model\ninitialization, so that the classifiers for new classes can be learned from a\nfew labeled examples with a small number of gradient update steps. Few shot\nmeta-learning is well-known with its fast-adapted capability and accuracy\ngeneralization onto unseen tasks. Learning fairly with unbiased outcomes is\nanother significant hallmark of human intelligence, which is rarely touched in\nfew-shot meta-learning. In this work, we propose a Primal-Dual Fair\nMeta-learning framework, namely PDFM, which learns to train fair machine\nlearning models using only a few examples based on data from related tasks. The\nkey idea is to learn a good initialization of a fair model's primal and dual\nparameters so that it can adapt to a new fair learning task via a few gradient\nupdate steps. Instead of manually tuning the dual parameters as hyperparameters\nvia a grid search, PDFM optimizes the initialization of the primal and dual\nparameters jointly for fair meta-learning via a subgradient primal-dual\napproach. We further instantiate examples of bias controlling using mean\ndifference and decision boundary covariance as fairness constraints to each\ntask for supervised regression and classification, respectively. We demonstrate\nthe versatility of our proposed approach by applying our approach to various\nreal-world datasets. Our experiments show substantial improvements over the\nbest prior work for this setting.\n",
+      "similarity": 0.039640198182845074,
+      "distance": 24.226917266845703,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_71263",
+      "title": "Are Fewer Labels Possible for Few-shot Learning?",
+      "abstract": "  Few-shot learning is challenging due to its very limited data and labels.\nRecent studies in big transfer (BiT) show that few-shot learning can greatly\nbenefit from pretraining on large scale labeled dataset in a different domain.\nThis paper asks a more challenging question: \"can we use as few as possible\nlabels for few-shot learning in both pretraining (with no labels) and\nfine-tuning (with fewer labels)?\".\n  Our key insight is that the clustering of target samples in the feature space\nis all we need for few-shot finetuning. It explains why the vanilla\nunsupervised pretraining (poor clustering) is worse than the supervised one. In\nthis paper, we propose transductive unsupervised pretraining that achieves a\nbetter clustering by involving target data even though its amount is very\nlimited. The improved clustering result is of great value for identifying the\nmost representative samples (\"eigen-samples\") for users to label, and in\nreturn, continued finetuning with the labeled eigen-samples further improves\nthe clustering. Thus, we propose eigen-finetuning to enable fewer shot learning\nby leveraging the co-evolution of clustering and eigen-samples in the\nfinetuning. We conduct experiments on 10 different few-shot target datasets,\nand our average few-shot performance outperforms both vanilla inductive\nunsupervised transfer and supervised transfer by a large margin. For instance,\nwhen each target category only has 10 labeled samples, the mean accuracy gain\nover the above two baselines is 9.2% and 3.42 respectively.\n",
+      "similarity": 0.03962208298125704,
+      "distance": 24.23845100402832,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_52970",
+      "title": "Training few-shot classification via the perspective of minibatch and\n  pretraining",
+      "abstract": "  Few-shot classification is a challenging task which aims to formulate the\nability of humans to learn concepts from limited prior data and has drawn\nconsiderable attention in machine learning. Recent progress in few-shot\nclassification has featured meta-learning, in which a parameterized model for a\nlearning algorithm is defined and trained to learn the ability of handling\nclassification tasks on extremely large or infinite episodes representing\ndifferent classification task, each with a small labeled support set and its\ncorresponding query set. In this work, we advance this few-shot classification\nparadigm by formulating it as a supervised classification learning problem. We\nfurther propose multi-episode and cross-way training techniques, which\nrespectively correspond to the minibatch and pretraining in classification\nproblems. Experimental results on a state-of-the-art few-shot classification\nmethod (prototypical networks) demonstrate that both the proposed training\nstrategies can highly accelerate the training process without accuracy loss for\nvarying few-shot classification problems on Omniglot and miniImageNet.\n",
+      "similarity": 0.0395422228668187,
+      "distance": 24.2894229888916,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_106879",
+      "title": "Pushing the Limits of Simple Pipelines for Few-Shot Learning: External\n  Data and Fine-Tuning Make a Difference",
+      "abstract": "  Few-shot learning (FSL) is an important and topical problem in computer\nvision that has motivated extensive research into numerous methods spanning\nfrom sophisticated meta-learning methods to simple transfer learning baselines.\nWe seek to push the limits of a simple-but-effective pipeline for more\nrealistic and practical settings of few-shot image classification. To this end,\nwe explore few-shot learning from the perspective of neural network\narchitecture, as well as a three stage pipeline of network updates under\ndifferent data supplies, where unsupervised external data is considered for\npre-training, base categories are used to simulate few-shot tasks for\nmeta-training, and the scarcely labelled data of an novel task is taken for\nfine-tuning. We investigate questions such as: (1) How pre-training on external\ndata benefits FSL? (2) How state-of-the-art transformer architectures can be\nexploited? and (3) How fine-tuning mitigates domain shift? Ultimately, we show\nthat a simple transformer-based pipeline yields surprisingly good performance\non standard benchmarks such as Mini-ImageNet, CIFAR-FS, CDFSL and Meta-Dataset.\nOur code and demo are available at https://hushell.github.io/pmf.\n",
+      "similarity": 0.03944328252659454,
+      "distance": 24.352859497070312,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_46143",
+      "title": "TransMatch: A Transfer-Learning Scheme for Semi-Supervised Few-Shot\n  Learning",
+      "abstract": "  The successful application of deep learning to many visual recognition tasks\nrelies heavily on the availability of a large amount of labeled data which is\nusually expensive to obtain. The few-shot learning problem has attracted\nincreasing attention from researchers for building a robust model upon only a\nfew labeled samples. Most existing works tackle this problem under the\nmeta-learning framework by mimicking the few-shot learning task with an\nepisodic training strategy. In this paper, we propose a new transfer-learning\nframework for semi-supervised few-shot learning to fully utilize the auxiliary\ninformation from labeled base-class data and unlabeled novel-class data. The\nframework consists of three components: 1) pre-training a feature extractor on\nbase-class data; 2) using the feature extractor to initialize the classifier\nweights for the novel classes; and 3) further updating the model with a\nsemi-supervised learning method. Under the proposed framework, we develop a\nnovel method for semi-supervised few-shot learning called TransMatch by\ninstantiating the three components with Imprinting and MixMatch. Extensive\nexperiments on two popular benchmark datasets for few-shot learning,\nCUB-200-2011 and miniImageNet, demonstrate that our proposed method can\neffectively utilize the auxiliary information from labeled base-class data and\nunlabeled novel-class data to significantly improve the accuracy of few-shot\nlearning task.\n",
+      "similarity": 0.03915283659197487,
+      "distance": 24.54093360900879,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_20134",
+      "title": "Learning to Propagate Labels: Transductive Propagation Network for\n  Few-shot Learning",
+      "abstract": "  The goal of few-shot learning is to learn a classifier that generalizes well\neven when trained with a limited number of training instances per class. The\nrecently introduced meta-learning approaches tackle this problem by learning a\ngeneric classifier across a large number of multiclass classification tasks and\ngeneralizing the model to a new task. Yet, even with such meta-learning, the\nlow-data problem in the novel classification task still remains. In this paper,\nwe propose Transductive Propagation Network (TPN), a novel meta-learning\nframework for transductive inference that classifies the entire test set at\nonce to alleviate the low-data problem. Specifically, we propose to learn to\npropagate labels from labeled instances to unlabeled test instances, by\nlearning a graph construction module that exploits the manifold structure in\nthe data. TPN jointly learns both the parameters of feature embedding and the\ngraph construction in an end-to-end manner. We validate TPN on multiple\nbenchmark datasets, on which it largely outperforms existing few-shot learning\napproaches and achieves the state-of-the-art results.\n",
+      "similarity": 0.03902853860645797,
+      "distance": 24.622276306152344,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_20655",
+      "title": "Probabilistic Model-Agnostic Meta-Learning",
+      "abstract": "  Meta-learning for few-shot learning entails acquiring a prior over previous\ntasks and experiences, such that new tasks be learned from small amounts of\ndata. However, a critical challenge in few-shot learning is task ambiguity:\neven when a powerful prior can be meta-learned from a large number of prior\ntasks, a small dataset for a new task can simply be too ambiguous to acquire a\nsingle model (e.g., a classifier) for that task that is accurate. In this\npaper, we propose a probabilistic meta-learning algorithm that can sample\nmodels for a new task from a model distribution. Our approach extends\nmodel-agnostic meta-learning, which adapts to new tasks via gradient descent,\nto incorporate a parameter distribution that is trained via a variational lower\nbound. At meta-test time, our algorithm adapts via a simple procedure that\ninjects noise into gradient descent, and at meta-training time, the model is\ntrained such that this stochastic adaptation procedure produces samples from\nthe approximate model posterior. Our experimental results show that our method\ncan sample plausible classifiers and regressors in ambiguous few-shot learning\nproblems. We also show how reasoning about ambiguity can also be used for\ndownstream active learning problems.\n",
+      "similarity": 0.03901293744154995,
+      "distance": 24.632522583007812,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_104084",
+      "title": "Learning from Few Examples: A Summary of Approaches to Few-Shot Learning",
+      "abstract": "  Few-Shot Learning refers to the problem of learning the underlying pattern in\nthe data just from a few training samples. Requiring a large number of data\nsamples, many deep learning solutions suffer from data hunger and extensively\nhigh computation time and resources. Furthermore, data is often not available\ndue to not only the nature of the problem or privacy concerns but also the cost\nof data preparation. Data collection, preprocessing, and labeling are strenuous\nhuman tasks. Therefore, few-shot learning that could drastically reduce the\nturnaround time of building machine learning applications emerges as a low-cost\nsolution. This survey paper comprises a representative list of recently\nproposed few-shot learning algorithms. Given the learning dynamics and\ncharacteristics, the approaches to few-shot learning problems are discussed in\nthe perspectives of meta-learning, transfer learning, and hybrid approaches\n(i.e., different variations of the few-shot learning problem).\n",
+      "similarity": 0.03898091170431822,
+      "distance": 24.653581619262695,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_53713",
+      "title": "Defining Benchmarks for Continual Few-Shot Learning",
+      "abstract": "  Both few-shot and continual learning have seen substantial progress in the\nlast years due to the introduction of proper benchmarks. That being said, the\nfield has still to frame a suite of benchmarks for the highly desirable setting\nof continual few-shot learning, where the learner is presented a number of\nfew-shot tasks, one after the other, and then asked to perform well on a\nvalidation set stemming from all previously seen tasks. Continual few-shot\nlearning has a small computational footprint and is thus an excellent setting\nfor efficient investigation and experimentation. In this paper we first define\na theoretical framework for continual few-shot learning, taking into account\nrecent literature, then we propose a range of flexible benchmarks that unify\nthe evaluation criteria and allows exploring the problem from multiple\nperspectives. As part of the benchmark, we introduce a compact variant of\nImageNet, called SlimageNet64, which retains all original 1000 classes but only\ncontains 200 instances of each one (a total of 200K data-points) downscaled to\n64 x 64 pixels. We provide baselines for the proposed benchmarks using a number\nof popular few-shot learning algorithms, as a result, exposing previously\nunknown strengths and weaknesses of those algorithms in continual and\ndata-limited settings.\n",
+      "similarity": 0.03859010904697104,
+      "distance": 24.913375854492188,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_28351",
+      "title": "Few-shot Learning with Meta Metric Learners",
+      "abstract": "  Few-shot Learning aims to learn classifiers for new classes with only a few\ntraining examples per class. Existing meta-learning or metric-learning based\nfew-shot learning approaches are limited in handling diverse domains with\nvarious number of labels. The meta-learning approaches train a meta learner to\npredict weights of homogeneous-structured task-specific networks, requiring a\nuniform number of classes across tasks. The metric-learning approaches learn\none task-invariant metric for all the tasks, and they fail if the tasks\ndiverge. We propose to deal with these limitations with meta metric learning.\nOur meta metric learning approach consists of task-specific learners, that\nexploit metric learning to handle flexible labels, and a meta learner, that\ndiscovers good parameters and gradient decent to specify the metrics in\ntask-specific learners. Thus the proposed model is able to handle unbalanced\nclasses as well as to generate task-specific metrics. We test our approach in\nthe `$k$-shot $N$-way' few-shot learning setting used in previous work and new\nrealistic few-shot setting with diverse multi-domain tasks and flexible label\nnumbers. Experiments show that our approach attains superior performances in\nboth settings.\n",
+      "similarity": 0.03855439548184795,
+      "distance": 24.937379837036133,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_55339",
+      "title": "Large Margin Mechanism and Pseudo Query Set on Cross-Domain Few-Shot\n  Learning",
+      "abstract": "  In recent years, few-shot learning problems have received a lot of attention.\nWhile methods in most previous works were trained and tested on datasets in one\nsingle domain, cross-domain few-shot learning is a brand-new branch of few-shot\nlearning problems, where models handle datasets in different domains between\ntraining and testing phases. In this paper, to solve the problem that the model\nis pre-trained (meta-trained) on a single dataset while fine-tuned on datasets\nin four different domains, including common objects, satellite images, and\nmedical images, we propose a novel large margin fine-tuning method (LMM-PQS),\nwhich generates pseudo query images from support images and fine-tunes the\nfeature extraction modules with a large margin mechanism inspired by methods in\nface recognition. According to the experiment results, LMM-PQS surpasses the\nbaseline models by a significant margin and demonstrates that our approach is\nrobust and can easily adapt pre-trained models to new domains with few data.\n",
+      "similarity": 0.038550338791925466,
+      "distance": 24.940109252929688,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_17558",
+      "title": "Deep Meta-Learning: Learning to Learn in the Concept Space",
+      "abstract": "  Few-shot learning remains challenging for meta-learning that learns a\nlearning algorithm (meta-learner) from many related tasks. In this work, we\nargue that this is due to the lack of a good representation for meta-learning,\nand propose deep meta-learning to integrate the representation power of deep\nlearning into meta-learning. The framework is composed of three modules, a\nconcept generator, a meta-learner, and a concept discriminator, which are\nlearned jointly. The concept generator, e.g. a deep residual net, extracts a\nrepresentation for each instance that captures its high-level concept, on which\nthe meta-learner performs few-shot learning, and the concept discriminator\nrecognizes the concepts. By learning to learn in the concept space rather than\nin the complicated instance space, deep meta-learning can substantially improve\nvanilla meta-learning, which is demonstrated on various few-shot image\nrecognition problems. For example, on 5-way-1-shot image recognition on\nCIFAR-100 and CUB-200, it improves Matching Nets from 50.53% and 56.53% to\n58.18% and 63.47%, improves MAML from 49.28% and 50.45% to 56.65% and 64.63%,\nand improves Meta-SGD from 53.83% and 53.34% to 61.62% and 66.95%,\nrespectively.\n",
+      "similarity": 0.038382093666311776,
+      "distance": 25.053815841674805,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_44860",
+      "title": "Learning Multi-level Weight-centric Features for Few-shot Learning",
+      "abstract": "  Few-shot learning is currently enjoying a considerable resurgence of\ninterest, aided by the recent advance of deep learning. Contemporary approaches\nbased on weight-generation scheme delivers a straightforward and flexible\nsolution to the problem. However, they did not fully consider both the\nrepresentation power for unseen categories and weight generation capacity in\nfeature learning, making it a significant performance bottleneck. This paper\nproposes a multi-level weight-centric feature learning to give full play to\nfeature extractor's dual roles in few-shot learning. Our proposed method\nconsists of two essential techniques: a weight-centric training strategy to\nimprove the features' prototype-ability and a multi-level feature incorporating\na mid- and relation-level information. The former increases the feasibility of\nconstructing a discriminative decision boundary based on a few samples.\nSimultaneously, the latter helps improve the transferability for characterizing\nnovel classes and preserve classification capability for base classes. We\nextensively evaluate our approach to low-shot classification benchmarks.\nExperiments demonstrate our proposed method significantly outperforms its\ncounterparts in both standard and generalized settings and using different\nnetwork backbones.\n",
+      "similarity": 0.03837717701038096,
+      "distance": 25.057153701782227,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_73976",
+      "title": "Supervised Momentum Contrastive Learning for Few-Shot Classification",
+      "abstract": "  Few-shot learning aims to transfer information from one task to enable\ngeneralization on novel tasks given a few examples. This information is present\nboth in the domain and the class labels. In this work we investigate the\ncomplementary roles of these two sources of information by combining\ninstance-discriminative contrastive learning and supervised learning in a\nsingle framework called Supervised Momentum Contrastive learning (SUPMOCO). Our\napproach avoids a problem observed in supervised learning where information in\nimages not relevant to the task is discarded, which hampers their\ngeneralization to novel tasks. We show that (self-supervised) contrastive\nlearning and supervised learning are mutually beneficial, leading to a new\nstate-of-the-art on the META-DATASET - a recently introduced benchmark for\nfew-shot learning. Our method is based on a simple modification of MOCO and\nscales better than prior work on combining supervised and self-supervised\nlearning. This allows us to easily combine data from multiple domains leading\nto further improvements.\n",
+      "similarity": 0.03826339612600338,
+      "distance": 25.1346378326416,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_99361",
+      "title": "Budget-aware Few-shot Learning via Graph Convolutional Network",
+      "abstract": "  This paper tackles the problem of few-shot learning, which aims to learn new\nvisual concepts from a few examples. A common problem setting in few-shot\nclassification assumes random sampling strategy in acquiring data labels, which\nis inefficient in practical applications. In this work, we introduce a new\nbudget-aware few-shot learning problem that not only aims to learn novel object\ncategories, but also needs to select informative examples to annotate in order\nto achieve data efficiency.\n  We develop a meta-learning strategy for our budget-aware few-shot learning\ntask, which jointly learns a novel data selection policy based on a Graph\nConvolutional Network (GCN) and an example-based few-shot classifier. Our\nselection policy computes a context-sensitive representation for each unlabeled\ndata by graph message passing, which is then used to predict an informativeness\nscore for sequential selection. We validate our method by extensive experiments\non the mini-ImageNet, tiered-ImageNet and Omniglot datasets. The results show\nour few-shot learning strategy outperforms baselines by a sizable margin, which\ndemonstrates the efficacy of our method.\n",
+      "similarity": 0.03820804190198345,
+      "distance": 25.172500610351562,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_107589",
+      "title": "Meta-free few-shot learning via representation learning with weight\n  averaging",
+      "abstract": "  Recent studies on few-shot classification using transfer learning pose\nchallenges to the effectiveness and efficiency of episodic meta-learning\nalgorithms. Transfer learning approaches are a natural alternative, but they\nare restricted to few-shot classification. Moreover, little attention has been\non the development of probabilistic models with well-calibrated uncertainty\nfrom few-shot samples, except for some Bayesian episodic learning algorithms.\nTo tackle the aforementioned issues, we propose a new transfer learning method\nto obtain accurate and reliable models for few-shot regression and\nclassification. The resulting method does not require episodic meta-learning\nand is called meta-free representation learning (MFRL). MFRL first finds\nlow-rank representation generalizing well on meta-test tasks. Given the learned\nrepresentation, probabilistic linear models are fine-tuned with few-shot\nsamples to obtain models with well-calibrated uncertainty. The proposed method\nnot only achieves the highest accuracy on a wide range of few-shot learning\nbenchmark datasets but also correctly quantifies the prediction uncertainty. In\naddition, weight averaging and temperature scaling are effective in improving\nthe accuracy and reliability of few-shot learning in existing meta-learning\nalgorithms with a wide range of learning paradigms and model architectures.\n",
+      "similarity": 0.03798471925911366,
+      "distance": 25.32637596130371,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_31290",
+      "title": "L2AE-D: Learning to Aggregate Embeddings for Few-shot Learning with\n  Meta-level Dropout",
+      "abstract": "  Few-shot learning focuses on learning a new visual concept with very limited\nlabelled examples. A successful approach to tackle this problem is to compare\nthe similarity between examples in a learned metric space based on\nconvolutional neural networks. However, existing methods typically suffer from\nmeta-level overfitting due to the limited amount of training tasks and do not\nnormally consider the importance of the convolutional features of different\nexamples within the same channel. To address these limitations, we make the\nfollowing two contributions: (a) We propose a novel meta-learning approach for\naggregating useful convolutional features and suppressing noisy ones based on a\nchannel-wise attention mechanism to improve class representations. The proposed\nmodel does not require fine-tuning and can be trained in an end-to-end manner.\nThe main novelty lies in incorporating a shared weight generation module that\nlearns to assign different weights to the feature maps of different examples\nwithin the same channel. (b) We also introduce a simple meta-level dropout\ntechnique that reduces meta-level overfitting in several few-shot learning\napproaches. In our experiments, we find that this simple technique\nsignificantly improves the performance of the proposed method as well as\nvarious state-of-the-art meta-learning algorithms. Applying our method to\nfew-shot image recognition using Omniglot and miniImageNet datasets shows that\nit is capable of delivering a state-of-the-art classification performance.\n",
+      "similarity": 0.0374198751690642,
+      "distance": 25.723766326904297,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_14256",
+      "title": "Few-Shot Learning Through an Information Retrieval Lens",
+      "abstract": "  Few-shot learning refers to understanding new concepts from only a few\nexamples. We propose an information retrieval-inspired approach for this\nproblem that is motivated by the increased importance of maximally leveraging\nall the available information in this low-data regime. We define a training\nobjective that aims to extract as much information as possible from each\ntraining batch by effectively optimizing over all relative orderings of the\nbatch points simultaneously. In particular, we view each batch point as a\n`query' that ranks the remaining ones based on its predicted relevance to them\nand we define a model within the framework of structured prediction to optimize\nmean Average Precision over these rankings. Our method achieves impressive\nresults on the standard few-shot classification benchmarks while is also\ncapable of few-shot retrieval.\n",
+      "similarity": 0.03737212957583836,
+      "distance": 25.75790786743164,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_85840",
+      "title": "Few-Shot Learning with a Strong Teacher",
+      "abstract": "  Few-shot learning (FSL) aims to train a strong classifier using limited\nlabeled examples. Many existing works take the meta-learning approach, sampling\nfew-shot tasks in turn and optimizing the few-shot learner's performance on\nclassifying the query examples. In this paper, we point out two potential\nweaknesses of this approach. First, the sampled query examples may not provide\nsufficient supervision for the few-shot learner. Second, the effectiveness of\nmeta-learning diminishes sharply with increasing shots (i.e., the number of\ntraining examples per class). To resolve these issues, we propose a novel\nobjective to directly train the few-shot learner to perform like a strong\nclassifier. Concretely, we associate each sampled few-shot task with a strong\nclassifier, which is learned with ample labeled examples. The strong classifier\nhas a better generalization ability and we use it to supervise the few-shot\nlearner. We present an efficient way to construct the strong classifier, making\nour proposed objective an easily plug-and-play term to existing meta-learning\nbased FSL methods. We validate our approach in combinations with many\nrepresentative meta-learning methods. On several benchmark datasets including\nminiImageNet and tiredImageNet, our approach leads to a notable improvement\nacross a variety of tasks. More importantly, with our approach, meta-learning\nbased FSL methods can consistently outperform non-meta-learning based ones,\neven in a many-shot setting, greatly strengthening their applicability.\n",
+      "similarity": 0.03735610214815685,
+      "distance": 25.76938819885254,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_67526",
+      "title": "Few-shot Decoding of Brain Activation Maps",
+      "abstract": "  Few-shot learning addresses problems for which a limited number of training\nexamples are available. So far, the field has been mostly driven by\napplications in computer vision. Here, we are interested in adapting recently\nintroduced few-shot methods to solve problems dealing with neuroimaging data, a\npromising application field. To this end, we create a neuroimaging benchmark\ndataset for few-shot learning and compare multiple learning paradigms,\nincluding meta-learning, as well as various backbone networks. Our experiments\nshow that few-shot methods are able to efficiently decode brain signals using\nfew examples, which paves the way for a number of applications in clinical and\ncognitive neuroscience, such as identifying biomarkers from brain scans or\nunderstanding the generalization of brain representations across a wide range\nof cognitive tasks.\n",
+      "similarity": 0.03722669474270781,
+      "distance": 25.862443923950195,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_55501",
+      "title": "Cross-Domain Few-Shot Learning with Meta Fine-Tuning",
+      "abstract": "  In this paper, we tackle the new Cross-Domain Few-Shot Learning benchmark\nproposed by the CVPR 2020 Challenge. To this end, we build upon\nstate-of-the-art methods in domain adaptation and few-shot learning to create a\nsystem that can be trained to perform both tasks. Inspired by the need to\ncreate models designed to be fine-tuned, we explore the integration of\ntransfer-learning (fine-tuning) with meta-learning algorithms, to train a\nnetwork that has specific layers that are designed to be adapted at a later\nfine-tuning stage. To do so, we modify the episodic training process to include\na first-order MAML-based meta-learning algorithm, and use a Graph Neural\nNetwork model as the subsequent meta-learning module. We find that our proposed\nmethod helps to boost accuracy significantly, especially when combined with\ndata augmentation. In our final results, we combine the novel method with the\nbaseline method in a simple ensemble, and achieve an average accuracy of 73.78%\non the benchmark. This is a 6.51% improvement over existing benchmarks that\nwere trained solely on miniImagenet.\n",
+      "similarity": 0.0371309044836434,
+      "distance": 25.931743621826172,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_50212",
+      "title": "Is the Meta-Learning Idea Able to Improve the Generalization of Deep\n  Neural Networks on the Standard Supervised Learning?",
+      "abstract": "  Substantial efforts have been made on improving the generalization abilities\nof deep neural networks (DNNs) in order to obtain better performances without\nintroducing more parameters. On the other hand, meta-learning approaches\nexhibit powerful generalization on new tasks in few-shot learning. Intuitively,\nfew-shot learning is more challenging than the standard supervised learning as\neach target class only has a very few or no training samples. The natural\nquestion that arises is whether the meta-learning idea can be used for\nimproving the generalization of DNNs on the standard supervised learning. In\nthis paper, we propose a novel meta-learning based training procedure (MLTP)\nfor DNNs and demonstrate that the meta-learning idea can indeed improve the\ngeneralization abilities of DNNs. MLTP simulates the meta-training process by\nconsidering a batch of training samples as a task. The key idea is that the\ngradient descent step for improving the current task performance should also\nimprove a new task performance, which is ignored by the current standard\nprocedure for training neural networks. MLTP also benefits from all the\nexisting training techniques such as dropout, weight decay, and batch\nnormalization. We evaluate MLTP by training a variety of small and large neural\nnetworks on three benchmark datasets, i.e., CIFAR-10, CIFAR-100, and Tiny\nImageNet. The experimental results show a consistently improved generalization\nperformance on all the DNNs with different sizes, which verifies the promise of\nMLTP and demonstrates that the meta-learning idea is indeed able to improve the\ngeneralization of DNNs on the standard supervised learning.\n",
+      "similarity": 0.03705929233721689,
+      "distance": 25.98378562927246,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_31221",
+      "title": "Meta-Learning with Differentiable Convex Optimization",
+      "abstract": "  Many meta-learning approaches for few-shot learning rely on simple base\nlearners such as nearest-neighbor classifiers. However, even in the few-shot\nregime, discriminatively trained linear predictors can offer better\ngeneralization. We propose to use these predictors as base learners to learn\nrepresentations for few-shot learning and show they offer better tradeoffs\nbetween feature size and performance across a range of few-shot recognition\nbenchmarks. Our objective is to learn feature embeddings that generalize well\nunder a linear classification rule for novel categories. To efficiently solve\nthe objective, we exploit two properties of linear classifiers: implicit\ndifferentiation of the optimality conditions of the convex problem and the dual\nformulation of the optimization problem. This allows us to use high-dimensional\nembeddings with improved generalization at a modest increase in computational\noverhead. Our approach, named MetaOptNet, achieves state-of-the-art performance\non miniImageNet, tieredImageNet, CIFAR-FS, and FC100 few-shot learning\nbenchmarks. Our code is available at https://github.com/kjunelee/MetaOptNet.\n",
+      "similarity": 0.03688391789197288,
+      "distance": 26.11208724975586,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_60737",
+      "title": "Adaptive Task Sampling for Meta-Learning",
+      "abstract": "  Meta-learning methods have been extensively studied and applied in computer\nvision, especially for few-shot classification tasks. The key idea of\nmeta-learning for few-shot classification is to mimic the few-shot situations\nfaced at test time by randomly sampling classes in meta-training data to\nconstruct few-shot tasks for episodic training. While a rich line of work\nfocuses solely on how to extract meta-knowledge across tasks, we exploit the\ncomplementary problem on how to generate informative tasks. We argue that the\nrandomly sampled tasks could be sub-optimal and uninformative (e.g., the task\nof classifying \"dog\" from \"laptop\" is often trivial) to the meta-learner. In\nthis paper, we propose an adaptive task sampling method to improve the\ngeneralization performance. Unlike instance based sampling, task based sampling\nis much more challenging due to the implicit definition of the task in each\nepisode. Therefore, we accordingly propose a greedy class-pair based sampling\nmethod, which selects difficult tasks according to class-pair potentials. We\nevaluate our adaptive task sampling method on two few-shot classification\nbenchmarks, and it achieves consistent improvements across different feature\nbackbones, meta-learning algorithms and datasets.\n",
+      "similarity": 0.03684069768307955,
+      "distance": 26.14389419555664,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_81806",
+      "title": "Deep Metric Learning for Few-Shot Image Classification: A Selective\n  Review",
+      "abstract": "  Few-shot image classification is a challenging problem which aims to achieve\nthe human level of recognition based only on a small number of images. Deep\nlearning algorithms such as meta-learning, transfer learning, and metric\nlearning have been employed recently and achieved the state-of-the-art\nperformance. In this survey, we review representative deep metric learning\nmethods for few-shot classification, and categorize them into three groups\naccording to the major problems and novelties they focus on. We conclude this\nreview with a discussion on current challenges and future trends in few-shot\nimage classification.\n",
+      "similarity": 0.03681434004378921,
+      "distance": 26.163328170776367,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_48782",
+      "title": "Incremental Meta-Learning via Indirect Discriminant Alignment",
+      "abstract": "  Majority of the modern meta-learning methods for few-shot classification\ntasks operate in two phases: a meta-training phase where the meta-learner\nlearns a generic representation by solving multiple few-shot tasks sampled from\na large dataset and a testing phase, where the meta-learner leverages its\nlearnt internal representation for a specific few-shot task involving classes\nwhich were not seen during the meta-training phase. To the best of our\nknowledge, all such meta-learning methods use a single base dataset for\nmeta-training to sample tasks from and do not adapt the algorithm after\nmeta-training. This strategy may not scale to real-world use-cases where the\nmeta-learner does not potentially have access to the full meta-training dataset\nfrom the very beginning and we need to update the meta-learner in an\nincremental fashion when additional training data becomes available. Through\nour experimental setup, we develop a notion of incremental learning during the\nmeta-training phase of meta-learning and propose a method which can be used\nwith multiple existing metric-based meta-learning algorithms. Experimental\nresults on benchmark dataset show that our approach performs favorably at test\ntime as compared to training a model with the full meta-training set and incurs\nnegligible amount of catastrophic forgetting\n",
+      "similarity": 0.03663925822497844,
+      "distance": 26.293128967285156,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_64143",
+      "title": "Few-shot Learning with LSSVM Base Learner and Transductive Modules",
+      "abstract": "  The performance of meta-learning approaches for few-shot learning generally\ndepends on three aspects: features suitable for comparison, the classifier (\nbase learner ) suitable for low-data scenarios, and valuable information from\nthe samples to classify. In this work, we make improvements for the last two\naspects: 1) although there are many effective base learners, there is a\ntrade-off between generalization performance and computational overhead, so we\nintroduce multi-class least squares support vector machine as our base learner\nwhich obtains better generation than existing ones with less computational\noverhead; 2) further, in order to utilize the information from the query\nsamples, we propose two simple and effective transductive modules which modify\nthe support set using the query samples, i.e., adjusting the support samples\nbasing on the attention mechanism and adding the prototypes of the query set\nwith pseudo labels to the support set as the pseudo support samples. These two\nmodules significantly improve the few-shot classification accuracy, especially\nfor the difficult 1-shot setting. Our model, denoted as FSLSTM (Few-Shot\nlearning with LSsvm base learner and Transductive Modules), achieves\nstate-of-the-art performance on miniImageNet and CIFAR-FS few-shot learning\nbenchmarks.\n",
+      "similarity": 0.03650388009687431,
+      "distance": 26.39434814453125,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_100314",
+      "title": "EASY: Ensemble Augmented-Shot Y-shaped Learning: State-Of-The-Art\n  Few-Shot Classification with Simple Ingredients",
+      "abstract": "  Few-shot learning aims at leveraging knowledge learned by one or more deep\nlearning models, in order to obtain good classification performance on new\nproblems, where only a few labeled samples per class are available. Recent\nyears have seen a fair number of works in the field, introducing methods with\nnumerous ingredients. A frequent problem, though, is the use of suboptimally\ntrained models to extract knowledge, leading to interrogations on whether\nproposed approaches bring gains compared to using better initial models without\nthe introduced ingredients. In this work, we propose a simple methodology, that\nreaches or even beats state of the art performance on multiple standardized\nbenchmarks of the field, while adding almost no hyperparameters or parameters\nto those used for training the initial deep learning models on the generic\ndataset. This methodology offers a new baseline on which to propose (and fairly\ncompare) new techniques or adapt existing ones.\n",
+      "similarity": 0.03626366550011147,
+      "distance": 26.5758113861084,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_56296",
+      "title": "Interpretable Time-series Classification on Few-shot Samples",
+      "abstract": "  Recent few-shot learning works focus on training a model with prior\nmeta-knowledge to fast adapt to new tasks with unseen classes and samples.\nHowever, conventional time-series classification algorithms fail to tackle the\nfew-shot scenario. Existing few-shot learning methods are proposed to tackle\nimage or text data, and most of them are neural-based models that lack\ninterpretability. This paper proposes an interpretable neural-based framework,\nnamely \\textit{Dual Prototypical Shapelet Networks (DPSN)} for few-shot\ntime-series classification, which not only trains a neural network-based model\nbut also interprets the model from dual granularity: 1) global overview using\nrepresentative time series samples, and 2) local highlights using\ndiscriminative shapelets. In particular, the generated dual prototypical\nshapelets consist of representative samples that can mostly demonstrate the\noverall shapes of all samples in the class and discriminative partial-length\nshapelets that can be used to distinguish different classes. We have derived 18\nfew-shot TSC datasets from public benchmark datasets and evaluated the proposed\nmethod by comparing with baselines. The DPSN framework outperforms\nstate-of-the-art time-series classification methods, especially when training\nwith limited amounts of data. Several case studies have been given to\ndemonstrate the interpret ability of our model.\n",
+      "similarity": 0.03601492809317302,
+      "distance": 26.766263961791992,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_74786",
+      "title": "Partial Is Better Than All: Revisiting Fine-tuning Strategy for Few-shot\n  Learning",
+      "abstract": "  The goal of few-shot learning is to learn a classifier that can recognize\nunseen classes from limited support data with labels. A common practice for\nthis task is to train a model on the base set first and then transfer to novel\nclasses through fine-tuning (Here fine-tuning procedure is defined as\ntransferring knowledge from base to novel data, i.e. learning to transfer in\nfew-shot scenario.) or meta-learning. However, as the base classes have no\noverlap to the novel set, simply transferring whole knowledge from base data is\nnot an optimal solution since some knowledge in the base model may be biased or\neven harmful to the novel class. In this paper, we propose to transfer partial\nknowledge by freezing or fine-tuning particular layer(s) in the base model.\nSpecifically, layers will be imposed different learning rates if they are\nchosen to be fine-tuned, to control the extent of preserved transferability. To\ndetermine which layers to be recast and what values of learning rates for them,\nwe introduce an evolutionary search based method that is efficient to\nsimultaneously locate the target layers and determine their individual learning\nrates. We conduct extensive experiments on CUB and mini-ImageNet to demonstrate\nthe effectiveness of our proposed method. It achieves the state-of-the-art\nperformance on both meta-learning and non-meta based frameworks. Furthermore,\nwe extend our method to the conventional pre-training + fine-tuning paradigm\nand obtain consistent improvement.\n",
+      "similarity": 0.036009684031314236,
+      "distance": 26.770307540893555,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_97152",
+      "title": "Adaptive Poincar\\'e Point to Set Distance for Few-Shot Classification",
+      "abstract": "  Learning and generalizing from limited examples, i,e, few-shot learning, is\nof core importance to many real-world vision applications. A principal way of\nachieving few-shot learning is to realize an embedding where samples from\ndifferent classes are distinctive. Recent studies suggest that embedding via\nhyperbolic geometry enjoys low distortion for hierarchical and structured data,\nmaking it suitable for few-shot learning. In this paper, we propose to learn a\ncontext-aware hyperbolic metric to characterize the distance between a point\nand a set associated with a learned set to set distance. To this end, we\nformulate the metric as a weighted sum on the tangent bundle of the hyperbolic\nspace and develop a mechanism to obtain the weights adaptively and based on the\nconstellation of the points. This not only makes the metric local but also\ndependent on the task in hand, meaning that the metric will adapt depending on\nthe samples that it compares. We empirically show that such metric yields\nrobustness in the presence of outliers and achieves a tangible improvement over\nbaseline models. This includes the state-of-the-art results on five popular\nfew-shot classification benchmarks, namely mini-ImageNet, tiered-ImageNet,\nCaltech-UCSD Birds-200-2011 (CUB), CIFAR-FS, and FC100.\n",
+      "similarity": 0.03590983937735859,
+      "distance": 26.84752082824707,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_56877",
+      "title": "Simultaneous Perturbation Stochastic Approximation for Few-Shot Learning",
+      "abstract": "  Few-shot learning is an important research field of machine learning in which\na classifier must be trained in such a way that it can adapt to new classes\nwhich are not included in the training set. However, only small amounts of\nexamples of each class are available for training. This is one of the key\nproblems with learning algorithms of this type which leads to the significant\nuncertainty. We attack this problem via randomized stochastic approximation. In\nthis paper, we suggest to consider the new multi-task loss function and propose\nthe SPSA-like few-shot learning approach based on the prototypical networks\nmethod. We provide a theoretical justification and an analysis of experiments\nfor this approach. The results of experiments on the benchmark dataset\ndemonstrate that the proposed method is superior to the original prototypical\nnetworks.\n",
+      "similarity": 0.03579168611713645,
+      "distance": 26.939449310302734,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_40429",
+      "title": "A Theoretical Analysis of the Number of Shots in Few-Shot Learning",
+      "abstract": "  Few-shot classification is the task of predicting the category of an example\nfrom a set of few labeled examples. The number of labeled examples per category\nis called the number of shots (or shot number). Recent works tackle this task\nthrough meta-learning, where a meta-learner extracts information from observed\ntasks during meta-training to quickly adapt to new tasks during meta-testing.\nIn this formulation, the number of shots exploited during meta-training has an\nimpact on the recognition performance at meta-test time. Generally, the shot\nnumber used in meta-training should match the one used in meta-testing to\nobtain the best performance. We introduce a theoretical analysis of the impact\nof the shot number on Prototypical Networks, a state-of-the-art few-shot\nclassification method. From our analysis, we propose a simple method that is\nrobust to the choice of shot number used during meta-training, which is a\ncrucial hyperparameter. The performance of our model trained for an arbitrary\nmeta-training shot number shows great performance for different values of\nmeta-testing shot numbers. We experimentally demonstrate our approach on\ndifferent few-shot classification benchmarks.\n",
+      "similarity": 0.035696447294960305,
+      "distance": 27.013992309570312,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_85296",
+      "title": "Long-term Cross Adversarial Training: A Robust Meta-learning Method for\n  Few-shot Classification Tasks",
+      "abstract": "  Meta-learning model can quickly adapt to new tasks using few-shot labeled\ndata. However, despite achieving good generalization on few-shot classification\ntasks, it is still challenging to improve the adversarial robustness of the\nmeta-learning model in few-shot learning. Although adversarial training (AT)\nmethods such as Adversarial Query (AQ) can improve the adversarially robust\nperformance of meta-learning models, AT is still computationally expensive\ntraining. On the other hand, meta-learning models trained with AT will drop\nsignificant accuracy on the original clean images. This paper proposed a\nmeta-learning method on the adversarially robust neural network called\nLong-term Cross Adversarial Training (LCAT). LCAT will update meta-learning\nmodel parameters cross along the natural and adversarial sample distribution\ndirection with long-term to improve both adversarial and clean few-shot\nclassification accuracy. Due to cross-adversarial training, LCAT only needs\nhalf of the adversarial training epoch than AQ, resulting in a low adversarial\ntraining computation. Experiment results show that LCAT achieves superior\nperformance both on the clean and adversarial few-shot classification accuracy\nthan SOTA adversarial training methods for meta-learning models.\n",
+      "similarity": 0.03569589559974528,
+      "distance": 27.01442527770996,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_97570",
+      "title": "Which images to label for few-shot medical landmark detection?",
+      "abstract": "  The success of deep learning methods relies on the availability of\nwell-labeled large-scale datasets. However, for medical images, annotating such\nabundant training data often requires experienced radiologists and consumes\ntheir limited time. Few-shot learning is developed to alleviate this burden,\nwhich achieves competitive performances with only several labeled data.\nHowever, a crucial yet previously overlooked problem in few-shot learning is\nabout the selection of template images for annotation before learning, which\naffects the final performance. We herein propose a novel Sample Choosing Policy\n(SCP) to select \"the most worthy\" images for annotation, in the context of\nfew-shot medical landmark detection. SCP consists of three parts: 1)\nSelf-supervised training for building a pre-trained deep model to extract\nfeatures from radiological images, 2) Key Point Proposal for localizing\ninformative patches, and 3) Representative Score Estimation for searching the\nmost representative samples or templates. The advantage of SCP is demonstrated\nby various experiments on three widely-used public datasets. For one-shot\nmedical landmark detection, its use reduces the mean radial errors on\nCephalometric and HandXray datasets by 14.2% (from 3.595mm to 3.083mm) and\n35.5% (4.114mm to 2.653mm), respectively.\n",
+      "similarity": 0.03565430028721308,
+      "distance": 27.047107696533203,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_93368",
+      "title": "Squeezing Backbone Feature Distributions to the Max for Efficient\n  Few-Shot Learning",
+      "abstract": "  Few-shot classification is a challenging problem due to the uncertainty\ncaused by using few labelled samples. In the past few years, many methods have\nbeen proposed with the common aim of transferring knowledge acquired on a\npreviously solved task, what is often achieved by using a pretrained feature\nextractor. Following this vein, in this paper we propose a novel transfer-based\nmethod which aims at processing the feature vectors so that they become closer\nto Gaussian-like distributions, resulting in increased accuracy. In the case of\ntransductive few-shot learning where unlabelled test samples are available\nduring training, we also introduce an optimal-transport inspired algorithm to\nboost even further the achieved performance. Using standardized vision\nbenchmarks, we show the ability of the proposed methodology to achieve\nstate-of-the-art accuracy with various datasets, backbone architectures and\nfew-shot settings.\n",
+      "similarity": 0.03563215734781397,
+      "distance": 27.064537048339844,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_68215",
+      "title": "Combining Domain-Specific Meta-Learners in the Parameter Space for\n  Cross-Domain Few-Shot Classification",
+      "abstract": "  The goal of few-shot classification is to learn a model that can classify\nnovel classes using only a few training examples. Despite the promising results\nshown by existing meta-learning algorithms in solving the few-shot\nclassification problem, there still remains an important challenge: how to\ngeneralize to unseen domains while meta-learning on multiple seen domains? In\nthis paper, we propose an optimization-based meta-learning method, called\nCombining Domain-Specific Meta-Learners (CosML), that addresses the\ncross-domain few-shot classification problem. CosML first trains a set of\nmeta-learners, one for each training domain, to learn prior knowledge (i.e.,\nmeta-parameters) specific to each domain. The domain-specific meta-learners are\nthen combined in the \\emph{parameter space}, by taking a weighted average of\ntheir meta-parameters, which is used as the initialization parameters of a task\nnetwork that is quickly adapted to novel few-shot classification tasks in an\nunseen domain. Our experiments show that CosML outperforms a range of\nstate-of-the-art methods and achieves strong cross-domain generalization\nability.\n",
+      "similarity": 0.03561071671417022,
+      "distance": 27.08143424987793,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_30657",
+      "title": "Few-Shot Learning-Based Human Activity Recognition",
+      "abstract": "  Few-shot learning is a technique to learn a model with a very small amount of\nlabeled training data by transferring knowledge from relevant tasks. In this\npaper, we propose a few-shot learning method for wearable sensor based human\nactivity recognition, a technique that seeks high-level human activity\nknowledge from low-level sensor inputs. Due to the high costs to obtain human\ngenerated activity data and the ubiquitous similarities between activity modes,\nit can be more efficient to borrow information from existing activity\nrecognition models than to collect more data to train a new model from scratch\nwhen only a few data are available for model training. The proposed few-shot\nhuman activity recognition method leverages a deep learning model for feature\nextraction and classification while knowledge transfer is performed in the\nmanner of model parameter transfer. In order to alleviate negative transfer, we\npropose a metric to measure cross-domain class-wise relevance so that knowledge\nof higher relevance is assigned larger weights during knowledge transfer.\nPromising results in extensive experiments show the advantages of the proposed\napproach.\n",
+      "similarity": 0.03555206679683058,
+      "distance": 27.12775993347168,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_21539",
+      "title": "Large Margin Few-Shot Learning",
+      "abstract": "  The key issue of few-shot learning is learning to generalize. This paper\nproposes a large margin principle to improve the generalization capacity of\nmetric based methods for few-shot learning. To realize it, we develop a unified\nframework to learn a more discriminative metric space by augmenting the\nclassification loss function with a large margin distance loss function for\ntraining. Extensive experiments on two state-of-the-art few-shot learning\nmethods, graph neural networks and prototypical networks, show that our method\ncan improve the performance of existing models substantially with very little\ncomputational overhead, demonstrating the effectiveness of the large margin\nprinciple and the potential of our method.\n",
+      "similarity": 0.03547568138143828,
+      "distance": 27.188323974609375,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_106635",
+      "title": "A Simple Approach to Adversarial Robustness in Few-shot Image\n  Classification",
+      "abstract": "  Few-shot image classification, where the goal is to generalize to tasks with\nlimited labeled data, has seen great progress over the years. However, the\nclassifiers are vulnerable to adversarial examples, posing a question regarding\ntheir generalization capabilities. Recent works have tried to combine\nmeta-learning approaches with adversarial training to improve the robustness of\nfew-shot classifiers. We show that a simple transfer-learning based approach\ncan be used to train adversarially robust few-shot classifiers. We also present\na method for novel classification task based on calibrating the centroid of the\nfew-shot category towards the base classes. We show that standard adversarial\ntraining on base categories along with calibrated centroid-based classifier in\nthe novel categories, outperforms or is on-par with state-of-the-art advanced\nmethods on standard benchmarks for few-shot learning. Our method is simple,\neasy to scale, and with little effort can lead to robust few-shot classifiers.\nCode is available here: \\url{https://github.com/UCDvision/Simple_few_shot.git}\n",
+      "similarity": 0.0354309814971436,
+      "distance": 27.223886489868164,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_85976",
+      "title": "Memory Efficient Meta-Learning with Large Images",
+      "abstract": "  Meta learning approaches to few-shot classification are computationally\nefficient at test time, requiring just a few optimization steps or single\nforward pass to learn a new task, but they remain highly memory-intensive to\ntrain. This limitation arises because a task's entire support set, which can\ncontain up to 1000 images, must be processed before an optimization step can be\ntaken. Harnessing the performance gains offered by large images thus requires\neither parallelizing the meta-learner across multiple GPUs, which may not be\navailable, or trade-offs between task and image size when memory constraints\napply. We improve on both options by proposing LITE, a general and memory\nefficient episodic training scheme that enables meta-training on large tasks\ncomposed of large images on a single GPU. We achieve this by observing that the\ngradients for a task can be decomposed into a sum of gradients over the task's\ntraining images. This enables us to perform a forward pass on a task's entire\ntraining set but realize significant memory savings by back-propagating only a\nrandom subset of these images which we show is an unbiased approximation of the\nfull gradient. We use LITE to train meta-learners and demonstrate new\nstate-of-the-art accuracy on the real-world ORBIT benchmark and 3 of the 4\nparts of the challenging VTAB+MD benchmark relative to leading meta-learners.\nLITE also enables meta-learners to be competitive with transfer learning\napproaches but at a fraction of the test-time computational cost, thus serving\nas a counterpoint to the recent narrative that transfer learning is all you\nneed for few-shot classification.\n",
+      "similarity": 0.0354273854754666,
+      "distance": 27.22675132751465,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_39597",
+      "title": "Domain-Agnostic Few-Shot Classification by Learning Disparate Modulators",
+      "abstract": "  Although few-shot learning research has advanced rapidly with the help of\nmeta-learning, its practical usefulness is still limited because most of them\nassumed that all meta-training and meta-testing examples came from a single\ndomain. We propose a simple but effective way for few-shot classification in\nwhich a task distribution spans multiple domains including ones never seen\nduring meta-training. The key idea is to build a pool of models to cover this\nwide task distribution and learn to select the best one for a particular task\nthrough cross-domain meta-learning. All models in the pool share a base network\nwhile each model has a separate modulator to refine the base network in its own\nway. This framework allows the pool to have representational diversity without\nlosing beneficial domain-invariant features. We verify the effectiveness of the\nproposed algorithm through experiments on various datasets across diverse\ndomains.\n",
+      "similarity": 0.03528431646563523,
+      "distance": 27.341203689575195,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_105705",
+      "title": "A Simple Yet Effective Pretraining Strategy for Graph Few-shot Learning",
+      "abstract": "  Recently, increasing attention has been devoted to the graph few-shot\nlearning problem, where the target novel classes only contain a few labeled\nnodes. Among many existing endeavors, episodic meta-learning has become the\nmost prevailing paradigm, and its episodic emulation of the test environment is\nbelieved to equip the graph neural network models with adaptability to novel\nnode classes. However, in the image domain, recent results have shown that\nfeature reuse is more likely to be the key of meta-learning to few-shot\nextrapolation. Based on such observation, in this work, we propose a simple\ntransductive fine-tuning based framework as a new paradigm for graph few-shot\nlearning. In the proposed paradigm, a graph encoder backbone is pretrained with\nbase classes, and a simple linear classifier is fine-tuned by the few labeled\nsamples and is tasked to classify the unlabeled ones. For pretraining, we\npropose a supervised contrastive learning framework with data augmentation\nstrategies specific for few-shot node classification to improve the\nextrapolation of a GNN encoder. Finally, extensive experiments conducted on\nthree benchmark datasets demonstrate the superior advantage of our framework\nover the state-of-the-art methods.\n",
+      "similarity": 0.03527421536454311,
+      "distance": 27.349319458007812,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_52198",
+      "title": "Self-Augmentation: Generalizing Deep Networks to Unseen Classes for\n  Few-Shot Learning",
+      "abstract": "  Few-shot learning aims to classify unseen classes with a few training\nexamples. While recent works have shown that standard mini-batch training with\na carefully designed training strategy can improve generalization ability for\nunseen classes, well-known problems in deep networks such as memorizing\ntraining statistics have been less explored for few-shot learning. To tackle\nthis issue, we propose self-augmentation that consolidates self-mix and\nself-distillation. Specifically, we exploit a regional dropout technique called\nself-mix, in which a patch of an image is substituted into other values in the\nsame image. Then, we employ a backbone network that has auxiliary branches with\nits own classifier to enforce knowledge sharing. Lastly, we present a local\nrepresentation learner to further exploit a few training examples for unseen\nclasses. Experimental results show that the proposed method outperforms the\nstate-of-the-art methods for prevalent few-shot benchmarks and improves the\ngeneralization ability.\n",
+      "similarity": 0.035266897757692366,
+      "distance": 27.355201721191406,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_37524",
+      "title": "Charting the Right Manifold: Manifold Mixup for Few-shot Learning",
+      "abstract": "  Few-shot learning algorithms aim to learn model parameters capable of\nadapting to unseen classes with the help of only a few labeled examples. A\nrecent regularization technique - Manifold Mixup focuses on learning a\ngeneral-purpose representation, robust to small changes in the data\ndistribution. Since the goal of few-shot learning is closely linked to robust\nrepresentation learning, we study Manifold Mixup in this problem setting.\nSelf-supervised learning is another technique that learns semantically\nmeaningful features, using only the inherent structure of the data. This work\ninvestigates the role of learning relevant feature manifold for few-shot tasks\nusing self-supervision and regularization techniques. We observe that\nregularizing the feature manifold, enriched via self-supervised techniques,\nwith Manifold Mixup significantly improves few-shot learning performance. We\nshow that our proposed method S2M2 beats the current state-of-the-art accuracy\non standard few-shot learning datasets like CIFAR-FS, CUB, mini-ImageNet and\ntiered-ImageNet by 3-8 %. Through extensive experimentation, we show that the\nfeatures learned using our approach generalize to complex few-shot evaluation\ntasks, cross-domain scenarios and are robust against slight changes to data\ndistribution.\n",
+      "similarity": 0.0352156884344411,
+      "distance": 27.396434783935547,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_47628",
+      "title": "Continual Local Replacement for Few-shot Learning",
+      "abstract": "  The goal of few-shot learning is to learn a model that can recognize novel\nclasses based on one or few training data. It is challenging mainly due to two\naspects: (1) it lacks good feature representation of novel classes; (2) a few\nof labeled data could not accurately represent the true data distribution and\nthus it's hard to learn a good decision function for classification. In this\nwork, we use a sophisticated network architecture to learn better feature\nrepresentation and focus on the second issue. A novel continual local\nreplacement strategy is proposed to address the data deficiency problem. It\ntakes advantage of the content in unlabeled images to continually enhance\nlabeled ones. Specifically, a pseudo labeling method is adopted to constantly\nselect semantically similar images on the fly. Original labeled images will be\nlocally replaced by the selected images for the next epoch training. In this\nway, the model can directly learn new semantic information from unlabeled\nimages and the capacity of supervised signals in the embedding space can be\nsignificantly enlarged. This allows the model to improve generalization and\nlearn a better decision boundary for classification. Our method is conceptually\nsimple and easy to implement. Extensive experiments demonstrate that it can\nachieve state-of-the-art results on various few-shot image recognition\nbenchmarks.\n",
+      "similarity": 0.035183147135088126,
+      "distance": 27.422698974609375,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_106368",
+      "title": "Interval Bound Propagation$\\unicode{x2013}$aided\n  Few$\\unicode{x002d}$shot Learning",
+      "abstract": "  Few-shot learning aims to transfer the knowledge acquired from training on a\ndiverse set of tasks, from a given task distribution, to generalize to unseen\ntasks, from the same distribution, with a limited amount of labeled data. The\nunderlying requirement for effective few-shot generalization is to learn a good\nrepresentation of the task manifold. One way to encourage this is to preserve\nlocal neighborhoods in the feature space learned by the few-shot learner. To\nthis end, we introduce the notion of interval bounds from the provably robust\ntraining literature to few-shot learning. The interval bounds are used to\ncharacterize neighborhoods around the training tasks. These neighborhoods can\nthen be preserved by minimizing the distance between a task and its respective\nbounds. We further introduce a novel strategy to artificially form new tasks\nfor training by interpolating between the available tasks and their respective\ninterval bounds, to aid in cases with a scarcity of tasks. We apply our\nframework to both model-agnostic meta-learning as well as prototype-based\nmetric-learning paradigms. The efficacy of our proposed approach is evident\nfrom the improved performance on several datasets from diverse domains in\ncomparison to a sizable number of recent competitors.\n",
+      "similarity": 0.03517145453494062,
+      "distance": 27.432147979736328,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_26880",
+      "title": "Prior-Knowledge and Attention-based Meta-Learning for Few-Shot Learning",
+      "abstract": "  Recently, meta-learning has been shown as a promising way to solve few-shot\nlearning. In this paper, inspired by the human cognition process which utilizes\nboth prior-knowledge and vision attention in learning new knowledge, we present\na novel paradigm of meta-learning approach with three developments to introduce\nattention mechanism and prior-knowledge for meta-learning. In our approach,\nprior-knowledge is responsible for helping meta-learner expressing the input\ndata into high-level representation space, and attention mechanism enables\nmeta-learner focusing on key features of the data in the representation space.\nCompared with existing meta-learning approaches that pay little attention to\nprior-knowledge and vision attention, our approach alleviates the\nmeta-learner's few-shot cognition burden. Furthermore, a Task-Over-Fitting\n(TOF) problem, which indicates that the meta-learner has poor generalization on\ndifferent K-shot learning tasks, is discovered and we propose a Cross-Entropy\nacross Tasks (CET) metric to model and solve the TOF problem. Extensive\nexperiments demonstrate that we improve the meta-learner with state-of-the-art\nperformance on several few-shot learning benchmarks, and at the same time the\nTOF problem can also be released greatly.\n",
+      "similarity": 0.03504822901784365,
+      "distance": 27.53211212158203,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_51398",
+      "title": "Task-Adaptive Clustering for Semi-Supervised Few-Shot Classification",
+      "abstract": "  Few-shot learning aims to handle previously unseen tasks using only a small\namount of new training data. In preparing (or meta-training) a few-shot\nlearner, however, massive labeled data are necessary. In the real world,\nunfortunately, labeled data are expensive and/or scarce. In this work, we\npropose a few-shot learner that can work well under the semi-supervised setting\nwhere a large portion of training data is unlabeled. Our method employs\nexplicit task-conditioning in which unlabeled sample clustering for the current\ntask takes place in a new projection space different from the embedding feature\nspace. The conditioned clustering space is linearly constructed so as to\nquickly close the gap between the class centroids for the current task and the\nindependent per-class reference vectors meta-trained across tasks. In a more\ngeneral setting, our method introduces a concept of controlling the degree of\ntask-conditioning for meta-learning: the amount of task-conditioning varies\nwith the number of repetitive updates for the clustering space. Extensive\nsimulation results based on the miniImageNet and tieredImageNet datasets show\nstate-of-the-art semi-supervised few-shot classification performance of the\nproposed method. Simulation results also indicate that the proposed\ntask-adaptive clustering shows graceful degradation with a growing number of\ndistractor samples, i.e., unlabeled sample images coming from outside the\ncandidate classes.\n",
+      "similarity": 0.03500955222405558,
+      "distance": 27.56363296508789,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_70498",
+      "title": "ReMP: Rectified Metric Propagation for Few-Shot Learning",
+      "abstract": "  Few-shot learning features the capability of generalizing from a few\nexamples. In this paper, we first identify that a discriminative feature space,\nnamely a rectified metric space, that is learned to maintain the metric\nconsistency from training to testing, is an essential component to the success\nof metric-based few-shot learning. Numerous analyses indicate that a simple\nmodification of the objective can yield substantial performance gains. The\nresulting approach, called rectified metric propagation (ReMP), further\noptimizes an attentive prototype propagation network, and applies a repulsive\nforce to make confident predictions. Extensive experiments demonstrate that the\nproposed ReMP is effective and efficient, and outperforms the state of the arts\non various standard few-shot learning datasets.\n",
+      "similarity": 0.034958052044482754,
+      "distance": 27.605712890625,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_54047",
+      "title": "Learning to Learn to Disambiguate: Meta-Learning for Few-Shot Word Sense\n  Disambiguation",
+      "abstract": "  The success of deep learning methods hinges on the availability of large\ntraining datasets annotated for the task of interest. In contrast to human\nintelligence, these methods lack versatility and struggle to learn and adapt\nquickly to new tasks, where labeled data is scarce. Meta-learning aims to solve\nthis problem by training a model on a large number of few-shot tasks, with an\nobjective to learn new tasks quickly from a small number of examples. In this\npaper, we propose a meta-learning framework for few-shot word sense\ndisambiguation (WSD), where the goal is to learn to disambiguate unseen words\nfrom only a few labeled instances. Meta-learning approaches have so far been\ntypically tested in an $N$-way, $K$-shot classification setting where each task\nhas $N$ classes with $K$ examples per class. Owing to its nature, WSD deviates\nfrom this controlled setup and requires the models to handle a large number of\nhighly unbalanced classes. We extend several popular meta-learning approaches\nto this scenario, and analyze their strengths and weaknesses in this new\nchallenging setting.\n",
+      "similarity": 0.034876732243475365,
+      "distance": 27.67241096496582,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_55913",
+      "title": "Boosting Few-Shot Learning With Adaptive Margin Loss",
+      "abstract": "  Few-shot learning (FSL) has attracted increasing attention in recent years\nbut remains challenging, due to the intrinsic difficulty in learning to\ngeneralize from a few examples. This paper proposes an adaptive margin\nprinciple to improve the generalization ability of metric-based meta-learning\napproaches for few-shot learning problems. Specifically, we first develop a\nclass-relevant additive margin loss, where semantic similarity between each\npair of classes is considered to separate samples in the feature embedding\nspace from similar classes. Further, we incorporate the semantic context among\nall classes in a sampled training task and develop a task-relevant additive\nmargin loss to better distinguish samples from different classes. Our adaptive\nmargin method can be easily extended to a more realistic generalized FSL\nsetting. Extensive experiments demonstrate that the proposed method can boost\nthe performance of current metric-based meta-learning approaches, under both\nthe standard FSL and generalized FSL settings.\n",
+      "similarity": 0.03486152383919872,
+      "distance": 27.684919357299805,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_33339",
+      "title": "Meta-GNN: On Few-shot Node Classification in Graph Meta-learning",
+      "abstract": "  Meta-learning has received a tremendous recent attention as a possible\napproach for mimicking human intelligence, i.e., acquiring new knowledge and\nskills with little or even no demonstration. Most of the existing meta-learning\nmethods are proposed to tackle few-shot learning problems such as image and\ntext, in rather Euclidean domain. However, there are very few works applying\nmeta-learning to non-Euclidean domains, and the recently proposed graph neural\nnetworks (GNNs) models do not perform effectively on graph few-shot learning\nproblems. Towards this, we propose a novel graph meta-learning framework --\nMeta-GNN -- to tackle the few-shot node classification problem in graph\nmeta-learning settings. It obtains the prior knowledge of classifiers by\ntraining on many similar few-shot learning tasks and then classifies the nodes\nfrom new classes with only few labeled samples. Additionally, Meta-GNN is a\ngeneral model that can be straightforwardly incorporated into any existing\nstate-of-the-art GNN. Our experiments conducted on three benchmark datasets\ndemonstrate that our proposed approach not only improves the node\nclassification performance by a large margin on few-shot learning problems in\nmeta-learning paradigm, but also learns a more general and flexible model for\ntask adaption.\n",
+      "similarity": 0.03486080757643821,
+      "distance": 27.685508728027344,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_41279",
+      "title": "Meta-Transfer Learning through Hard Tasks",
+      "abstract": "  Meta-learning has been proposed as a framework to address the challenging\nfew-shot learning setting. The key idea is to leverage a large number of\nsimilar few-shot tasks in order to learn how to adapt a base-learner to a new\ntask for which only a few labeled samples are available. As deep neural\nnetworks (DNNs) tend to overfit using a few samples only, typical meta-learning\nmodels use shallow neural networks, thus limiting its effectiveness. In order\nto achieve top performance, some recent works tried to use the DNNs pre-trained\non large-scale datasets but mostly in straight-forward manners, e.g., (1)\ntaking their weights as a warm start of meta-training, and (2) freezing their\nconvolutional layers as the feature extractor of base-learners. In this paper,\nwe propose a novel approach called meta-transfer learning (MTL) which learns to\ntransfer the weights of a deep NN for few-shot learning tasks. Specifically,\nmeta refers to training multiple tasks, and transfer is achieved by learning\nscaling and shifting functions of DNN weights for each task. In addition, we\nintroduce the hard task (HT) meta-batch scheme as an effective learning\ncurriculum that further boosts the learning efficiency of MTL. We conduct\nfew-shot learning experiments and report top performance for five-class\nfew-shot recognition tasks on three challenging benchmarks: miniImageNet,\ntieredImageNet and Fewshot-CIFAR100 (FC100). Extensive comparisons to related\nworks validate that our MTL approach trained with the proposed HT meta-batch\nscheme achieves top performance. An ablation study also shows that both\ncomponents contribute to fast convergence and high accuracy.\n",
+      "similarity": 0.034655306322771695,
+      "distance": 27.855609893798828,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_39604",
+      "title": "Learning to Propagate for Graph Meta-Learning",
+      "abstract": "  Meta-learning extracts common knowledge from learning different tasks and\nuses it for unseen tasks. It can significantly improve tasks that suffer from\ninsufficient training data, e.g., few shot learning. In most meta-learning\nmethods, tasks are implicitly related by sharing parameters or optimizer. In\nthis paper, we show that a meta-learner that explicitly relates tasks on a\ngraph describing the relations of their output dimensions (e.g., classes) can\nsignificantly improve few shot learning. The graph's structure is usually free\nor cheap to obtain but has rarely been explored in previous works. We develop a\nnovel meta-learner of this type for prototype-based classification, in which a\nprototype is generated for each class, such that the nearest neighbor search\namong the prototypes produces an accurate classification. The meta-learner,\ncalled \"Gated Propagation Network (GPN)\", learns to propagate messages between\nprototypes of different classes on the graph, so that learning the prototype of\neach class benefits from the data of other related classes. In GPN, an\nattention mechanism aggregates messages from neighboring classes of each class,\nwith a gate choosing between the aggregated message and the message from the\nclass itself. We train GPN on a sequence of tasks from many-shot to few shot\ngenerated by subgraph sampling. During training, it is able to reuse and update\npreviously achieved prototypes from the memory in a life-long learning cycle.\nIn experiments, under different training-test discrepancy and test task\ngeneration settings, GPN outperforms recent meta-learning methods on two\nbenchmark datasets. The code of GPN and dataset generation is available at\nhttps://github.com/liulu112601/Gated-Propagation-Net.\n",
+      "similarity": 0.03458682606920795,
+      "distance": 27.912742614746094,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_43681",
+      "title": "Learning from the Past: Continual Meta-Learning via Bayesian Graph\n  Modeling",
+      "abstract": "  Meta-learning for few-shot learning allows a machine to leverage previously\nacquired knowledge as a prior, thus improving the performance on novel tasks\nwith only small amounts of data. However, most mainstream models suffer from\ncatastrophic forgetting and insufficient robustness issues, thereby failing to\nfully retain or exploit long-term knowledge while being prone to cause severe\nerror accumulation. In this paper, we propose a novel Continual Meta-Learning\napproach with Bayesian Graph Neural Networks (CML-BGNN) that mathematically\nformulates meta-learning as continual learning of a sequence of tasks. With\neach task forming as a graph, the intra- and inter-task correlations can be\nwell preserved via message-passing and history transition. To remedy\ntopological uncertainty from graph initialization, we utilize Bayes by Backprop\nstrategy that approximates the posterior distribution of task-specific\nparameters with amortized inference networks, which are seamlessly integrated\ninto the end-to-end edge learning. Extensive experiments conducted on the\nminiImageNet and tieredImageNet datasets demonstrate the effectiveness and\nefficiency of the proposed method, improving the performance by 42.8% compared\nwith state-of-the-art on the miniImageNet 5-way 1-shot classification task.\n",
+      "similarity": 0.03457371832134458,
+      "distance": 27.923704147338867,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_16109",
+      "title": "Few-Shot Learning with Graph Neural Networks",
+      "abstract": "  We propose to study the problem of few-shot learning with the prism of\ninference on a partially observed graphical model, constructed from a\ncollection of input images whose label can be either observed or not. By\nassimilating generic message-passing inference algorithms with their\nneural-network counterparts, we define a graph neural network architecture that\ngeneralizes several of the recently proposed few-shot learning models. Besides\nproviding improved numerical performance, our framework is easily extended to\nvariants of few-shot learning, such as semi-supervised or active learning,\ndemonstrating the ability of graph-based models to operate well on 'relational'\ntasks.\n",
+      "similarity": 0.034571178661518126,
+      "distance": 27.92582893371582,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_49638",
+      "title": "Few-shot acoustic event detection via meta-learning",
+      "abstract": "  We study few-shot acoustic event detection (AED) in this paper. Few-shot\nlearning enables detection of new events with very limited labeled data.\nCompared to other research areas like computer vision, few-shot learning for\naudio recognition has been under-studied. We formulate few-shot AED problem and\nexplore different ways of utilizing traditional supervised methods for this\nsetting as well as a variety of meta-learning approaches, which are\nconventionally used to solve few-shot classification problem. Compared to\nsupervised baselines, meta-learning models achieve superior performance, thus\nshowing its effectiveness on generalization to new audio events. Our analysis\nincluding impact of initialization and domain discrepancy further validate the\nadvantage of meta-learning approaches in few-shot AED.\n",
+      "similarity": 0.03448185826678231,
+      "distance": 28.000757217407227,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_77725",
+      "title": "Towards Few-Shot Fact-Checking via Perplexity",
+      "abstract": "  Few-shot learning has drawn researchers' attention to overcome the problem of\ndata scarcity. Recently, large pre-trained language models have shown great\nperformance in few-shot learning for various downstream tasks, such as question\nanswering and machine translation. Nevertheless, little exploration has been\nmade to achieve few-shot learning for the fact-checking task. However,\nfact-checking is an important problem, especially when the amount of\ninformation online is growing exponentially every day. In this paper, we\npropose a new way of utilizing the powerful transfer learning ability of a\nlanguage model via a perplexity score. The most notable strength of our\nmethodology lies in its capability in few-shot learning. With only two training\nsamples, our methodology can already outperform the Major Class baseline by\nmore than absolute 10% on the F1-Macro metric across multiple datasets. Through\nexperiments, we empirically verify the plausibility of the rather surprising\nusage of the perplexity score in the context of fact-checking and highlight the\nstrength of our few-shot methodology by comparing it to strong\nfine-tuning-based baseline models. Moreover, we construct and publicly release\ntwo new fact-checking datasets related to COVID-19.\n",
+      "similarity": 0.034470350579313046,
+      "distance": 28.010438919067383,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_30047",
+      "title": "Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few\n  Examples",
+      "abstract": "  Few-shot classification refers to learning a classifier for new classes given\nonly a few examples. While a plethora of models have emerged to tackle it, we\nfind the procedure and datasets that are used to assess their progress lacking.\nTo address this limitation, we propose Meta-Dataset: a new benchmark for\ntraining and evaluating models that is large-scale, consists of diverse\ndatasets, and presents more realistic tasks. We experiment with popular\nbaselines and meta-learners on Meta-Dataset, along with a competitive method\nthat we propose. We analyze performance as a function of various\ncharacteristics of test tasks and examine the models' ability to leverage\ndiverse training sources for improving their generalization. We also propose a\nnew set of baselines for quantifying the benefit of meta-learning in\nMeta-Dataset. Our extensive experimentation has uncovered important research\nchallenges and we hope to inspire work in these directions.\n",
+      "similarity": 0.03438858800098754,
+      "distance": 28.07941436767578,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_71555",
+      "title": "Variable-Shot Adaptation for Online Meta-Learning",
+      "abstract": "  Few-shot meta-learning methods consider the problem of learning new tasks\nfrom a small, fixed number of examples, by meta-learning across static data\nfrom a set of previous tasks. However, in many real world settings, it is more\nnatural to view the problem as one of minimizing the total amount of\nsupervision --- both the number of examples needed to learn a new task and the\namount of data needed for meta-learning. Such a formulation can be studied in a\nsequential learning setting, where tasks are presented in sequence. When\nstudying meta-learning in this online setting, a critical question arises: can\nmeta-learning improve over the sample complexity and regret of standard\nempirical risk minimization methods, when considering both meta-training and\nadaptation together? The answer is particularly non-obvious for meta-learning\nalgorithms with complex bi-level optimizations that may demand large amounts of\nmeta-training data. To answer this question, we extend previous meta-learning\nalgorithms to handle the variable-shot settings that naturally arise in\nsequential learning: from many-shot learning at the start, to zero-shot\nlearning towards the end. On sequential learning problems, we find that\nmeta-learning solves the full task set with fewer overall labels and achieves\ngreater cumulative performance, compared to standard supervised methods. These\nresults suggest that meta-learning is an important ingredient for building\nlearning systems that continuously learn and improve over a sequence of\nproblems.\n",
+      "similarity": 0.03437729575170041,
+      "distance": 28.088966369628906,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_9716",
+      "title": "Learning feed-forward one-shot learners",
+      "abstract": "  One-shot learning is usually tackled by using generative models or\ndiscriminative embeddings. Discriminative methods based on deep learning, which\nare very effective in other learning scenarios, are ill-suited for one-shot\nlearning as they need large amounts of training data. In this paper, we propose\na method to learn the parameters of a deep model in one shot. We construct the\nlearner as a second deep network, called a learnet, which predicts the\nparameters of a pupil network from a single exemplar. In this manner we obtain\nan efficient feed-forward one-shot learner, trained end-to-end by minimizing a\none-shot classification objective in a learning to learn formulation. In order\nto make the construction feasible, we propose a number of factorizations of the\nparameters of the pupil network. We demonstrate encouraging results by learning\ncharacters from single exemplars in Omniglot, and by tracking visual objects\nfrom a single initial exemplar in the Visual Object Tracking benchmark.\n",
+      "similarity": 0.03431088546426609,
+      "distance": 28.1452693939209,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_72660",
+      "title": "Few-shot Image Classification: Just Use a Library of Pre-trained Feature\n  Extractors and a Simple Classifier",
+      "abstract": "  Recent papers have suggested that transfer learning can outperform\nsophisticated meta-learning methods for few-shot image classification. We take\nthis hypothesis to its logical conclusion, and suggest the use of an ensemble\nof high-quality, pre-trained feature extractors for few-shot image\nclassification. We show experimentally that a library of pre-trained feature\nextractors combined with a simple feed-forward network learned with an\nL2-regularizer can be an excellent option for solving cross-domain few-shot\nimage classification. Our experimental results suggest that this simpler\nsample-efficient approach far outperforms several well-established\nmeta-learning algorithms on a variety of few-shot tasks.\n",
+      "similarity": 0.03415723895304331,
+      "distance": 28.276371002197266,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_108951",
+      "title": "Revisiting the Updates of a Pre-trained Model for Few-shot Learning",
+      "abstract": "  Most of the recent few-shot learning algorithms are based on transfer\nlearning, where a model is pre-trained using a large amount of source data, and\nthe pre-trained model is updated using a small amount of target data afterward.\nIn transfer-based few-shot learning, sophisticated pre-training methods have\nbeen widely studied for universal and improved representation. However, there\nis little study on updating pre-trained models for few-shot learning. In this\npaper, we compare the two popular updating methods, fine-tuning (i.e., updating\nthe entire network) and linear probing (i.e., updating only the linear\nclassifier), considering the distribution shift between the source and target\ndata. We find that fine-tuning is better than linear probing as the number of\nsamples increases, regardless of distribution shift. Next, we investigate the\neffectiveness and ineffectiveness of data augmentation when pre-trained models\nare fine-tuned. Our fundamental analyses demonstrate that careful\nconsiderations of the details about updating pre-trained models are required\nfor better few-shot performance.\n",
+      "similarity": 0.03413767166244044,
+      "distance": 28.29315185546875,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_116709",
+      "title": "Revisiting the Updates of a Pre-trained Model for Few-shot Learning",
+      "abstract": "Most of the recent few-shot learning algorithms are based on transfer\nlearning, where a model is pre-trained using a large amount of source data, and\nthe pre-trained model is updated using a small amount of target data afterward.\nIn transfer-based few-shot learning, sophisticated pre-training methods have\nbeen widely studied for universal and improved representation. However, there\nis little study on updating pre-trained models for few-shot learning. In this\npaper, we compare the two popular updating methods, fine-tuning (i.e., updating\nthe entire network) and linear probing (i.e., updating only the linear\nclassifier), considering the distribution shift between the source and target\ndata. We find that fine-tuning is better than linear probing as the number of\nsamples increases, regardless of distribution shift. Next, we investigate the\neffectiveness and ineffectiveness of data augmentation when pre-trained models\nare fine-tuned. Our fundamental analyses demonstrate that careful\nconsiderations of the details about updating pre-trained models are required\nfor better few-shot performance.",
+      "similarity": 0.03413767166244044,
+      "distance": 28.29315185546875,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_60647",
+      "title": "Layer-Wise Adaptive Updating for Few-Shot Image Classification",
+      "abstract": "  Few-shot image classification (FSIC), which requires a model to recognize new\ncategories via learning from few images of these categories, has attracted lots\nof attention. Recently, meta-learning based methods have been shown as a\npromising direction for FSIC. Commonly, they train a meta-learner\n(meta-learning model) to learn easy fine-tuning weight, and when solving an\nFSIC task, the meta-learner efficiently fine-tunes itself to a task-specific\nmodel by updating itself on few images of the task. In this paper, we propose a\nnovel meta-learning based layer-wise adaptive updating (LWAU) method for FSIC.\nLWAU is inspired by an interesting finding that compared with common deep\nmodels, the meta-learner pays much more attention to update its top layer when\nlearning from few images. According to this finding, we assume that the\nmeta-learner may greatly prefer updating its top layer to updating its bottom\nlayers for better FSIC performance. Therefore, in LWAU, the meta-learner is\ntrained to learn not only the easy fine-tuning model but also its favorite\nlayer-wise adaptive updating rule to improve its learning efficiency. Extensive\nexperiments show that with the layer-wise adaptive updating rule, the proposed\nLWAU: 1) outperforms existing few-shot classification methods with a clear\nmargin; 2) learns from few images more efficiently by at least 5 times than\nexisting meta-learners when solving FSIC.\n",
+      "similarity": 0.03401363015678677,
+      "distance": 28.399978637695312,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_82277",
+      "title": "Ensemble Making Few-Shot Learning Stronger",
+      "abstract": "  Few-shot learning has been proposed and rapidly emerging as a viable means\nfor completing various tasks. Many few-shot models have been widely used for\nrelation learning tasks. However, each of these models has a shortage of\ncapturing a certain aspect of semantic features, for example, CNN on long-range\ndependencies part, Transformer on local features. It is difficult for a single\nmodel to adapt to various relation learning, which results in the high variance\nproblem. Ensemble strategy could be competitive on improving the accuracy of\nfew-shot relation extraction and mitigating high variance risks. This paper\nexplores an ensemble approach to reduce the variance and introduces fine-tuning\nand feature attention strategies to calibrate relation-level features. Results\non several few-shot relation learning tasks show that our model significantly\noutperforms the previous state-of-the-art models.\n",
+      "similarity": 0.03398639748063175,
+      "distance": 28.42353630065918,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_31714",
+      "title": "Few-Shot Learning with Localization in Realistic Settings",
+      "abstract": "  Traditional recognition methods typically require large,\nartificially-balanced training classes, while few-shot learning methods are\ntested on artificially small ones. In contrast to both extremes, real world\nrecognition problems exhibit heavy-tailed class distributions, with cluttered\nscenes and a mix of coarse and fine-grained class distinctions. We show that\nprior methods designed for few-shot learning do not work out of the box in\nthese challenging conditions, based on a new \"meta-iNat\" benchmark. We\nintroduce three parameter-free improvements: (a) better training procedures\nbased on adapting cross-validation to meta-learning, (b) novel architectures\nthat localize objects using limited bounding box annotations before\nclassification, and (c) simple parameter-free expansions of the feature space\nbased on bilinear pooling. Together, these improvements double the accuracy of\nstate-of-the-art models on meta-iNat while generalizing to prior benchmarks,\ncomplex neural architectures, and settings with substantial domain shift.\n",
+      "similarity": 0.03396284911748014,
+      "distance": 28.443937301635742,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_34924",
+      "title": "Few-Shot Learning with Per-Sample Rich Supervision",
+      "abstract": "  Learning with few samples is a major challenge for parameter-rich models like\ndeep networks. In contrast, people learn complex new concepts even from very\nfew examples, suggesting that the sample complexity of learning can often be\nreduced. Many approaches to few-shot learning build on transferring a\nrepresentation from well-sampled classes, or using meta learning to favor\narchitectures that can learn with few samples. Unfortunately, such approaches\noften struggle when learning in an online way or with non-stationary data\nstreams. Here we describe a new approach to learn with fewer samples, by using\nadditional information that is provided per sample. Specifically, we show how\nthe sample complexity can be reduced by providing semantic information about\nthe relevance of features per sample, like information about the presence of\nobjects in a scene or confidence of detecting attributes in an image. We\nprovide an improved generalization error bound for this case. We cast the\nproblem of using per-sample feature relevance by using a new ellipsoid-margin\nloss, and develop an online algorithm that minimizes this loss effectively.\nEmpirical evaluation on two machine vision benchmarks for scene classification\nand fine-grain bird classification demonstrate the benefits of this approach\nfor few-shot learning.\n",
+      "similarity": 0.03390402864480692,
+      "distance": 28.495019912719727,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_35244",
+      "title": "Learning to Forget for Meta-Learning",
+      "abstract": "  Few-shot learning is a challenging problem where the goal is to achieve\ngeneralization from only few examples. Model-agnostic meta-learning (MAML)\ntackles the problem by formulating prior knowledge as a common initialization\nacross tasks, which is then used to quickly adapt to unseen tasks. However,\nforcibly sharing an initialization can lead to conflicts among tasks and the\ncompromised (undesired by tasks) location on optimization landscape, thereby\nhindering the task adaptation. Further, we observe that the degree of conflict\ndiffers among not only tasks but also layers of a neural network. Thus, we\npropose task-and-layer-wise attenuation on the compromised initialization to\nreduce its influence. As the attenuation dynamically controls (or selectively\nforgets) the influence of prior knowledge for a given task and each layer, we\nname our method as L2F (Learn to Forget). The experimental results demonstrate\nthat the proposed method provides faster adaptation and greatly improves the\nperformance. Furthermore, L2F can be easily applied and improve other\nstate-of-the-art MAML-based frameworks, illustrating its simplicity and\ngeneralizability.\n",
+      "similarity": 0.03376983926850394,
+      "distance": 28.61222267150879,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_116684",
+      "title": "A Comprehensive Survey of Few-shot Learning: Evolution, Applications, Challenges, and Opportunities",
+      "abstract": "Few-shot learning (FSL) has emerged as an effective learning method and shows\ngreat potential. Despite the recent creative works in tackling FSL tasks,\nlearning valid information rapidly from just a few or even zero samples still\nremains a serious challenge. In this context, we extensively investigated 200+\nlatest papers on FSL published in the past three years, aiming to present a\ntimely and comprehensive overview of the most recent advances in FSL along with\nimpartial comparisons of the strengths and weaknesses of the existing works.\nFor the sake of avoiding conceptual confusion, we first elaborate and compare a\nset of similar concepts including few-shot learning, transfer learning, and\nmeta-learning. Furthermore, we propose a novel taxonomy to classify the\nexisting work according to the level of abstraction of knowledge in accordance\nwith the challenges of FSL. To enrich this survey, in each subsection we\nprovide in-depth analysis and insightful discussion about recent advances on\nthese topics. Moreover, taking computer vision as an example, we highlight the\nimportant application of FSL, covering various research hotspots. Finally, we\nconclude the survey with unique insights into the technology evolution trends\ntogether with potential future research opportunities in the hope of providing\nguidance to follow-up research.",
+      "similarity": 0.03376688133139491,
+      "distance": 28.614816665649414,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_108749",
+      "title": "A Comprehensive Survey of Few-shot Learning: Evolution, Applications,\n  Challenges, and Opportunities",
+      "abstract": "  Few-shot learning (FSL) has emerged as an effective learning method and shows\ngreat potential. Despite the recent creative works in tackling FSL tasks,\nlearning valid information rapidly from just a few or even zero samples still\nremains a serious challenge. In this context, we extensively investigated 200+\nlatest papers on FSL published in the past three years, aiming to present a\ntimely and comprehensive overview of the most recent advances in FSL along with\nimpartial comparisons of the strengths and weaknesses of the existing works.\nFor the sake of avoiding conceptual confusion, we first elaborate and compare a\nset of similar concepts including few-shot learning, transfer learning, and\nmeta-learning. Furthermore, we propose a novel taxonomy to classify the\nexisting work according to the level of abstraction of knowledge in accordance\nwith the challenges of FSL. To enrich this survey, in each subsection we\nprovide in-depth analysis and insightful discussion about recent advances on\nthese topics. Moreover, taking computer vision as an example, we highlight the\nimportant application of FSL, covering various research hotspots. Finally, we\nconclude the survey with unique insights into the technology evolution trends\ntogether with potential future research opportunities in the hope of providing\nguidance to follow-up research.\n",
+      "similarity": 0.03376688133139491,
+      "distance": 28.614816665649414,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_53601",
+      "title": "A Comprehensive Overview and Survey of Recent Advances in Meta-Learning",
+      "abstract": "  This article reviews meta-learning also known as learning-to-learn which\nseeks rapid and accurate model adaptation to unseen tasks with applications in\nhighly automated AI, few-shot learning, natural language processing and\nrobotics. Unlike deep learning, meta-learning can be applied to few-shot\nhigh-dimensional datasets and considers further improving model generalization\nto unseen tasks. Deep learning is focused upon in-sample prediction and\nmeta-learning concerns model adaptation for out-of-sample prediction.\nMeta-learning can continually perform self-improvement to achieve highly\nautonomous AI. Meta-learning may serve as an additional generalization block\ncomplementary for original deep learning model. Meta-learning seeks adaptation\nof machine learning models to unseen tasks which are vastly different from\ntrained tasks. Meta-learning with coevolution between agent and environment\nprovides solutions for complex tasks unsolvable by training from scratch.\nMeta-learning methodology covers a wide range of great minds and thoughts. We\nbriefly introduce meta-learning methodologies in the following categories:\nblack-box meta-learning, metric-based meta-learning, layered meta-learning and\nBayesian meta-learning framework. Recent applications concentrate upon the\nintegration of meta-learning with other machine learning framework to provide\nfeasible integrated problem solutions. We briefly present recent meta-learning\nadvances and discuss potential future research directions.\n",
+      "similarity": 0.03373089911148604,
+      "distance": 28.646408081054688,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_101203",
+      "title": "Understanding Cross-Domain Few-Shot Learning: An Experimental Study",
+      "abstract": "  Cross-domain few-shot learning has drawn increasing attention for handling\nlarge differences between the source and target domains--an important concern\nin real-world scenarios. To overcome these large differences, recent works have\nconsidered exploiting small-scale unlabeled data from the target domain during\nthe pre-training stage. This data enables self-supervised pre-training on the\ntarget domain, in addition to supervised pre-training on the source domain. In\nthis paper, we empirically investigate scenarios under which it is advantageous\nto use each pre-training scheme, based on domain similarity and few-shot\ndifficulty: performance gain of self-supervised pre-training over supervised\npre-training increases when domain similarity is smaller or few-shot difficulty\nis lower. We further design two pre-training schemes, mixed-supervised and\ntwo-stage learning, that improve performance. In this light, we present seven\nfindings for CD-FSL which are supported by extensive experiments and analyses\non three source and eight target benchmark datasets with varying levels of\ndomain similarity and few-shot difficulty. Our code is available at\nhttps://anonymous.4open.science/r/understandingCDFSL.\n",
+      "similarity": 0.03368596356075788,
+      "distance": 28.685955047607422,
+      "rank": 100
+    }
+  ]
+}

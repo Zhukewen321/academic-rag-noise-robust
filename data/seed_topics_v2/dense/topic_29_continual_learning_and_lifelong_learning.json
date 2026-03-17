@@ -1,0 +1,806 @@
+{
+  "topic": "continual learning and lifelong learning",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_61632",
+      "title": "Bilevel Continual Learning",
+      "abstract": "  Continual learning aims to learn continuously from a stream of tasks and data\nin an online-learning fashion, being capable of exploiting what was learned\npreviously to improve current and future tasks while still being able to\nperform well on the previous tasks. One common limitation of many existing\ncontinual learning methods is that they often train a model directly on all\navailable training data without validation due to the nature of continual\nlearning, thus suffering poor generalization at test time. In this work, we\npresent a novel framework of continual learning named \"Bilevel Continual\nLearning\" (BCL) by unifying a {\\it bilevel optimization} objective and a {\\it\ndual memory management} strategy comprising both episodic memory and\ngeneralization memory to achieve effective knowledge transfer to future tasks\nand alleviate catastrophic forgetting on old tasks simultaneously. Our\nextensive experiments on continual learning benchmarks demonstrate the efficacy\nof the proposed BCL compared to many state-of-the-art methods. Our\nimplementation is available at\nhttps://github.com/phquang/bilevel-continual-learning.\n",
+      "similarity": 0.03632367455736826,
+      "distance": 26.530254364013672,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_107354",
+      "title": "Memory Bounds for Continual Learning",
+      "abstract": "  Continual learning, or lifelong learning, is a formidable current challenge\nto machine learning. It requires the learner to solve a sequence of $k$\ndifferent learning tasks, one after the other, while retaining its aptitude for\nearlier tasks; the continual learner should scale better than the obvious\nsolution of developing and maintaining a separate learner for each of the $k$\ntasks. We embark on a complexity-theoretic study of continual learning in the\nPAC framework. We make novel uses of communication complexity to establish that\nany continual learner, even an improper one, needs memory that grows linearly\nwith $k$, strongly suggesting that the problem is intractable. When\nlogarithmically many passes over the learning tasks are allowed, we provide an\nalgorithm based on multiplicative weights update whose memory requirement\nscales well; we also establish that improper learning is necessary for such\nperformance. We conjecture that these results may lead to new promising\napproaches to continual learning.\n",
+      "similarity": 0.03610770300372965,
+      "distance": 26.694921493530273,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_45521",
+      "title": "Bayesian Structure Adaptation for Continual Learning",
+      "abstract": "  Continual Learning is a learning paradigm where learning systems are trained\nwith sequential or streaming tasks. Two notable directions among the recent\nadvances in continual learning with neural networks are ($i$) variational Bayes\nbased regularization by learning priors from previous tasks, and, ($ii$)\nlearning the structure of deep networks to adapt to new tasks. So far, these\ntwo approaches have been orthogonal. We present a novel Bayesian approach to\ncontinual learning based on learning the structure of deep neural networks,\naddressing the shortcomings of both these approaches. The proposed model learns\nthe deep structure for each task by learning which weights to be used, and\nsupports inter-task transfer through the overlapping of different sparse\nsubsets of weights learned by different tasks. Experimental results on\nsupervised and unsupervised benchmarks shows that our model performs comparably\nor better than recent advances in continual learning setting.\n",
+      "similarity": 0.03363683956598951,
+      "distance": 28.72930908203125,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_13596",
+      "title": "Lifelong Generative Modeling",
+      "abstract": "  Lifelong learning is the problem of learning multiple consecutive tasks in a\nsequential manner, where knowledge gained from previous tasks is retained and\nused to aid future learning over the lifetime of the learner. It is essential\ntowards the development of intelligent machines that can adapt to their\nsurroundings. In this work we focus on a lifelong learning approach to\nunsupervised generative modeling, where we continuously incorporate newly\nobserved distributions into a learned model. We do so through a student-teacher\nVariational Autoencoder architecture which allows us to learn and preserve all\nthe distributions seen so far, without the need to retain the past data nor the\npast models. Through the introduction of a novel cross-model regularizer,\ninspired by a Bayesian update rule, the student model leverages the information\nlearned by the teacher, which acts as a probabilistic knowledge store. The\nregularizer reduces the effect of catastrophic interference that appears when\nwe learn over sequences of distributions. We validate our model's performance\non sequential variants of MNIST, FashionMNIST, PermutedMNIST, SVHN and Celeb-A\nand demonstrate that our model mitigates the effects of catastrophic\ninterference faced by neural networks in sequential learning scenarios.\n",
+      "similarity": 0.03331003547031346,
+      "distance": 29.02098274230957,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_30503",
+      "title": "Regularize, Expand and Compress: Multi-task based Lifelong Learning via\n  NonExpansive AutoML",
+      "abstract": "  Lifelong learning, the problem of continual learning where tasks arrive in\nsequence, has been lately attracting more attention in the computer vision\ncommunity. The aim of lifelong learning is to develop a system that can learn\nnew tasks while maintaining the performance on the previously learned tasks.\nHowever, there are two obstacles for lifelong learning of deep neural networks:\ncatastrophic forgetting and capacity limitation. To solve the above issues,\ninspired by the recent breakthroughs in automatically learning good neural\nnetwork architectures, we develop a Multi-task based lifelong learning via\nnonexpansive AutoML framework termed Regularize, Expand and Compress (REC). REC\nis composed of three stages: 1) continually learns the sequential tasks without\nthe learned tasks' data via a newly proposed multi-task weight consolidation\n(MWC) algorithm; 2) expands the network to help the lifelong learning with\npotentially improved model capability and performance by network-transformation\nbased AutoML; 3) compresses the expanded model after learning every new task to\nmaintain model efficiency and performance. The proposed MWC and REC algorithms\nachieve superior performance over other lifelong learning algorithms on four\ndifferent datasets.\n",
+      "similarity": 0.03324198499834705,
+      "distance": 29.082439422607422,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_94952",
+      "title": "A Meta-Learned Neuron model for Continual Learning",
+      "abstract": "  Continual learning is the ability to acquire new knowledge without forgetting\nthe previously learned one, assuming no further access to past training data.\nNeural network approximators trained with gradient descent are known to fail in\nthis setting as they must learn from a stream of data-points sampled from a\nstationary distribution to converge. In this work, we replace the standard\nneuron by a meta-learned neuron model whom inference and update rules are\noptimized to minimize catastrophic interference. Our approach can memorize\ndataset-length sequences of training samples, and its learning capabilities\ngeneralize to any domain. Unlike previous continual learning methods, our\nmethod does not make any assumption about how tasks are constructed, delivered\nand how they relate to each other: it simply absorbs and retains training\nsamples one by one, whether the stream of input data is time-correlated or not.\n",
+      "similarity": 0.03287265420373938,
+      "distance": 29.420421600341797,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_89178",
+      "title": "Adaptive Explainable Continual Learning Framework for Regression\n  Problems with Focus on Power Forecasts",
+      "abstract": "  Compared with traditional deep learning techniques, continual learning\nenables deep neural networks to learn continually and adaptively. Deep neural\nnetworks have to learn new tasks and overcome forgetting the knowledge obtained\nfrom the old tasks as the amount of data keeps increasing in applications. In\nthis article, two continual learning scenarios will be proposed to describe the\npotential challenges in this context. Besides, based on our previous work\nregarding the CLeaR framework, which is short for continual learning for\nregression tasks, the work will be further developed to enable models to extend\nthemselves and learn data successively. Research topics are related but not\nlimited to developing continual deep learning algorithms, strategies for\nnon-stationarity detection in data streams, explainable and visualizable\nartificial intelligence, etc. Moreover, the framework- and algorithm-related\nhyperparameters should be dynamically updated in applications. Forecasting\nexperiments will be conducted based on power generation and consumption data\ncollected from real-world applications. A series of comprehensive evaluation\nmetrics and visualization tools can help analyze the experimental results. The\nproposed framework is expected to be generally applied to other constantly\nchanging scenarios.\n",
+      "similarity": 0.03282574458794828,
+      "distance": 29.46389389038086,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_41747",
+      "title": "Compacting, Picking and Growing for Unforgetting Continual Learning",
+      "abstract": "  Continual lifelong learning is essential to many applications. In this paper,\nwe propose a simple but effective approach to continual deep learning. Our\napproach leverages the principles of deep model compression, critical weights\nselection, and progressive networks expansion. By enforcing their integration\nin an iterative manner, we introduce an incremental learning method that is\nscalable to the number of sequential tasks in a continual learning process. Our\napproach is easy to implement and owns several favorable characteristics.\nFirst, it can avoid forgetting (i.e., learn new tasks while remembering all\nprevious tasks). Second, it allows model expansion but can maintain the model\ncompactness when handling sequential tasks. Besides, through our compaction and\nselection/expansion mechanism, we show that the knowledge accumulated through\nlearning previous tasks is helpful to build a better model for the new tasks\ncompared to training the models independently with tasks. Experimental results\nshow that our approach can incrementally learn a deep model tackling multiple\ntasks without forgetting, while the model compactness is maintained with the\nperformance more satisfiable than individual task training.\n",
+      "similarity": 0.03264543272284209,
+      "distance": 29.632156372070312,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_87596",
+      "title": "Continual Learning with Neuron Activation Importance",
+      "abstract": "  Continual learning is a concept of online learning with multiple sequential\ntasks. One of the critical barriers of continual learning is that a network\nshould learn a new task keeping the knowledge of old tasks without access to\nany data of the old tasks. In this paper, we propose a neuron activation\nimportance-based regularization method for stable continual learning regardless\nof the order of tasks. We conduct comprehensive experiments on existing\nbenchmark data sets to evaluate not just the stability and plasticity of our\nmethod with improved classification accuracy also the robustness of the\nperformance along the changes of task order.\n",
+      "similarity": 0.03200184776293846,
+      "distance": 30.24819564819336,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_105908",
+      "title": "A Closer Look at Rehearsal-Free Continual Learning",
+      "abstract": "  Continual learning describes a setting where machine learning models learn\nnovel concepts from continuously shifting training data, while simultaneously\navoiding degradation of knowledge on previously seen classes (a phenomenon\nknown as the catastrophic forgetting problem) which may disappear from the\ntraining data for extended periods of time. Current approaches for continual\nlearning of a single expanding task (aka class-incremental continual learning)\nrequire extensive rehearsal of previously seen data to avoid this degradation\nof knowledge. Unfortunately, rehearsal comes at a sharp cost to memory and\ncomputation, and it may also violate data-privacy. Instead, we explore\ncombining knowledge distillation and parameter regularization in new ways to\nachieve strong continual learning performance without rehearsal. Specifically,\nwe take a deep dive into common continual learning techniques: prediction\ndistillation, feature distillation, L2 parameter regularization, and EWC\nparameter regularization. We first disprove the common assumption that\nparameter regularization techniques fail for rehearsal-free continual learning\nof a single, expanding task. Next, we explore how to leverage knowledge from a\npre-trained model in rehearsal-free continual learning and find that vanilla L2\nparameter regularization outperforms EWC parameter regularization and feature\ndistillation. We then highlight the impact of the rehearsal-free continual\nlearning settings with a classifier expansion benchmark, showing that a\nstrategy based on our findings combined with a positive/negative label\nbalancing heuristic can close the performance gap between the upper bound and\nthe existing strategies by up to roughly 50%. Finally, we show that a simple\nmethod consisting of pre-training, L2 regularization, and prediction\ndistillation can even outperform rehearsal-based methods on the common\nCIFAR-100 benchmark.\n",
+      "similarity": 0.03183523362392529,
+      "distance": 30.4117374420166,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_82334",
+      "title": "Continual Learning for Real-World Autonomous Systems: Algorithms,\n  Challenges and Frameworks",
+      "abstract": "  Continual learning is essential for all real-world applications, as frozen\npre-trained models cannot effectively deal with non-stationary data\ndistributions. The purpose of this study is to review the state-of-the-art\nmethods that allow continuous learning of computational models over time. We\nprimarily focus on the learning algorithms that perform continuous learning in\nan online fashion from considerably large (or infinite) sequential data and\nrequire substantially low computational and memory resources. We critically\nanalyze the key challenges associated with continual learning for autonomous\nreal-world systems and compare current methods in terms of computations,\nmemory, and network/model complexity. We also briefly describe the\nimplementations of continuous learning algorithms under three main autonomous\nsystems, i.e., self-driving vehicles, unmanned aerial vehicles, and urban\nrobots. The learning methods of these autonomous systems and their strengths\nand limitations are extensively explored in this article.\n",
+      "similarity": 0.03165761508663897,
+      "distance": 30.587976455688477,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_88956",
+      "title": "Online Continual Learning with Natural Distribution Shifts: An Empirical\n  Study with Visual Data",
+      "abstract": "  Continual learning is the problem of learning and retaining knowledge through\ntime over multiple tasks and environments. Research has primarily focused on\nthe incremental classification setting, where new tasks/classes are added at\ndiscrete time intervals. Such an \"offline\" setting does not evaluate the\nability of agents to learn effectively and efficiently, since an agent can\nperform multiple learning epochs without any time limitation when a task is\nadded. We argue that \"online\" continual learning, where data is a single\ncontinuous stream without task boundaries, enables evaluating both information\nretention and online learning efficacy. In online continual learning, each\nincoming small batch of data is first used for testing and then added to the\ntraining set, making the problem truly online. Trained models are later\nevaluated on historical data to assess information retention. We introduce a\nnew benchmark for online continual visual learning that exhibits large scale\nand natural distribution shifts. Through a large-scale analysis, we identify\ncritical and previously unobserved phenomena of gradient-based optimization in\ncontinual learning, and propose effective strategies for improving\ngradient-based online continual learning with real data. The source code and\ndataset are available in: https://github.com/IntelLabs/continuallearning.\n",
+      "similarity": 0.031620408422233966,
+      "distance": 30.625144958496094,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_24745",
+      "title": "Continual Classification Learning Using Generative Models",
+      "abstract": "  Continual learning is the ability to sequentially learn over time by\naccommodating knowledge while retaining previously learned experiences. Neural\nnetworks can learn multiple tasks when trained on them jointly, but cannot\nmaintain performance on previously learned tasks when tasks are presented one\nat a time. This problem is called catastrophic forgetting. In this work, we\npropose a classification model that learns continuously from sequentially\nobserved tasks, while preventing catastrophic forgetting. We build on the\nlifelong generative capabilities of [10] and extend it to the classification\nsetting by deriving a new variational bound on the joint log likelihood, $\\log\np(x; y)$.\n",
+      "similarity": 0.03146964883077645,
+      "distance": 30.776649475097656,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_64035",
+      "title": "Meta-Learning with Sparse Experience Replay for Lifelong Language\n  Learning",
+      "abstract": "  Lifelong learning requires models that can continuously learn from sequential\nstreams of data without suffering catastrophic forgetting due to shifts in data\ndistributions. Deep learning models have thrived in the non-sequential learning\nparadigm; however, when used to learn a sequence of tasks, they fail to retain\npast knowledge and learn incrementally. We propose a novel approach to lifelong\nlearning of language tasks based on meta-learning with sparse experience replay\nthat directly optimizes to prevent forgetting. We show that under the realistic\nsetting of performing a single pass on a stream of tasks and without any task\nidentifiers, our method obtains state-of-the-art results on lifelong text\nclassification and relation extraction. We analyze the effectiveness of our\napproach and further demonstrate its low computational and space complexity.\n",
+      "similarity": 0.031169362365953218,
+      "distance": 31.082786560058594,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_26217",
+      "title": "Experience Replay for Continual Learning",
+      "abstract": "  Continual learning is the problem of learning new tasks or knowledge while\nprotecting old knowledge and ideally generalizing from old experience to learn\nnew tasks faster. Neural networks trained by stochastic gradient descent often\ndegrade on old tasks when trained successively on new tasks with different data\ndistributions. This phenomenon, referred to as catastrophic forgetting, is\nconsidered a major hurdle to learning with non-stationary data or sequences of\nnew tasks, and prevents networks from continually accumulating knowledge and\nskills. We examine this issue in the context of reinforcement learning, in a\nsetting where an agent is exposed to tasks in a sequence. Unlike most other\nwork, we do not provide an explicit indication to the model of task boundaries,\nwhich is the most general circumstance for a learning agent exposed to\ncontinuous experience. While various methods to counteract catastrophic\nforgetting have recently been proposed, we explore a straightforward, general,\nand seemingly overlooked solution - that of using experience replay buffers for\nall past events - with a mixture of on- and off-policy learning, leveraging\nbehavioral cloning. We show that this strategy can still learn new tasks\nquickly yet can substantially reduce catastrophic forgetting in both Atari and\nDMLab domains, even matching the performance of methods that require task\nidentities. When buffer storage is constrained, we confirm that a simple\nmechanism for randomly discarding data allows a limited size buffer to perform\nalmost as well as an unbounded one.\n",
+      "similarity": 0.03092594808958148,
+      "distance": 31.33530616760254,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_49710",
+      "title": "Learning to Continually Learn",
+      "abstract": "  Continual lifelong learning requires an agent or model to learn many\nsequentially ordered tasks, building on previous knowledge without\ncatastrophically forgetting it. Much work has gone towards preventing the\ndefault tendency of machine learning models to catastrophically forget, yet\nvirtually all such work involves manually-designed solutions to the problem. We\ninstead advocate meta-learning a solution to catastrophic forgetting, allowing\nAI to learn to continually learn. Inspired by neuromodulatory processes in the\nbrain, we propose A Neuromodulated Meta-Learning Algorithm (ANML). It\ndifferentiates through a sequential learning process to meta-learn an\nactivation-gating function that enables context-dependent selective activation\nwithin a deep neural network. Specifically, a neuromodulatory (NM) neural\nnetwork gates the forward pass of another (otherwise normal) neural network\ncalled the prediction learning network (PLN). The NM network also thus\nindirectly controls selective plasticity (i.e. the backward pass of) the PLN.\nANML enables continual learning without catastrophic forgetting at scale: it\nproduces state-of-the-art continual learning performance, sequentially learning\nas many as 600 classes (over 9,000 SGD updates).\n",
+      "similarity": 0.03091505224250409,
+      "distance": 31.346702575683594,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_91983",
+      "title": "Hypernetworks for Continual Semi-Supervised Learning",
+      "abstract": "  Learning from data sequentially arriving, possibly in a non i.i.d. way, with\nchanging task distribution over time is called continual learning. Much of the\nwork thus far in continual learning focuses on supervised learning and some\nrecent works on unsupervised learning. In many domains, each task contains a\nmix of labelled (typically very few) and unlabelled (typically plenty) training\nexamples, which necessitates a semi-supervised learning approach. To address\nthis in a continual learning setting, we propose a framework for\nsemi-supervised continual learning called Meta-Consolidation for Continual\nSemi-Supervised Learning (MCSSL). Our framework has a hypernetwork that learns\nthe meta-distribution that generates the weights of a semi-supervised auxiliary\nclassifier generative adversarial network $(\\textit{Semi-ACGAN})$ as the base\nnetwork. We consolidate the knowledge of sequential tasks in the hypernetwork,\nand the base network learns the semi-supervised learning task. Further, we\npresent $\\textit{Semi-Split CIFAR-10}$, a new benchmark for continual\nsemi-supervised learning, obtained by modifying the $\\textit{Split CIFAR-10}$\ndataset, in which the tasks with labelled and unlabelled data arrive\nsequentially. Our proposed model yields significant improvements in the\ncontinual semi-supervised learning setting. We compare the performance of\nseveral existing continual learning approaches on the proposed continual\nsemi-supervised learning benchmark of the Semi-Split CIFAR-10 dataset.\n",
+      "similarity": 0.030885485274626437,
+      "distance": 31.377668380737305,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_24816",
+      "title": "Accumulating Knowledge for Lifelong Online Learning",
+      "abstract": "  Lifelong learning can be viewed as a continuous transfer learning procedure\nover consecutive tasks, where learning a given task depends on accumulated\nknowledge --- the so-called knowledge base. Most published work on lifelong\nlearning makes a batch processing of each task, implying that a data collection\nstep is required beforehand. We are proposing a new framework, lifelong online\nlearning, in which the learning procedure for each task is interactive. This is\ndone through a computationally efficient algorithm where the predicted result\nfor a given task is made by combining two intermediate predictions: by using\nonly the information from the current task and by relying on the accumulated\nknowledge. In this work, two challenges are tackled: making no assumption on\nthe task generation distribution, and processing with a possibly unknown number\nof instances for each task. We are providing a theoretical analysis of this\nalgorithm, with a cumulative error upper bound for each task. We find that\nunder some mild conditions, the algorithm can still benefit from a small\ncumulative error even when facing few interactions. Moreover, we provide\nexperimental results on both synthetic and real datasets that validate the\ncorrect behavior and practical usefulness of the proposed algorithm.\n",
+      "similarity": 0.030705350788989793,
+      "distance": 31.56761360168457,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_36365",
+      "title": "Rethinking Continual Learning for Autonomous Agents and Robots",
+      "abstract": "  Continual learning refers to the ability of a biological or artificial system\nto seamlessly learn from continuous streams of information while preventing\ncatastrophic forgetting, i.e., a condition in which new incoming information\nstrongly interferes with previously learned representations. Since it is\nunrealistic to provide artificial agents with all the necessary prior knowledge\nto effectively operate in real-world conditions, they must exhibit a rich set\nof learning capabilities enabling them to interact in complex environments with\nthe aim to process and make sense of continuous streams of (often uncertain)\ninformation. While the vast majority of continual learning models are designed\nto alleviate catastrophic forgetting on simplified classification tasks, here\nwe focus on continual learning for autonomous agents and robots required to\noperate in much more challenging experimental settings. In particular, we\ndiscuss well-established biological learning factors such as developmental and\ncurriculum learning, transfer learning, and intrinsic motivation and their\ncomputational counterparts for modeling the progressive acquisition of\nincreasingly complex knowledge and skills in a continual fashion.\n",
+      "similarity": 0.030692052847738,
+      "distance": 31.581724166870117,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_36118",
+      "title": "Continual Learning for Robotics: Definition, Framework, Learning\n  Strategies, Opportunities and Challenges",
+      "abstract": "  Continual learning (CL) is a particular machine learning paradigm where the\ndata distribution and learning objective changes through time, or where all the\ntraining data and objective criteria are never available at once. The evolution\nof the learning process is modeled by a sequence of learning experiences where\nthe goal is to be able to learn new skills all along the sequence without\nforgetting what has been previously learned. Continual learning also aims at\nthe same time at optimizing the memory, the computation power and the speed\nduring the learning process.\n  An important challenge for machine learning is not necessarily finding\nsolutions that work in the real world but rather finding stable algorithms that\ncan learn in real world. Hence, the ideal approach would be tackling the real\nworld in a embodied platform: an autonomous agent. Continual learning would\nthen be effective in an autonomous agent or robot, which would learn\nautonomously through time about the external world, and incrementally develop a\nset of complex skills and knowledge.\n  Robotic agents have to learn to adapt and interact with their environment\nusing a continuous stream of observations. Some recent approaches aim at\ntackling continual learning for robotics, but most recent papers on continual\nlearning only experiment approaches in simulation or with static datasets.\nUnfortunately, the evaluation of those algorithms does not provide insights on\nwhether their solutions may help continual learning in the context of robotics.\nThis paper aims at reviewing the existing state of the art of continual\nlearning, summarizing existing benchmarks and metrics, and proposing a\nframework for presenting and evaluating both robotics and non robotics\napproaches in a way that makes transfer between both fields easier.\n",
+      "similarity": 0.030679956664373956,
+      "distance": 31.59457015991211,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_16270",
+      "title": "Scalable Recollections for Continual Lifelong Learning",
+      "abstract": "  Given the recent success of Deep Learning applied to a variety of single\ntasks, it is natural to consider more human-realistic settings. Perhaps the\nmost difficult of these settings is that of continual lifelong learning, where\nthe model must learn online over a continuous stream of non-stationary data. A\nsuccessful continual lifelong learning system must have three key capabilities:\nit must learn and adapt over time, it must not forget what it has learned, and\nit must be efficient in both training time and memory. Recent techniques have\nfocused their efforts primarily on the first two capabilities while questions\nof efficiency remain largely unexplored. In this paper, we consider the problem\nof efficient and effective storage of experiences over very large time-frames.\nIn particular we consider the case where typical experiences are O(n) bits and\nmemories are limited to O(k) bits for k << n. We present a novel scalable\narchitecture and training algorithm in this challenging domain and provide an\nextensive evaluation of its performance. Our results show that we can achieve\nconsiderable gains on top of state-of-the-art methods such as GEM.\n",
+      "similarity": 0.030572424161829617,
+      "distance": 31.70921516418457,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_95846",
+      "title": "Lifelong Learning from Event-based Data",
+      "abstract": "  Lifelong learning is a long-standing aim for artificial agents that act in\ndynamic environments, in which an agent needs to accumulate knowledge\nincrementally without forgetting previously learned representations. We\ninvestigate methods for learning from data produced by event cameras and\ncompare techniques to mitigate forgetting while learning incrementally. We\npropose a model that is composed of both, feature extraction and continuous\nlearning. Furthermore, we introduce a habituation-based method to mitigate\nforgetting. Our experimental results show that the combination of different\ntechniques can help to avoid catastrophic forgetting while learning\nincrementally from the features provided by the extraction module.\n",
+      "similarity": 0.030456328499962736,
+      "distance": 31.833898544311523,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_112650",
+      "title": "Sample Condensation in Online Continual Learning",
+      "abstract": "Online Continual learning is a challenging learning scenario where the model\nmust learn from a non-stationary stream of data where each sample is seen only\nonce. The main challenge is to incrementally learn while avoiding catastrophic\nforgetting, namely the problem of forgetting previously acquired knowledge\nwhile learning from new data. A popular solution in these scenario is to use a\nsmall memory to retain old data and rehearse them over time. Unfortunately, due\nto the limited memory size, the quality of the memory will deteriorate over\ntime. In this paper we propose OLCGM, a novel replay-based continual learning\nstrategy that uses knowledge condensation techniques to continuously compress\nthe memory and achieve a better use of its limited size. The sample\ncondensation step compresses old samples, instead of removing them like other\nreplay strategies. As a result, the experiments show that, whenever the memory\nbudget is limited compared to the complexity of the data, OLCGM improves the\nfinal accuracy compared to state-of-the-art replay strategies.",
+      "similarity": 0.030442165297483025,
+      "distance": 31.84917449951172,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_26408",
+      "title": "Efficient Lifelong Learning with A-GEM",
+      "abstract": "  In lifelong learning, the learner is presented with a sequence of tasks,\nincrementally building a data-driven prior which may be leveraged to speed up\nlearning of a new task. In this work, we investigate the efficiency of current\nlifelong approaches, in terms of sample complexity, computational and memory\ncost. Towards this end, we first introduce a new and a more realistic\nevaluation protocol, whereby learners observe each example only once and\nhyper-parameter selection is done on a small and disjoint set of tasks, which\nis not used for the actual learning experience and evaluation. Second, we\nintroduce a new metric measuring how quickly a learner acquires a new skill.\nThird, we propose an improved version of GEM (Lopez-Paz & Ranzato, 2017),\ndubbed Averaged GEM (A-GEM), which enjoys the same or even better performance\nas GEM, while being almost as computationally and memory efficient as EWC\n(Kirkpatrick et al., 2016) and other regularization-based methods. Finally, we\nshow that all algorithms including A-GEM can learn even more quickly if they\nare provided with task descriptors specifying the classification tasks under\nconsideration. Our experiments on several standard lifelong learning benchmarks\ndemonstrate that A-GEM has the best trade-off between accuracy and efficiency.\n",
+      "similarity": 0.030402659768822,
+      "distance": 31.89185905456543,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_17942",
+      "title": "Continual Lifelong Learning with Neural Networks: A Review",
+      "abstract": "  Humans and animals have the ability to continually acquire, fine-tune, and\ntransfer knowledge and skills throughout their lifespan. This ability, referred\nto as lifelong learning, is mediated by a rich set of neurocognitive mechanisms\nthat together contribute to the development and specialization of our\nsensorimotor skills as well as to long-term memory consolidation and retrieval.\nConsequently, lifelong learning capabilities are crucial for autonomous agents\ninteracting in the real world and processing continuous streams of information.\nHowever, lifelong learning remains a long-standing challenge for machine\nlearning and neural network models since the continual acquisition of\nincrementally available information from non-stationary data distributions\ngenerally leads to catastrophic forgetting or interference. This limitation\nrepresents a major drawback for state-of-the-art deep neural network models\nthat typically learn representations from stationary batches of training data,\nthus without accounting for situations in which information becomes\nincrementally available over time. In this review, we critically summarize the\nmain challenges linked to lifelong learning for artificial learning systems and\ncompare existing neural network approaches that alleviate, to different\nextents, catastrophic forgetting. We discuss well-established and emerging\nresearch motivated by lifelong learning factors in biological systems such as\nstructural plasticity, memory replay, curriculum and transfer learning,\nintrinsic motivation, and multisensory integration.\n",
+      "similarity": 0.029976275718981107,
+      "distance": 32.35971450805664,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_114110",
+      "title": "Mathematical model bridges disparate timescales of lifelong learning",
+      "abstract": "Lifelong learning occurs on timescales ranging from minutes to decades.\nPeople can lose themselves in a new skill, practicing for hours until\nexhausted. And they can pursue mastery over days or decades, perhaps abandoning\nold skills entirely to seek out new challenges. A full understanding of\nlearning requires an account that integrates these timescales. Here, we present\na minimal quantitative model that unifies the nested timescales of learning.\nOur dynamical model recovers classic accounts of skill acquisition, and\ndescribes how learning emerges from moment-to-moment dynamics of motivation,\nfatigue, and work, while also situated within longer-term dynamics of skill\nselection, mastery, and abandonment. We apply this model to explore the\nbenefits and pitfalls of a variety of training regimes and to characterize\nindividual differences in motivation and skill development. Our model connects\npreviously disparate timescales -- and the subdisciplines that typically study\neach timescale in isolation -- to offer a unified account of the timecourse of\nskill acquisition.",
+      "similarity": 0.02973134115745405,
+      "distance": 32.63454055786133,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_111344",
+      "title": "Mathematical model bridges disparate timescales of lifelong learning",
+      "abstract": "  Lifelong learning occurs on timescales ranging from minutes to decades.\nPeople can lose themselves in a new skill, practicing for hours until\nexhausted. And they can pursue mastery over days or decades, perhaps abandoning\nold skills entirely to seek out new challenges. A full understanding of\nlearning requires an account that integrates these timescales. Here, we present\na minimal quantitative model that unifies the nested timescales of learning.\nOur dynamical model recovers classic accounts of skill acquisition, and\ndescribes how learning emerges from moment-to-moment dynamics of motivation,\nfatigue, and work, while also situated within longer-term dynamics of skill\nselection, mastery, and abandonment. We apply this model to explore the\nbenefits and pitfalls of a variety of training regimes and to characterize\nindividual differences in motivation and skill development. Our model connects\npreviously disparate timescales -- and the subdisciplines that typically study\neach timescale in isolation -- to offer a unified account of the timecourse of\nskill acquisition.\n",
+      "similarity": 0.02973134115745405,
+      "distance": 32.63454055786133,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_116274",
+      "title": "Bypassing Logits Bias in Online Class-Incremental Learning with a Generative Framework",
+      "abstract": "Continual learning requires the model to maintain the learned knowledge while\nlearning from a non-i.i.d data stream continually. Due to the single-pass\ntraining setting, online continual learning is very challenging, but it is\ncloser to the real-world scenarios where quick adaptation to new data is\nappealing. In this paper, we focus on online class-incremental learning setting\nin which new classes emerge over time. Almost all existing methods are\nreplay-based with a softmax classifier. However, the inherent logits bias\nproblem in the softmax classifier is a main cause of catastrophic forgetting\nwhile existing solutions are not applicable for online settings. To bypass this\nproblem, we abandon the softmax classifier and propose a novel generative\nframework based on the feature space. In our framework, a generative classifier\nwhich utilizes replay memory is used for inference, and the training objective\nis a pair-based metric learning loss which is proven theoretically to optimize\nthe feature space in a generative way. In order to improve the ability to learn\nnew data, we further propose a hybrid of generative and discriminative loss to\ntrain the model. Extensive experiments on several benchmarks, including newly\nintroduced task-free datasets, show that our method beats a series of\nstate-of-the-art replay-based methods with discriminative classifiers, and\nreduces catastrophic forgetting consistently with a remarkable margin.",
+      "similarity": 0.029602404020914918,
+      "distance": 32.78104019165039,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_109187",
+      "title": "Bypassing Logits Bias in Online Class-Incremental Learning with a\n  Generative Framework",
+      "abstract": "  Continual learning requires the model to maintain the learned knowledge while\nlearning from a non-i.i.d data stream continually. Due to the single-pass\ntraining setting, online continual learning is very challenging, but it is\ncloser to the real-world scenarios where quick adaptation to new data is\nappealing. In this paper, we focus on online class-incremental learning setting\nin which new classes emerge over time. Almost all existing methods are\nreplay-based with a softmax classifier. However, the inherent logits bias\nproblem in the softmax classifier is a main cause of catastrophic forgetting\nwhile existing solutions are not applicable for online settings. To bypass this\nproblem, we abandon the softmax classifier and propose a novel generative\nframework based on the feature space. In our framework, a generative classifier\nwhich utilizes replay memory is used for inference, and the training objective\nis a pair-based metric learning loss which is proven theoretically to optimize\nthe feature space in a generative way. In order to improve the ability to learn\nnew data, we further propose a hybrid of generative and discriminative loss to\ntrain the model. Extensive experiments on several benchmarks, including newly\nintroduced task-free datasets, show that our method beats a series of\nstate-of-the-art replay-based methods with discriminative classifiers, and\nreduces catastrophic forgetting consistently with a remarkable margin.\n",
+      "similarity": 0.029602404020914918,
+      "distance": 32.78104019165039,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_57037",
+      "title": "Self-Supervised Learning Aided Class-Incremental Lifelong Learning",
+      "abstract": "  Lifelong or continual learning remains to be a challenge for artificial\nneural network, as it is required to be both stable for preservation of old\nknowledge and plastic for acquisition of new knowledge. It is common to see\nprevious experience get overwritten, which leads to the well-known issue of\ncatastrophic forgetting, especially in the scenario of class-incremental\nlearning (Class-IL). Recently, many lifelong learning methods have been\nproposed to avoid catastrophic forgetting. However, models which learn without\nreplay of the input data, would encounter another problem which has been\nignored, and we refer to it as prior information loss (PIL). In training\nprocedure of Class-IL, as the model has no knowledge about following tasks, it\nwould only extract features necessary for tasks learned so far, whose\ninformation is insufficient for joint classification. In this paper, our\nempirical results on several image datasets show that PIL limits the\nperformance of current state-of-the-art method for Class-IL, the orthogonal\nweights modification (OWM) algorithm. Furthermore, we propose to combine\nself-supervised learning, which can provide effective representations without\nrequiring labels, with Class-IL to partly get around this problem. Experiments\nshow superiority of proposed method to OWM, as well as other strong baselines.\n",
+      "similarity": 0.029477911357560012,
+      "distance": 32.9237060546875,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_105495",
+      "title": "Continual learning: a feature extraction formalization, an efficient\n  algorithm, and fundamental obstructions",
+      "abstract": "  Continual learning is an emerging paradigm in machine learning, wherein a\nmodel is exposed in an online fashion to data from multiple different\ndistributions (i.e. environments), and is expected to adapt to the distribution\nchange. Precisely, the goal is to perform well in the new environment, while\nsimultaneously retaining the performance on the previous environments (i.e.\navoid \"catastrophic forgetting\") -- without increasing the size of the model.\n  While this setup has enjoyed a lot of attention in the applied community,\nthere hasn't be theoretical work that even formalizes the desired guarantees.\nIn this paper, we propose a framework for continual learning through the\nframework of feature extraction -- namely, one in which features, as well as a\nclassifier, are being trained with each environment. When the features are\nlinear, we design an efficient gradient-based algorithm $\\mathsf{DPGD}$, that\nis guaranteed to perform well on the current environment, as well as avoid\ncatastrophic forgetting. In the general case, when the features are non-linear,\nwe show such an algorithm cannot exist, whether efficient or not.\n",
+      "similarity": 0.029444549527955385,
+      "distance": 32.96214294433594,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_97873",
+      "title": "Ex-Model: Continual Learning from a Stream of Trained Models",
+      "abstract": "  Learning continually from non-stationary data streams is a challenging\nresearch topic of growing popularity in the last few years. Being able to\nlearn, adapt, and generalize continually in an efficient, effective, and\nscalable way is fundamental for a sustainable development of Artificial\nIntelligent systems. However, an agent-centric view of continual learning\nrequires learning directly from raw data, which limits the interaction between\nindependent agents, the efficiency, and the privacy of current approaches.\nInstead, we argue that continual learning systems should exploit the\navailability of compressed information in the form of trained models. In this\npaper, we introduce and formalize a new paradigm named \"Ex-Model Continual\nLearning\" (ExML), where an agent learns from a sequence of previously trained\nmodels instead of raw data. We further contribute with three ex-model continual\nlearning algorithms and an empirical setting comprising three datasets (MNIST,\nCIFAR-10 and CORe50), and eight scenarios, where the proposed algorithms are\nextensively tested. Finally, we highlight the peculiarities of the ex-model\nparadigm and we point out interesting future research directions.\n",
+      "similarity": 0.02941259630699936,
+      "distance": 32.99903869628906,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_25008",
+      "title": "Don't forget, there is more than forgetting: new metrics for Continual\n  Learning",
+      "abstract": "  Continual learning consists of algorithms that learn from a stream of\ndata/tasks continuously and adaptively thought time, enabling the incremental\ndevelopment of ever more complex knowledge and skills. The lack of consensus in\nevaluating continual learning algorithms and the almost exclusive focus on\nforgetting motivate us to propose a more comprehensive set of implementation\nindependent metrics accounting for several factors we believe have practical\nimplications worth considering in the deployment of real AI systems that learn\ncontinually: accuracy or performance over time, backward and forward knowledge\ntransfer, memory overhead as well as computational efficiency. Drawing\ninspiration from the standard Multi-Attribute Value Theory (MAVT) we further\npropose to fuse these metrics into a single score for ranking purposes and we\nevaluate our proposal with five continual learning strategies on the iCIFAR-100\ncontinual learning benchmark.\n",
+      "similarity": 0.0292335635085406,
+      "distance": 33.20725631713867,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_38166",
+      "title": "Online Continual Learning with Maximally Interfered Retrieval",
+      "abstract": "  Continual learning, the setting where a learning agent is faced with a never\nending stream of data, continues to be a great challenge for modern machine\nlearning systems. In particular the online or \"single-pass through the data\"\nsetting has gained attention recently as a natural setting that is difficult to\ntackle. Methods based on replay, either generative or from a stored memory,\nhave been shown to be effective approaches for continual learning, matching or\nexceeding the state of the art in a number of standard benchmarks. These\napproaches typically rely on randomly selecting samples from the replay memory\nor from a generative model, which is suboptimal. In this work, we consider a\ncontrolled sampling of memories for replay. We retrieve the samples which are\nmost interfered, i.e. whose prediction will be most negatively impacted by the\nforeseen parameters update. We show a formulation for this sampling criterion\nin both the generative replay and the experience replay setting, producing\nconsistent gains in performance and greatly reduced forgetting. We release an\nimplementation of our method at\nhttps://github.com/optimass/Maximally_Interfered_Retrieval.\n",
+      "similarity": 0.02907540212373417,
+      "distance": 33.393333435058594,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_100248",
+      "title": "Learning to Predict Gradients for Semi-Supervised Continual Learning",
+      "abstract": "  A key challenge for machine intelligence is to learn new visual concepts\nwithout forgetting the previously acquired knowledge. Continual learning is\naimed towards addressing this challenge. However, there is a gap between\nexisting supervised continual learning and human-like intelligence, where human\nis able to learn from both labeled and unlabeled data. How unlabeled data\naffects learning and catastrophic forgetting in the continual learning process\nremains unknown. To explore these issues, we formulate a new semi-supervised\ncontinual learning method, which can be generically applied to existing\ncontinual learning models. Specifically, a novel gradient learner learns from\nlabeled data to predict gradients on unlabeled data. Hence, the unlabeled data\ncould fit into the supervised continual learning method. Different from\nconventional semi-supervised settings, we do not hypothesize that the\nunderlying classes, which are associated to the unlabeled data, are known to\nthe learning process. In other words, the unlabeled data could be very distinct\nfrom the labeled data. We evaluate the proposed method on mainstream continual\nlearning, adversarial continual learning, and semi-supervised learning tasks.\nThe proposed method achieves state-of-the-art performance on classification\naccuracy and backward transfer in the continual learning setting while\nachieving desired performance on classification accuracy in the semi-supervised\nlearning setting. This implies that the unlabeled images can enhance the\ngeneralizability of continual learning models on the predictive ability on\nunseen data and significantly alleviate catastrophic forgetting. The code is\navailable at \\url{https://github.com/luoyan407/grad_prediction.git}.\n",
+      "similarity": 0.029012380042434414,
+      "distance": 33.46804428100586,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_92939",
+      "title": "Representational Continuity for Unsupervised Continual Learning",
+      "abstract": "  Continual learning (CL) aims to learn a sequence of tasks without forgetting\nthe previously acquired knowledge. However, recent CL advances are restricted\nto supervised continual learning (SCL) scenarios. Consequently, they are not\nscalable to real-world applications where the data distribution is often biased\nand unannotated. In this work, we focus on unsupervised continual learning\n(UCL), where we learn the feature representations on an unlabelled sequence of\ntasks and show that reliance on annotated data is not necessary for continual\nlearning. We conduct a systematic study analyzing the learned feature\nrepresentations and show that unsupervised visual representations are\nsurprisingly more robust to catastrophic forgetting, consistently achieve\nbetter performance, and generalize better to out-of-distribution tasks than\nSCL. Furthermore, we find that UCL achieves a smoother loss landscape through\nqualitative analysis of the learned representations and learns meaningful\nfeature representations. Additionally, we propose Lifelong Unsupervised Mixup\n(LUMP), a simple yet effective technique that interpolates between the current\ntask and previous tasks' instances to alleviate catastrophic forgetting for\nunsupervised representations.\n",
+      "similarity": 0.028955146496070946,
+      "distance": 33.53617477416992,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_42953",
+      "title": "Continual Unsupervised Representation Learning",
+      "abstract": "  Continual learning aims to improve the ability of modern learning systems to\ndeal with non-stationary distributions, typically by attempting to learn a\nseries of tasks sequentially. Prior art in the field has largely considered\nsupervised or reinforcement learning tasks, and often assumes full knowledge of\ntask labels and boundaries. In this work, we propose an approach (CURL) to\ntackle a more general problem that we will refer to as unsupervised continual\nlearning. The focus is on learning representations without any knowledge about\ntask identity, and we explore scenarios when there are abrupt changes between\ntasks, smooth transitions from one task to another, or even when the data is\nshuffled. The proposed approach performs task inference directly within the\nmodel, is able to dynamically expand to capture new concepts over its lifetime,\nand incorporates additional rehearsal-based techniques to deal with\ncatastrophic forgetting. We demonstrate the efficacy of CURL in an unsupervised\nlearning setting with MNIST and Omniglot, where the lack of labels ensures no\ninformation is leaked about the task. Further, we demonstrate strong\nperformance compared to prior art in an i.i.d setting, or when adapting the\ntechnique to supervised tasks such as incremental class learning.\n",
+      "similarity": 0.028895204619987673,
+      "distance": 33.607818603515625,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_102201",
+      "title": "Design of Explainability Module with Experts in the Loop for\n  Visualization and Dynamic Adjustment of Continual Learning",
+      "abstract": "  Continual learning can enable neural networks to evolve by learning new tasks\nsequentially in task-changing scenarios. However, two general and related\nchallenges should be overcome in further research before we apply this\ntechnique to real-world applications. Firstly, newly collected novelties from\nthe data stream in applications could contain anomalies that are meaningless\nfor continual learning. Instead of viewing them as a new task for updating, we\nhave to filter out such anomalies to reduce the disturbance of extremely\nhigh-entropy data for the progression of convergence. Secondly, fewer efforts\nhave been put into research regarding the explainability of continual learning,\nwhich leads to a lack of transparency and credibility of the updated neural\nnetworks. Elaborated explanations about the process and result of continual\nlearning can help experts in judgment and making decisions. Therefore, we\npropose the conceptual design of an explainability module with experts in the\nloop based on techniques, such as dimension reduction, visualization, and\nevaluation strategies. This work aims to overcome the mentioned challenges by\nsufficiently explaining and visualizing the identified anomalies and the\nupdated neural network. With the help of this module, experts can be more\nconfident in decision-making regarding anomaly filtering, dynamic adjustment of\nhyperparameters, data backup, etc.\n",
+      "similarity": 0.028879476021884787,
+      "distance": 33.62666702270508,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_53125",
+      "title": "Dark Experience for General Continual Learning: a Strong, Simple\n  Baseline",
+      "abstract": "  Continual Learning has inspired a plethora of approaches and evaluation\nsettings; however, the majority of them overlooks the properties of a practical\nscenario, where the data stream cannot be shaped as a sequence of tasks and\noffline training is not viable. We work towards General Continual Learning\n(GCL), where task boundaries blur and the domain and class distributions shift\neither gradually or suddenly. We address it through mixing rehearsal with\nknowledge distillation and regularization; our simple baseline, Dark Experience\nReplay, matches the network's logits sampled throughout the optimization\ntrajectory, thus promoting consistency with its past. By conducting an\nextensive analysis on both standard benchmarks and a novel GCL evaluation\nsetting (MNIST-360), we show that such a seemingly simple baseline outperforms\nconsolidated approaches and leverages limited resources. We further explore the\ngeneralization capabilities of our objective, showing its regularization being\nbeneficial beyond mere performance.\n",
+      "similarity": 0.02880351324101934,
+      "distance": 33.717987060546875,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_60234",
+      "title": "Batch-level Experience Replay with Review for Continual Learning",
+      "abstract": "  Continual learning is a branch of deep learning that seeks to strike a\nbalance between learning stability and plasticity. The CVPR 2020 CLVision\nContinual Learning for Computer Vision challenge is dedicated to evaluating and\nadvancing the current state-of-the-art continual learning methods using the\nCORe50 dataset with three different continual learning scenarios. This paper\npresents our approach, called Batch-level Experience Replay with Review, to\nthis challenge. Our team achieved the 1'st place in all three scenarios out of\n79 participated teams. The codebase of our implementation is publicly available\nat https://github.com/RaptorMai/CVPR20_CLVision_challenge\n",
+      "similarity": 0.02863510277522716,
+      "distance": 33.92217254638672,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_93474",
+      "title": "Online Continual Learning on Class Incremental Blurry Task Configuration\n  with Anytime Inference",
+      "abstract": "  Despite rapid advances in continual learning, a large body of research is\ndevoted to improving performance in the existing setups. While a handful of\nwork do propose new continual learning setups, they still lack practicality in\ncertain aspects. For better practicality, we first propose a novel continual\nlearning setup that is online, task-free, class-incremental, of blurry task\nboundaries and subject to inference queries at any moment. We additionally\npropose a new metric to better measure the performance of the continual\nlearning methods subject to inference queries at any moment. To address the\nchallenging setup and evaluation protocol, we propose an effective method that\nemploys a new memory management scheme and novel learning techniques. Our\nempirical validation demonstrates that the proposed method outperforms prior\narts by large margins. Code and data splits are available at\nhttps://github.com/naver-ai/i-Blurry.\n",
+      "similarity": 0.02863292589871653,
+      "distance": 33.924827575683594,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_91697",
+      "title": "DualNet: Continual Learning, Fast and Slow",
+      "abstract": "  According to Complementary Learning Systems (CLS)\ntheory~\\citep{mcclelland1995there} in neuroscience, humans do effective\n\\emph{continual learning} through two complementary systems: a fast learning\nsystem centered on the hippocampus for rapid learning of the specifics and\nindividual experiences, and a slow learning system located in the neocortex for\nthe gradual acquisition of structured knowledge about the environment.\nMotivated by this theory, we propose a novel continual learning framework named\n\"DualNet\", which comprises a fast learning system for supervised learning of\npattern-separated representation from specific tasks and a slow learning system\nfor unsupervised representation learning of task-agnostic general\nrepresentation via a Self-Supervised Learning (SSL) technique. The two fast and\nslow learning systems are complementary and work seamlessly in a holistic\ncontinual learning framework. Our extensive experiments on two challenging\ncontinual learning benchmarks of CORE50 and miniImageNet show that DualNet\noutperforms state-of-the-art continual learning methods by a large margin. We\nfurther conduct ablation studies of different SSL objectives to validate\nDualNet's efficacy, robustness, and scalability. Code will be made available\nupon acceptance.\n",
+      "similarity": 0.028465116864928055,
+      "distance": 34.13071823120117,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_89346",
+      "title": "Lifelong Infinite Mixture Model Based on Knowledge-Driven Dirichlet\n  Process",
+      "abstract": "  Recent research efforts in lifelong learning propose to grow a mixture of\nmodels to adapt to an increasing number of tasks. The proposed methodology\nshows promising results in overcoming catastrophic forgetting. However, the\ntheory behind these successful models is still not well understood. In this\npaper, we perform the theoretical analysis for lifelong learning models by\nderiving the risk bounds based on the discrepancy distance between the\nprobabilistic representation of data generated by the model and that\ncorresponding to the target dataset. Inspired by the theoretical analysis, we\nintroduce a new lifelong learning approach, namely the Lifelong Infinite\nMixture (LIMix) model, which can automatically expand its network architectures\nor choose an appropriate component to adapt its parameters for learning a new\ntask, while preserving its previously learnt information. We propose to\nincorporate the knowledge by means of Dirichlet processes by using a gating\nmechanism which computes the dependence between the knowledge learnt previously\nand stored in each component, and a new set of data. Besides, we train a\ncompact Student model which can accumulate cross-domain representations over\ntime and make quick inferences. The code is available at\nhttps://github.com/dtuzi123/Lifelong-infinite-mixture-model.\n",
+      "similarity": 0.028274469354853844,
+      "distance": 34.36759567260742,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_106701",
+      "title": "Dynamic Dialogue Policy Transformer for Continual Reinforcement Learning",
+      "abstract": "  Continual learning is one of the key components of human learning and a\nnecessary requirement of artificial intelligence. As dialogue can potentially\nspan infinitely many topics and tasks, a task-oriented dialogue system must\nhave the capability to continually learn, dynamically adapting to new\nchallenges while preserving the knowledge it already acquired. Despite the\nimportance, continual reinforcement learning of the dialogue policy has\nremained largely unaddressed. The lack of a framework with training protocols,\nbaseline models and suitable metrics, has so far hindered research in this\ndirection. In this work we fill precisely this gap, enabling research in\ndialogue policy optimisation to go from static to dynamic learning. We provide\na continual learning algorithm, baseline architectures and metrics for\nassessing continual learning models. Moreover, we propose the dynamic dialogue\npolicy transformer (DDPT), a novel dynamic architecture that can integrate new\nknowledge seamlessly, is capable of handling large state spaces and obtains\nsignificant zero-shot performance when being exposed to unseen domains, without\nany growth in network parameter size.\n",
+      "similarity": 0.028252163578975253,
+      "distance": 34.3955192565918,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_34897",
+      "title": "Generative Continual Concept Learning",
+      "abstract": "  After learning a concept, humans are also able to continually generalize\ntheir learned concepts to new domains by observing only a few labeled instances\nwithout any interference with the past learned knowledge. In contrast, learning\nconcepts efficiently in a continual learning setting remains an open challenge\nfor current Artificial Intelligence algorithms as persistent model retraining\nis necessary. Inspired by the Parallel Distributed Processing learning and the\nComplementary Learning Systems theories, we develop a computational model that\nis able to expand its previously learned concepts efficiently to new domains\nusing a few labeled samples. We couple the new form of a concept to its past\nlearned forms in an embedding space for effective continual learning. Doing so,\na generative distribution is learned such that it is shared across the tasks in\nthe embedding space and models the abstract concepts. This procedure enables\nthe model to generate pseudo-data points to replay the past experience to\ntackle catastrophic forgetting.\n",
+      "similarity": 0.02822191513357997,
+      "distance": 34.43345642089844,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_98616",
+      "title": "Continual learning of longitudinal health records",
+      "abstract": "  Continual learning denotes machine learning methods which can adapt to new\nenvironments while retaining and reusing knowledge gained from past\nexperiences. Such methods address two issues encountered by models in\nnon-stationary environments: ungeneralisability to new data, and the\ncatastrophic forgetting of previous knowledge when retrained. This is a\npervasive problem in clinical settings where patient data exhibits covariate\nshift not only between populations, but also continuously over time. However,\nwhile continual learning methods have seen nascent success in the imaging\ndomain, they have been little applied to the multi-variate sequential data\ncharacteristic of critical care patient recordings.\n  Here we evaluate a variety of continual learning methods on longitudinal ICU\ndata in a series of representative healthcare scenarios. We find that while\nseveral methods mitigate short-term forgetting, domain shift remains a\nchallenging problem over large series of tasks, with only replay based methods\nachieving stable long-term performance.\n  Code for reproducing all experiments can be found at\nhttps://github.com/iacobo/continual\n",
+      "similarity": 0.02821084784927583,
+      "distance": 34.447357177734375,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_103576",
+      "title": "Continual Feature Selection: Spurious Features in Continual Learning",
+      "abstract": "  Continual Learning (CL) is the research field addressing learning without\nforgetting when the data distribution is not static. This paper studies\nspurious features' influence on continual learning algorithms. We show that\ncontinual learning algorithms solve tasks by selecting features that are not\ngeneralizable. Our experiments highlight that continual learning algorithms\nface two related problems: (1) spurious features and (2) local spurious\nfeatures. The first one is due to a covariate shift between training and\ntesting data, while the second is due to the limited access to data at each\ntraining step. We study (1) through a consistent set of continual learning\nexperiments varying spurious correlation amount and data distribution support.\nWe show that (2) is a major cause of performance decrease in continual learning\nalong with catastrophic forgetting. This paper presents a different way of\nunderstanding performance decrease in continual learning by highlighting the\ninfluence of (local) spurious features in algorithms capabilities.\n",
+      "similarity": 0.028190427767674588,
+      "distance": 34.4730339050293,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_64703",
+      "title": "CVPR 2020 Continual Learning in Computer Vision Competition: Approaches,\n  Results, Current Challenges and Future Directions",
+      "abstract": "  In the last few years, we have witnessed a renewed and fast-growing interest\nin continual learning with deep neural networks with the shared objective of\nmaking current AI systems more adaptive, efficient and autonomous. However,\ndespite the significant and undoubted progress of the field in addressing the\nissue of catastrophic forgetting, benchmarking different continual learning\napproaches is a difficult task by itself. In fact, given the proliferation of\ndifferent settings, training and evaluation protocols, metrics and\nnomenclature, it is often tricky to properly characterize a continual learning\nalgorithm, relate it to other solutions and gauge its real-world applicability.\nThe first Continual Learning in Computer Vision challenge held at CVPR in 2020\nhas been one of the first opportunities to evaluate different continual\nlearning algorithms on a common hardware with a large set of shared evaluation\nmetrics and 3 different settings based on the realistic CORe50 video benchmark.\nIn this paper, we report the main results of the competition, which counted\nmore than 79 teams registered, 11 finalists and 2300$ in prizes. We also\nsummarize the winning approaches, current challenges and future research\ndirections.\n",
+      "similarity": 0.028106818002713713,
+      "distance": 34.578556060791016,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_67985",
+      "title": "A Study on Efficiency in Continual Learning Inspired by Human Learning",
+      "abstract": "  Humans are efficient continual learning systems; we continually learn new\nskills from birth with finite cells and resources. Our learning is highly\noptimized both in terms of capacity and time while not suffering from\ncatastrophic forgetting. In this work we study the efficiency of continual\nlearning systems, taking inspiration from human learning. In particular,\ninspired by the mechanisms of sleep, we evaluate popular pruning-based\ncontinual learning algorithms, using PackNet as a case study. First, we\nidentify that weight freezing, which is used in continual learning without\nbiological justification, can result in over $2\\times$ as many weights being\nused for a given level of performance. Secondly, we note the similarity in\nhuman day and night time behaviors to the training and pruning phases\nrespectively of PackNet. We study a setting where the pruning phase is given a\ntime budget, and identify connections between iterative pruning and multiple\nsleep cycles in humans. We show there exists an optimal choice of iteration\nv.s. epochs given different tasks.\n",
+      "similarity": 0.027980301160960914,
+      "distance": 34.73942947387695,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_25282",
+      "title": "On the role of neurogenesis in overcoming catastrophic forgetting",
+      "abstract": "  Lifelong learning capabilities are crucial for artificial autonomous agents\noperating on real-world data, which is typically non-stationary and temporally\ncorrelated. In this work, we demonstrate that dynamically grown networks\noutperform static networks in incremental learning scenarios, even when bounded\nby the same amount of memory in both cases. Learning is unsupervised in our\nmodels, a condition that additionally makes training more challenging whilst\nincreasing the realism of the study, since humans are able to learn without\ndense manual annotation. Our results on artificial neural networks reinforce\nthat structural plasticity constitutes effective prevention against\ncatastrophic forgetting in non-stationary environments, as well as empirically\nsupporting the importance of neurogenesis in the mammalian brain.\n",
+      "similarity": 0.027884977870213334,
+      "distance": 34.861602783203125,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_6508",
+      "title": "Safe Policy Search for Lifelong Reinforcement Learning with Sublinear\n  Regret",
+      "abstract": "  Lifelong reinforcement learning provides a promising framework for developing\nversatile agents that can accumulate knowledge over a lifetime of experience\nand rapidly learn new tasks by building upon prior knowledge. However, current\nlifelong learning methods exhibit non-vanishing regret as the amount of\nexperience increases and include limitations that can lead to suboptimal or\nunsafe control policies. To address these issues, we develop a lifelong policy\ngradient learner that operates in an adversarial set- ting to learn multiple\ntasks online while enforcing safety constraints on the learned policies. We\ndemonstrate, for the first time, sublinear regret for lifelong policy search,\nand validate our algorithm on several benchmark dynamical systems and an\napplication to quadrotor control.\n",
+      "similarity": 0.027866457350747602,
+      "distance": 34.88543701171875,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_51113",
+      "title": "Online Fast Adaptation and Knowledge Accumulation: a New Approach to\n  Continual Learning",
+      "abstract": "  Continual learning studies agents that learn from streams of tasks without\nforgetting previous ones while adapting to new ones. Two recent\ncontinual-learning scenarios have opened new avenues of research. In\nmeta-continual learning, the model is pre-trained to minimize catastrophic\nforgetting of previous tasks. In continual-meta learning, the aim is to train\nagents for faster remembering of previous tasks through adaptation. In their\noriginal formulations, both methods have limitations. We stand on their\nshoulders to propose a more general scenario, OSAKA, where an agent must\nquickly solve new (out-of-distribution) tasks, while also requiring fast\nremembering. We show that current continual learning, meta-learning,\nmeta-continual learning, and continual-meta learning techniques fail in this\nnew scenario. We propose Continual-MAML, an online extension of the popular\nMAML algorithm as a strong baseline for this scenario. We empirically show that\nContinual-MAML is better suited to the new scenario than the aforementioned\nmethodologies, as well as standard continual learning and meta-learning\napproaches.\n",
+      "similarity": 0.027799166546746988,
+      "distance": 34.9723014831543,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_29981",
+      "title": "Representative Task Self-selection for Flexible Clustered Lifelong\n  Learning",
+      "abstract": "  Consider the lifelong machine learning paradigm whose objective is to learn a\nsequence of tasks depending on previous experiences, e.g., knowledge library or\ndeep network weights. However, the knowledge libraries or deep networks for\nmost recent lifelong learning models are with prescribed size, and can\ndegenerate the performance for both learned tasks and coming ones when facing\nwith a new task environment (cluster). To address this challenge, we propose a\nnovel incremental clustered lifelong learning framework with two knowledge\nlibraries: feature learning library and model knowledge library, called\nFlexible Clustered Lifelong Learning (FCL3). Specifically, the feature learning\nlibrary modeled by an autoencoder architecture maintains a set of\nrepresentation common across all the observed tasks, and the model knowledge\nlibrary can be self-selected by identifying and adding new representative\nmodels (clusters). When a new task arrives, our proposed FCL3model firstly\ntransfers knowledge from these libraries to encode the new task,\ni.e.,effectively and selectively soft-assigning this new task to multiple\nrepresentative models over feature learning library. Then, 1) the new task with\na higher outlier probability will be judged as a new representative, and used\nto redefine both feature learning library and representative models over time;\nor 2) the new task with lower outlier probability will only refine the feature\nlearning library. For model optimization, we cast this lifelong learning\nproblem as an alternating direction minimization problem as a new task comes.\nFinally, we evaluate the proposed framework by analyzing several multi-task\ndatasets, and the experimental results demonstrate that our FCL3 model can\nachieve better performance than most lifelong learning frameworks, even batch\nclustered multi-task learning models.\n",
+      "similarity": 0.027731187822244253,
+      "distance": 35.060482025146484,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_77060",
+      "title": "Learning to Continually Learn Rapidly from Few and Noisy Data",
+      "abstract": "  Neural networks suffer from catastrophic forgetting and are unable to\nsequentially learn new tasks without guaranteed stationarity in data\ndistribution. Continual learning could be achieved via replay -- by\nconcurrently training externally stored old data while learning a new task.\nHowever, replay becomes less effective when each past task is allocated with\nless memory. To overcome this difficulty, we supplemented replay mechanics with\nmeta-learning for rapid knowledge acquisition. By employing a meta-learner,\nwhich \\textit{learns a learning rate per parameter per past task}, we found\nthat base learners produced strong results when less memory was available.\nAdditionally, our approach inherited several meta-learning advantages for\ncontinual learning: it demonstrated strong robustness to continually learn\nunder the presence of noises and yielded base learners to higher accuracy in\nless updates.\n",
+      "similarity": 0.027642832302076904,
+      "distance": 35.175743103027344,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_97339",
+      "title": "Is Class-Incremental Enough for Continual Learning?",
+      "abstract": "  The ability of a model to learn continually can be empirically assessed in\ndifferent continual learning scenarios. Each scenario defines the constraints\nand the opportunities of the learning environment. Here, we challenge the\ncurrent trend in the continual learning literature to experiment mainly on\nclass-incremental scenarios, where classes present in one experience are never\nrevisited. We posit that an excessive focus on this setting may be limiting for\nfuture research on continual learning, since class-incremental scenarios\nartificially exacerbate catastrophic forgetting, at the expense of other\nimportant objectives like forward transfer and computational efficiency. In\nmany real-world environments, in fact, repetition of previously encountered\nconcepts occurs naturally and contributes to softening the disruption of\nprevious knowledge. We advocate for a more in-depth study of alternative\ncontinual learning scenarios, in which repetition is integrated by design in\nthe stream of incoming information. Starting from already existing proposals,\nwe describe the advantages such class-incremental with repetition scenarios\ncould offer for a more comprehensive assessment of continual learning models.\n",
+      "similarity": 0.027635060422704343,
+      "distance": 35.185916900634766,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_30850",
+      "title": "Overcoming Catastrophic Forgetting with Unlabeled Data in the Wild",
+      "abstract": "  Lifelong learning with deep neural networks is well-known to suffer from\ncatastrophic forgetting: the performance on previous tasks drastically degrades\nwhen learning a new task. To alleviate this effect, we propose to leverage a\nlarge stream of unlabeled data easily obtainable in the wild. In particular, we\ndesign a novel class-incremental learning scheme with (a) a new distillation\nloss, termed global distillation, (b) a learning strategy to avoid overfitting\nto the most recent task, and (c) a confidence-based sampling method to\neffectively leverage unlabeled external data. Our experimental results on\nvarious datasets, including CIFAR and ImageNet, demonstrate the superiority of\nthe proposed methods over prior methods, particularly when a stream of\nunlabeled data is accessible: our method shows up to 15.8% higher accuracy and\n46.5% less forgetting compared to the state-of-the-art method. The code is\navailable at https://github.com/kibok90/iccv2019-inc.\n",
+      "similarity": 0.027623278352811975,
+      "distance": 35.201351165771484,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_104980",
+      "title": "Online Continual Learning for Embedded Devices",
+      "abstract": "  Real-time on-device continual learning is needed for new applications such as\nhome robots, user personalization on smartphones, and augmented/virtual reality\nheadsets. However, this setting poses unique challenges: embedded devices have\nlimited memory and compute capacity and conventional machine learning models\nsuffer from catastrophic forgetting when updated on non-stationary data\nstreams. While several online continual learning models have been developed,\ntheir effectiveness for embedded applications has not been rigorously studied.\nIn this paper, we first identify criteria that online continual learners must\nmeet to effectively perform real-time, on-device learning. We then study the\nefficacy of several online continual learning methods when used with mobile\nneural networks. We measure their performance, memory usage, compute\nrequirements, and ability to generalize to out-of-domain inputs.\n",
+      "similarity": 0.027599979700942665,
+      "distance": 35.231910705566406,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_104266",
+      "title": "Lifelong Adaptive Machine Learning for Sensor-based Human Activity\n  Recognition Using Prototypical Networks",
+      "abstract": "  Continual learning, also known as lifelong learning, is an emerging research\ntopic that has been attracting increasing interest in the field of machine\nlearning. With human activity recognition (HAR) playing a key role in enabling\nnumerous real-world applications, an essential step towards the long-term\ndeployment of such recognition systems is to extend the activity model to\ndynamically adapt to changes in people's everyday behavior. Current research in\ncontinual learning applied to HAR domain is still under-explored with\nresearchers exploring existing methods developed for computer vision in HAR.\nMoreover, analysis has so far focused on task-incremental or class-incremental\nlearning paradigms where task boundaries are known. This impedes the\napplicability of such methods for real-world systems since data is presented in\na randomly streaming fashion. To push this field forward, we build on recent\nadvances in the area of continual machine learning and design a lifelong\nadaptive learning framework using Prototypical Networks, LAPNet-HAR, that\nprocesses sensor-based data streams in a task-free data-incremental fashion and\nmitigates catastrophic forgetting using experience replay and continual\nprototype adaptation. Online learning is further facilitated using contrastive\nloss to enforce inter-class separation. LAPNet-HAR is evaluated on 5 publicly\navailable activity datasets in terms of the framework's ability to acquire new\ninformation while preserving previous knowledge. Our extensive empirical\nresults demonstrate the effectiveness of LAPNet-HAR in task-free continual\nlearning and uncover useful insights for future challenges.\n",
+      "similarity": 0.02755575635213352,
+      "distance": 35.29005813598633,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_26480",
+      "title": "Learning to Learn How to Learn: Self-Adaptive Visual Navigation Using\n  Meta-Learning",
+      "abstract": "  Learning is an inherently continuous phenomenon. When humans learn a new task\nthere is no explicit distinction between training and inference. As we learn a\ntask, we keep learning about it while performing the task. What we learn and\nhow we learn it varies during different stages of learning. Learning how to\nlearn and adapt is a key property that enables us to generalize effortlessly to\nnew settings. This is in contrast with conventional settings in machine\nlearning where a trained model is frozen during inference. In this paper we\nstudy the problem of learning to learn at both training and test time in the\ncontext of visual navigation. A fundamental challenge in navigation is\ngeneralization to unseen scenes. In this paper we propose a self-adaptive\nvisual navigation method (SAVN) which learns to adapt to new environments\nwithout any explicit supervision. Our solution is a meta-reinforcement learning\napproach where an agent learns a self-supervised interaction loss that\nencourages effective navigation. Our experiments, performed in the AI2-THOR\nframework, show major improvements in both success rate and SPL for visual\nnavigation in novel scenes. Our code and data are available at:\nhttps://github.com/allenai/savn .\n",
+      "similarity": 0.027538873877474997,
+      "distance": 35.31230545043945,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_82148",
+      "title": "Continual World: A Robotic Benchmark For Continual Reinforcement\n  Learning",
+      "abstract": "  Continual learning (CL) -- the ability to continuously learn, building on\npreviously acquired knowledge -- is a natural requirement for long-lived\nautonomous reinforcement learning (RL) agents. While building such agents, one\nneeds to balance opposing desiderata, such as constraints on capacity and\ncompute, the ability to not catastrophically forget, and to exhibit positive\ntransfer on new tasks. Understanding the right trade-off is conceptually and\ncomputationally challenging, which we argue has led the community to overly\nfocus on catastrophic forgetting. In response to these issues, we advocate for\nthe need to prioritize forward transfer and propose Continual World, a\nbenchmark consisting of realistic and meaningfully diverse robotic tasks built\non top of Meta-World as a testbed. Following an in-depth empirical evaluation\nof existing CL methods, we pinpoint their limitations and highlight unique\nalgorithmic challenges in the RL setting. Our benchmark aims to provide a\nmeaningful and computationally inexpensive challenge for the community and thus\nhelp better understand the performance of existing and future solutions.\nInformation about the benchmark, including the open-source code, is available\nat https://sites.google.com/view/continualworld.\n",
+      "similarity": 0.027534092534734295,
+      "distance": 35.31861114501953,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_34363",
+      "title": "Continual Learning of New Sound Classes using Generative Replay",
+      "abstract": "  Continual learning consists in incrementally training a model on a sequence\nof datasets and testing on the union of all datasets. In this paper, we examine\ncontinual learning for the problem of sound classification, in which we wish to\nrefine already trained models to learn new sound classes. In practice one does\nnot want to maintain all past training data and retrain from scratch, but\nnaively updating a model with new data(sets) results in a degradation of\nalready learned tasks, which is referred to as \"catastrophic forgetting.\" We\ndevelop a generative replay procedure for generating training audio spectrogram\ndata, in place of keeping older training datasets. We show that by\nincrementally refining a classifier with generative replay a generator that is\n4% of the size of all previous training data matches the performance of\nrefining the classifier keeping 20% of all previous training data. We thus\nconclude that we can extend a trained sound classifier to learn new classes\nwithout having to keep previously used datasets.\n",
+      "similarity": 0.02749387994144713,
+      "distance": 35.37173080444336,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_32626",
+      "title": "Bayesian Optimized Continual Learning with Attention Mechanism",
+      "abstract": "  Though neural networks have achieved much progress in various applications,\nit is still highly challenging for them to learn from a continuous stream of\ntasks without forgetting. Continual learning, a new learning paradigm, aims to\nsolve this issue. In this work, we propose a new model for continual learning,\ncalled Bayesian Optimized Continual Learning with Attention Mechanism (BOCL)\nthat dynamically expands the network capacity upon the arrival of new tasks by\nBayesian optimization and selectively utilizes previous knowledge (e.g. feature\nmaps of previous tasks) via attention mechanism. Our experiments on variants of\nMNIST and CIFAR-100 demonstrate that our methods outperform the\nstate-of-the-art in preventing catastrophic forgetting and fitting new tasks\nbetter.\n",
+      "similarity": 0.027383754788871797,
+      "distance": 35.518001556396484,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_45251",
+      "title": "Towards an Integrative Educational Recommender for Lifelong Learners",
+      "abstract": "  One of the most ambitious use cases of computer-assisted learning is to build\na recommendation system for lifelong learning. Most recommender algorithms\nexploit similarities between content and users, overseeing the necessity to\nleverage sensible learning trajectories for the learner. Lifelong learning thus\npresents unique challenges, requiring scalable and transparent models that can\naccount for learner knowledge and content novelty simultaneously, while also\nretaining accurate learners representations for long periods of time. We\nattempt to build a novel educational recommender, that relies on an integrative\napproach combining multiple drivers of learners engagement. Our first step\ntowards this goal is TrueLearn, which models content novelty and background\nknowledge of learners and achieves promising performance while retaining a\nhuman interpretable learner model.\n",
+      "similarity": 0.02734628174377194,
+      "distance": 35.56804275512695,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_68004",
+      "title": "Class-incremental learning: survey and performance evaluation on image\n  classification",
+      "abstract": "  For future learning systems incremental learning is desirable, because it\nallows for: efficient resource usage by eliminating the need to retrain from\nscratch at the arrival of new data; reduced memory usage by preventing or\nlimiting the amount of data required to be stored -- also important when\nprivacy limitations are imposed; and learning that more closely resembles human\nlearning. The main challenge for incremental learning is catastrophic\nforgetting, which refers to the precipitous drop in performance on previously\nlearned tasks after learning a new one. Incremental learning of deep neural\nnetworks has seen explosive growth in recent years. Initial work focused on\ntask-incremental learning, where a task-ID is provided at inference time.\nRecently, we have seen a shift towards class-incremental learning where the\nlearner must discriminate at inference time between all classes seen in\nprevious tasks without recourse to a task-ID. In this paper, we provide a\ncomplete survey of existing class-incremental learning methods for image\nclassification, and in particular we perform an extensive experimental\nevaluation on thirteen class-incremental methods. We consider several new\nexperimental scenarios, including a comparison of class-incremental methods on\nmultiple large-scale image classification datasets, investigation into small\nand large domain shifts, and comparison of various network architectures.\n",
+      "similarity": 0.027310891320167754,
+      "distance": 35.61542892456055,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_86453",
+      "title": "Continual Learning in the Teacher-Student Setup: Impact of Task\n  Similarity",
+      "abstract": "  Continual learning-the ability to learn many tasks in sequence-is critical\nfor artificial learning systems. Yet standard training methods for deep\nnetworks often suffer from catastrophic forgetting, where learning new tasks\nerases knowledge of earlier tasks. While catastrophic forgetting labels the\nproblem, the theoretical reasons for interference between tasks remain unclear.\nHere, we attempt to narrow this gap between theory and practice by studying\ncontinual learning in the teacher-student setup. We extend previous analytical\nwork on two-layer networks in the teacher-student setup to multiple teachers.\nUsing each teacher to represent a different task, we investigate how the\nrelationship between teachers affects the amount of forgetting and transfer\nexhibited by the student when the task switches. In line with recent work, we\nfind that when tasks depend on similar features, intermediate task similarity\nleads to greatest forgetting. However, feature similarity is only one way in\nwhich tasks may be related. The teacher-student approach allows us to\ndisentangle task similarity at the level of readouts (hidden-to-output weights)\nand features (input-to-hidden weights). We find a complex interplay between\nboth types of similarity, initial transfer/forgetting rates, maximum\ntransfer/forgetting, and long-term transfer/forgetting. Together, these results\nhelp illuminate the diverse factors contributing to catastrophic forgetting.\n",
+      "similarity": 0.027282232017615888,
+      "distance": 35.653892517089844,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_32443",
+      "title": "Improving and Understanding Variational Continual Learning",
+      "abstract": "  In the continual learning setting, tasks are encountered sequentially. The\ngoal is to learn whilst i) avoiding catastrophic forgetting, ii) efficiently\nusing model capacity, and iii) employing forward and backward transfer\nlearning. In this paper, we explore how the Variational Continual Learning\n(VCL) framework achieves these desiderata on two benchmarks in continual\nlearning: split MNIST and permuted MNIST. We first report significantly\nimproved results on what was already a competitive approach. The improvements\nare achieved by establishing a new best practice approach to mean-field\nvariational Bayesian neural networks. We then look at the solutions in detail.\nThis allows us to obtain an understanding of why VCL performs as it does, and\nwe compare the solution to what an `ideal' continual learning solution might\nbe.\n",
+      "similarity": 0.027211542483935584,
+      "distance": 35.74911117553711,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_17988",
+      "title": "SeNA-CNN: Overcoming Catastrophic Forgetting in Convolutional Neural\n  Networks by Selective Network Augmentation",
+      "abstract": "  Lifelong learning aims to develop machine learning systems that can learn new\ntasks while preserving the performance on previous learned tasks. In this paper\nwe present a method to overcome catastrophic forgetting on convolutional neural\nnetworks, that learns new tasks and preserves the performance on old tasks\nwithout accessing the data of the original model, by selective network\naugmentation. The experiment results showed that SeNA-CNN, in some scenarios,\noutperforms the state-of-art Learning without Forgetting algorithm. Results\nalso showed that in some situations it is better to use SeNA-CNN instead of\ntraining a neural network using isolated learning.\n",
+      "similarity": 0.02720368654450896,
+      "distance": 35.75972366333008,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_93836",
+      "title": "AFEC: Active Forgetting of Negative Transfer in Continual Learning",
+      "abstract": "  Continual learning aims to learn a sequence of tasks from dynamic data\ndistributions. Without accessing to the old training samples, knowledge\ntransfer from the old tasks to each new task is difficult to determine, which\nmight be either positive or negative. If the old knowledge interferes with the\nlearning of a new task, i.e., the forward knowledge transfer is negative, then\nprecisely remembering the old tasks will further aggravate the interference,\nthus decreasing the performance of continual learning. By contrast, biological\nneural networks can actively forget the old knowledge that conflicts with the\nlearning of a new experience, through regulating the learning-triggered\nsynaptic expansion and synaptic convergence. Inspired by the biological active\nforgetting, we propose to actively forget the old knowledge that limits the\nlearning of new tasks to benefit continual learning. Under the framework of\nBayesian continual learning, we develop a novel approach named Active\nForgetting with synaptic Expansion-Convergence (AFEC). Our method dynamically\nexpands parameters to learn each new task and then selectively combines them,\nwhich is formally consistent with the underlying mechanism of biological active\nforgetting. We extensively evaluate AFEC on a variety of continual learning\nbenchmarks, including CIFAR-10 regression tasks, visual classification tasks\nand Atari reinforcement tasks, where AFEC effectively improves the learning of\nnew tasks and achieves the state-of-the-art performance in a plug-and-play way.\n",
+      "similarity": 0.02713463309285795,
+      "distance": 35.853271484375,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_99173",
+      "title": "Class-Incremental Continual Learning into the eXtended DER-verse",
+      "abstract": "  The staple of human intelligence is the capability of acquiring knowledge in\na continuous fashion. In stark contrast, Deep Networks forget catastrophically\nand, for this reason, the sub-field of Class-Incremental Continual Learning\nfosters methods that learn a sequence of tasks incrementally, blending\nsequentially-gained knowledge into a comprehensive prediction.\n  This work aims at assessing and overcoming the pitfalls of our previous\nproposal Dark Experience Replay (DER), a simple and effective approach that\ncombines rehearsal and Knowledge Distillation. Inspired by the way our minds\nconstantly rewrite past recollections and set expectations for the future, we\nendow our model with the abilities to i) revise its replay memory to welcome\nnovel information regarding past data ii) pave the way for learning yet unseen\nclasses.\n  We show that the application of these strategies leads to remarkable\nimprovements; indeed, the resulting method - termed eXtended-DER (X-DER) -\noutperforms the state of the art on both standard benchmarks (such as CIFAR-100\nand miniImagenet) and a novel one here introduced. To gain a better\nunderstanding, we further provide extensive ablation studies that corroborate\nand extend the findings of our previous research (e.g. the value of Knowledge\nDistillation and flatter minima in continual learning setups).\n",
+      "similarity": 0.02710679079169048,
+      "distance": 35.8911247253418,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_99537",
+      "title": "Learning what to remember",
+      "abstract": "  We consider a lifelong learning scenario in which a learner faces a\nneverending and arbitrary stream of facts and has to decide which ones to\nretain in its limited memory. We introduce a mathematical model based on the\nonline learning framework, in which the learner measures itself against a\ncollection of experts that are also memory-constrained and that reflect\ndifferent policies for what to remember. Interspersed with the stream of facts\nare occasional questions, and on each of these the learner incurs a loss if it\nhas not remembered the corresponding fact. Its goal is to do almost as well as\nthe best expert in hindsight, while using roughly the same amount of memory. We\nidentify difficulties with using the multiplicative weights update algorithm in\nthis memory-constrained scenario, and design an alternative scheme whose regret\nguarantees are close to the best possible.\n",
+      "similarity": 0.027082589272569693,
+      "distance": 35.92409133911133,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_17991",
+      "title": "Unicorn: Continual Learning with a Universal, Off-policy Agent",
+      "abstract": "  Some real-world domains are best characterized as a single task, but for\nothers this perspective is limiting. Instead, some tasks continually grow in\ncomplexity, in tandem with the agent's competence. In continual learning, also\nreferred to as lifelong learning, there are no explicit task boundaries or\ncurricula. As learning agents have become more powerful, continual learning\nremains one of the frontiers that has resisted quick progress. To test\ncontinual learning capabilities we consider a challenging 3D domain with an\nimplicit sequence of tasks and sparse rewards. We propose a novel agent\narchitecture called Unicorn, which demonstrates strong continual learning and\noutperforms several baseline agents on the proposed domain. The agent achieves\nthis by jointly representing and learning multiple policies efficiently, using\na parallel off-policy learning setup.\n",
+      "similarity": 0.027082337459123744,
+      "distance": 35.924434661865234,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_46794",
+      "title": "A Neural Dirichlet Process Mixture Model for Task-Free Continual\n  Learning",
+      "abstract": "  Despite the growing interest in continual learning, most of its contemporary\nworks have been studied in a rather restricted setting where tasks are clearly\ndistinguishable, and task boundaries are known during training. However, if our\ngoal is to develop an algorithm that learns as humans do, this setting is far\nfrom realistic, and it is essential to develop a methodology that works in a\ntask-free manner. Meanwhile, among several branches of continual learning,\nexpansion-based methods have the advantage of eliminating catastrophic\nforgetting by allocating new resources to learn new data. In this work, we\npropose an expansion-based approach for task-free continual learning. Our\nmodel, named Continual Neural Dirichlet Process Mixture (CN-DPM), consists of a\nset of neural network experts that are in charge of a subset of the data.\nCN-DPM expands the number of experts in a principled way under the Bayesian\nnonparametric framework. With extensive experiments, we show that our model\nsuccessfully performs task-free continual learning for both discriminative and\ngenerative tasks such as image classification and image generation.\n",
+      "similarity": 0.027062411488971518,
+      "distance": 35.951622009277344,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_11124",
+      "title": "Incremental Sequence Learning",
+      "abstract": "  Deep learning research over the past years has shown that by increasing the\nscope or difficulty of the learning problem over time, increasingly complex\nlearning problems can be addressed. We study incremental learning in the\ncontext of sequence learning, using generative RNNs in the form of multi-layer\nrecurrent Mixture Density Networks. While the potential of incremental or\ncurriculum learning to enhance learning is known, indiscriminate application of\nthe principle does not necessarily lead to improvement, and it is essential\ntherefore to know which forms of incremental or curriculum learning have a\npositive effect. This research contributes to that aim by comparing three\ninstantiations of incremental or curriculum learning.\n  We introduce Incremental Sequence Learning, a simple incremental approach to\nsequence learning. Incremental Sequence Learning starts out by using only the\nfirst few steps of each sequence as training data. Each time a performance\ncriterion has been reached, the length of the parts of the sequences used for\ntraining is increased.\n  We introduce and make available a novel sequence learning task and data set:\npredicting and classifying MNIST pen stroke sequences. We find that Incremental\nSequence Learning greatly speeds up sequence learning and reaches the best test\nperformance level of regular sequence learning 20 times faster, reduces the\ntest error by 74%, and in general performs more robustly; it displays lower\nvariance and achieves sustained progress after all three comparison methods\nhave stopped improving. The other instantiations of curriculum learning do not\nresult in any noticeable improvement. A trained sequence prediction model is\nalso used in transfer learning to the task of sequence classification, where it\nis found that transfer learning realizes improved classification performance\ncompared to methods that learn to classify from scratch.\n",
+      "similarity": 0.02699075117036388,
+      "distance": 36.04972839355469,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_49154",
+      "title": "Jelly Bean World: A Testbed for Never-Ending Learning",
+      "abstract": "  Machine learning has shown growing success in recent years. However, current\nmachine learning systems are highly specialized, trained for particular\nproblems or domains, and typically on a single narrow dataset. Human learning,\non the other hand, is highly general and adaptable. Never-ending learning is a\nmachine learning paradigm that aims to bridge this gap, with the goal of\nencouraging researchers to design machine learning systems that can learn to\nperform a wider variety of inter-related tasks in more complex environments. To\ndate, there is no environment or testbed to facilitate the development and\nevaluation of never-ending learning systems. To this end, we propose the Jelly\nBean World testbed. The Jelly Bean World allows experimentation over\ntwo-dimensional grid worlds which are filled with items and in which agents can\nnavigate. This testbed provides environments that are sufficiently complex and\nwhere more generally intelligent algorithms ought to perform better than\ncurrent state-of-the-art reinforcement learning approaches. It does so by\nproducing non-stationary environments and facilitating experimentation with\nmulti-task, multi-agent, multi-modal, and curriculum learning settings. We hope\nthat this new freely-available software will prompt new research and interest\nin the development and evaluation of never-ending learning systems and more\nbroadly, general intelligence systems.\n",
+      "similarity": 0.02698916167058035,
+      "distance": 36.051910400390625,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_98236",
+      "title": "An Empirical Investigation of the Role of Pre-training in Lifelong\n  Learning",
+      "abstract": "  The lifelong learning paradigm in machine learning is an attractive\nalternative to the more prominent isolated learning scheme not only due to its\nresemblance to biological learning, but also its potential to reduce energy\nwaste by obviating excessive model re-training. A key challenge to this\nparadigm is the phenomenon of catastrophic forgetting. With the increasing\npopularity and success of pre-trained models in machine learning, we pose the\nquestion: What role does pre-training play in lifelong learning, specifically\nwith respect to catastrophic forgetting? We investigate existing methods in the\ncontext of large, pre-trained models and evaluate their performance on a\nvariety of text and image classification tasks, including a large-scale study\nusing a novel dataset of 15 diverse NLP tasks. Across all settings, we observe\nthat generic pre-training implicitly alleviates the effects of catastrophic\nforgetting when learning multiple tasks sequentially compared to randomly\ninitialized models. We then further investigate why pre-training alleviates\nforgetting in this setting. We study this phenomenon by analyzing the loss\nlandscape, finding that pre-trained weights appear to ease forgetting by\nleading to wider minima. Based on this insight, we propose jointly optimizing\nfor current task loss and loss basin sharpness in order to explicitly encourage\nwider basins during sequential fine-tuning. We show that this optimization\napproach leads to performance comparable to the state-of-the-art in\ntask-sequential continual learning across multiple settings, without retaining\na memory that scales in size with the number of tasks.\n",
+      "similarity": 0.0269738237306964,
+      "distance": 36.07297897338867,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_39414",
+      "title": "Efficient Continual Learning in Neural Networks with Embedding\n  Regularization",
+      "abstract": "  Continual learning of deep neural networks is a key requirement for scaling\nthem up to more complex applicative scenarios and for achieving real lifelong\nlearning of these architectures. Previous approaches to the problem have\nconsidered either the progressive increase in the size of the networks, or have\ntried to regularize the network behavior to equalize it with respect to\npreviously observed tasks. In the latter case, it is essential to understand\nwhat type of information best represents this past behavior. Common techniques\ninclude regularizing the past outputs, gradients, or individual weights. In\nthis work, we propose a new, relatively simple and efficient method to perform\ncontinual learning by regularizing instead the network internal embeddings. To\nmake the approach scalable, we also propose a dynamic sampling strategy to\nreduce the memory footprint of the required external storage. We show that our\nmethod performs favorably with respect to state-of-the-art approaches in the\nliterature, while requiring significantly less space in memory and\ncomputational time. In addition, inspired inspired by to recent works, we\nevaluate the impact of selecting a more flexible model for the activation\nfunctions inside the network, evaluating the impact of catastrophic forgetting\non the activation functions themselves.\n",
+      "similarity": 0.026947772859255495,
+      "distance": 36.10881805419922,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_37716",
+      "title": "Continual Learning via Online Leverage Score Sampling",
+      "abstract": "  In order to mimic the human ability of continual acquisition and transfer of\nknowledge across various tasks, a learning system needs the capability for\ncontinual learning, effectively utilizing the previously acquired skills. As\nsuch, the key challenge is to transfer and generalize the knowledge learned\nfrom one task to other tasks, avoiding forgetting and interference of previous\nknowledge and improving the overall performance. In this paper, within the\ncontinual learning paradigm, we introduce a method that effectively forgets the\nless useful data samples continuously and allows beneficial information to be\nkept for training of the subsequent tasks, in an online manner. The method uses\nstatistical leverage score information to measure the importance of the data\nsamples in every task and adopts frequent directions approach to enable a\ncontinual or life-long learning property. This effectively maintains a constant\ntraining size across all tasks. We first provide mathematical intuition for the\nmethod and then demonstrate its effectiveness in avoiding catastrophic\nforgetting and computational efficiency on continual learning of classification\ntasks when compared with the existing state-of-the-art techniques.\n",
+      "similarity": 0.026932642400809014,
+      "distance": 36.12966537475586,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_115507",
+      "title": "Feature Forgetting in Continual Representation Learning",
+      "abstract": "In continual and lifelong learning, good representation learning can help\nincrease performance and reduce sample complexity when learning new tasks.\nThere is evidence that representations do not suffer from \"catastrophic\nforgetting\" even in plain continual learning, but little further fact is known\nabout its characteristics. In this paper, we aim to gain more understanding\nabout representation learning in continual learning, especially on the feature\nforgetting problem. We devise a protocol for evaluating representation in\ncontinual learning, and then use it to present an overview of the basic trends\nof continual representation learning, showing its consistent deficiency and\npotential issues. To study the feature forgetting problem, we create a\nsynthetic dataset to identify and visualize the prevalence of feature\nforgetting in neural networks. Finally, we propose a simple technique using\ngating adapters to mitigate feature forgetting. We conclude by discussing that\nimproving representation learning benefits both old and new tasks in continual\nlearning.",
+      "similarity": 0.026926229891274706,
+      "distance": 36.13850784301758,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_109975",
+      "title": "Feature Forgetting in Continual Representation Learning",
+      "abstract": "  In continual and lifelong learning, good representation learning can help\nincrease performance and reduce sample complexity when learning new tasks.\nThere is evidence that representations do not suffer from \"catastrophic\nforgetting\" even in plain continual learning, but little further fact is known\nabout its characteristics. In this paper, we aim to gain more understanding\nabout representation learning in continual learning, especially on the feature\nforgetting problem. We devise a protocol for evaluating representation in\ncontinual learning, and then use it to present an overview of the basic trends\nof continual representation learning, showing its consistent deficiency and\npotential issues. To study the feature forgetting problem, we create a\nsynthetic dataset to identify and visualize the prevalence of feature\nforgetting in neural networks. Finally, we propose a simple technique using\ngating adapters to mitigate feature forgetting. We conclude by discussing that\nimproving representation learning benefits both old and new tasks in continual\nlearning.\n",
+      "similarity": 0.026926229891274706,
+      "distance": 36.13850784301758,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_25754",
+      "title": "Towards Training Recurrent Neural Networks for Lifelong Learning",
+      "abstract": "  Catastrophic forgetting and capacity saturation are the central challenges of\nany parametric lifelong learning system. In this work, we study these\nchallenges in the context of sequential supervised learning with an emphasis on\nrecurrent neural networks. To evaluate the models in the lifelong learning\nsetting, we propose a curriculum-based, simple, and intuitive benchmark where\nthe models are trained on tasks with increasing levels of difficulty. To\nmeasure the impact of catastrophic forgetting, the model is tested on all the\nprevious tasks as it completes any task. As a step towards developing true\nlifelong learning systems, we unify Gradient Episodic Memory (a catastrophic\nforgetting alleviation approach) and Net2Net(a capacity expansion approach).\nBoth these models are proposed in the context of feedforward networks and we\nevaluate the feasibility of using them for recurrent networks. Evaluation on\nthe proposed benchmark shows that the unified model is more suitable than the\nconstituent models for lifelong learning setting.\n",
+      "similarity": 0.0269252674485427,
+      "distance": 36.139835357666016,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_85188",
+      "title": "Multiband VAE: Latent Space Alignment for Knowledge Consolidation in\n  Continual Learning",
+      "abstract": "  We propose a new method for unsupervised generative continual learning\nthrough realignment of Variational Autoencoder's latent space. Deep generative\nmodels suffer from catastrophic forgetting in the same way as other neural\nstructures. Recent generative continual learning works approach this problem\nand try to learn from new data without forgetting previous knowledge. However,\nthose methods usually focus on artificial scenarios where examples share almost\nno similarity between subsequent portions of data - an assumption not realistic\nin the real-life applications of continual learning. In this work, we identify\nthis limitation and posit the goal of generative continual learning as a\nknowledge accumulation task. We solve it by continuously aligning latent\nrepresentations of new data that we call bands in additional latent space where\nexamples are encoded independently of their source task. In addition, we\nintroduce a method for controlled forgetting of past data that simplifies this\nprocess. On top of the standard continual learning benchmarks, we propose a\nnovel challenging knowledge consolidation scenario and show that the proposed\napproach outperforms state-of-the-art by up to twofold across all experiments\nand the additional real-life evaluation. To our knowledge, Multiband VAE is the\nfirst method to show forward and backward knowledge transfer in generative\ncontinual learning.\n",
+      "similarity": 0.026923669060632587,
+      "distance": 36.14204025268555,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_94018",
+      "title": "Exploring System Performance of Continual Learning for Mobile and\n  Embedded Sensing Applications",
+      "abstract": "  Continual learning approaches help deep neural network models adapt and learn\nincrementally by trying to solve catastrophic forgetting. However, whether\nthese existing approaches, applied traditionally to image-based tasks, work\nwith the same efficacy to the sequential time series data generated by mobile\nor embedded sensing systems remains an unanswered question.\n  To address this void, we conduct the first comprehensive empirical study that\nquantifies the performance of three predominant continual learning schemes\n(i.e., regularization, replay, and replay with examples) on six datasets from\nthree mobile and embedded sensing applications in a range of scenarios having\ndifferent learning complexities. More specifically, we implement an end-to-end\ncontinual learning framework on edge devices. Then we investigate the\ngeneralizability, trade-offs between performance, storage, computational costs,\nand memory footprint of different continual learning methods.\n  Our findings suggest that replay with exemplars-based schemes such as iCaRL\nhas the best performance trade-offs, even in complex scenarios, at the expense\nof some storage space (few MBs) for training examples (1% to 5%). We also\ndemonstrate for the first time that it is feasible and practical to run\ncontinual learning on-device with a limited memory budget. In particular, the\nlatency on two types of mobile and embedded devices suggests that both\nincremental learning time (few seconds - 4 minutes) and training time (1 - 75\nminutes) across datasets are acceptable, as training could happen on the device\nwhen the embedded device is charging thereby ensuring complete data privacy.\nFinally, we present some guidelines for practitioners who want to apply a\ncontinual learning paradigm for mobile sensing tasks.\n",
+      "similarity": 0.026877822607642172,
+      "distance": 36.20539474487305,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_59237",
+      "title": "Enabling Continual Learning with Differentiable Hebbian Plasticity",
+      "abstract": "  Continual learning is the problem of sequentially learning new tasks or\nknowledge while protecting previously acquired knowledge. However, catastrophic\nforgetting poses a grand challenge for neural networks performing such learning\nprocess. Thus, neural networks that are deployed in the real world often\nstruggle in scenarios where the data distribution is non-stationary (concept\ndrift), imbalanced, or not always fully available, i.e., rare edge cases. We\npropose a Differentiable Hebbian Consolidation model which is composed of a\nDifferentiable Hebbian Plasticity (DHP) Softmax layer that adds a rapid\nlearning plastic component (compressed episodic memory) to the fixed (slow\nchanging) parameters of the softmax output layer; enabling learned\nrepresentations to be retained for a longer timescale. We demonstrate the\nflexibility of our method by integrating well-known task-specific synaptic\nconsolidation methods to penalize changes in the slow weights that are\nimportant for each target task. We evaluate our approach on the Permuted MNIST,\nSplit MNIST and Vision Datasets Mixture benchmarks, and introduce an imbalanced\nvariant of Permuted MNIST -- a dataset that combines the challenges of class\nimbalance and concept drift. Our proposed model requires no additional\nhyperparameters and outperforms comparable baselines by reducing forgetting.\n",
+      "similarity": 0.02681554827978131,
+      "distance": 36.29179763793945,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_73354",
+      "title": "Learning Invariant Representation for Continual Learning",
+      "abstract": "  Continual learning aims to provide intelligent agents that are capable of\nlearning continually a sequence of tasks, building on previously learned\nknowledge. A key challenge in this learning paradigm is catastrophically\nforgetting previously learned tasks when the agent faces a new one. Current\nrehearsal-based methods show their success in mitigating the catastrophic\nforgetting problem by replaying samples from previous tasks during learning a\nnew one. However, these methods are infeasible when the data of previous tasks\nis not accessible. In this work, we propose a new pseudo-rehearsal-based\nmethod, named learning Invariant Representation for Continual Learning (IRCL),\nin which class-invariant representation is disentangled from a conditional\ngenerative model and jointly used with class-specific representation to learn\nthe sequential tasks. Disentangling the shared invariant representation helps\nto learn continually a sequence of tasks, while being more robust to forgetting\nand having better knowledge transfer. We focus on class incremental learning\nwhere there is no knowledge about task identity during inference. We\nempirically evaluate our proposed method on two well-known benchmarks for\ncontinual learning: split MNIST and split Fashion MNIST. The experimental\nresults show that our proposed method outperforms regularization-based methods\nby a big margin and is better than the state-of-the-art pseudo-rehearsal-based\nmethod. Finally, we analyze the role of the shared invariant representation in\nmitigating the forgetting problem especially when the number of replayed\nsamples for each previous task is small.\n",
+      "similarity": 0.02677019475239071,
+      "distance": 36.354976654052734,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_15156",
+      "title": "Multi-Agent Distributed Lifelong Learning for Collective Knowledge\n  Acquisition",
+      "abstract": "  Lifelong machine learning methods acquire knowledge over a series of\nconsecutive tasks, continually building upon their experience. Current lifelong\nlearning algorithms rely upon a single learning agent that has centralized\naccess to all data. In this paper, we extend the idea of lifelong learning from\na single agent to a network of multiple agents that collectively learn a series\nof tasks. Each agent faces some (potentially unique) set of tasks; the key idea\nis that knowledge learned from these tasks may benefit other agents trying to\nlearn different (but related) tasks. Our Collective Lifelong Learning Algorithm\n(CoLLA) provides an efficient way for a network of agents to share their\nlearned knowledge in a distributed and decentralized manner, while preserving\nthe privacy of the locally observed data. Note that a decentralized scheme is a\nsubclass of distributed algorithms where a central server does not exist and in\naddition to data, computations are also distributed among the agents. We\nprovide theoretical guarantees for robust performance of the algorithm and\nempirically demonstrate that CoLLA outperforms existing approaches for\ndistributed multi-task learning on a variety of data sets.\n",
+      "similarity": 0.026743411421325233,
+      "distance": 36.39238739013672,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_110454",
+      "title": "Continual Object Detection: A review of definitions, strategies, and\n  challenges",
+      "abstract": "  The field of Continual Learning investigates the ability to learn consecutive\ntasks without losing performance on those previously learned. Its focus has\nbeen mainly on incremental classification tasks. We believe that research in\ncontinual object detection deserves even more attention due to its vast range\nof applications in robotics and autonomous vehicles. This scenario is more\ncomplex than conventional classification given the occurrence of instances of\nclasses that are unknown at the time, but can appear in subsequent tasks as a\nnew class to be learned, resulting in missing annotations and conflicts with\nthe background label. In this review, we analyze the current strategies\nproposed to tackle the problem of class-incremental object detection. Our main\ncontributions are: (1) a short and systematic review of the methods that\npropose solutions to traditional incremental object detection scenarios; (2) A\ncomprehensive evaluation of the existing approaches using a new metric to\nquantify the stability and plasticity of each technique in a standard way; (3)\nan overview of the current trends within continual object detection and a\ndiscussion of possible future research directions.\n",
+      "similarity": 0.026728446835224403,
+      "distance": 36.41332244873047,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_115020",
+      "title": "Continual Object Detection: A review of definitions, strategies, and challenges",
+      "abstract": "The field of Continual Learning investigates the ability to learn consecutive\ntasks without losing performance on those previously learned. Its focus has\nbeen mainly on incremental classification tasks. We believe that research in\ncontinual object detection deserves even more attention due to its vast range\nof applications in robotics and autonomous vehicles. This scenario is more\ncomplex than conventional classification given the occurrence of instances of\nclasses that are unknown at the time, but can appear in subsequent tasks as a\nnew class to be learned, resulting in missing annotations and conflicts with\nthe background label. In this review, we analyze the current strategies\nproposed to tackle the problem of class-incremental object detection. Our main\ncontributions are: (1) a short and systematic review of the methods that\npropose solutions to traditional incremental object detection scenarios; (2) A\ncomprehensive evaluation of the existing approaches using a new metric to\nquantify the stability and plasticity of each technique in a standard way; (3)\nan overview of the current trends within continual object detection and a\ndiscussion of possible future research directions.",
+      "similarity": 0.026728446835224403,
+      "distance": 36.41332244873047,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_50207",
+      "title": "Cognitively-Inspired Model for Incremental Learning Using a Few Examples",
+      "abstract": "  Incremental learning attempts to develop a classifier which learns\ncontinuously from a stream of data segregated into different classes. Deep\nlearning approaches suffer from catastrophic forgetting when learning classes\nincrementally, while most incremental learning approaches require a large\namount of training data per class. We examine the problem of incremental\nlearning using only a few training examples, referred to as Few-Shot\nIncremental Learning (FSIL). To solve this problem, we propose a novel approach\ninspired by the concept learning model of the hippocampus and the neocortex\nthat represents each image class as centroids and does not suffer from\ncatastrophic forgetting. We evaluate our approach on three class-incremental\nlearning benchmarks: Caltech-101, CUBS-200-2011 and CIFAR-100 for incremental\nand few-shot incremental learning and show that our approach achieves\nstate-of-the-art results in terms of classification accuracy over all learned\nclasses.\n",
+      "similarity": 0.02669571846477622,
+      "distance": 36.459190368652344,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_86497",
+      "title": "Lifelong Teacher-Student Network Learning",
+      "abstract": "  A unique cognitive capability of humans consists in their ability to acquire\nnew knowledge and skills from a sequence of experiences. Meanwhile, artificial\nintelligence systems are good at learning only the last given task without\nbeing able to remember the databases learnt in the past. We propose a novel\nlifelong learning methodology by employing a Teacher-Student network framework.\nWhile the Student module is trained with a new given database, the Teacher\nmodule would remind the Student about the information learnt in the past. The\nTeacher, implemented by a Generative Adversarial Network (GAN), is trained to\npreserve and replay past knowledge corresponding to the probabilistic\nrepresentations of previously learn databases. Meanwhile, the Student module is\nimplemented by a Variational Autoencoder (VAE) which infers its latent variable\nrepresentation from both the output of the Teacher module as well as from the\nnewly available database. Moreover, the Student module is trained to capture\nboth continuous and discrete underlying data representations across different\ndomains. The proposed lifelong learning framework is applied in supervised,\nsemi-supervised and unsupervised training. The code is available~:\n\\url{https://github.com/dtuzi123/Lifelong-Teacher-Student-Network-Learning}\n",
+      "similarity": 0.026659517975933373,
+      "distance": 36.51005554199219,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_60652",
+      "title": "Neuromodulated Neural Architectures with Local Error Signals for\n  Memory-Constrained Online Continual Learning",
+      "abstract": "  The ability to learn continuously from an incoming data stream without\ncatastrophic forgetting is critical for designing intelligent systems. Many\nexisting approaches to continual learning rely on stochastic gradient descent\nand its variants. However, these algorithms have to implement various\nstrategies, such as memory buffers or replay, to overcome well-known\nshortcomings of stochastic gradient descent methods in terms of stability,\ngreed, and short-term memory.\n  To that end, we develop a biologically-inspired light weight neural network\narchitecture that incorporates local learning and neuromodulation to enable\ninput processing over data streams and online learning. Next, we address the\nchallenge of hyperparameter selection for tasks that are not known in advance\nby implementing transfer metalearning: using a Bayesian optimization to explore\na design space spanning multiple local learning rules and their\nhyperparameters, we identify high performing configurations in classical single\ntask online learning and we transfer them to continual learning tasks with\ntask-similarity considerations.\n  We demonstrate the efficacy of our approach on both single task and continual\nlearning setting. For the single task learning setting, we demonstrate superior\nperformance over other local learning approaches on the MNIST, Fashion MNIST,\nand CIFAR-10 datasets. Using high performing configurations metalearned in the\nsingle task learning setting, we achieve superior continual learning\nperformance on Split-MNIST, and Split-CIFAR-10 data as compared with other\nmemory-constrained learning approaches, and match that of the state-of-the-art\nmemory-intensive replay-based approaches.\n",
+      "similarity": 0.026619817153262473,
+      "distance": 36.56599807739258,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_72645",
+      "title": "ORDisCo: Effective and Efficient Usage of Incremental Unlabeled Data for\n  Semi-supervised Continual Learning",
+      "abstract": "  Continual learning usually assumes the incoming data are fully labeled, which\nmight not be applicable in real applications. In this work, we consider\nsemi-supervised continual learning (SSCL) that incrementally learns from\npartially labeled data. Observing that existing continual learning methods lack\nthe ability to continually exploit the unlabeled data, we propose deep Online\nReplay with Discriminator Consistency (ORDisCo) to interdependently learn a\nclassifier with a conditional generative adversarial network (GAN), which\ncontinually passes the learned data distribution to the classifier. In\nparticular, ORDisCo replays data sampled from the conditional generator to the\nclassifier in an online manner, exploiting unlabeled data in a time- and\nstorage-efficient way. Further, to explicitly overcome the catastrophic\nforgetting of unlabeled data, we selectively stabilize parameters of the\ndiscriminator that are important for discriminating the pairs of old unlabeled\ndata and their pseudo-labels predicted by the classifier. We extensively\nevaluate ORDisCo on various semi-supervised learning benchmark datasets for\nSSCL, and show that ORDisCo achieves significant performance improvement on\nSVHN, CIFAR10 and Tiny-ImageNet, compared to strong baselines.\n",
+      "similarity": 0.02646703579679111,
+      "distance": 36.7828483581543,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_81329",
+      "title": "Continual Learning via Bit-Level Information Preserving",
+      "abstract": "  Continual learning tackles the setting of learning different tasks\nsequentially. Despite the lots of previous solutions, most of them still suffer\nsignificant forgetting or expensive memory cost. In this work, targeted at\nthese problems, we first study the continual learning process through the lens\nof information theory and observe that forgetting of a model stems from the\nloss of \\emph{information gain} on its parameters from the previous tasks when\nlearning a new task. From this viewpoint, we then propose a novel continual\nlearning approach called Bit-Level Information Preserving (BLIP) that preserves\nthe information gain on model parameters through updating the parameters at the\nbit level, which can be conveniently implemented with parameter quantization.\nMore specifically, BLIP first trains a neural network with weight quantization\non the new incoming task and then estimates information gain on each parameter\nprovided by the task data to determine the bits to be frozen to prevent\nforgetting. We conduct extensive experiments ranging from classification tasks\nto reinforcement learning tasks, and the results show that our method produces\nbetter or on par results comparing to previous state-of-the-arts. Indeed, BLIP\nachieves close to zero forgetting while only requiring constant memory\noverheads throughout continual learning.\n",
+      "similarity": 0.02641312974690272,
+      "distance": 36.85995864868164,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_86022",
+      "title": "Split-and-Bridge: Adaptable Class Incremental Learning within a Single\n  Neural Network",
+      "abstract": "  Continual learning has been a major problem in the deep learning community,\nwhere the main challenge is how to effectively learn a series of newly arriving\ntasks without forgetting the knowledge of previous tasks. Initiated by Learning\nwithout Forgetting (LwF), many of the existing works report that knowledge\ndistillation is effective to preserve the previous knowledge, and hence they\ncommonly use a soft label for the old task, namely a knowledge distillation\n(KD) loss, together with a class label for the new task, namely a cross entropy\n(CE) loss, to form a composite loss for a single neural network. However, this\napproach suffers from learning the knowledge by a CE loss as a KD loss often\nmore strongly influences the objective function when they are in a competitive\nsituation within a single network. This could be a critical problem\nparticularly in a class incremental scenario, where the knowledge across tasks\nas well as within the new task, both of which can only be acquired by a CE\nloss, is essentially learned due to the existence of a unified classifier. In\nthis paper, we propose a novel continual learning method, called\nSplit-and-Bridge, which can successfully address the above problem by partially\nsplitting a neural network into two partitions for training the new task\nseparated from the old task and re-connecting them for learning the knowledge\nacross tasks. In our thorough experimental analysis, our Split-and-Bridge\nmethod outperforms the state-of-the-art competitors in KD-based continual\nlearning.\n",
+      "similarity": 0.02639563772776639,
+      "distance": 36.885047912597656,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_60821",
+      "title": "Drinking from a Firehose: Continual Learning with Web-scale Natural\n  Language",
+      "abstract": "  Continual learning systems will interact with humans, with each other, and\nwith the physical world through time -- and continue to learn and adapt as they\ndo. An important open problem for continual learning is a large-scale benchmark\nthat enables realistic evaluation of algorithms. In this paper, we study a\nnatural setting for continual learning on a massive scale. We introduce the\nproblem of personalized online language learning (POLL), which involves fitting\npersonalized language models to a population of users that evolves over time.\nTo facilitate research on POLL, we collect massive datasets of Twitter posts.\nThese datasets, Firehose10M and Firehose100M, comprise 100 million tweets,\nposted by one million users over six years. Enabled by the Firehose datasets,\nwe present a rigorous evaluation of continual learning algorithms on an\nunprecedented scale. Based on this analysis, we develop a simple algorithm for\ncontinual gradient descent (ConGraD) that outperforms prior continual learning\nmethods on the Firehose datasets as well as earlier benchmarks. Collectively,\nthe POLL problem setting, the Firehose datasets, and the ConGraD algorithm\nenable a complete benchmark for reproducible research on web-scale continual\nlearning.\n",
+      "similarity": 0.026394587933445252,
+      "distance": 36.88655471801758,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_51578",
+      "title": "Adversarial Continual Learning",
+      "abstract": "  Continual learning aims to learn new tasks without forgetting previously\nlearned ones. We hypothesize that representations learned to solve each task in\na sequence have a shared structure while containing some task-specific\nproperties. We show that shared features are significantly less prone to\nforgetting and propose a novel hybrid continual learning framework that learns\na disjoint representation for task-invariant and task-specific features\nrequired to solve a sequence of tasks. Our model combines architecture growth\nto prevent forgetting of task-specific skills and an experience replay approach\nto preserve shared skills. We demonstrate our hybrid approach is effective in\navoiding forgetting and show it is superior to both architecture-based and\nmemory-based approaches on class incrementally learning of a single dataset as\nwell as a sequence of multiple datasets in image classification. Our code is\navailable at\n\\url{https://github.com/facebookresearch/Adversarial-Continual-Learning}.\n",
+      "similarity": 0.026373442407091725,
+      "distance": 36.91693115234375,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_56607",
+      "title": "Efficient Architecture Search for Continual Learning",
+      "abstract": "  Continual learning with neural networks is an important learning framework in\nAI that aims to learn a sequence of tasks well. However, it is often confronted\nwith three challenges: (1) overcome the catastrophic forgetting problem, (2)\nadapt the current network to new tasks, and meanwhile (3) control its model\ncomplexity. To reach these goals, we propose a novel approach named as\nContinual Learning with Efficient Architecture Search, or CLEAS in short. CLEAS\nworks closely with neural architecture search (NAS) which leverages\nreinforcement learning techniques to search for the best neural architecture\nthat fits a new task. In particular, we design a neuron-level NAS controller\nthat decides which old neurons from previous tasks should be reused (knowledge\ntransfer), and which new neurons should be added (to learn new knowledge). Such\na fine-grained controller allows one to find a very concise architecture that\ncan fit each new task well. Meanwhile, since we do not alter the weights of the\nreused neurons, we perfectly memorize the knowledge learned from previous\ntasks. We evaluate CLEAS on numerous sequential classification tasks, and the\nresults demonstrate that CLEAS outperforms other state-of-the-art alternative\nmethods, achieving higher classification accuracy while using simpler neural\narchitectures.\n",
+      "similarity": 0.026348047837852724,
+      "distance": 36.95347595214844,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_78689",
+      "title": "Rainbow Memory: Continual Learning with a Memory of Diverse Samples",
+      "abstract": "  Continual learning is a realistic learning scenario for AI models. Prevalent\nscenario of continual learning, however, assumes disjoint sets of classes as\ntasks and is less realistic rather artificial. Instead, we focus on 'blurry'\ntask boundary; where tasks shares classes and is more realistic and practical.\nTo address such task, we argue the importance of diversity of samples in an\nepisodic memory. To enhance the sample diversity in the memory, we propose a\nnovel memory management strategy based on per-sample classification uncertainty\nand data augmentation, named Rainbow Memory (RM). With extensive empirical\nvalidations on MNIST, CIFAR10, CIFAR100, and ImageNet datasets, we show that\nthe proposed method significantly improves the accuracy in blurry continual\nlearning setups, outperforming state of the arts by large margins despite its\nsimplicity. Code and data splits will be available in\nhttps://github.com/clovaai/rainbow-memory.\n",
+      "similarity": 0.026338975452196253,
+      "distance": 36.966548919677734,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_75167",
+      "title": "Continuum: Simple Management of Complex Continual Learning Scenarios",
+      "abstract": "  Continual learning is a machine learning sub-field specialized in settings\nwith non-iid data. Hence, the training data distribution is not static and\ndrifts through time. Those drifts might cause interferences in the trained\nmodel and knowledge learned on previous states of the data distribution might\nbe forgotten. Continual learning's challenge is to create algorithms able to\nlearn an ever-growing amount of knowledge while dealing with data distribution\ndrifts.\n  One implementation difficulty in these field is to create data loaders that\nsimulate non-iid scenarios. Indeed, data loaders are a key component for\ncontinual algorithms. They should be carefully designed and reproducible. Small\nerrors in data loaders have a critical impact on algorithm results, e.g. with\nbad preprocessing, wrong order of data or bad test set. Continuum is a simple\nand efficient framework with numerous data loaders that avoid researcher to\nspend time on designing data loader and eliminate time-consuming errors. Using\nour proposed framework, it is possible to directly focus on the model design by\nusing the multiple scenarios and evaluation metrics implemented. Furthermore\nthe framework is easily extendable to add novel settings for specific needs.\n",
+      "similarity": 0.026333675750946337,
+      "distance": 36.97418975830078,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_9129",
+      "title": "A Deep Hierarchical Approach to Lifelong Learning in Minecraft",
+      "abstract": "  We propose a lifelong learning system that has the ability to reuse and\ntransfer knowledge from one task to another while efficiently retaining the\npreviously learned knowledge-base. Knowledge is transferred by learning\nreusable skills to solve tasks in Minecraft, a popular video game which is an\nunsolved and high-dimensional lifelong learning problem. These reusable skills,\nwhich we refer to as Deep Skill Networks, are then incorporated into our novel\nHierarchical Deep Reinforcement Learning Network (H-DRLN) architecture using\ntwo techniques: (1) a deep skill array and (2) skill distillation, our novel\nvariation of policy distillation (Rusu et. al. 2015) for learning skills. Skill\ndistillation enables the HDRLN to efficiently retain knowledge and therefore\nscale in lifelong learning, by accumulating knowledge and encapsulating\nmultiple reusable skills into a single distilled network. The H-DRLN exhibits\nsuperior performance and lower learning sample complexity compared to the\nregular Deep Q Network (Mnih et. al. 2015) in sub-domains of Minecraft.\n",
+      "similarity": 0.02632462911951213,
+      "distance": 36.987239837646484,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_50753",
+      "title": "Triple Memory Networks: a Brain-Inspired Method for Continual Learning",
+      "abstract": "  Continual acquisition of novel experience without interfering previously\nlearned knowledge, i.e. continual learning, is critical for artificial neural\nnetworks, but limited by catastrophic forgetting. A neural network adjusts its\nparameters when learning a new task, but then fails to conduct the old tasks\nwell. By contrast, the brain has a powerful ability to continually learn new\nexperience without catastrophic interference. The underlying neural mechanisms\npossibly attribute to the interplay of hippocampus-dependent memory system and\nneocortex-dependent memory system, mediated by prefrontal cortex. Specifically,\nthe two memory systems develop specialized mechanisms to consolidate\ninformation as more specific forms and more generalized forms, respectively,\nand complement the two forms of information in the interplay. Inspired by such\nbrain strategy, we propose a novel approach named triple memory networks (TMNs)\nfor continual learning. TMNs model the interplay of hippocampus, prefrontal\ncortex and sensory cortex (a neocortex region) as a triple-network architecture\nof generative adversarial networks (GAN). The input information is encoded as\nspecific representation of the data distributions in a generator, or\ngeneralized knowledge of solving tasks in a discriminator and a classifier,\nwith implementing appropriate brain-inspired algorithms to alleviate\ncatastrophic forgetting in each module. Particularly, the generator replays\ngenerated data of the learned tasks to the discriminator and the classifier,\nboth of which are implemented with a weight consolidation regularizer to\ncomplement the lost information in generation process. TMNs achieve new\nstate-of-the-art performance on a variety of class-incremental learning\nbenchmarks on MNIST, SVHN, CIFAR-10 and ImageNet-50, comparing with strong\nbaseline methods.\n",
+      "similarity": 0.02630447705121418,
+      "distance": 37.01634216308594,
+      "rank": 100
+    }
+  ]
+}

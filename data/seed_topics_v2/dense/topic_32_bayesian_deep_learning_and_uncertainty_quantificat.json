@@ -1,0 +1,806 @@
+{
+  "topic": "bayesian deep learning and uncertainty quantification",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_47588",
+      "title": "On Last-Layer Algorithms for Classification: Decoupling Representation\n  from Uncertainty Estimation",
+      "abstract": "  Uncertainty quantification for deep learning is a challenging open problem.\nBayesian statistics offer a mathematically grounded framework to reason about\nuncertainties; however, approximate posteriors for modern neural networks still\nrequire prohibitive computational costs. We propose a family of algorithms\nwhich split the classification task into two stages: representation learning\nand uncertainty estimation. We compare four specific instances, where\nuncertainty estimation is performed via either an ensemble of Stochastic\nGradient Descent or Stochastic Gradient Langevin Dynamics snapshots, an\nensemble of bootstrapped logistic regressions, or via a number of Monte Carlo\nDropout passes. We evaluate their performance in terms of \\emph{selective}\nclassification (risk-coverage), and their ability to detect out-of-distribution\nsamples. Our experiments suggest there is limited value in adding multiple\nuncertainty layers to deep classifiers, and we observe that these simple\nmethods strongly outperform a vanilla point-estimate SGD in some complex\nbenchmarks like ImageNet.\n",
+      "similarity": 0.06409933754147434,
+      "distance": 14.600785255432129,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_60444",
+      "title": "Hands-on Bayesian Neural Networks -- a Tutorial for Deep Learning Users",
+      "abstract": "  Modern deep learning methods constitute incredibly powerful tools to tackle a\nmyriad of challenging problems. However, since deep learning methods operate as\nblack boxes, the uncertainty associated with their predictions is often\nchallenging to quantify. Bayesian statistics offer a formalism to understand\nand quantify the uncertainty associated with deep neural network predictions.\nThis tutorial provides an overview of the relevant literature and a complete\ntoolset to design, implement, train, use and evaluate Bayesian Neural Networks,\ni.e. Stochastic Artificial Neural Networks trained using Bayesian methods.\n",
+      "similarity": 0.06337086699748475,
+      "distance": 14.780121803283691,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_26308",
+      "title": "The Relevance of Bayesian Layer Positioning to Model Uncertainty in Deep\n  Bayesian Active Learning",
+      "abstract": "  One of the main challenges of deep learning tools is their inability to\ncapture model uncertainty. While Bayesian deep learning can be used to tackle\nthe problem, Bayesian neural networks often require more time and computational\npower to train than deterministic networks. Our work explores whether fully\nBayesian networks are needed to successfully capture model uncertainty. We vary\nthe number and position of Bayesian layers in a network and compare their\nperformance on active learning with the MNIST dataset. We found that we can\nfully capture the model uncertainty by using only a few Bayesian layers near\nthe output of the network, combining the advantages of deterministic and\nBayesian networks.\n",
+      "similarity": 0.06200885127718331,
+      "distance": 15.126729965209961,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_67714",
+      "title": "Scalable Bayesian neural networks by layer-wise input augmentation",
+      "abstract": "  We introduce implicit Bayesian neural networks, a simple and scalable\napproach for uncertainty representation in deep learning. Standard Bayesian\napproach to deep learning requires the impractical inference of the posterior\ndistribution over millions of parameters. Instead, we propose to induce a\ndistribution that captures the uncertainty over neural networks by augmenting\neach layer's inputs with latent variables. We present appropriate input\ndistributions and demonstrate state-of-the-art performance in terms of\ncalibration, robustness and uncertainty characterisation over large-scale,\nmulti-million parameter image classification tasks.\n",
+      "similarity": 0.05752312250950064,
+      "distance": 16.384313583374023,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_48426",
+      "title": "How Good is the Bayes Posterior in Deep Neural Networks Really?",
+      "abstract": "  During the past five years the Bayesian deep learning community has developed\nincreasingly accurate and efficient approximate inference procedures that allow\nfor Bayesian inference in deep neural networks. However, despite this\nalgorithmic progress and the promise of improved uncertainty quantification and\nsample efficiency there are---as of early 2020---no publicized deployments of\nBayesian neural networks in industrial practice. In this work we cast doubt on\nthe current understanding of Bayes posteriors in popular deep neural networks:\nwe demonstrate through careful MCMC sampling that the posterior predictive\ninduced by the Bayes posterior yields systematically worse predictions compared\nto simpler methods including point estimates obtained from SGD. Furthermore, we\ndemonstrate that predictive performance is improved significantly through the\nuse of a \"cold posterior\" that overcounts evidence. Such cold posteriors\nsharply deviate from the Bayesian paradigm but are commonly used as heuristic\nin Bayesian deep learning papers. We put forward several hypotheses that could\nexplain cold posteriors and evaluate the hypotheses through experiments. Our\nwork questions the goal of accurate posterior approximations in Bayesian deep\nlearning: If the true Bayes posterior is poor, what is the use of more accurate\napproximations? Instead, we argue that it is timely to focus on understanding\nthe origin of the improved performance of cold posteriors.\n",
+      "similarity": 0.05706326123730088,
+      "distance": 16.524410247802734,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_37032",
+      "title": "Subspace Inference for Bayesian Deep Learning",
+      "abstract": "  Bayesian inference was once a gold standard for learning with neural\nnetworks, providing accurate full predictive distributions and well calibrated\nuncertainty. However, scaling Bayesian inference techniques to deep neural\nnetworks is challenging due to the high dimensionality of the parameter space.\nIn this paper, we construct low-dimensional subspaces of parameter space, such\nas the first principal components of the stochastic gradient descent (SGD)\ntrajectory, which contain diverse sets of high performing models. In these\nsubspaces, we are able to apply elliptical slice sampling and variational\ninference, which struggle in the full parameter space. We show that Bayesian\nmodel averaging over the induced posterior in these subspaces produces accurate\npredictions and well calibrated predictive uncertainty for both regression and\nimage classification.\n",
+      "similarity": 0.05612562665059472,
+      "distance": 16.81717300415039,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_51642",
+      "title": "Deep Bayesian Gaussian Processes for Uncertainty Estimation in\n  Electronic Health Records",
+      "abstract": "  One major impediment to the wider use of deep learning for clinical decision\nmaking is the difficulty of assigning a level of confidence to model\npredictions. Currently, deep Bayesian neural networks and sparse Gaussian\nprocesses are the main two scalable uncertainty estimation methods. However,\ndeep Bayesian neural network suffers from lack of expressiveness, and more\nexpressive models such as deep kernel learning, which is an extension of sparse\nGaussian process, captures only the uncertainty from the higher level latent\nspace. Therefore, the deep learning model under it lacks interpretability and\nignores uncertainty from the raw data. In this paper, we merge features of the\ndeep Bayesian learning framework with deep kernel learning to leverage the\nstrengths of both methods for more comprehensive uncertainty estimation.\nThrough a series of experiments on predicting the first incidence of heart\nfailure, diabetes and depression applied to large-scale electronic medical\nrecords, we demonstrate that our method is better at capturing uncertainty than\nboth Gaussian processes and deep Bayesian neural networks in terms of\nindicating data insufficiency and distinguishing true positive and false\npositive predictions, with a comparable generalisation performance.\nFurthermore, by assessing the accuracy and area under the receiver operating\ncharacteristic curve over the predictive probability, we show that our method\nis less susceptible to making overconfident predictions, especially for the\nminority class in imbalanced datasets. Finally, we demonstrate how uncertainty\ninformation derived by the model can inform risk factor analysis towards model\ninterpretability.\n",
+      "similarity": 0.05595322062818239,
+      "distance": 16.872072219848633,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_42918",
+      "title": "Multivariate Uncertainty in Deep Learning",
+      "abstract": "  Deep learning has the potential to dramatically impact navigation and\ntracking state estimation problems critical to autonomous vehicles and\nrobotics. Measurement uncertainties in state estimation systems based on Kalman\nand other Bayes filters are typically assumed to be a fixed covariance matrix.\nThis assumption is risky, particularly for \"black box\" deep learning models, in\nwhich uncertainty can vary dramatically and unexpectedly. Accurate\nquantification of multivariate uncertainty will allow for the full potential of\ndeep learning to be used more safely and reliably in these applications. We\nshow how to model multivariate uncertainty for regression problems with neural\nnetworks, incorporating both aleatoric and epistemic sources of heteroscedastic\nuncertainty. We train a deep uncertainty covariance matrix model in two ways:\ndirectly using a multivariate Gaussian density loss function, and indirectly\nusing end-to-end training through a Kalman filter. We experimentally show in a\nvisual tracking problem the large impact that accurate multivariate uncertainty\nquantification can have on Kalman filter performance for both in-domain and\nout-of-domain evaluation data. We additionally show in a challenging visual\nodometry problem how end-to-end filter training can allow uncertainty\npredictions to compensate for filter weaknesses.\n",
+      "similarity": 0.05519402042320244,
+      "distance": 17.117904663085938,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_61386",
+      "title": "Discriminative Jackknife: Quantifying Uncertainty in Deep Learning via\n  Higher-Order Influence Functions",
+      "abstract": "  Deep learning models achieve high predictive accuracy across a broad spectrum\nof tasks, but rigorously quantifying their predictive uncertainty remains\nchallenging. Usable estimates of predictive uncertainty should (1) cover the\ntrue prediction targets with high probability, and (2) discriminate between\nhigh- and low-confidence prediction instances. Existing methods for uncertainty\nquantification are based predominantly on Bayesian neural networks; these may\nfall short of (1) and (2) -- i.e., Bayesian credible intervals do not guarantee\nfrequentist coverage, and approximate posterior inference undermines\ndiscriminative accuracy. In this paper, we develop the discriminative jackknife\n(DJ), a frequentist procedure that utilizes influence functions of a model's\nloss functional to construct a jackknife (or leave-one-out) estimator of\npredictive confidence intervals. The DJ satisfies (1) and (2), is applicable to\na wide range of deep learning models, is easy to implement, and can be applied\nin a post-hoc fashion without interfering with model training or compromising\nits accuracy. Experiments demonstrate that DJ performs competitively compared\nto existing Bayesian and non-Bayesian regression baselines.\n",
+      "similarity": 0.05469549622406743,
+      "distance": 17.28304100036621,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_20904",
+      "title": "Uncertainty Estimations by Softplus normalization in Bayesian\n  Convolutional Neural Networks with Variational Inference",
+      "abstract": "  We introduce a novel uncertainty estimation for classification tasks for\nBayesian convolutional neural networks with variational inference. By\nnormalizing the output of a Softplus function in the final layer, we estimate\naleatoric and epistemic uncertainty in a coherent manner. The intractable\nposterior probability distributions over weights are inferred by Bayes by\nBackprop. Firstly, we demonstrate how this reliable variational inference\nmethod can serve as a fundamental construct for various network architectures.\nOn multiple datasets in supervised learning settings (MNIST, CIFAR-10,\nCIFAR-100), this variational inference method achieves performances equivalent\nto frequentist inference in identical architectures, while the two desiderata,\na measure for uncertainty and regularization are incorporated naturally.\nSecondly, we examine how our proposed measure for aleatoric and epistemic\nuncertainties is derived and validate it on the aforementioned datasets.\n",
+      "similarity": 0.05425013994849068,
+      "distance": 17.43313217163086,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_34671",
+      "title": "Practical Deep Learning with Bayesian Principles",
+      "abstract": "  Bayesian methods promise to fix many shortcomings of deep learning, but they\nare impractical and rarely match the performance of standard methods, let alone\nimprove them. In this paper, we demonstrate practical training of deep networks\nwith natural-gradient variational inference. By applying techniques such as\nbatch normalisation, data augmentation, and distributed training, we achieve\nsimilar performance in about the same number of epochs as the Adam optimiser,\neven on large datasets such as ImageNet. Importantly, the benefits of Bayesian\nprinciples are preserved: predictive probabilities are well-calibrated,\nuncertainties on out-of-distribution data are improved, and continual-learning\nperformance is boosted. This work enables practical deep learning while\npreserving benefits of Bayesian principles. A PyTorch implementation is\navailable as a plug-and-play optimiser.\n",
+      "similarity": 0.05421460748470313,
+      "distance": 17.445213317871094,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_8971",
+      "title": "A Survey on Bayesian Deep Learning",
+      "abstract": "  A comprehensive artificial intelligence system needs to not only perceive the\nenvironment with different `senses' (e.g., seeing and hearing) but also infer\nthe world's conditional (or even causal) relations and corresponding\nuncertainty. The past decade has seen major advances in many perception tasks\nsuch as visual object recognition and speech recognition using deep learning\nmodels. For higher-level inference, however, probabilistic graphical models\nwith their Bayesian nature are still more powerful and flexible. In recent\nyears, Bayesian deep learning has emerged as a unified probabilistic framework\nto tightly integrate deep learning and Bayesian models. In this general\nframework, the perception of text or images using deep learning can boost the\nperformance of higher-level inference and in turn, the feedback from the\ninference process is able to enhance the perception of text or images. This\nsurvey provides a comprehensive introduction to Bayesian deep learning and\nreviews its recent applications on recommender systems, topic models, control,\netc. Besides, we also discuss the relationship and differences between Bayesian\ndeep learning and other related topics such as Bayesian treatment of neural\nnetworks. For a constantly updating project page, please refer to\nhttps://github.com/js05212/BayesianDeepLearning-Survey.\n",
+      "similarity": 0.05386203647333352,
+      "distance": 17.56595230102539,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_97143",
+      "title": "Challenges and Opportunities in Approximate Bayesian Deep Learning for\n  Intelligent IoT Systems",
+      "abstract": "  Approximate Bayesian deep learning methods hold significant promise for\naddressing several issues that occur when deploying deep learning components in\nintelligent systems, including mitigating the occurrence of over-confident\nerrors and providing enhanced robustness to out of distribution examples.\nHowever, the computational requirements of existing approximate Bayesian\ninference methods can make them ill-suited for deployment in intelligent IoT\nsystems that include lower-powered edge devices. In this paper, we present a\nrange of approximate Bayesian inference methods for supervised deep learning\nand highlight the challenges and opportunities when applying these methods on\ncurrent edge hardware. We highlight several potential solutions to decreasing\nmodel storage requirements and improving computational scalability, including\nmodel pruning and distillation methods.\n",
+      "similarity": 0.053799415427189246,
+      "distance": 17.587562561035156,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_34673",
+      "title": "Can You Trust Your Model's Uncertainty? Evaluating Predictive\n  Uncertainty Under Dataset Shift",
+      "abstract": "  Modern machine learning methods including deep learning have achieved great\nsuccess in predictive accuracy for supervised learning tasks, but may still\nfall short in giving useful estimates of their predictive {\\em uncertainty}.\nQuantifying uncertainty is especially critical in real-world settings, which\noften involve input distributions that are shifted from the training\ndistribution due to a variety of factors including sample bias and\nnon-stationarity. In such settings, well calibrated uncertainty estimates\nconvey information about when a model's output should (or should not) be\ntrusted. Many probabilistic deep learning methods, including Bayesian-and\nnon-Bayesian methods, have been proposed in the literature for quantifying\npredictive uncertainty, but to our knowledge there has not previously been a\nrigorous large-scale empirical comparison of these methods under dataset shift.\nWe present a large-scale benchmark of existing state-of-the-art methods on\nclassification problems and investigate the effect of dataset shift on accuracy\nand calibration. We find that traditional post-hoc calibration does indeed fall\nshort, as do several other previous methods. However, some methods that\nmarginalize over models give surprisingly strong results across a broad\nspectrum of tasks.\n",
+      "similarity": 0.05354892571839218,
+      "distance": 17.674510955810547,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_96346",
+      "title": "Depth induces scale-averaging in overparameterized linear Bayesian\n  neural networks",
+      "abstract": "  Inference in deep Bayesian neural networks is only fully understood in the\ninfinite-width limit, where the posterior flexibility afforded by increased\ndepth washes out and the posterior predictive collapses to a shallow Gaussian\nprocess. Here, we interpret finite deep linear Bayesian neural networks as\ndata-dependent scale mixtures of Gaussian process predictors across output\nchannels. We leverage this observation to study representation learning in\nthese networks, allowing us to connect limiting results obtained in previous\nstudies within a unified framework. In total, these results advance our\nanalytical understanding of how depth affects inference in a simple class of\nBayesian neural networks.\n",
+      "similarity": 0.05349351895318858,
+      "distance": 17.6938533782959,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_64640",
+      "title": "Stochastic Gradient Langevin Dynamics Algorithms with Adaptive Drifts",
+      "abstract": "  Bayesian deep learning offers a principled way to address many issues\nconcerning safety of artificial intelligence (AI), such as model\nuncertainty,model interpretability, and prediction bias. However, due to the\nlack of efficient Monte Carlo algorithms for sampling from the posterior of\ndeep neural networks (DNNs), Bayesian deep learning has not yet powered our AI\nsystem. We propose a class of adaptive stochastic gradient Markov chain Monte\nCarlo (SGMCMC) algorithms, where the drift function is biased to enhance escape\nfrom saddle points and the bias is adaptively adjusted according to the\ngradient of past samples. We establish the convergence of the proposed\nalgorithms under mild conditions, and demonstrate via numerical examples that\nthe proposed algorithms can significantly outperform the existing SGMCMC\nalgorithms, such as stochastic gradient Langevin dynamics (SGLD), stochastic\ngradient Hamiltonian Monte Carlo (SGHMC) and preconditioned SGLD, in both\nsimulation and optimization tasks.\n",
+      "similarity": 0.05319647837949448,
+      "distance": 17.798236846923828,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_6607",
+      "title": "Dropout as a Bayesian Approximation: Representing Model Uncertainty in\n  Deep Learning",
+      "abstract": "  Deep learning tools have gained tremendous attention in applied machine\nlearning. However such tools for regression and classification do not capture\nmodel uncertainty. In comparison, Bayesian models offer a mathematically\ngrounded framework to reason about model uncertainty, but usually come with a\nprohibitive computational cost. In this paper we develop a new theoretical\nframework casting dropout training in deep neural networks (NNs) as approximate\nBayesian inference in deep Gaussian processes. A direct result of this theory\ngives us tools to model uncertainty with dropout NNs -- extracting information\nfrom existing models that has been thrown away so far. This mitigates the\nproblem of representing uncertainty in deep learning without sacrificing either\ncomputational complexity or test accuracy. We perform an extensive study of the\nproperties of dropout's uncertainty. Various network architectures and\nnon-linearities are assessed on tasks of regression and classification, using\nMNIST as an example. We show a considerable improvement in predictive\nlog-likelihood and RMSE compared to existing state-of-the-art methods, and\nfinish by using dropout's uncertainty in deep reinforcement learning.\n",
+      "similarity": 0.05313827568784628,
+      "distance": 17.81882667541504,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_33559",
+      "title": "Variational Bayes: A report on approaches and applications",
+      "abstract": "  Deep neural networks have achieved impressive results on a wide variety of\ntasks. However, quantifying uncertainty in the network's output is a\nchallenging task. Bayesian models offer a mathematical framework to reason\nabout model uncertainty. Variational methods have been used for approximating\nintractable integrals that arise in Bayesian inference for neural networks. In\nthis report, we review the major variational inference concepts pertinent to\nBayesian neural networks and compare various approximation methods used in\nliterature. We also talk about the applications of variational bayes in\nReinforcement learning and continual learning.\n",
+      "similarity": 0.05274337201939809,
+      "distance": 17.959728240966797,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_5449",
+      "title": "Big Learning with Bayesian Methods",
+      "abstract": "  Explosive growth in data and availability of cheap computing resources have\nsparked increasing interest in Big learning, an emerging subfield that studies\nscalable machine learning algorithms, systems, and applications with Big Data.\nBayesian methods represent one important class of statistic methods for machine\nlearning, with substantial recent developments on adaptive, flexible and\nscalable Bayesian learning. This article provides a survey of the recent\nadvances in Big learning with Bayesian methods, termed Big Bayesian Learning,\nincluding nonparametric Bayesian methods for adaptively inferring model\ncomplexity, regularized Bayesian inference for improving the flexibility via\nposterior regularization, and scalable algorithms and systems based on\nstochastic subsampling and distributed computing for dealing with large-scale\napplications.\n",
+      "similarity": 0.052604694316385696,
+      "distance": 18.00971031188965,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_60041",
+      "title": "URSABench: Comprehensive Benchmarking of Approximate Bayesian Inference\n  Methods for Deep Neural Networks",
+      "abstract": "  While deep learning methods continue to improve in predictive accuracy on a\nwide range of application domains, significant issues remain with other aspects\nof their performance including their ability to quantify uncertainty and their\nrobustness. Recent advances in approximate Bayesian inference hold significant\npromise for addressing these concerns, but the computational scalability of\nthese methods can be problematic when applied to large-scale models. In this\npaper, we describe initial work on the development ofURSABench(the Uncertainty,\nRobustness, Scalability, and Accu-racy Benchmark), an open-source suite of\nbench-marking tools for comprehensive assessment of approximate Bayesian\ninference methods with a focus on deep learning-based classification tasks\n",
+      "similarity": 0.05247840783893014,
+      "distance": 18.055456161499023,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_17564",
+      "title": "Deep learning with t-exponential Bayesian kitchen sinks",
+      "abstract": "  Bayesian learning has been recently considered as an effective means of\naccounting for uncertainty in trained deep network parameters. This is of\ncrucial importance when dealing with small or sparse training datasets. On the\nother hand, shallow models that compute weighted sums of their inputs, after\npassing them through a bank of arbitrary randomized nonlinearities, have been\nrecently shown to enjoy good test error bounds that depend on the number of\nnonlinearities. Inspired from these advances, in this paper we examine novel\ndeep network architectures, where each layer comprises a bank of arbitrary\nnonlinearities, linearly combined using multiple alternative sets of weights.\nWe effect model training by means of approximate inference based on a\nt-divergence measure; this generalizes the Kullback-Leibler divergence in the\ncontext of the t-exponential family of distributions. We adopt the\nt-exponential family since it can more flexibly accommodate real-world data,\nthat entail outliers and distributions with fat tails, compared to conventional\nGaussian model assumptions. We extensively evaluate our approach using several\nchallenging benchmarks, and provide comparative results to related\nstate-of-the-art techniques.\n",
+      "similarity": 0.05247245183267961,
+      "distance": 18.057619094848633,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_112080",
+      "title": "On Calibrated Model Uncertainty in Deep Learning",
+      "abstract": "  Estimated uncertainty by approximate posteriors in Bayesian neural networks\nare prone to miscalibration, which leads to overconfident predictions in\ncritical tasks that have a clear asymmetric cost or significant losses. Here,\nwe extend the approximate inference for the loss-calibrated Bayesian framework\nto dropweights based Bayesian neural networks by maximising expected utility\nover a model posterior to calibrate uncertainty in deep learning. Furthermore,\nwe show that decisions informed by loss-calibrated uncertainty can improve\ndiagnostic performance to a greater extent than straightforward alternatives.\nWe propose Maximum Uncertainty Calibration Error (MUCE) as a metric to measure\ncalibrated confidence, in addition to its prediction especially for high-risk\napplications, where the goal is to minimise the worst-case deviation between\nerror and estimated uncertainty. In experiments, we show the correlation\nbetween error in prediction and estimated uncertainty by interpreting\nWasserstein distance as the accuracy of prediction. We evaluated the\neffectiveness of our approach to detecting Covid-19 from X-Ray images.\nExperimental results show that our method reduces miscalibration considerably,\nwithout impacting the models accuracy and improves reliability of\ncomputer-based diagnostics.\n",
+      "similarity": 0.052318131456530005,
+      "distance": 18.113832473754883,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_113405",
+      "title": "On Calibrated Model Uncertainty in Deep Learning",
+      "abstract": "Estimated uncertainty by approximate posteriors in Bayesian neural networks\nare prone to miscalibration, which leads to overconfident predictions in\ncritical tasks that have a clear asymmetric cost or significant losses. Here,\nwe extend the approximate inference for the loss-calibrated Bayesian framework\nto dropweights based Bayesian neural networks by maximising expected utility\nover a model posterior to calibrate uncertainty in deep learning. Furthermore,\nwe show that decisions informed by loss-calibrated uncertainty can improve\ndiagnostic performance to a greater extent than straightforward alternatives.\nWe propose Maximum Uncertainty Calibration Error (MUCE) as a metric to measure\ncalibrated confidence, in addition to its prediction especially for high-risk\napplications, where the goal is to minimise the worst-case deviation between\nerror and estimated uncertainty. In experiments, we show the correlation\nbetween error in prediction and estimated uncertainty by interpreting\nWasserstein distance as the accuracy of prediction. We evaluated the\neffectiveness of our approach to detecting Covid-19 from X-Ray images.\nExperimental results show that our method reduces miscalibration considerably,\nwithout impacting the models accuracy and improves reliability of\ncomputer-based diagnostics.",
+      "similarity": 0.052318131456530005,
+      "distance": 18.113832473754883,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_15950",
+      "title": "Implicit Weight Uncertainty in Neural Networks",
+      "abstract": "  Modern neural networks tend to be overconfident on unseen, noisy or\nincorrectly labelled data and do not produce meaningful uncertainty measures.\nBayesian deep learning aims to address this shortcoming with variational\napproximations (such as Bayes by Backprop or Multiplicative Normalising Flows).\nHowever, current approaches have limitations regarding flexibility and\nscalability. We introduce Bayes by Hypernet (BbH), a new method of variational\napproximation that interprets hypernetworks as implicit distributions. It\nnaturally uses neural networks to model arbitrarily complex distributions and\nscales to modern deep learning architectures. In our experiments, we\ndemonstrate that our method achieves competitive accuracies and predictive\nuncertainties on MNIST and a CIFAR5 task, while being the most robust against\nadversarial attacks.\n",
+      "similarity": 0.052237485433348906,
+      "distance": 18.143341064453125,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_72621",
+      "title": "The Bayesian Method of Tensor Networks",
+      "abstract": "  Bayesian learning is a powerful learning framework which combines the\nexternal information of the data (background information) with the internal\ninformation (training data) in a logically consistent way in inference and\nprediction. By Bayes rule, the external information (prior distribution) and\nthe internal information (training data likelihood) are combined coherently,\nand the posterior distribution and the posterior predictive (marginal)\ndistribution obtained by Bayes rule summarize the total information needed in\nthe inference and prediction, respectively. In this paper, we study the\nBayesian framework of the Tensor Network from two perspective. First, we\nintroduce the prior distribution to the weights in the Tensor Network and\npredict the labels of the new observations by the posterior predictive\n(marginal) distribution. Since the intractability of the parameter integral in\nthe normalization constant computation, we approximate the posterior predictive\ndistribution by Laplace approximation and obtain the out-product approximation\nof the hessian matrix of the posterior distribution of the Tensor Network\nmodel. Second, to estimate the parameters of the stationary mode, we propose a\nstable initialization trick to accelerate the inference process by which the\nTensor Network can converge to the stationary path more efficiently and stably\nwith gradient descent method. We verify our work on the MNIST, Phishing Website\nand Breast Cancer data set. We study the Bayesian properties of the Bayesian\nTensor Network by visualizing the parameters of the model and the decision\nboundaries in the two dimensional synthetic data set. For a application\npurpose, our work can reduce the overfitting and improve the performance of\nnormal Tensor Network model.\n",
+      "similarity": 0.05206813961731276,
+      "distance": 18.205602645874023,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_86827",
+      "title": "Hybrid Bayesian Neural Networks with Functional Probabilistic Layers",
+      "abstract": "  Bayesian neural networks provide a direct and natural way to extend standard\ndeep neural networks to support probabilistic deep learning through the use of\nprobabilistic layers that, traditionally, encode weight (and bias) uncertainty.\nIn particular, hybrid Bayesian neural networks utilize standard deterministic\nlayers together with few probabilistic layers judicially positioned in the\nnetworks for uncertainty estimation. A major aspect and benefit of Bayesian\ninference is that priors, in principle, provide the means to encode prior\nknowledge for use in inference and prediction. However, it is difficult to\nspecify priors on weights since the weights have no intuitive interpretation.\nFurther, the relationships of priors on weights to the functions computed by\nnetworks are difficult to characterize. In contrast, functions are intuitive to\ninterpret and are direct since they map inputs to outputs. Therefore, it is\nnatural to specify priors on functions to encode prior knowledge, and to use\nthem in inference and prediction based on functions. To support this, we\npropose hybrid Bayesian neural networks with functional probabilistic layers\nthat encode function (and activation) uncertainty. We discuss their foundations\nin functional Bayesian inference, functional variational inference, sparse\nGaussian processes, and sparse variational Gaussian processes. We further\nperform few proof-of-concept experiments using GPflus, a new library that\nprovides Gaussian process layers and supports their use with deterministic\nKeras layers to form hybrid neural network and Gaussian process models.\n",
+      "similarity": 0.05132656207934604,
+      "distance": 18.483089447021484,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_100333",
+      "title": "Analytic Mutual Information in Bayesian Neural Networks",
+      "abstract": "  Bayesian neural networks have successfully designed and optimized a robust\nneural network model in many application problems, including uncertainty\nquantification. However, with its recent success, information-theoretic\nunderstanding about the Bayesian neural network is still at an early stage.\nMutual information is an example of an uncertainty measure in a Bayesian neural\nnetwork to quantify epistemic uncertainty. Still, no analytic formula is known\nto describe it, one of the fundamental information measures to understand the\nBayesian deep learning framework. In this paper, we derive the analytical\nformula of the mutual information between model parameters and the predictive\noutput by leveraging the notion of the point process entropy. Then, as an\napplication, we discuss the parameter estimation of the Dirichlet distribution\nand show its practical application in the active learning uncertainty measures\nby demonstrating that our analytical formula can improve the performance of\nactive learning further in practice.\n",
+      "similarity": 0.0512538165073327,
+      "distance": 18.5107421875,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_21311",
+      "title": "Nonparametric learning from Bayesian models with randomized objective\n  functions",
+      "abstract": "  Bayesian learning is built on an assumption that the model space contains a\ntrue reflection of the data generating mechanism. This assumption is\nproblematic, particularly in complex data environments. Here we present a\nBayesian nonparametric approach to learning that makes use of statistical\nmodels, but does not assume that the model is true. Our approach has provably\nbetter properties than using a parametric model and admits a Monte Carlo\nsampling scheme that can afford massive scalability on modern computer\narchitectures. The model-based aspect of learning is particularly attractive\nfor regularizing nonparametric inference when the sample size is small, and\nalso for correcting approximate approaches such as variational Bayes (VB). We\ndemonstrate the approach on a number of examples including VB classifiers and\nBayesian random forests.\n",
+      "similarity": 0.05091963371211363,
+      "distance": 18.638790130615234,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_31496",
+      "title": "Variational Inference for Computational Imaging Inverse Problems",
+      "abstract": "  Machine learning methods for computational imaging require uncertainty\nestimation to be reliable in real settings. While Bayesian models offer a\ncomputationally tractable way of recovering uncertainty, they need large data\nvolumes to be trained, which in imaging applications implicates prohibitively\nexpensive collections with specific imaging instruments. This paper introduces\na novel framework to train variational inference for inverse problems\nexploiting in combination few experimentally collected data, domain expertise\nand existing image data sets. In such a way, Bayesian machine learning models\ncan solve imaging inverse problems with minimal data collection efforts.\nExtensive simulated experiments show the advantages of the proposed framework.\nThe approach is then applied to two real experimental optics settings:\nholographic image reconstruction and imaging through highly scattering media.\nIn both settings, state of the art reconstructions are achieved with little\ncollection of training data.\n",
+      "similarity": 0.050661998273606755,
+      "distance": 18.73866081237793,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_25753",
+      "title": "Projected BNNs: Avoiding weight-space pathologies by learning latent\n  representations of neural network weights",
+      "abstract": "  As machine learning systems get widely adopted for high-stake decisions,\nquantifying uncertainty over predictions becomes crucial. While modern neural\nnetworks are making remarkable gains in terms of predictive accuracy,\ncharacterizing uncertainty over the parameters of these models is challenging\nbecause of the high dimensionality and complex correlations of the network\nparameter space. This paper introduces a novel variational inference framework\nfor Bayesian neural networks that (1) encodes complex distributions in\nhigh-dimensional parameter space with representations in a low-dimensional\nlatent space, and (2) performs inference efficiently on the low-dimensional\nrepresentations. Across a large array of synthetic and real-world datasets, we\nshow that our method improves uncertainty characterization and model\ngeneralization when compared with methods that work directly in the parameter\nspace.\n",
+      "similarity": 0.050649542356468104,
+      "distance": 18.743515014648438,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_16372",
+      "title": "Adversarial Phenomenon in the Eyes of Bayesian Deep Learning",
+      "abstract": "  Deep Learning models are vulnerable to adversarial examples, i.e.\\ images\nobtained via deliberate imperceptible perturbations, such that the model\nmisclassifies them with high confidence. However, class confidence by itself is\nan incomplete picture of uncertainty. We therefore use principled Bayesian\nmethods to capture model uncertainty in prediction for observing adversarial\nmisclassification. We provide an extensive study with different Bayesian neural\nnetworks attacked in both white-box and black-box setups. The behaviour of the\nnetworks for noise, attacks and clean test data is compared. We observe that\nBayesian neural networks are uncertain in their predictions for adversarial\nperturbations, a behaviour similar to the one observed for random Gaussian\nperturbations. Thus, we conclude that Bayesian neural networks can be\nconsidered for detecting adversarial examples.\n",
+      "similarity": 0.05060397511381812,
+      "distance": 18.761293411254883,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_30526",
+      "title": "Performance Measurement for Deep Bayesian Neural Network",
+      "abstract": "  Deep Bayesian neural network has aroused a great attention in recent years\nsince it combines the benefits of deep neural network and probability theory.\nBecause of this, the network can make predictions and quantify the uncertainty\nof the predictions at the same time, which is important in many\nlife-threatening areas. However, most of the recent researches are mainly\nfocusing on making the Bayesian neural network easier to train, and proposing\nmethods to estimate the uncertainty. I notice there are very few works that\nproperly discuss the ways to measure the performance of the Bayesian neural\nnetwork. Although accuracy and average uncertainty are commonly used for now,\nthey are too general to provide any insight information about the model. In\nthis paper, we would like to introduce more specific criteria and propose\nseveral metrics to measure the model performance from different perspectives,\nwhich include model calibration measurement, data rejection ability and\nuncertainty divergence for samples from the same and different distributions.\n",
+      "similarity": 0.04998688565040357,
+      "distance": 19.005247116088867,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_102799",
+      "title": "Non-Volatile Memory Accelerated Posterior Estimation",
+      "abstract": "  Bayesian inference allows machine learning models to express uncertainty.\nCurrent machine learning models use only a single learnable parameter\ncombination when making predictions, and as a result are highly overconfident\nwhen their predictions are wrong. To use more learnable parameter combinations\nefficiently, these samples must be drawn from the posterior distribution.\nUnfortunately computing the posterior directly is infeasible, so often\nresearchers approximate it with a well known distribution such as a Gaussian.\nIn this paper, we show that through the use of high-capacity persistent\nstorage, models whose posterior distribution was too big to approximate are now\nfeasible, leading to improved predictions in downstream tasks.\n",
+      "similarity": 0.04987833137893578,
+      "distance": 19.048786163330078,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_63494",
+      "title": "$\\beta$-Cores: Robust Large-Scale Bayesian Data Summarization in the\n  Presence of Outliers",
+      "abstract": "  Modern machine learning applications should be able to address the intrinsic\nchallenges arising over inference on massive real-world datasets, including\nscalability and robustness to outliers. Despite the multiple benefits of\nBayesian methods (such as uncertainty-aware predictions, incorporation of\nexperts knowledge, and hierarchical modeling), the quality of classic Bayesian\ninference depends critically on whether observations conform with the assumed\ndata generating model, which is impossible to guarantee in practice. In this\nwork, we propose a variational inference method that, in a principled way, can\nsimultaneously scale to large datasets, and robustify the inferred posterior\nwith respect to the existence of outliers in the observed data. Reformulating\nBayes theorem via the $\\beta$-divergence, we posit a robustified\npseudo-Bayesian posterior as the target of inference. Moreover, relying on the\nrecent formulations of Riemannian coresets for scalable Bayesian inference, we\npropose a sparse variational approximation of the robustified posterior and an\nefficient stochastic black-box algorithm to construct it. Overall our method\nallows releasing cleansed data summaries that can be applied broadly in\nscenarios including structured data corruption. We illustrate the applicability\nof our approach in diverse simulated and real datasets, and various statistical\nmodels, including Gaussian mean inference, logistic and neural linear\nregression, demonstrating its superiority to existing Bayesian summarization\nmethods in the presence of outliers.\n",
+      "similarity": 0.04983725762003255,
+      "distance": 19.065309524536133,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_98190",
+      "title": "Detecting Model Misspecification in Amortized Bayesian Inference with\n  Neural Networks",
+      "abstract": "  Recent advances in probabilistic deep learning enable amortized Bayesian\ninference in settings where the likelihood function is implicitly defined by a\nsimulation program. But how faithful is such inference when simulations\nrepresent reality somewhat inaccurately? In this paper, we conceptualize the\ntypes of model misspecification arising in simulation-based inference and\nsystematically investigate the performance of SNPE-C (APT) and the BayesFlow\nframework under these misspecifications. We propose an augmented optimization\nobjective which imposes a probabilistic structure on the learned latent data\nsummary space and utilize maximum mean discrepancy (MMD) to detect potentially\ncatastrophic misspecifications during inference undermining the validity of the\nobtained results. We verify our detection criterion on a number of artificial\nand realistic misspecifications, ranging from toy conjugate models to complex\nmodels of decision making and disease outbreak dynamics applied to real data.\nFurther, we show that posterior inference errors increase when the distance\nbetween the latent summary distributions of the true data-generating process\nand the training simulations grows. Thus, we demonstrate the dual utility of\nMMD as a method for detecting model misspecification and as a proxy for\nverifying the faithfulness of amortized simulation-based Bayesian inference.\n",
+      "similarity": 0.04975366484982078,
+      "distance": 19.099021911621094,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_44498",
+      "title": "Measuring Uncertainty through Bayesian Learning of Deep Neural Network\n  Structure",
+      "abstract": "  Bayesian neural networks (BNNs) augment deep networks with uncertainty\nquantification by Bayesian treatment of the network weights. However, such\nmodels face the challenge of Bayesian inference in a high-dimensional and\nusually over-parameterized space. This paper investigates a new line of\nBayesian deep learning by performing Bayesian inference on network structure.\nInstead of building structure from scratch inefficiently, we draw inspirations\nfrom neural architecture search to represent the network structure. We then\ndevelop an efficient stochastic variational inference approach which unifies\nthe learning of both network structure and weights. Empirically, our method\nexhibits competitive predictive performance while preserving the benefits of\nBayesian principles across challenging scenarios. We also provide convincing\nexperimental justification for our modeling choice.\n",
+      "similarity": 0.04974004232411896,
+      "distance": 19.10452651977539,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_3284",
+      "title": "Bayesian Discovery of Multiple Bayesian Networks via Transfer Learning",
+      "abstract": "  Bayesian network structure learning algorithms with limited data are being\nused in domains such as systems biology and neuroscience to gain insight into\nthe underlying processes that produce observed data. Learning reliable networks\nfrom limited data is difficult, therefore transfer learning can improve the\nrobustness of learned networks by leveraging data from related tasks. Existing\ntransfer learning algorithms for Bayesian network structure learning give a\nsingle maximum a posteriori estimate of network models. Yet, many other models\nmay be equally likely, and so a more informative result is provided by Bayesian\nstructure discovery. Bayesian structure discovery algorithms estimate posterior\nprobabilities of structural features, such as edges. We present transfer\nlearning for Bayesian structure discovery which allows us to explore the shared\nand unique structural features among related tasks. Efficient computation\nrequires that our transfer learning objective factors into local calculations,\nwhich we prove is given by a broad class of transfer biases. Theoretically, we\nshow the efficiency of our approach. Empirically, we show that compared to\nsingle task learning, transfer learning is better able to positively identify\ntrue edges. We apply the method to whole-brain neuroimaging data.\n",
+      "similarity": 0.049275641824520565,
+      "distance": 19.294002532958984,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_103722",
+      "title": "Robust PAC$^m$: Training Ensemble Models Under Model Misspecification\n  and Outliers",
+      "abstract": "  Standard Bayesian learning is known to have suboptimal generalization\ncapabilities under model misspecification and in the presence of outliers.\nPAC-Bayes theory demonstrates that the free energy criterion minimized by\nBayesian learning is a bound on the generalization error for Gibbs predictors\n(i.e., for single models drawn at random from the posterior) under the\nassumption of sampling distributions uncontaminated by outliers. This viewpoint\nprovides a justification for the limitations of Bayesian learning when the\nmodel is misspecified, requiring ensembling, and when data is affected by\noutliers. In recent work, PAC-Bayes bounds - referred to as PAC$^m$ - were\nderived to introduce free energy metrics that account for the performance of\nensemble predictors, obtaining enhanced performance under misspecification.\nThis work presents a novel robust free energy criterion that combines the\ngeneralized logarithm score function with PAC$^m$ ensemble bounds. The proposed\nfree energy training criterion produces predictive distributions that are able\nto concurrently counteract the detrimental effects of model misspecification\nand outliers.\n",
+      "similarity": 0.04926040521862189,
+      "distance": 19.30027961730957,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_17240",
+      "title": "Bayesian Deep Convolutional Encoder-Decoder Networks for Surrogate\n  Modeling and Uncertainty Quantification",
+      "abstract": "  We are interested in the development of surrogate models for uncertainty\nquantification and propagation in problems governed by stochastic PDEs using a\ndeep convolutional encoder-decoder network in a similar fashion to approaches\nconsidered in deep learning for image-to-image regression tasks. Since normal\nneural networks are data intensive and cannot provide predictive uncertainty,\nwe propose a Bayesian approach to convolutional neural nets. A recently\nintroduced variational gradient descent algorithm based on Stein's method is\nscaled to deep convolutional networks to perform approximate Bayesian inference\non millions of uncertain network parameters. This approach achieves state of\nthe art performance in terms of predictive accuracy and uncertainty\nquantification in comparison to other approaches in Bayesian neural networks as\nwell as techniques that include Gaussian processes and ensemble methods even\nwhen the training data size is relatively small. To evaluate the performance of\nthis approach, we consider standard uncertainty quantification benchmark\nproblems including flow in heterogeneous media defined in terms of limited\ndata-driven permeability realizations. The performance of the surrogate model\ndeveloped is very good even though there is no underlying structure shared\nbetween the input (permeability) and output (flow/pressure) fields as is often\nthe case in the image-to-image regression models used in computer vision\nproblems. Studies are performed with an underlying stochastic input\ndimensionality up to $4,225$ where most other uncertainty quantification\nmethods fail. Uncertainty propagation tasks are considered and the predictive\noutput Bayesian statistics are compared to those obtained with Monte Carlo\nestimates.\n",
+      "similarity": 0.04905590714289256,
+      "distance": 19.384904861450195,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_21337",
+      "title": "Accurate Uncertainties for Deep Learning Using Calibrated Regression",
+      "abstract": "  Methods for reasoning under uncertainty are a key building block of accurate\nand reliable machine learning systems. Bayesian methods provide a general\nframework to quantify uncertainty. However, because of model misspecification\nand the use of approximate inference, Bayesian uncertainty estimates are often\ninaccurate -- for example, a 90% credible interval may not contain the true\noutcome 90% of the time. Here, we propose a simple procedure for calibrating\nany regression algorithm; when applied to Bayesian and probabilistic models, it\nis guaranteed to produce calibrated uncertainty estimates given enough data.\nOur procedure is inspired by Platt scaling and extends previous work on\nclassification. We evaluate this approach on Bayesian linear regression,\nfeedforward, and recurrent neural networks, and find that it consistently\noutputs well-calibrated credible intervals while improving performance on time\nseries forecasting and model-based reinforcement learning tasks.\n",
+      "similarity": 0.04851387127808523,
+      "distance": 19.612661361694336,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_27887",
+      "title": "A Primer on PAC-Bayesian Learning",
+      "abstract": "  Generalised Bayesian learning algorithms are increasingly popular in machine\nlearning, due to their PAC generalisation properties and flexibility. The\npresent paper aims at providing a self-contained survey on the resulting\nPAC-Bayes framework and some of its main theoretical and algorithmic\ndevelopments.\n",
+      "similarity": 0.048265197878492094,
+      "distance": 19.718862533569336,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_85424",
+      "title": "Bayesian Neural Networks: Essentials",
+      "abstract": "  Bayesian neural networks utilize probabilistic layers that capture\nuncertainty over weights and activations, and are trained using Bayesian\ninference. Since these probabilistic layers are designed to be drop-in\nreplacement of their deterministic counter parts, Bayesian neural networks\nprovide a direct and natural way to extend conventional deep neural networks to\nsupport probabilistic deep learning. However, it is nontrivial to understand,\ndesign and train Bayesian neural networks due to their complexities. We discuss\nthe essentials of Bayesian neural networks including duality (deep neural\nnetworks, probabilistic models), approximate Bayesian inference, Bayesian\npriors, Bayesian posteriors, and deep variational learning. We use TensorFlow\nProbability APIs and code examples for illustration. The main problem with\nBayesian neural networks is that the architecture of deep neural networks makes\nit quite redundant, and costly, to account for uncertainty for a large number\nof successive layers. Hybrid Bayesian neural networks, which use few\nprobabilistic layers judicially positioned in the networks, provide a practical\nsolution.\n",
+      "similarity": 0.048255362583888524,
+      "distance": 19.723085403442383,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_87825",
+      "title": "Who's Afraid of Thomas Bayes?",
+      "abstract": "  In many cases, neural networks perform well on test data, but tend to\noverestimate their confidence on out-of-distribution data. This has led to\nadoption of Bayesian neural networks, which better capture uncertainty and\ntherefore more accurately reflect the model's confidence. For machine learning\nsecurity researchers, this raises the natural question of how making a model\nBayesian affects the security of the model. In this work, we explore the\ninterplay between Bayesianism and two measures of security: model privacy and\nadversarial robustness. We demonstrate that Bayesian neural networks are more\nvulnerable to membership inference attacks in general, but are at least as\nrobust as their non-Bayesian counterparts to adversarial examples.\n",
+      "similarity": 0.048232220596761126,
+      "distance": 19.733028411865234,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_75235",
+      "title": "Infinitely Deep Bayesian Neural Networks with Stochastic Differential\n  Equations",
+      "abstract": "  We perform scalable approximate inference in continuous-depth Bayesian neural\nnetworks. In this model class, uncertainty about separate weights in each layer\ngives hidden units that follow a stochastic differential equation. We\ndemonstrate gradient-based stochastic variational inference in this\ninfinite-parameter setting, producing arbitrarily-flexible approximate\nposteriors. We also derive a novel gradient estimator that approaches zero\nvariance as the approximate posterior over weights approaches the true\nposterior. This approach brings continuous-depth Bayesian neural nets to a\ncompetitive comparison against discrete-depth alternatives, while inheriting\nthe memory-efficient training and tunable precision of Neural ODEs.\n",
+      "similarity": 0.04812291109614164,
+      "distance": 19.780122756958008,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_111873",
+      "title": "Quantitative performance evaluation of Bayesian neural networks",
+      "abstract": "  Due to the growing adoption of deep neural networks in many fields of science\nand engineering, modeling and estimating their uncertainties has become of\nprimary importance. Various approaches have been investigated including\nBayesian neural networks, ensembles, deterministic approximations, amongst\nothers. Despite the growing litterature about uncertainty quantification in\ndeep learning, the quality of the uncertainty estimates remains an open\nquestion. In this work, we attempt to assess the performance of several\nalgorithms on sampling and regression tasks by evaluating the quality of the\nconfidence regions and how well the generated samples are representative of the\nunknown target distribution. Towards this end, several sampling and regression\ntasks are considered, and the selected algorithms are compared in terms of\ncoverage probabilities, kernelized Stein discrepancies, and maximum mean\ndiscrepancies.\n",
+      "similarity": 0.04808482639999017,
+      "distance": 19.796581268310547,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_114150",
+      "title": "Quantitative performance evaluation of Bayesian neural networks",
+      "abstract": "Due to the growing adoption of deep neural networks in many fields of science\nand engineering, modeling and estimating their uncertainties has become of\nprimary importance. Various approaches have been investigated including\nBayesian neural networks, ensembles, deterministic approximations, amongst\nothers. Despite the growing litterature about uncertainty quantification in\ndeep learning, the quality of the uncertainty estimates remains an open\nquestion. In this work, we attempt to assess the performance of several\nalgorithms on sampling and regression tasks by evaluating the quality of the\nconfidence regions and how well the generated samples are representative of the\nunknown target distribution. Towards this end, several sampling and regression\ntasks are considered, and the selected algorithms are compared in terms of\ncoverage probabilities, kernelized Stein discrepancies, and maximum mean\ndiscrepancies.",
+      "similarity": 0.04808482639999017,
+      "distance": 19.796581268310547,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_29642",
+      "title": "Variational Inference to Measure Model Uncertainty in Deep Neural\n  Networks",
+      "abstract": "  We present a novel approach for training deep neural networks in a Bayesian\nway. Classical, i.e. non-Bayesian, deep learning has two major drawbacks both\noriginating from the fact that network parameters are considered to be\ndeterministic. First, model uncertainty cannot be measured thus limiting the\nuse of deep learning in many fields of application and second, training of deep\nneural networks is often hampered by overfitting. The proposed approach uses\nvariational inference to approximate the intractable a posteriori distribution\non basis of a normal prior. The variational density is designed in such a way\nthat the a posteriori uncertainty of the network parameters is represented per\nnetwork layer and depending on the estimated parameter expectation values. This\nway, only a few additional parameters need to be optimized compared to a\nnon-Bayesian network. We apply this Bayesian approach to train and test the\nLeNet architecture on the MNIST dataset. Compared to classical deep learning,\nthe test error is reduced by 15%. In addition, the trained model contains\ninformation about the parameter uncertainty in each layer. We show that this\ninformation can be used to calculate credible intervals for the prediction and\nto optimize the network architecture for a given training data set.\n",
+      "similarity": 0.04805130233191168,
+      "distance": 19.81109046936035,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_25366",
+      "title": "Bayesian State Estimation for Unobservable Distribution Systems via Deep\n  Learning",
+      "abstract": "  The problem of state estimation for unobservable distribution systems is\nconsidered. A deep learning approach to Bayesian state estimation is proposed\nfor real-time applications. The proposed technique consists of distribution\nlearning of stochastic power injection, a Monte Carlo technique for the\ntraining of a deep neural network for state estimation, and a Bayesian bad-data\ndetection and filtering algorithm. Structural characteristics of the deep\nneural networks are investigated. Simulations illustrate the accuracy of\nBayesian state estimation for unobservable systems and demonstrate the benefit\nof employing a deep neural network. Numerical results show the robustness of\nBayesian state estimation against modeling and estimation errors and the\npresence of bad and missing data. Comparing with pseudo-measurement techniques,\ndirect Bayesian state estimation via deep learning neural network outperforms\nexisting benchmarks.\n",
+      "similarity": 0.04804091570665104,
+      "distance": 19.815589904785156,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_33121",
+      "title": "PAC-Bayes under potentially heavy tails",
+      "abstract": "  We derive PAC-Bayesian learning guarantees for heavy-tailed losses, and\nobtain a novel optimal Gibbs posterior which enjoys finite-sample excess risk\nbounds at logarithmic confidence. Our core technique itself makes use of\nPAC-Bayesian inequalities in order to derive a robust risk estimator, which by\ndesign is easy to compute. In particular, only assuming that the first three\nmoments of the loss distribution are bounded, the learning algorithm derived\nfrom this estimator achieves nearly sub-Gaussian statistical error, up to the\nquality of the prior.\n",
+      "similarity": 0.0479632356997354,
+      "distance": 19.849302291870117,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_16776",
+      "title": "Deep Prior",
+      "abstract": "  The recent literature on deep learning offers new tools to learn a rich\nprobability distribution over high dimensional data such as images or sounds.\nIn this work we investigate the possibility of learning the prior distribution\nover neural network parameters using such tools. Our resulting variational\nBayes algorithm generalizes well to new tasks, even when very few training\nexamples are provided. Furthermore, this learned prior allows the model to\nextrapolate correctly far from a given task's training data on a meta-dataset\nof periodic signals.\n",
+      "similarity": 0.04792826848928066,
+      "distance": 19.864513397216797,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_91031",
+      "title": "A Physics inspired Functional Operator for Model Uncertainty\n  Quantification in the RKHS",
+      "abstract": "  Accurate uncertainty quantification of model predictions is a crucial problem\nin machine learning. Existing Bayesian methods, being highly iterative, are\nexpensive to implement and often fail to accurately capture a model's true\nposterior because of their tendency to select only central moments. We propose\na fast single-shot uncertainty quantification framework where, instead of\nworking with the conventional Bayesian definition of model weight probability\ndensity function (PDF), we utilize physics inspired functional operators over\nthe projection of model weights in a reproducing kernel Hilbert space (RKHS) to\nquantify their uncertainty at each model output. The RKHS projection of model\nweights yields a potential field based interpretation of model weight PDF which\nconsequently allows the definition of a functional operator, inspired by\nperturbation theory in physics, that performs a moment decomposition of the\nmodel weight PDF (the potential field) at a specific model output to quantify\nits uncertainty. We call this representation of the model weight PDF as the\nquantum information potential field (QIPF) of the weights. The extracted\nmoments from this approach automatically decompose the weight PDF in the local\nneighborhood of the specified model output and determine, with great\nsensitivity, the local heterogeneity of the weight PDF around a given\nprediction. These moments therefore provide sharper estimates of predictive\nuncertainty than central stochastic moments of Bayesian methods. Experiments\nevaluating the error detection capability of different uncertainty\nquantification methods on covariate shifted test data show our approach to be\nmore precise and better calibrated than baseline methods, while being faster to\ncompute.\n",
+      "similarity": 0.04788966436459748,
+      "distance": 19.881332397460938,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_31244",
+      "title": "A Generalization Bound for Online Variational Inference",
+      "abstract": "  Bayesian inference provides an attractive online-learning framework to\nanalyze sequential data, and offers generalization guarantees which hold even\nwith model mismatch and adversaries. Unfortunately, exact Bayesian inference is\nrarely feasible in practice and approximation methods are usually employed, but\ndo such methods preserve the generalization properties of Bayesian inference ?\nIn this paper, we show that this is indeed the case for some variational\ninference (VI) algorithms. We consider a few existing online, tempered VI\nalgorithms, as well as a new algorithm, and derive their generalization bounds.\nOur theoretical result relies on the convexity of the variational objective,\nbut we argue that the result should hold more generally and present empirical\nevidence in support of this. Our work in this paper presents theoretical\njustifications in favor of online algorithms relying on approximate Bayesian\nmethods.\n",
+      "similarity": 0.04787769475723134,
+      "distance": 19.886552810668945,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_38039",
+      "title": "Bayesian Inference for Large Scale Image Classification",
+      "abstract": "  Bayesian inference promises to ground and improve the performance of deep\nneural networks. It promises to be robust to overfitting, to simplify the\ntraining procedure and the space of hyperparameters, and to provide a\ncalibrated measure of uncertainty that can enhance decision making, agent\nexploration and prediction fairness. Markov Chain Monte Carlo (MCMC) methods\nenable Bayesian inference by generating samples from the posterior distribution\nover model parameters. Despite the theoretical advantages of Bayesian inference\nand the similarity between MCMC and optimization methods, the performance of\nsampling methods has so far lagged behind optimization methods for large scale\ndeep learning tasks. We aim to fill this gap and introduce ATMC, an adaptive\nnoise MCMC algorithm that estimates and is able to sample from the posterior of\na neural network. ATMC dynamically adjusts the amount of momentum and noise\napplied to each parameter update in order to compensate for the use of\nstochastic gradients. We use a ResNet architecture without batch normalization\nto test ATMC on the Cifar10 benchmark and the large scale ImageNet benchmark\nand show that, despite the absence of batch normalization, ATMC outperforms a\nstrong optimization baseline in terms of both classification accuracy and test\nlog-likelihood. We show that ATMC is intrinsically robust to overfitting on the\ntraining data and that ATMC provides a better calibrated measure of uncertainty\ncompared to the optimization baseline.\n",
+      "similarity": 0.04784927507556078,
+      "distance": 19.898958206176758,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_15332",
+      "title": "Distance-based Confidence Score for Neural Network Classifiers",
+      "abstract": "  The reliable measurement of confidence in classifiers' predictions is very\nimportant for many applications and is, therefore, an important part of\nclassifier design. Yet, although deep learning has received tremendous\nattention in recent years, not much progress has been made in quantifying the\nprediction confidence of neural network classifiers. Bayesian models offer a\nmathematically grounded framework to reason about model uncertainty, but\nusually come with prohibitive computational costs. In this paper we propose a\nsimple, scalable method to achieve a reliable confidence score, based on the\ndata embedding derived from the penultimate layer of the network. We\ninvestigate two ways to achieve desirable embeddings, by using either a\ndistance-based loss or Adversarial Training. We then test the benefits of our\nmethod when used for classification error prediction, weighting an ensemble of\nclassifiers, and novelty detection. In all tasks we show significant\nimprovement over traditional, commonly used confidence scores.\n",
+      "similarity": 0.047824396254487804,
+      "distance": 19.90983009338379,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_90000",
+      "title": "Self-explaining variational posterior distributions for Gaussian Process\n  models",
+      "abstract": "  Bayesian methods have become a popular way to incorporate prior knowledge and\na notion of uncertainty into machine learning models. At the same time, the\ncomplexity of modern machine learning makes it challenging to comprehend a\nmodel's reasoning process, let alone express specific prior assumptions in a\nrigorous manner. While primarily interested in the former issue, recent\ndevelopments intransparent machine learning could also broaden the range of\nprior information that we can provide to complex Bayesian models. Inspired by\nthe idea of self-explaining models, we introduce a corresponding concept for\nvariational GaussianProcesses. On the one hand, our contribution improves\ntransparency for these types of models. More importantly though, our proposed\nself-explaining variational posterior distribution allows to incorporate both\ngeneral prior knowledge about a target function as a whole and prior knowledge\nabout the contribution of individual features.\n",
+      "similarity": 0.04780952061355162,
+      "distance": 19.916336059570312,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_96361",
+      "title": "Forget-SVGD: Particle-Based Bayesian Federated Unlearning",
+      "abstract": "  Variational particle-based Bayesian learning methods have the advantage of\nnot being limited by the bias affecting more conventional parametric\ntechniques. This paper proposes to leverage the flexibility of non-parametric\nBayesian approximate inference to develop a novel Bayesian federated unlearning\nmethod, referred to as Forget-Stein Variational Gradient Descent (Forget-SVGD).\nForget-SVGD builds on SVGD - a particle-based approximate Bayesian inference\nscheme using gradient-based deterministic updates - and on its distributed\n(federated) extension known as Distributed SVGD (DSVGD). Upon the completion of\nfederated learning, as one or more participating agents request for their data\nto be \"forgotten\", Forget-SVGD carries out local SVGD updates at the agents\nwhose data need to be \"unlearned\", which are interleaved with communication\nrounds with a parameter server. The proposed method is validated via\nperformance comparisons with non-parametric schemes that train from scratch by\nexcluding data to be forgotten, as well as with existing parametric Bayesian\nunlearning methods.\n",
+      "similarity": 0.04774495324384433,
+      "distance": 19.944622039794922,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_76946",
+      "title": "Gaussian processes meet NeuralODEs: A Bayesian framework for learning\n  the dynamics of partially observed systems from scarce and noisy data",
+      "abstract": "  This paper presents a machine learning framework (GP-NODE) for Bayesian\nsystems identification from partial, noisy and irregular observations of\nnonlinear dynamical systems. The proposed method takes advantage of recent\ndevelopments in differentiable programming to propagate gradient information\nthrough ordinary differential equation solvers and perform Bayesian inference\nwith respect to unknown model parameters using Hamiltonian Monte Carlo sampling\nand Gaussian Process priors over the observed system states. This allows us to\nexploit temporal correlations in the observed data, and efficiently infer\nposterior distributions over plausible models with quantified uncertainty.\nMoreover, the use of sparsity-promoting priors such as the Finnish Horseshoe\nfor free model parameters enables the discovery of interpretable and\nparsimonious representations for the underlying latent dynamics. A series of\nnumerical studies is presented to demonstrate the effectiveness of the proposed\nGP-NODE method including predator-prey systems, systems biology, and a\n50-dimensional human motion dynamical system. Taken together, our findings put\nforth a novel, flexible and robust workflow for data-driven model discovery\nunder uncertainty. All code and data accompanying this manuscript are available\nonline at \\url{https://github.com/PredictiveIntelligenceLab/GP-NODEs}.\n",
+      "similarity": 0.04774248808072353,
+      "distance": 19.945703506469727,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_91829",
+      "title": "Hierarchical Gaussian Process Models for Regression Discontinuity/Kink\n  under Sharp and Fuzzy Designs",
+      "abstract": "  We propose nonparametric Bayesian estimators for causal inference exploiting\nRegression Discontinuity/Kink (RD/RK) under sharp and fuzzy designs. Our\nestimators are based on Gaussian Process (GP) regression and classification.\nThe GP methods are powerful probabilistic machine learning approaches that are\nadvantageous in terms of derivative estimation and uncertainty quantification,\nfacilitating RK estimation and inference of RD/RK models. These estimators are\nextended to hierarchical GP models with an intermediate Bayesian neural network\nlayer and can be characterized as hybrid deep learning models. Monte Carlo\nsimulations show that our estimators perform comparably to and sometimes better\nthan competing estimators in terms of precision, coverage and interval length.\nThe hierarchical GP models considerably improve upon one-layer GP models. We\napply the proposed methods to estimate the incumbency advantage of US house\nelections. Our estimations suggest a significant incumbency advantage in terms\nof both vote share and probability of winning in the next elections. Lastly we\npresent an extension to accommodate covariate adjustment.\n",
+      "similarity": 0.047693121080896586,
+      "distance": 19.967384338378906,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_86858",
+      "title": "Decentralized Bayesian Learning with Metropolis-Adjusted Hamiltonian\n  Monte Carlo",
+      "abstract": "  Federated learning performed by a decentralized networks of agents is\nbecoming increasingly important with the prevalence of embedded software on\nautonomous devices. Bayesian approaches to learning benefit from offering more\ninformation as to the uncertainty of a random quantity, and Langevin and\nHamiltonian methods are effective at realizing sampling from an uncertain\ndistribution with large parameter dimensions. Such methods have only recently\nappeared in the decentralized setting, and either exclusively use stochastic\ngradient Langevin and Hamiltonian Monte Carlo approaches that require a\ndiminishing stepsize to asymptotically sample from the posterior and are known\nin practice to characterize uncertainty less faithfully than constant step-size\nmethods with a Metropolis adjustment, or assume strong convexity properties of\nthe potential function. We present the first approach to incorporating constant\nstepsize Metropolis-adjusted HMC in the decentralized sampling framework, show\ntheoretical guarantees for consensus and probability distance to the posterior\nstationary distribution, and demonstrate their effectiveness numerically on\nstandard real world problems, including decentralized learning of neural\nnetworks which is known to be highly non-convex.\n",
+      "similarity": 0.04753662956584908,
+      "distance": 20.036409378051758,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_30504",
+      "title": "Uncertainty quantification of molecular property prediction with\n  Bayesian neural networks",
+      "abstract": "  Deep neural networks have outperformed existing machine learning models in\nvarious molecular applications. In practical applications, it is still\ndifficult to make confident decisions because of the uncertainty in predictions\narisen from insufficient quality and quantity of training data. Here, we show\nthat Bayesian neural networks are useful to quantify the uncertainty of\nmolecular property prediction with three numerical experiments. In particular,\nit enables us to decompose the predictive variance into the model- and\ndata-driven uncertainties, which helps to elucidate the source of errors. In\nthe logP predictions, we show that data noise affected the data-driven\nuncertainties more significantly than the model-driven ones. Based on this\nanalysis, we were able to find unexpected errors in the Harvard Clean Energy\nProject dataset. Lastly, we show that the confidence of prediction is closely\nrelated to the predictive uncertainty by performing on bio-activity and\ntoxicity classification problems.\n",
+      "similarity": 0.047533487714175315,
+      "distance": 20.037799835205078,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_82805",
+      "title": "Information-Theoretic Analysis of Epistemic Uncertainty in Bayesian\n  Meta-learning",
+      "abstract": "  The overall predictive uncertainty of a trained predictor can be decomposed\ninto separate contributions due to epistemic and aleatoric uncertainty. Under a\nBayesian formulation, assuming a well-specified model, the two contributions\ncan be exactly expressed (for the log-loss) or bounded (for more general\nlosses) in terms of information-theoretic quantities (Xu and Raginsky, 2020).\nThis paper addresses the study of epistemic uncertainty within an\ninformation-theoretic framework in the broader setting of Bayesian\nmeta-learning. A general hierarchical Bayesian model is assumed in which\nhyperparameters determine the per-task priors of the model parameters. Exact\ncharacterizations (for the log-loss) and bounds (for more general losses) are\nderived for the epistemic uncertainty -quantified by the minimum excess\nmeta-risk (MEMR)- of optimal meta-learning rules. This characterization is\nleveraged to bring insights into the dependence of the epistemic uncertainty on\nthe number of tasks and on the amount of per-task training data. Experiments\nare presented that use the proposed information-theoretic bounds, evaluated via\nneural mutual information estimators, to compare the performance of\nconventional learning and meta-learning as the number of meta-learning tasks\nincreases.\n",
+      "similarity": 0.047516535779465296,
+      "distance": 20.045305252075195,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_59618",
+      "title": "Evaluating Uncertainty Estimation Methods on 3D Semantic Segmentation of\n  Point Clouds",
+      "abstract": "  Deep learning models are extensively used in various safety critical\napplications. Hence these models along with being accurate need to be highly\nreliable. One way of achieving this is by quantifying uncertainty. Bayesian\nmethods for UQ have been extensively studied for Deep Learning models applied\non images but have been less explored for 3D modalities such as point clouds\noften used for Robots and Autonomous Systems. In this work, we evaluate three\nuncertainty quantification methods namely Deep Ensembles, MC-Dropout and\nMC-DropConnect on the DarkNet21Seg 3D semantic segmentation model and\ncomprehensively analyze the impact of various parameters such as number of\nmodels in ensembles or forward passes, and drop probability values, on task\nperformance and uncertainty estimate quality. We find that Deep Ensembles\noutperforms other methods in both performance and uncertainty metrics. Deep\nensembles outperform other methods by a margin of 2.4% in terms of mIOU, 1.3%\nin terms of accuracy, while providing reliable uncertainty for decision making.\n",
+      "similarity": 0.04745960387387134,
+      "distance": 20.0705509185791,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_82269",
+      "title": "DiBS: Differentiable Bayesian Structure Learning",
+      "abstract": "  Bayesian structure learning allows inferring Bayesian network structure from\ndata while reasoning about the epistemic uncertainty -- a key element towards\nenabling active causal discovery and designing interventions in real world\nsystems. In this work, we propose a general, fully differentiable framework for\nBayesian structure learning (DiBS) that operates in the continuous space of a\nlatent probabilistic graph representation. Contrary to existing work, DiBS is\nagnostic to the form of the local conditional distributions and allows for\njoint posterior inference of both the graph structure and the conditional\ndistribution parameters. This makes our formulation directly applicable to\nposterior inference of complex Bayesian network models, e.g., with nonlinear\ndependencies encoded by neural networks. Using DiBS, we devise an efficient,\ngeneral purpose variational inference method for approximating distributions\nover structural models. In evaluations on simulated and real-world data, our\nmethod significantly outperforms related approaches to joint posterior\ninference.\n",
+      "similarity": 0.047446242348971254,
+      "distance": 20.07648468017578,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_82658",
+      "title": "Sparse Uncertainty Representation in Deep Learning with Inducing Weights",
+      "abstract": "  Bayesian neural networks and deep ensembles represent two modern paradigms of\nuncertainty quantification in deep learning. Yet these approaches struggle to\nscale mainly due to memory inefficiency issues, since they require parameter\nstorage several times higher than their deterministic counterparts. To address\nthis, we augment the weight matrix of each layer with a small number of\ninducing weights, thereby projecting the uncertainty quantification into such\nlow dimensional spaces. We further extend Matheron's conditional Gaussian\nsampling rule to enable fast weight sampling, which enables our inference\nmethod to maintain reasonable run-time as compared with ensembles. Importantly,\nour approach achieves competitive performance to the state-of-the-art in\nprediction and uncertainty estimation tasks with fully connected neural\nnetworks and ResNets, while reducing the parameter size to $\\leq 24.3\\%$ of\nthat of a $single$ neural network.\n",
+      "similarity": 0.0474353044723206,
+      "distance": 20.081344604492188,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_15615",
+      "title": "Decomposition of Uncertainty in Bayesian Deep Learning for Efficient and\n  Risk-sensitive Learning",
+      "abstract": "  Bayesian neural networks with latent variables are scalable and flexible\nprobabilistic models: They account for uncertainty in the estimation of the\nnetwork weights and, by making use of latent variables, can capture complex\nnoise patterns in the data. We show how to extract and decompose uncertainty\ninto epistemic and aleatoric components for decision-making purposes. This\nallows us to successfully identify informative points for active learning of\nfunctions with heteroscedastic and bimodal noise. Using the decomposition we\nfurther define a novel risk-sensitive criterion for reinforcement learning to\nidentify policies that balance expected cost, model-bias and noise aversion.\n",
+      "similarity": 0.047416878606485253,
+      "distance": 20.089536666870117,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_36637",
+      "title": "Bayesian deep learning with hierarchical prior: Predictions from limited\n  and noisy data",
+      "abstract": "  Datasets in engineering applications are often limited and contaminated,\nmainly due to unavoidable measurement noise and signal distortion. Thus, using\nconventional data-driven approaches to build a reliable discriminative model,\nand further applying this identified surrogate to uncertainty analysis remains\nto be very challenging. A deep learning approach is presented to provide\npredictions based on limited and noisy data. To address noise perturbation, the\nBayesian learning method that naturally facilitates an automatic updating\nmechanism is considered to quantify and propagate model uncertainties into\npredictive quantities. Specifically, hierarchical Bayesian modeling (HBM) is\nfirst adopted to describe model uncertainties, which allows the prior\nassumption to be less subjective, while also makes the proposed surrogate more\nrobust. Next, the Bayesian inference is seamlessly integrated into the DL\nframework, which in turn supports probabilistic programming by yielding a\nprobability distribution of the quantities of interest rather than their point\nestimates. Variational inference (VI) is implemented for the posterior\ndistribution analysis where the intractable marginalization of the likelihood\nfunction over parameter space is framed in an optimization format, and\nstochastic gradient descent method is applied to solve this optimization\nproblem. Finally, Monte Carlo simulation is used to obtain an unbiased\nestimator in the predictive phase of Bayesian inference, where the proposed\nBayesian deep learning (BDL) scheme is able to offer confidence bounds for the\noutput estimation by analyzing propagated uncertainties. The effectiveness of\nBayesian shrinkage is demonstrated in improving predictive performance using\ncontaminated data, and various examples are provided to illustrate concepts,\nmethodologies, and algorithms of this proposed BDL modeling technique.\n",
+      "similarity": 0.04729878767807255,
+      "distance": 20.14219093322754,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_111790",
+      "title": "Learning Uncertainty with Artificial Neural Networks for Improved\n  Predictive Process Monitoring",
+      "abstract": "  The inability of artificial neural networks to assess the uncertainty of\ntheir predictions is an impediment to their widespread use. We distinguish two\ntypes of learnable uncertainty: model uncertainty due to a lack of training\ndata and noise-induced observational uncertainty. Bayesian neural networks use\nsolid mathematical foundations to learn the model uncertainties of their\npredictions. The observational uncertainty can be calculated by adding one\nlayer to these networks and augmenting their loss functions. Our contribution\nis to apply these uncertainty concepts to predictive process monitoring tasks\nto train uncertainty-based models to predict the remaining time and outcomes.\nOur experiments show that uncertainty estimates allow more and less accurate\npredictions to be differentiated and confidence intervals to be constructed in\nboth regression and classification tasks. These conclusions remain true even in\nearly stages of running processes. Moreover, the deployed techniques are fast\nand produce more accurate predictions. The learned uncertainty could increase\nusers' confidence in their process prediction systems, promote better\ncooperation between humans and these systems, and enable earlier\nimplementations with smaller datasets.\n",
+      "similarity": 0.047248383307700446,
+      "distance": 20.164745330810547,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_113672",
+      "title": "Learning Uncertainty with Artificial Neural Networks for Improved Predictive Process Monitoring",
+      "abstract": "The inability of artificial neural networks to assess the uncertainty of\ntheir predictions is an impediment to their widespread use. We distinguish two\ntypes of learnable uncertainty: model uncertainty due to a lack of training\ndata and noise-induced observational uncertainty. Bayesian neural networks use\nsolid mathematical foundations to learn the model uncertainties of their\npredictions. The observational uncertainty can be calculated by adding one\nlayer to these networks and augmenting their loss functions. Our contribution\nis to apply these uncertainty concepts to predictive process monitoring tasks\nto train uncertainty-based models to predict the remaining time and outcomes.\nOur experiments show that uncertainty estimates allow more and less accurate\npredictions to be differentiated and confidence intervals to be constructed in\nboth regression and classification tasks. These conclusions remain true even in\nearly stages of running processes. Moreover, the deployed techniques are fast\nand produce more accurate predictions. The learned uncertainty could increase\nusers' confidence in their process prediction systems, promote better\ncooperation between humans and these systems, and enable earlier\nimplementations with smaller datasets.",
+      "similarity": 0.047248383307700446,
+      "distance": 20.164745330810547,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_3505",
+      "title": "Unsupervised Learning of Noisy-Or Bayesian Networks",
+      "abstract": "  This paper considers the problem of learning the parameters in Bayesian\nnetworks of discrete variables with known structure and hidden variables.\nPrevious approaches in these settings typically use expectation maximization;\nwhen the network has high treewidth, the required expectations might be\napproximated using Monte Carlo or variational methods. We show how to avoid\ninference altogether during learning by giving a polynomial-time algorithm\nbased on the method-of-moments, building upon recent work on learning\ndiscrete-valued mixture models. In particular, we show how to learn the\nparameters for a family of bipartite noisy-or Bayesian networks. In our\nexperimental results, we demonstrate an application of our algorithm to\nlearning QMR-DT, a large Bayesian network used for medical diagnosis. We show\nthat it is possible to fully learn the parameters of QMR-DT even when only the\nfindings are observed in the training data (ground truth diseases unknown).\n",
+      "similarity": 0.047180510754442004,
+      "distance": 20.195192337036133,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_107840",
+      "title": "Tractable Uncertainty for Structure Learning",
+      "abstract": "  Bayesian structure learning allows one to capture uncertainty over the causal\ndirected acyclic graph (DAG) responsible for generating given data. In this\nwork, we present Tractable Uncertainty for STructure learning (TRUST), a\nframework for approximate posterior inference that relies on probabilistic\ncircuits as the representation of our posterior belief. In contrast to\nsample-based posterior approximations, our representation can capture a much\nricher space of DAGs, while being able to tractably answer a range of useful\ninference queries. We empirically show how probabilistic circuits can be used\nas an augmented representation for structure learning methods, leading to\nimprovement in both the quality of inferred structures and posterior\nuncertainty. Experimental results also demonstrate the improved\nrepresentational capacity of TRUST, outperforming competing methods on\nconditional query answering.\n",
+      "similarity": 0.04713507398164378,
+      "distance": 20.21562385559082,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_25411",
+      "title": "BAR: Bayesian Activity Recognition using variational inference",
+      "abstract": "  Uncertainty estimation in deep neural networks is essential for designing\nreliable and robust AI systems. Applications such as video surveillance for\nidentifying suspicious activities are designed with deep neural networks\n(DNNs), but DNNs do not provide uncertainty estimates. Capturing reliable\nuncertainty estimates in safety and security critical applications will help to\nestablish trust in the AI system. Our contribution is to apply Bayesian deep\nlearning framework to visual activity recognition application and quantify\nmodel uncertainty along with principled confidence. We utilize the stochastic\nvariational inference technique while training the Bayesian DNNs to infer the\napproximate posterior distribution around model parameters and perform Monte\nCarlo sampling on the posterior of model parameters to obtain the predictive\ndistribution. We show that the Bayesian inference applied to DNNs provide\nreliable confidence measures for visual activity recognition task as compared\nto conventional DNNs. We also show that our method improves the visual activity\nrecognition precision-recall AUC by 6.2% compared to non-Bayesian baseline. We\nevaluate our models on Moments-In-Time (MiT) activity recognition dataset by\nselecting a subset of in- and out-of-distribution video samples.\n",
+      "similarity": 0.04713358239876858,
+      "distance": 20.21629524230957,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_20739",
+      "title": "Bayesian Model-Agnostic Meta-Learning",
+      "abstract": "  Learning to infer Bayesian posterior from a few-shot dataset is an important\nstep towards robust meta-learning due to the model uncertainty inherent in the\nproblem. In this paper, we propose a novel Bayesian model-agnostic\nmeta-learning method. The proposed method combines scalable gradient-based\nmeta-learning with nonparametric variational inference in a principled\nprobabilistic framework. During fast adaptation, the method is capable of\nlearning complex uncertainty structure beyond a point estimate or a simple\nGaussian approximation. In addition, a robust Bayesian meta-update mechanism\nwith a new meta-loss prevents overfitting during meta-update. Remaining an\nefficient gradient-based meta-learner, the method is also model-agnostic and\nsimple to implement. Experiment results show the accuracy and robustness of the\nproposed method in various tasks: sinusoidal regression, image classification,\nactive learning, and reinforcement learning.\n",
+      "similarity": 0.04700182372684493,
+      "distance": 20.27577018737793,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_4703",
+      "title": "Variational Gaussian Process State-Space Models",
+      "abstract": "  State-space models have been successfully used for more than fifty years in\ndifferent areas of science and engineering. We present a procedure for\nefficient variational Bayesian learning of nonlinear state-space models based\non sparse Gaussian processes. The result of learning is a tractable posterior\nover nonlinear dynamical systems. In comparison to conventional parametric\nmodels, we offer the possibility to straightforwardly trade off model capacity\nand computational cost whilst avoiding overfitting. Our main algorithm uses a\nhybrid inference approach combining variational Bayes and sequential Monte\nCarlo. We also present stochastic variational inference and online learning\napproaches for fast learning with long time series.\n",
+      "similarity": 0.046952251789474285,
+      "distance": 20.298233032226562,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_20643",
+      "title": "Scalable Multi-Class Bayesian Support Vector Machines for Structured and\n  Unstructured Data",
+      "abstract": "  We introduce a new Bayesian multi-class support vector machine by formulating\na pseudo-likelihood for a multi-class hinge loss in the form of a\nlocation-scale mixture of Gaussians. We derive a variational-inference-based\ntraining objective for gradient-based learning. Additionally, we employ an\ninducing point approximation which scales inference to large data sets.\nFurthermore, we develop hybrid Bayesian neural networks that combine standard\ndeep learning components with the proposed model to enable learning for\nunstructured data. We provide empirical evidence that our model outperforms the\ncompetitor methods with respect to both training time and accuracy in\nclassification experiments on 68 structured and two unstructured data sets.\nFinally, we highlight the key capability of our model in yielding prediction\nuncertainty for classification by demonstrating its effectiveness in the tasks\nof large-scale active learning and detection of adversarial images.\n",
+      "similarity": 0.046793646985574054,
+      "distance": 20.37042236328125,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_65867",
+      "title": "Using Bayesian deep learning approaches for uncertainty-aware building\n  energy surrogate models",
+      "abstract": "  Fast machine learning-based surrogate models are trained to emulate slow,\nhigh-fidelity engineering simulation models to accelerate engineering design\ntasks. This introduces uncertainty as the surrogate is only an approximation of\nthe original model.\n  Bayesian methods can quantify that uncertainty, and deep learning models\nexist that follow the Bayesian paradigm. These models, namely Bayesian neural\nnetworks and Gaussian process models, enable us to give predictions together\nwith an estimate of the model's uncertainty. As a result we can derive\nuncertainty-aware surrogate models that can automatically suspect unseen design\nsamples that cause large emulation errors. For these samples, the high-fidelity\nmodel can be queried instead. This outlines how the Bayesian paradigm allows us\nto hybridize fast, but approximate, and slow, but accurate models.\n  In this paper, we train two types of Bayesian models, dropout neural networks\nand stochastic variational Gaussian Process models, to emulate a complex high\ndimensional building energy performance simulation problem. The surrogate model\nprocesses 35 building design parameters (inputs) to estimate 12 different\nperformance metrics (outputs). We benchmark both approaches, prove their\naccuracy to be competitive, and show that errors can be reduced by up to 30%\nwhen the 10% of samples with the highest uncertainty are transferred to the\nhigh-fidelity model.\n",
+      "similarity": 0.0467748606535819,
+      "distance": 20.379005432128906,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_92205",
+      "title": "A Survey on Evidential Deep Learning For Single-Pass Uncertainty\n  Estimation",
+      "abstract": "  Popular approaches for quantifying predictive uncertainty in deep neural\nnetworks often involve a set of weights or models, for instance via ensembling\nor Monte Carlo Dropout. These techniques usually produce overhead by having to\ntrain multiple model instances or do not produce very diverse predictions. This\nsurvey aims to familiarize the reader with an alternative class of models based\non the concept of Evidential Deep Learning: For unfamiliar data, they admit\n\"what they don't know\" and fall back onto a prior belief. Furthermore, they\nallow uncertainty estimation in a single model and forward pass by\nparameterizing distributions over distributions. This survey recapitulates\nexisting works, focusing on the implementation in a classification setting.\nFinally, we survey the application of the same paradigm to regression problems.\nWe also provide a reflection on the strengths and weaknesses of the mentioned\napproaches compared to existing ones and provide the most central theoretical\nresults in order to inform future research.\n",
+      "similarity": 0.046738645650108615,
+      "distance": 20.395570755004883,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_75943",
+      "title": "Neural Sampling Machine with Stochastic Synapse allows Brain-like\n  Learning and Inference",
+      "abstract": "  Many real-world mission-critical applications require continual online\nlearning from noisy data and real-time decision making with a defined\nconfidence level. Probabilistic models and stochastic neural networks can\nexplicitly handle uncertainty in data and allow adaptive learning-on-the-fly,\nbut their implementation in a low-power substrate remains a challenge. Here, we\nintroduce a novel hardware fabric that implements a new class of stochastic NN\ncalled Neural-Sampling-Machine that exploits stochasticity in synaptic\nconnections for approximate Bayesian inference. Harnessing the inherent\nnon-linearities and stochasticity occurring at the atomic level in emerging\nmaterials and devices allows us to capture the synaptic stochasticity occurring\nat the molecular level in biological synapses. We experimentally demonstrate\nin-silico hybrid stochastic synapse by pairing a ferroelectric field-effect\ntransistor -based analog weight cell with a two-terminal stochastic selector\nelement. Such a stochastic synapse can be integrated within the\nwell-established crossbar array architecture for compute-in-memory. We\nexperimentally show that the inherent stochastic switching of the selector\nelement between the insulator and metallic state introduces a multiplicative\nstochastic noise within the synapses of NSM that samples the conductance states\nof the FeFET, both during learning and inference. We perform network-level\nsimulations to highlight the salient automatic weight normalization feature\nintroduced by the stochastic synapses of the NSM that paves the way for\ncontinual online learning without any offline Batch Normalization. We also\nshowcase the Bayesian inferencing capability introduced by the stochastic\nsynapse during inference mode, thus accounting for uncertainty in data. We\nreport 98.25%accuracy on standard image classification task as well as\nestimation of data uncertainty in rotated samples.\n",
+      "similarity": 0.04662120572684773,
+      "distance": 20.449466705322266,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_89011",
+      "title": "A Sparse Structure Learning Algorithm for Bayesian Network\n  Identification from Discrete High-Dimensional Data",
+      "abstract": "  This paper addresses the problem of learning a sparse structure Bayesian\nnetwork from high-dimensional discrete data. Compared to continuous Bayesian\nnetworks, learning a discrete Bayesian network is a challenging problem due to\nthe large parameter space. Although many approaches have been developed for\nlearning continuous Bayesian networks, few approaches have been proposed for\nthe discrete ones. In this paper, we address learning Bayesian networks as an\noptimization problem and propose a score function that satisfies the sparsity\nand the DAG property simultaneously. Besides, we implement a block-wised\nstochastic coordinate descent algorithm to optimize the score function.\nSpecifically, we use a variance reducing method in our optimization algorithm\nto make the algorithm work efficiently in high-dimensional data. The proposed\napproach is applied to synthetic data from well-known benchmark networks. The\nquality, scalability, and robustness of the constructed network are measured.\nCompared to some competitive approaches, the results reveal that our algorithm\noutperforms the others in evaluation metrics.\n",
+      "similarity": 0.046538856307393205,
+      "distance": 20.4874210357666,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_38179",
+      "title": "Convergence Rates of Variational Inference in Sparse Deep Learning",
+      "abstract": "  Variational inference is becoming more and more popular for approximating\nintractable posterior distributions in Bayesian statistics and machine\nlearning. Meanwhile, a few recent works have provided theoretical justification\nand new insights on deep neural networks for estimating smooth functions in\nusual settings such as nonparametric regression. In this paper, we show that\nvariational inference for sparse deep learning retains the same generalization\nproperties than exact Bayesian inference. In particular, we highlight the\nconnection between estimation and approximation theories via the classical\nbias-variance trade-off and show that it leads to near-minimax rates of\nconvergence for H\\\"older smooth functions. Additionally, we show that the model\nselection framework over the neural network architecture via ELBO maximization\ndoes not overfit and adaptively achieves the optimal rate of convergence.\n",
+      "similarity": 0.04649473714175597,
+      "distance": 20.507810592651367,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_55570",
+      "title": "Secure and Differentially Private Bayesian Learning on Distributed Data",
+      "abstract": "  Data integration and sharing maximally enhance the potential for novel and\nmeaningful discoveries. However, it is a non-trivial task as integrating data\nfrom multiple sources can put sensitive information of study participants at\nrisk. To address the privacy concern, we present a distributed Bayesian\nlearning approach via Preconditioned Stochastic Gradient Langevin Dynamics with\nRMSprop, which combines differential privacy and homomorphic encryption in a\nharmonious manner while protecting private information. We applied the proposed\nsecure and privacy-preserving distributed Bayesian learning approach to\nlogistic regression and survival analysis on distributed data, and demonstrated\nits feasibility in terms of prediction accuracy and time complexity, compared\nto the centralized approach.\n",
+      "similarity": 0.04647887636096554,
+      "distance": 20.51515007019043,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_59198",
+      "title": "Bayesian Sparse learning with preconditioned stochastic gradient MCMC\n  and its applications",
+      "abstract": "  In this work, we propose a Bayesian type sparse deep learning algorithm. The\nalgorithm utilizes a set of spike-and-slab priors for the parameters in the\ndeep neural network. The hierarchical Bayesian mixture will be trained using an\nadaptive empirical method. That is, one will alternatively sample from the\nposterior using preconditioned stochastic gradient Langevin Dynamics (PSGLD),\nand optimize the latent variables via stochastic approximation. The sparsity of\nthe network is achieved while optimizing the hyperparameters with adaptive\nsearching and penalizing. A popular SG-MCMC approach is Stochastic gradient\nLangevin dynamics (SGLD). However, considering the complex geometry in the\nmodel parameter space in non-convex learning, updating parameters using a\nuniversal step size in each component as in SGLD may cause slow mixing. To\naddress this issue, we apply a computationally manageable preconditioner in the\nupdating rule, which provides a step-size parameter to adapt to local geometric\nproperties. Moreover, by smoothly optimizing the hyperparameter in the\npreconditioning matrix, our proposed algorithm ensures a decreasing bias, which\nis introduced by ignoring the correction term in preconditioned SGLD. According\nto the existing theoretical framework, we show that the proposed algorithm can\nasymptotically converge to the correct distribution with a controllable bias\nunder mild conditions. Numerical tests are performed on both synthetic\nregression problems and learning the solutions of elliptic PDE, which\ndemonstrate the accuracy and efficiency of present work.\n",
+      "similarity": 0.046403980903037004,
+      "distance": 20.549875259399414,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_76664",
+      "title": "A Kernel Framework to Quantify a Model's Local Predictive Uncertainty\n  under Data Distributional Shifts",
+      "abstract": "  Traditional Bayesian approaches for model uncertainty quantification rely on\nnotoriously difficult processes of marginalization over each network parameter\nto estimate its probability density function (PDF). Our hypothesis is that\ninternal layer outputs of a trained neural network contain all of the\ninformation related to both its mapping function (quantified by its weights) as\nwell as the input data distribution. We therefore propose a framework for\npredictive uncertainty quantification of a trained neural network that\nexplicitly estimates the PDF of its raw prediction space (before activation),\np(y'|x,w), which we refer to as the model PDF, in a Gaussian reproducing kernel\nHilbert space (RKHS). The Gaussian RKHS provides a localized density estimate\nof p(y'|x,w), which further enables us to utilize gradient based formulations\nof quantum physics to decompose the model PDF in terms of multiple local\nuncertainty moments that provide much greater resolution of the PDF than the\ncentral moments characterized by Bayesian methods. This provides the framework\nwith a better ability to detect distributional shifts in test data away from\nthe training data PDF learned by the model. We evaluate the framework against\nexisting uncertainty quantification methods on benchmark datasets that have\nbeen corrupted using common perturbation techniques. The kernel framework is\nobserved to provide model uncertainty estimates with much greater precision\nbased on the ability to detect model prediction errors.\n",
+      "similarity": 0.046389105468748616,
+      "distance": 20.556785583496094,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_17448",
+      "title": "Bayesian Coreset Construction via Greedy Iterative Geodesic Ascent",
+      "abstract": "  Coherent uncertainty quantification is a key strength of Bayesian methods.\nBut modern algorithms for approximate Bayesian posterior inference often\nsacrifice accurate posterior uncertainty estimation in the pursuit of\nscalability. This work shows that previous Bayesian coreset construction\nalgorithms---which build a small, weighted subset of the data that approximates\nthe full dataset---are no exception. We demonstrate that these algorithms scale\nthe coreset log-likelihood suboptimally, resulting in underestimated posterior\nuncertainty. To address this shortcoming, we develop greedy iterative geodesic\nascent (GIGA), a novel algorithm for Bayesian coreset construction that scales\nthe coreset log-likelihood optimally. GIGA provides geometric decay in\nposterior approximation error as a function of coreset size, and maintains the\nfast running time of its predecessors. The paper concludes with validation of\nGIGA on both synthetic and real datasets, demonstrating that it reduces\nposterior approximation error by orders of magnitude compared with previous\ncoreset constructions.\n",
+      "similarity": 0.04636204786462644,
+      "distance": 20.569366455078125,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_55680",
+      "title": "Functional Space Variational Inference for Uncertainty Estimation in\n  Computer Aided Diagnosis",
+      "abstract": "  Deep neural networks have revolutionized medical image analysis and disease\ndiagnosis. Despite their impressive performance, it is difficult to generate\nwell-calibrated probabilistic outputs for such networks, which makes them\nuninterpretable black boxes. Bayesian neural networks provide a principled\napproach for modelling uncertainty and increasing patient safety, but they have\na large computational overhead and provide limited improvement in calibration.\nIn this work, by taking skin lesion classification as an example task, we show\nthat by shifting Bayesian inference to the functional space we can craft\nmeaningful priors that give better calibrated uncertainty estimates at a much\nlower computational cost.\n",
+      "similarity": 0.04629937403014588,
+      "distance": 20.59856414794922,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_42145",
+      "title": "Safe-Bayesian Generalized Linear Regression",
+      "abstract": "  We study generalized Bayesian inference under misspecification, i.e. when the\nmodel is 'wrong but useful'. Generalized Bayes equips the likelihood with a\nlearning rate $\\eta$. We show that for generalized linear models (GLMs),\n$\\eta$-generalized Bayes concentrates around the best approximation of the\ntruth within the model for specific $\\eta \\neq 1$, even under severely\nmisspecified noise, as long as the tails of the true distribution are\nexponential. We derive MCMC samplers for generalized Bayesian lasso and\nlogistic regression and give examples of both simulated and real-world data in\nwhich generalized Bayes substantially outperforms standard Bayes.\n",
+      "similarity": 0.04628214268185158,
+      "distance": 20.606605529785156,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_21693",
+      "title": "Fast yet Simple Natural-Gradient Descent for Variational Inference in\n  Complex Models",
+      "abstract": "  Bayesian inference plays an important role in advancing machine learning, but\nfaces computational challenges when applied to complex models such as deep\nneural networks. Variational inference circumvents these challenges by\nformulating Bayesian inference as an optimization problem and solving it using\ngradient-based optimization. In this paper, we argue in favor of\nnatural-gradient approaches which, unlike their gradient-based counterparts,\ncan improve convergence by exploiting the information geometry of the\nsolutions. We show how to derive fast yet simple natural-gradient updates by\nusing a duality associated with exponential-family distributions. An attractive\nfeature of these methods is that, by using natural-gradients, they are able to\nextract accurate local approximations for individual model components. We\nsummarize recent results for Bayesian deep learning showing the superiority of\nnatural-gradient approaches over their gradient counterparts.\n",
+      "similarity": 0.04622764767571802,
+      "distance": 20.632076263427734,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_63109",
+      "title": "SDE-Net: Equipping Deep Neural Networks with Uncertainty Estimates",
+      "abstract": "  Uncertainty quantification is a fundamental yet unsolved problem for deep\nlearning. The Bayesian framework provides a principled way of uncertainty\nestimation but is often not scalable to modern deep neural nets (DNNs) that\nhave a large number of parameters. Non-Bayesian methods are simple to implement\nbut often conflate different sources of uncertainties and require huge\ncomputing resources. We propose a new method for quantifying uncertainties of\nDNNs from a dynamical system perspective. The core of our method is to view DNN\ntransformations as state evolution of a stochastic dynamical system and\nintroduce a Brownian motion term for capturing epistemic uncertainty. Based on\nthis perspective, we propose a neural stochastic differential equation model\n(SDE-Net) which consists of (1) a drift net that controls the system to fit the\npredictive function; and (2) a diffusion net that captures epistemic\nuncertainty. We theoretically analyze the existence and uniqueness of the\nsolution to SDE-Net. Our experiments demonstrate that the SDE-Net model can\noutperform existing uncertainty estimation methods across a series of tasks\nwhere uncertainty plays a fundamental role.\n",
+      "similarity": 0.04615331119954259,
+      "distance": 20.66691780090332,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_74387",
+      "title": "Robust data-driven discovery of partial differential equations with\n  time-dependent coefficients",
+      "abstract": "  In this work, we propose a robust Bayesian sparse learning algorithm based on\nBayesian group Lasso with spike and slab priors for the discovery of partial\ndifferential equations with variable coefficients. Using the samples draw from\nthe posterior distribution with a Gibbs sampler, we are able to estimate the\nvalues of coefficients, together with their standard errors and confidence\nintervals. Apart from constructing the error bars, uncertainty quantification\ncan also be employed for designing new criteria of model selection and\nthreshold setting. This enables our method more adjustable and robust in\nlearning equations with time-dependent coefficients. Three criteria are\nintroduced for model selection and threshold setting to identify the correct\nterms: the root mean square, total error bar, and group error bar. Moreover,\nthree noise filters are integrated with the robust Bayesian sparse learning\nalgorithm for better results with larger noise. Numerical results demonstrate\nthat our method is more robust than sequential grouped threshold ridge\nregression and group Lasso in noisy situations through three examples.\n",
+      "similarity": 0.04615221018072573,
+      "distance": 20.667434692382812,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_35017",
+      "title": "Quantifying Intrinsic Uncertainty in Classification via Deep Dirichlet\n  Mixture Networks",
+      "abstract": "  With the widespread success of deep neural networks in science and\ntechnology, it is becoming increasingly important to quantify the uncertainty\nof the predictions produced by deep learning. In this paper, we introduce a new\nmethod that attaches an explicit uncertainty statement to the probabilities of\nclassification using deep neural networks. Precisely, we view that the\nclassification probabilities are sampled from an unknown distribution, and we\npropose to learn this distribution through the Dirichlet mixture that is\nflexible enough for approximating any continuous distribution on the simplex.\nWe then construct credible intervals from the learned distribution to assess\nthe uncertainty of the classification probabilities. Our approach is easy to\nimplement, computationally efficient, and can be coupled with any deep neural\nnetwork architecture. Our method leverages the crucial observation that, in\nmany classification applications such as medical diagnosis, more than one class\nlabels are available for each observational unit. We demonstrate the usefulness\nof our approach through simulations and a real data example.\n",
+      "similarity": 0.04613213697343554,
+      "distance": 20.676862716674805,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_84187",
+      "title": "Post-hoc loss-calibration for Bayesian neural networks",
+      "abstract": "  Bayesian decision theory provides an elegant framework for acting optimally\nunder uncertainty when tractable posterior distributions are available. Modern\nBayesian models, however, typically involve intractable posteriors that are\napproximated with, potentially crude, surrogates. This difficulty has\nengendered loss-calibrated techniques that aim to learn posterior\napproximations that favor high-utility decisions. In this paper, focusing on\nBayesian neural networks, we develop methods for correcting approximate\nposterior predictive distributions encouraging them to prefer high-utility\ndecisions. In contrast to previous work, our approach is agnostic to the choice\nof the approximate inference algorithm, allows for efficient test time decision\nmaking through amortization, and empirically produces higher quality decisions.\nWe demonstrate the effectiveness of our approach through controlled experiments\nspanning a diversity of tasks and datasets.\n",
+      "similarity": 0.045896020155843445,
+      "distance": 20.788381576538086,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_41464",
+      "title": "Training-Free Uncertainty Estimation for Dense Regression: Sensitivity\n  as a Surrogate",
+      "abstract": "  Uncertainty estimation is an essential step in the evaluation of the\nrobustness for deep learning models in computer vision, especially when applied\nin risk-sensitive areas. However, most state-of-the-art deep learning models\neither fail to obtain uncertainty estimation or need significant modification\n(e.g., formulating a proper Bayesian treatment) to obtain it. Most previous\nmethods are not able to take an arbitrary model off the shelf and generate\nuncertainty estimation without retraining or redesigning it. To address this\ngap, we perform a systematic exploration into training-free uncertainty\nestimation for dense regression, an unrecognized yet important problem, and\nprovide a theoretical construction justifying such estimations. We propose\nthree simple and scalable methods to analyze the variance of outputs from a\ntrained network under tolerable perturbations: infer-transformation,\ninfer-noise, and infer-dropout. They operate solely during the inference,\nwithout the need to re-train, re-design, or fine-tune the models, as typically\nrequired by state-of-the-art uncertainty estimation methods. Surprisingly, even\nwithout involving such perturbations in training, our methods produce\ncomparable or even better uncertainty estimation when compared to\ntraining-required state-of-the-art methods.\n",
+      "similarity": 0.045830031639442353,
+      "distance": 20.819753646850586,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_53088",
+      "title": "Bayesian differential programming for robust systems identification\n  under uncertainty",
+      "abstract": "  This paper presents a machine learning framework for Bayesian systems\nidentification from noisy, sparse and irregular observations of nonlinear\ndynamical systems. The proposed method takes advantage of recent developments\nin differentiable programming to propagate gradient information through\nordinary differential equation solvers and perform Bayesian inference with\nrespect to unknown model parameters using Hamiltonian Monte Carlo. This allows\nus to efficiently infer posterior distributions over plausible models with\nquantified uncertainty, while the use of sparsity-promoting priors enables the\ndiscovery of interpretable and parsimonious representations for the underlying\nlatent dynamics. A series of numerical studies is presented to demonstrate the\neffectiveness of the proposed methods including nonlinear oscillators,\npredator-prey systems, chaotic dynamics and systems biology. Taken all\ntogether, our findings put forth a novel, flexible and robust workflow for\ndata-driven model discovery under uncertainty.\n",
+      "similarity": 0.045804734568898386,
+      "distance": 20.831804275512695,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_40955",
+      "title": "A deep surrogate approach to efficient Bayesian inversion in PDE and\n  integral equation models",
+      "abstract": "  We investigate a deep learning approach to efficiently perform Bayesian\ninference in partial differential equation (PDE) and integral equation models\nover potentially high-dimensional parameter spaces. The contributions of this\npaper are two-fold; the first is the introduction of a neural network approach\nto approximating the solutions of Fredholm and Volterra integral equations of\nthe first and second kind. The second is the development of a new, efficient\ndeep learning-based method for Bayesian inversion applied to problems that can\nbe described by PDEs or integral equations. To achieve this we introduce a\nsurrogate model, and demonstrate how this allows efficient sampling from a\nBayesian posterior distribution in which the likelihood depends on the\nsolutions of PDEs or integral equations. Our method relies on the direct\napproximation of parametric solutions by neural networks, without need of\ntraditional numerical solves. This deep learning approach allows the accurate\nand efficient approximation of parametric solutions in significantly higher\ndimensions than is possible using classical discretisation schemes. Since the\napproximated solutions can be cheaply evaluated, the solutions of Bayesian\ninverse problems over large parameter spaces are efficient using Markov chain\nMonte Carlo. We demonstrate the performance of our method using two real-world\nexamples; these include Bayesian inference in the PDE and integral equation\ncase for an example from electrochemistry, and Bayesian inference of a\nfunction-valued heat-transfer parameter with applications in aviation.\n",
+      "similarity": 0.04580073316046357,
+      "distance": 20.833711624145508,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_47963",
+      "title": "The Case for Bayesian Deep Learning",
+      "abstract": "  The key distinguishing property of a Bayesian approach is marginalization\ninstead of optimization, not the prior, or Bayes rule. Bayesian inference is\nespecially compelling for deep neural networks. (1) Neural networks are\ntypically underspecified by the data, and can represent many different but high\nperforming models corresponding to different settings of parameters, which is\nexactly when marginalization will make the biggest difference for both\ncalibration and accuracy. (2) Deep ensembles have been mistaken as competing\napproaches to Bayesian methods, but can be seen as approximate Bayesian\nmarginalization. (3) The structure of neural networks gives rise to a\nstructured prior in function space, which reflects the inductive biases of\nneural networks that help them generalize. (4) The observed correlation between\nparameters in flat regions of the loss and a diversity of solutions that\nprovide good generalization is further conducive to Bayesian marginalization,\nas flat regions occupy a large volume in a high dimensional space, and each\ndifferent solution will make a good contribution to a Bayesian model average.\n(5) Recent practical advances for Bayesian deep learning provide improvements\nin accuracy and calibration compared to standard training, while retaining\nscalability.\n",
+      "similarity": 0.045740169302697274,
+      "distance": 20.862621307373047,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_96103",
+      "title": "Posterior concentration and fast convergence rates for generalized\n  Bayesian learning",
+      "abstract": "  In this paper, we study the learning rate of generalized Bayes estimators in\na general setting where the hypothesis class can be uncountable and have an\nirregular shape, the loss function can have heavy tails, and the optimal\nhypothesis may not be unique. We prove that under the multi-scale Bernstein's\ncondition, the generalized posterior distribution concentrates around the set\nof optimal hypotheses and the generalized Bayes estimator can achieve fast\nlearning rate. Our results are applied to show that the standard Bayesian\nlinear regression is robust to heavy-tailed distributions.\n",
+      "similarity": 0.0456044418681844,
+      "distance": 20.927688598632812,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_47199",
+      "title": "A deep-learning based Bayesian approach to seismic imaging and\n  uncertainty quantification",
+      "abstract": "  Uncertainty quantification is essential when dealing with ill-conditioned\ninverse problems due to the inherent nonuniqueness of the solution. Bayesian\napproaches allow us to determine how likely an estimation of the unknown\nparameters is via formulating the posterior distribution. Unfortunately, it is\noften not possible to formulate a prior distribution that precisely encodes our\nprior knowledge about the unknown. Furthermore, adherence to handcrafted priors\nmay greatly bias the outcome of the Bayesian analysis. To address this issue,\nwe propose to use the functional form of a randomly initialized convolutional\nneural network as an implicit structured prior, which is shown to promote\nnatural images and excludes images with unnatural noise. In order to\nincorporate the model uncertainty into the final estimate, we sample the\nposterior distribution using stochastic gradient Langevin dynamics and perform\nBayesian model averaging on the obtained samples. Our synthetic numerical\nexperiment verifies that deep priors combined with Bayesian model averaging are\nable to partially circumvent imaging artifacts and reduce the risk of\noverfitting in the presence of extreme noise. Finally, we present pointwise\nvariance of the estimates as a measure of uncertainty, which coincides with\nregions that are more difficult to image.\n",
+      "similarity": 0.045559431000691535,
+      "distance": 20.949352264404297,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_87542",
+      "title": "Are Bayesian neural networks intrinsically good at out-of-distribution\n  detection?",
+      "abstract": "  The need to avoid confident predictions on unfamiliar data has sparked\ninterest in out-of-distribution (OOD) detection. It is widely assumed that\nBayesian neural networks (BNN) are well suited for this task, as the endowed\nepistemic uncertainty should lead to disagreement in predictions on outliers.\nIn this paper, we question this assumption and provide empirical evidence that\nproper Bayesian inference with common neural network architectures does not\nnecessarily lead to good OOD detection. To circumvent the use of approximate\ninference, we start by studying the infinite-width case, where Bayesian\ninference can be exact considering the corresponding Gaussian process.\nStrikingly, the kernels induced under common architectural choices lead to\nuncertainties that do not reflect the underlying data generating process and\nare therefore unsuited for OOD detection. Finally, we study finite-width\nnetworks using HMC, and observe OOD behavior that is consistent with the\ninfinite-width case. Overall, our study discloses fundamental problems when\nnaively using BNNs for OOD detection and opens interesting avenues for future\nresearch.\n",
+      "similarity": 0.04552522709298404,
+      "distance": 20.965843200683594,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_58025",
+      "title": "Simple and Principled Uncertainty Estimation with Deterministic Deep\n  Learning via Distance Awareness",
+      "abstract": "  Bayesian neural networks (BNN) and deep ensembles are principled approaches\nto estimate the predictive uncertainty of a deep learning model. However their\npracticality in real-time, industrial-scale applications are limited due to\ntheir heavy memory and inference cost. This motivates us to study principled\napproaches to high-quality uncertainty estimation that require only a single\ndeep neural network (DNN). By formalizing the uncertainty quantification as a\nminimax learning problem, we first identify input distance awareness, i.e., the\nmodel's ability to quantify the distance of a testing example from the training\ndata in the input space, as a necessary condition for a DNN to achieve\nhigh-quality (i.e., minimax optimal) uncertainty estimation. We then propose\nSpectral-normalized Neural Gaussian Process (SNGP), a simple method that\nimproves the distance-awareness ability of modern DNNs, by adding a weight\nnormalization step during training and replacing the output layer with a\nGaussian process. On a suite of vision and language understanding tasks and on\nmodern architectures (Wide-ResNet and BERT), SNGP is competitive with deep\nensembles in prediction, calibration and out-of-domain detection, and\noutperforms the other single-model approaches.\n",
+      "similarity": 0.0455005456632249,
+      "distance": 20.977758407592773,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_102714",
+      "title": "Generalized Bayesian Additive Regression Trees Models: Beyond\n  Conditional Conjugacy",
+      "abstract": "  Bayesian additive regression trees have seen increased interest in recent\nyears due to their ability to combine machine learning techniques with\nprincipled uncertainty quantification. The Bayesian backfitting algorithm used\nto fit BART models, however, limits their application to a small class of\nmodels for which conditional conjugacy exists. In this article, we greatly\nexpand the domain of applicability of BART to arbitrary \\emph{generalized BART}\nmodels by introducing a very simple, tuning-parameter-free, reversible jump\nMarkov chain Monte Carlo algorithm. Our algorithm requires only that the user\nbe able to compute the likelihood and (optionally) its gradient and Fisher\ninformation. The potential applications are very broad; we consider examples in\nsurvival analysis, structured heteroskedastic regression, and gamma shape\nregression.\n",
+      "similarity": 0.045460906800666834,
+      "distance": 20.99692153930664,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_17006",
+      "title": "Using Deep Neural Network Approximate Bayesian Network",
+      "abstract": "  We present a new method to approximate posterior probabilities of Bayesian\nNetwork using Deep Neural Network. Experiment results on several public\nBayesian Network datasets shows that Deep Neural Network is capable of learning\njoint probability distri- bution of Bayesian Network by learning from a few\nobservation and posterior probability distribution pairs with high accuracy.\nCompared with traditional approximate method likelihood weighting sampling\nalgorithm, our method is much faster and gains higher accuracy in medium sized\nBayesian Network. Another advantage of our method is that our method can be\nparallelled much easier in GPU without extra effort. We also ex- plored the\nconnection between the accuracy of our model and the number of training\nexamples. The result shows that our model saturate as the number of training\nexamples grow and we don't need many training examples to get reasonably good\nresult. Another contribution of our work is that we have shown discriminative\nmodel like Deep Neural Network can approximate generative model like Bayesian\nNetwork.\n",
+      "similarity": 0.04543491691320779,
+      "distance": 21.009504318237305,
+      "rank": 100
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "topic": "efficient neural architecture design",
+  "method": "hybrid",
+  "papers": [
+    {
+      "id": "arxiv_33035",
+      "title": "EENA: Efficient Evolution of Neural Architecture",
+      "abstract": "  Latest algorithms for automatic neural architecture search perform remarkable\nbut are basically directionless in search space and computational expensive in\ntraining of every intermediate architecture. In this paper, we propose a method\nfor efficient architecture search called EENA (Efficient Evolution of Neural\nArchitecture). Due to the elaborately designed mutation and crossover\noperations, the evolution process can be guided by the information have already\nbeen learned. Therefore, less computational effort will be required while the\nsearching and training time can be reduced significantly. On CIFAR-10\nclassification, EENA using minimal computational resources (0.65 GPU-days) can\ndesign highly effective neural architecture which achieves 2.56% test error\nwith 8.47M parameters. Furthermore, the best architecture discovered is also\ntransferable for CIFAR-100.\n",
+      "similarity": 0.02912141949145717,
+      "distance": 33.338985443115234,
+      "rank": 1,
+      "hybrid_score": 0.03021353930031804
+    },
+    {
+      "id": "arxiv_15902",
+      "title": "Hierarchical Representations for Efficient Architecture Search",
+      "abstract": "  We explore efficient neural architecture search methods and show that a\nsimple yet powerful evolutionary algorithm can discover new architectures with\nexcellent performance. Our approach combines a novel hierarchical genetic\nrepresentation scheme that imitates the modularized design pattern commonly\nadopted by human experts, and an expressive search space that supports complex\ntopologies. Our algorithm efficiently discovers architectures that outperform a\nlarge number of manually designed models for image classification, obtaining\ntop-1 error of 3.6% on CIFAR-10 and 20.3% when transferred to ImageNet, which\nis competitive with the best existing neural architecture search approaches. We\nalso present results using random search, achieving 0.3% less top-1 accuracy on\nCIFAR-10 and 0.1% less on ImageNet whilst reducing the search time from 36\nhours down to 1 hour.\n",
+      "similarity": 0.030004437530681858,
+      "distance": 32.32840347290039,
+      "rank": 2,
+      "hybrid_score": 0.028665028665028666
+    },
+    {
+      "id": "arxiv_22642",
+      "title": "Neural Architecture Optimization",
+      "abstract": "  Automatic neural architecture design has shown its potential in discovering\npowerful neural network architectures. Existing methods, no matter based on\nreinforcement learning or evolutionary algorithms (EA), conduct architecture\nsearch in a discrete space, which is highly inefficient. In this paper, we\npropose a simple and efficient method to automatic neural architecture design\nbased on continuous optimization. We call this new approach neural architecture\noptimization (NAO). There are three key components in our proposed approach:\n(1) An encoder embeds/maps neural network architectures into a continuous\nspace. (2) A predictor takes the continuous representation of a network as\ninput and predicts its accuracy. (3) A decoder maps a continuous representation\nof a network back to its architecture. The performance predictor and the\nencoder enable us to perform gradient based optimization in the continuous\nspace to find the embedding of a new architecture with potentially better\naccuracy. Such a better embedding is then decoded to a network by the decoder.\nExperiments show that the architecture discovered by our method is very\ncompetitive for image classification task on CIFAR-10 and language modeling\ntask on PTB, outperforming or on par with the best results of previous\narchitecture search methods with a significantly reduction of computational\nresources. Specifically we obtain 1.93% test set error rate for CIFAR-10 image\nclassification task and 56.0 test set perplexity of PTB language modeling task.\nFurthermore, combined with the recent proposed weight sharing mechanism, we\ndiscover powerful architecture on CIFAR-10 (with error rate 2.93%) and on PTB\n(with test set perplexity 56.6), with very limited computational resources\n(less than 10 GPU hours) for both tasks.\n",
+      "similarity": 0.031012849125098805,
+      "distance": 31.244699478149414,
+      "rank": 3,
+      "hybrid_score": 0.02832415420928403
+    },
+    {
+      "id": "arxiv_35468",
+      "title": "A Study of the Learning Progress in Neural Architecture Search\n  Techniques",
+      "abstract": "  In neural architecture search, the structure of the neural network to best\nmodel a given dataset is determined by an automated search process. Efficient\nNeural Architecture Search (ENAS), proposed by Pham et al. (2018), has recently\nreceived considerable attention due to its ability to find excellent\narchitectures within a comparably short search time. In this work, which is\nmotivated by the quest to further improve the learning speed of architecture\nsearch, we evaluate the learning progress of the controller which generates the\narchitectures in ENAS. We measure the progress by comparing the architectures\ngenerated by it at different controller training epochs, where architectures\nare evaluated after having re-trained them from scratch. As a surprising\nresult, we find that the learning curves are completely flat, i.e., there is no\nobservable progress of the controller in terms of the performance of its\ngenerated architectures. This observation is consistent across the CIFAR-10 and\nCIFAR-100 datasets and two different search spaces. We conclude that the high\nquality of the models generated by ENAS is a result of the search space design\nrather than the controller training, and our results indicate that one-shot\narchitecture design is an efficient alternative to architecture search by ENAS.\n",
+      "similarity": 0.02807913538062747,
+      "distance": 34.61363220214844,
+      "rank": 4,
+      "hybrid_score": 0.02719970792259949
+    },
+    {
+      "id": "arxiv_55027",
+      "title": "A Semi-Supervised Assessor of Neural Architectures",
+      "abstract": "  Neural architecture search (NAS) aims to automatically design deep neural\nnetworks of satisfactory performance. Wherein, architecture performance\npredictor is critical to efficiently value an intermediate neural architecture.\nBut for the training of this predictor, a number of neural architectures and\ntheir corresponding real performance often have to be collected. In contrast\nwith classical performance predictor optimized in a fully supervised way, this\npaper suggests a semi-supervised assessor of neural architectures. We employ an\nauto-encoder to discover meaningful representations of neural architectures.\nTaking each neural architecture as an individual instance in the search space,\nwe construct a graph to capture their intrinsic similarities, where both\nlabeled and unlabeled architectures are involved. A graph convolutional neural\nnetwork is introduced to predict the performance of architectures based on the\nlearned representations and their relation modeled by the graph. Extensive\nexperimental results on the NAS-Benchmark-101 dataset demonstrated that our\nmethod is able to make a significant reduction on the required fully trained\narchitectures for finding efficient architectures.\n",
+      "similarity": 0.030012145952469243,
+      "distance": 32.31984329223633,
+      "rank": 5,
+      "hybrid_score": 0.02580128205128205
+    },
+    {
+      "id": "arxiv_76783",
+      "title": "Differentiable Neural Architecture Learning for Efficient Neural Network\n  Design",
+      "abstract": "  Automated neural network design has received ever-increasing attention with\nthe evolution of deep convolutional neural networks (CNNs), especially\ninvolving their deployment on embedded and mobile platforms. One of the biggest\nproblems that neural architecture search (NAS) confronts is that a large number\nof candidate neural architectures are required to train, using, for instance,\nreinforcement learning and evolutionary optimisation algorithms, at a vast\ncomputation cost. Even recent differentiable neural architecture search (DNAS)\nsamples a small number of candidate neural architectures based on the\nprobability distribution of learned architecture parameters to select the final\nneural architecture. To address this computational complexity issue, we\nintroduce a novel \\emph{architecture parameterisation} based on scaled sigmoid\nfunction, and propose a general \\emph{Differentiable Neural Architecture\nLearning} (DNAL) method to optimize the neural architecture without the need to\nevaluate candidate neural networks. Specifically, for stochastic supernets as\nwell as conventional CNNs, we build a new channel-wise module layer with the\narchitecture components controlled by a scaled sigmoid function. We train these\nneural network models from scratch. The network optimization is decoupled into\nthe weight optimization and the architecture optimization. We address the\nnon-convex optimization problem of neural architecture by the continuous scaled\nsigmoid method with convergence guarantees. Extensive experiments demonstrate\nour DNAL method delivers superior performance in terms of neural architecture\nsearch cost. The optimal networks learned by DNAL surpass those produced by the\nstate-of-the-art methods on the benchmark CIFAR-10 and ImageNet-1K dataset in\naccuracy, model size and computational complexity.\n",
+      "similarity": 0.027477824893015892,
+      "distance": 35.392982482910156,
+      "rank": 6,
+      "hybrid_score": 0.024954072259644827
+    },
+    {
+      "id": "arxiv_107494",
+      "title": "Automating Neural Architecture Design without Search",
+      "abstract": "  Neural structure search (NAS), as the mainstream approach to automate deep\nneural architecture design, has achieved much success in recent years. However,\nthe performance estimation component adhering to NAS is often prohibitively\ncostly, which leads to the enormous computational demand. Though a large number\nof efforts have been dedicated to alleviating this pain point, no consensus has\nbeen made yet on which is optimal. In this paper, we study the automated\narchitecture design from a new perspective that eliminates the need to\nsequentially evaluate each neural architecture generated during algorithm\nexecution. Specifically, the proposed approach is built by learning the\nknowledge of high-level experts in designing state-of-the-art architectures,\nand then the new architecture is directly generated upon the knowledge learned.\nWe implemented the proposed approach by using a graph neural network for link\nprediction and acquired the knowledge from NAS-Bench-101. Compared to existing\npeer competitors, we found a competitive network with minimal cost. In\naddition, we also utilized the learned knowledge from NAS-Bench-101 to automate\narchitecture design in the DARTS search space, and achieved 97.82% accuracy on\nCIFAR10, and 76.51% top-1 accuracy on ImageNet consuming only $2\\times10^{-4}$\nGPU days. This also demonstrates the high transferability of the proposed\napproach, and can potentially lead to a new, more computationally efficient\nparadigm in this research direction.\n",
+      "similarity": 0.02744811883155767,
+      "distance": 35.432369232177734,
+      "rank": 7,
+      "hybrid_score": 0.02492401215805471
+    },
+    {
+      "id": "arxiv_14352",
+      "title": "Efficient Architecture Search by Network Transformation",
+      "abstract": "  Techniques for automatically designing deep neural network architectures such\nas reinforcement learning based approaches have recently shown promising\nresults. However, their success is based on vast computational resources (e.g.\nhundreds of GPUs), making them difficult to be widely used. A noticeable\nlimitation is that they still design and train each network from scratch during\nthe exploration of the architecture space, which is highly inefficient. In this\npaper, we propose a new framework toward efficient architecture search by\nexploring the architecture space based on the current network and reusing its\nweights. We employ a reinforcement learning agent as the meta-controller, whose\naction is to grow the network depth or layer width with function-preserving\ntransformations. As such, the previously validated networks can be reused for\nfurther exploration, thus saves a large amount of computational cost. We apply\nour method to explore the architecture space of the plain convolutional neural\nnetworks (no skip-connections, branching etc.) on image benchmark datasets\n(CIFAR-10, SVHN) with restricted computational resources (5 GPUs). Our method\ncan design highly competitive networks that outperform existing networks using\nthe same design scheme. On CIFAR-10, our model without skip-connections\nachieves 4.23\\% test error rate, exceeding a vast majority of modern\narchitectures and approaching DenseNet. Furthermore, by applying our method to\nexplore the DenseNet architecture space, we are able to achieve more accurate\nnetworks with fewer parameters.\n",
+      "similarity": 0.027308575422302955,
+      "distance": 35.618534088134766,
+      "rank": 8,
+      "hybrid_score": 0.024705882352941175
+    },
+    {
+      "id": "arxiv_43000",
+      "title": "Device-Circuit-Architecture Co-Exploration for Computing-in-Memory\n  Neural Accelerators",
+      "abstract": "  Co-exploration of neural architectures and hardware design is promising to\nsimultaneously optimize network accuracy and hardware efficiency. However,\nstate-of-the-art neural architecture search algorithms for the co-exploration\nare dedicated for the conventional von-neumann computing architecture, whose\nperformance is heavily limited by the well-known memory wall. In this paper, we\nare the first to bring the computing-in-memory architecture, which can easily\ntranscend the memory wall, to interplay with the neural architecture search,\naiming to find the most efficient neural architectures with high network\naccuracy and maximized hardware efficiency. Such a novel combination makes\nopportunities to boost performance, but also brings a bunch of challenges. The\ndesign space spans across multiple layers from device type, circuit topology to\nneural architecture. In addition, the performance may degrade in the presence\nof device variation. To address these challenges, we propose a cross-layer\nexploration framework, namely NACIM, which jointly explores device, circuit and\narchitecture design space and takes device variation into consideration to find\nthe most robust neural architectures. Experimental results demonstrate that\nNACIM can find the robust neural network with 0.45% accuracy loss in the\npresence of device variation, compared with a 76.44% loss from the\nstate-of-the-art NAS without consideration of variation; in addition, NACIM\nachieves an energy efficiency up to 16.3 TOPs/W, 3.17X higher than the\nstate-of-the-art NAS.\n",
+      "similarity": 0.028274713328399842,
+      "distance": 34.36729049682617,
+      "rank": 9,
+      "hybrid_score": 0.024691358024691357
+    },
+    {
+      "id": "arxiv_65226",
+      "title": "MS-RANAS: Multi-Scale Resource-Aware Neural Architecture Search",
+      "abstract": "  Neural Architecture Search (NAS) has proved effective in offering\noutperforming alternatives to handcrafted neural networks. In this paper we\nanalyse the benefits of NAS for image classification tasks under strict\ncomputational constraints. Our aim is to automate the design of highly\nefficient deep neural networks, capable of offering fast and accurate\npredictions and that could be deployed on a low-memory, low-power\nsystem-on-chip. The task thus becomes a three-party trade-off between accuracy,\ncomputational complexity, and memory requirements. To address this concern, we\npropose Multi-Scale Resource-Aware Neural Architecture Search (MS-RANAS). We\nemploy a one-shot architecture search approach in order to obtain a reduced\nsearch cost and we focus on an anytime prediction setting. Through the usage of\nmultiple-scaled features and early classifiers, we achieved state-of-the-art\nresults in terms of accuracy-speed trade-off.\n",
+      "similarity": 0.0268829052702263,
+      "distance": 36.198360443115234,
+      "rank": 10,
+      "hybrid_score": 0.022007452258965998
+    },
+    {
+      "id": "arxiv_77601",
+      "title": "HSCoNAS: Hardware-Software Co-Design of Efficient DNNs via Neural\n  Architecture Search",
+      "abstract": "  In this paper, we present a novel multi-objective hardware-aware neural\narchitecture search (NAS) framework, namely HSCoNAS, to automate the design of\ndeep neural networks (DNNs) with high accuracy but low latency upon target\nhardware. To accomplish this goal, we first propose an effective hardware\nperformance modeling method to approximate the runtime latency of DNNs on\ntarget hardware, which will be integrated into HSCoNAS to avoid the tedious\non-device measurements. Besides, we propose two novel techniques, i.e., dynamic\nchannel scaling to maximize the accuracy under the specified latency and\nprogressive space shrinking to refine the search space towards target hardware\nas well as alleviate the search overheads. These two techniques jointly work to\nallow HSCoNAS to perform fine-grained and efficient explorations. Finally, an\nevolutionary algorithm (EA) is incorporated to conduct the architecture search.\nExtensive experiments on ImageNet are conducted upon diverse target hardware,\ni.e., GPU, CPU, and edge device to demonstrate the superiority of HSCoNAS over\nrecent state-of-the-art approaches.\n",
+      "similarity": 0.02707106660997946,
+      "distance": 35.9398078918457,
+      "rank": 11,
+      "hybrid_score": 0.02053794829024187
+    },
+    {
+      "id": "arxiv_44727",
+      "title": "Ranking architectures using meta-learning",
+      "abstract": "  Neural architecture search has recently attracted lots of research efforts as\nit promises to automate the manual design of neural networks. However, it\nrequires a large amount of computing resources and in order to alleviate this,\na performance prediction network has been recently proposed that enables\nefficient architecture search by forecasting the performance of candidate\narchitectures, instead of relying on actual model training. The performance\npredictor is task-aware taking as input not only the candidate architecture but\nalso task meta-features and it has been designed to collectively learn from\nseveral tasks. In this work, we introduce a pairwise ranking loss for training\na network able to rank candidate architectures for a new unseen task\nconditioning on its task meta-features. We present experimental results,\nshowing that the ranking network is more effective in architecture search than\nthe previously proposed performance predictor.\n",
+      "similarity": 0.027153121421925972,
+      "distance": 35.82817840576172,
+      "rank": 12,
+      "hybrid_score": 0.02021535960991467
+    },
+    {
+      "id": "arxiv_91254",
+      "title": "Profiling Neural Blocks and Design Spaces for Mobile Neural Architecture\n  Search",
+      "abstract": "  Neural architecture search automates neural network design and has achieved\nstate-of-the-art results in many deep learning applications. While recent\nliterature has focused on designing networks to maximize accuracy, little work\nhas been conducted to understand the compatibility of architecture design\nspaces to varying hardware. In this paper, we analyze the neural blocks used to\nbuild Once-for-All (MobileNetV3), ProxylessNAS and ResNet families, in order to\nunderstand their predictive power and inference latency on various devices,\nincluding Huawei Kirin 9000 NPU, RTX 2080 Ti, AMD Threadripper 2990WX, and\nSamsung Note10. We introduce a methodology to quantify the friendliness of\nneural blocks to hardware and the impact of their placement in a macro network\non overall network performance via only end-to-end measurements. Based on\nextensive profiling results, we derive design insights and apply them to\nhardware-specific search space reduction. We show that searching in the reduced\nsearch space generates better accuracy-latency Pareto frontiers than searching\nin the original search spaces, customizing architecture search according to the\nhardware. Moreover, insights derived from measurements lead to notably higher\nImageNet top-1 scores on all search spaces investigated.\n",
+      "similarity": 0.027408752850721918,
+      "distance": 35.48469543457031,
+      "rank": 13,
+      "hybrid_score": 0.020018016214593135
+    },
+    {
+      "id": "arxiv_75416",
+      "title": "GradPIM: A Practical Processing-in-DRAM Architecture for Gradient\n  Descent",
+      "abstract": "  In this paper, we present GradPIM, a processing-in-memory architecture which\naccelerates parameter updates of deep neural networks training. As one of\nprocessing-in-memory techniques that could be realized in the near future, we\npropose an incremental, simple architectural design that does not invade the\nexisting memory protocol. Extending DDR4 SDRAM to utilize bank-group\nparallelism makes our operation designs in processing-in-memory (PIM) module\nefficient in terms of hardware cost and performance. Our experimental results\nshow that the proposed architecture can improve the performance of DNN training\nand greatly reduce memory bandwidth requirement while posing only a minimal\namount of overhead to the protocol and DRAM area.\n",
+      "similarity": 0.026368083739265937,
+      "distance": 36.92463684082031,
+      "rank": 14,
+      "hybrid_score": 0.01816009557945042
+    },
+    {
+      "id": "arxiv_56403",
+      "title": "A Comprehensive Survey of Neural Architecture Search: Challenges and\n  Solutions",
+      "abstract": "  Deep learning has made breakthroughs and substantial in many fields due to\nits powerful automatic representation capabilities. It has been proven that\nneural architecture design is crucial to the feature representation of data and\nthe final performance. However, the design of the neural architecture heavily\nrelies on the researchers' prior knowledge and experience. And due to the\nlimitations of human' inherent knowledge, it is difficult for people to jump\nout of their original thinking paradigm and design an optimal model. Therefore,\nan intuitive idea would be to reduce human intervention as much as possible and\nlet the algorithm automatically design the neural architecture. Neural\nArchitecture Search (NAS) is just such a revolutionary algorithm, and the\nrelated research work is complicated and rich. Therefore, a comprehensive and\nsystematic survey on the NAS is essential. Previously related surveys have\nbegun to classify existing work mainly based on the key components of NAS:\nsearch space, search strategy, and evaluation strategy. While this\nclassification method is more intuitive, it is difficult for readers to grasp\nthe challenges and the landmark work involved. Therefore, in this survey, we\nprovide a new perspective: beginning with an overview of the characteristics of\nthe earliest NAS algorithms, summarizing the problems in these early NAS\nalgorithms, and then providing solutions for subsequent related research work.\nBesides, we conduct a detailed and comprehensive analysis, comparison, and\nsummary of these works. Finally, we provide some possible future research\ndirections.\n",
+      "similarity": 0.027389514241097184,
+      "distance": 35.51032257080078,
+      "rank": 15,
+      "hybrid_score": 0.01724633515377982
+    },
+    {
+      "id": "arxiv_35567",
+      "title": "SwiftNet: Using Graph Propagation as Meta-knowledge to Search Highly\n  Representative Neural Architectures",
+      "abstract": "  Designing neural architectures for edge devices is subject to constraints of\naccuracy, inference latency, and computational cost. Traditionally, researchers\nmanually craft deep neural networks to meet the needs of mobile devices. Neural\nArchitecture Search (NAS) was proposed to automate the neural architecture\ndesign without requiring extensive domain expertise and significant manual\nefforts. Recent works utilized NAS to design mobile models by taking into\naccount hardware constraints and achieved state-of-the-art accuracy with fewer\nparameters and less computational cost measured in Multiply-accumulates (MACs).\nTo find highly compact neural architectures, existing works relies on\npredefined cells and directly applying width multiplier, which may potentially\nlimit the model flexibility, reduce the useful feature map information, and\ncause accuracy drop. To conquer this issue, we propose GRAM(GRAph propagation\nas Meta-knowledge) that adopts fine-grained (node-wise) search method and\naccumulates the knowledge learned in updates into a meta-graph. As a result,\nGRAM can enable more flexible search space and achieve higher search\nefficiency. Without the constraints of predefined cell or blocks, we propose a\nnew structure-level pruning method to remove redundant operations in neural\narchitectures. SwiftNet, which is a set of models discovered by GRAM,\noutperforms MobileNet-V2 by 2.15x higher accuracy density and 2.42x faster with\nsimilar accuracy. Compared with FBNet, SwiftNet reduces the search cost by 26x\nand achieves 2.35x higher accuracy density and 1.47x speedup while preserving\nsimilar accuracy. SwiftNetcan obtain 63.28% top-1 accuracy on ImageNet-1K with\nonly 53M MACs and 2.07M parameters. The corresponding inference latency is only\n19.09 ms on Google Pixel 1.\n",
+      "similarity": 0.03128308576785713,
+      "distance": 30.966156005859375,
+      "rank": 16,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_26711",
+      "title": "ShuffleNASNets: Efficient CNN models through modified Efficient Neural\n  Architecture Search",
+      "abstract": "  Neural network architectures found by sophistic search algorithms achieve\nstrikingly good test performance, surpassing most human-crafted network models\nby significant margins. Although computationally efficient, their design is\noften very complex, impairing execution speed. Additionally, finding models\noutside of the search space is not possible by design. While our space is still\nlimited, we implement undiscoverable expert knowledge into the economic search\nalgorithm Efficient Neural Architecture Search (ENAS), guided by the design\nprinciples and architecture of ShuffleNet V2. While maintaining baseline-like\n2.85% test error on CIFAR-10, our ShuffleNASNets are significantly less\ncomplex, require fewer parameters, and are two times faster than the ENAS\nbaseline in a classification task. These models also scale well to a low\nparameter space, achieving less than 5% test error with little regularization\nand only 236K parameters.\n",
+      "bm25_score": 14.332608784120222,
+      "rank": 17,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_24296",
+      "title": "Automatic Configuration of Deep Neural Networks with EGO",
+      "abstract": "  Designing the architecture for an artificial neural network is a cumbersome\ntask because of the numerous parameters to configure, including activation\nfunctions, layer types, and hyper-parameters. With the large number of\nparameters for most networks nowadays, it is intractable to find a good\nconfiguration for a given task by hand. In this paper an Efficient Global\nOptimization (EGO) algorithm is adapted to automatically optimize and configure\nconvolutional neural network architectures. A configurable neural network\narchitecture based solely on convolutional layers is proposed for the\noptimization. Without using any knowledge on the target problem and not using\nany data augmentation techniques, it is shown that on several image\nclassification tasks this approach is able to find competitive network\narchitectures in terms of prediction accuracy, compared to the best\nhand-crafted ones in literature. In addition, a very small training budget (200\nevaluations and 10 epochs in training) is spent on each optimized architectures\nin contrast to the usual long training time of hand-crafted networks. Moreover,\ninstead of the standard sequential evaluation in EGO, several candidate\narchitectures are proposed and evaluated in parallel, which saves the execution\noverheads significantly and leads to an efficient automation for deep neural\nnetwork design.\n",
+      "similarity": 0.030502797443407958,
+      "distance": 31.783878326416016,
+      "rank": 18,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_69806",
+      "title": "Third ArchEdge Workshop: Exploring the Design Space of Efficient Deep\n  Neural Networks",
+      "abstract": "  This paper gives an overview of our ongoing work on the design space\nexploration of efficient deep neural networks (DNNs). Specifically, we cover\ntwo aspects: (1) static architecture design efficiency and (2) dynamic model\nexecution efficiency. For static architecture design, different from existing\nend-to-end hardware modeling assumptions, we conduct full-stack profiling at\nthe GPU core level to identify better accuracy-latency trade-offs for DNN\ndesigns. For dynamic model execution, different from prior work that tackles\nmodel redundancy at the DNN-channels level, we explore a new dimension of DNN\nfeature map redundancy to be dynamically traversed at runtime. Last, we\nhighlight several open questions that are poised to draw research attention in\nthe next few years.\n",
+      "bm25_score": 13.88282468407974,
+      "rank": 19,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_99689",
+      "title": "GradMax: Growing Neural Networks using Gradient Information",
+      "abstract": "  The architecture and the parameters of neural networks are often optimized\nindependently, which requires costly retraining of the parameters whenever the\narchitecture is modified. In this work we instead focus on growing the\narchitecture without requiring costly retraining. We present a method that adds\nnew neurons during training without impacting what is already learned, while\nimproving the training dynamics. We achieve the latter by maximizing the\ngradients of the new weights and find the optimal initialization efficiently by\nmeans of the singular value decomposition (SVD). We call this technique\nGradient Maximizing Growth (GradMax) and demonstrate its effectiveness in\nvariety of vision tasks and architectures.\n",
+      "similarity": 0.03002475108608132,
+      "distance": 32.30585479736328,
+      "rank": 20,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_82433",
+      "title": "NAAS: Neural Accelerator Architecture Search",
+      "abstract": "  Data-driven, automatic design space exploration of neural accelerator\narchitecture is desirable for specialization and productivity. Previous\nframeworks focus on sizing the numerical architectural hyper-parameters while\nneglect searching the PE connectivities and compiler mappings. To tackle this\nchallenge, we propose Neural Accelerator Architecture Search (NAAS) which\nholistically searches the neural network architecture, accelerator\narchitecture, and compiler mapping in one optimization loop. NAAS composes\nhighly matched architectures together with efficient mapping. As a data-driven\napproach, NAAS rivals the human design Eyeriss by 4.4x EDP reduction with 2.7%\naccuracy improvement on ImageNet under the same computation resource, and\noffers 1.4x to 3.5x EDP reduction than only sizing the architectural\nhyper-parameters.\n",
+      "bm25_score": 13.775599458960762,
+      "rank": 21,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_36683",
+      "title": "Hardware/Software Co-Exploration of Neural Architectures",
+      "abstract": "  We propose a novel hardware and software co-exploration framework for\nefficient neural architecture search (NAS). Different from existing\nhardware-aware NAS which assumes a fixed hardware design and explores the\nneural architecture search space only, our framework simultaneously explores\nboth the architecture search space and the hardware design space to identify\nthe best neural architecture and hardware pairs that maximize both test\naccuracy and hardware efficiency. Such a practice greatly opens up the design\nfreedom and pushes forward the Pareto frontier between hardware efficiency and\ntest accuracy for better design tradeoffs. The framework iteratively performs a\ntwo-level (fast and slow) exploration. Without lengthy training, the fast\nexploration can effectively fine-tune hyperparameters and prune inferior\narchitectures in terms of hardware specifications, which significantly\naccelerates the NAS process. Then, the slow exploration trains candidates on a\nvalidation set and updates a controller using the reinforcement learning to\nmaximize the expected accuracy together with the hardware efficiency.\nExperiments on ImageNet show that our co-exploration NAS can find the neural\narchitectures and associated hardware design with the same accuracy, 35.24%\nhigher throughput, 54.05% higher energy efficiency and 136x reduced search\ntime, compared with the state-of-the-art hardware-aware NAS.\n",
+      "bm25_score": 13.650378599865348,
+      "rank": 22,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_78521",
+      "title": "Self-Constructing Neural Networks Through Random Mutation",
+      "abstract": "  The search for neural architecture is producing many of the most exciting\nresults in artificial intelligence. It has increasingly become apparent that\ntask-specific neural architecture plays a crucial role for effectively solving\nproblems. This paper presents a simple method for learning neural architecture\nthrough random mutation. This method demonstrates 1) neural architecture may be\nlearned during the agent's lifetime, 2) neural architecture may be constructed\nover a single lifetime without any initial connections or neurons, and 3)\narchitectural modifications enable rapid adaptation to dynamic and novel task\nscenarios. Starting without any neurons or connections, this method constructs\na neural architecture capable of high-performance on several tasks. The\nlifelong learning capabilities of this method are demonstrated in an\nenvironment without episodic resets, even learning with constantly changing\nmorphology, limb disablement, and changing task goals all without losing\nlocomotion capabilities.\n",
+      "similarity": 0.02965355394921078,
+      "distance": 32.72277069091797,
+      "rank": 23,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_67880",
+      "title": "Neural Architecture Search of SPD Manifold Networks",
+      "abstract": "  In this paper, we propose a new neural architecture search (NAS) problem of\nSymmetric Positive Definite (SPD) manifold networks, aiming to automate the\ndesign of SPD neural architectures. To address this problem, we first introduce\na geometrically rich and diverse SPD neural architecture search space for an\nefficient SPD cell design. Further, we model our new NAS problem with a\none-shot training process of a single supernet. Based on the supernet modeling,\nwe exploit a differentiable NAS algorithm on our relaxed continuous search\nspace for SPD neural architecture search. Statistical evaluation of our method\non drone, action, and emotion recognition tasks mostly provides better results\nthan the state-of-the-art SPD networks and traditional NAS algorithms.\nEmpirical results show that our algorithm excels in discovering better\nperforming SPD network design and provides models that are more than three\ntimes lighter than searched by the state-of-the-art NAS algorithms.\n",
+      "bm25_score": 13.290365599704261,
+      "rank": 24,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_25991",
+      "title": "Joint Neural Architecture Search and Quantization",
+      "abstract": "  Designing neural architectures is a fundamental step in deep learning\napplications. As a partner technique, model compression on neural networks has\nbeen widely investigated to gear the needs that the deep learning algorithms\ncould be run with the limited computation resources on mobile devices.\nCurrently, both the tasks of architecture design and model compression require\nexpertise tricks and tedious trials. In this paper, we integrate these two\ntasks into one unified framework, which enables the joint architecture search\nwith quantization (compression) policies for neural networks. This method is\nnamed JASQ. Here our goal is to automatically find a compact neural network\nmodel with high performance that is suitable for mobile devices. Technically, a\nmulti-objective evolutionary search algorithm is introduced to search the\nmodels under the balance between model size and performance accuracy. In\nexperiments, we find that our approach outperforms the methods that search only\nfor architectures or only for quantization policies. 1) Specifically, given\nexisting networks, our approach can provide them with learning-based\nquantization policies, and outperforms their 2 bits, 4 bits, 8 bits, and 16\nbits counterparts. It can yield higher accuracies than the float models, for\nexample, over 1.02% higher accuracy on MobileNet-v1. 2) What is more, under the\nbalance between model size and performance accuracy, two models are obtained\nwith joint search of architectures and quantization policies: a high-accuracy\nmodel and a small model, JASQNet and JASQNet-Small that achieves 2.97% error\nrate with 0.9 MB on CIFAR-10.\n",
+      "similarity": 0.029640494353478136,
+      "distance": 32.73762893676758,
+      "rank": 25,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_21094",
+      "title": "DPP-Net: Device-aware Progressive Search for Pareto-optimal Neural\n  Architectures",
+      "abstract": "  Recent breakthroughs in Neural Architectural Search (NAS) have achieved\nstate-of-the-art performances in applications such as image classification and\nlanguage modeling. However, these techniques typically ignore device-related\nobjectives such as inference time, memory usage, and power consumption.\nOptimizing neural architecture for device-related objectives is immensely\ncrucial for deploying deep networks on portable devices with limited computing\nresources. We propose DPP-Net: Device-aware Progressive Search for\nPareto-optimal Neural Architectures, optimizing for both device-related (e.g.,\ninference time and memory usage) and device-agnostic (e.g., accuracy and model\nsize) objectives. DPP-Net employs a compact search space inspired by current\nstate-of-the-art mobile CNNs, and further improves search efficiency by\nadopting progressive search (Liu et al. 2017). Experimental results on CIFAR-10\nare poised to demonstrate the effectiveness of Pareto-optimal networks found by\nDPP-Net, for three different devices: (1) a workstation with Titan X GPU, (2)\nNVIDIA Jetson TX1 embedded system, and (3) mobile phone with ARM Cortex-A53.\nCompared to CondenseNet and NASNet (Mobile), DPP-Net achieves better\nperformances: higher accuracy and shorter inference time on various devices.\nAdditional experimental results show that models found by DPP-Net also achieve\nconsiderably-good performance on ImageNet as well.\n",
+      "similarity": 0.02957517167587036,
+      "distance": 32.8121452331543,
+      "rank": 26,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_87728",
+      "title": "AutoTinyBERT: Automatic Hyper-parameter Optimization for Efficient\n  Pre-trained Language Models",
+      "abstract": "  Pre-trained language models (PLMs) have achieved great success in natural\nlanguage processing. Most of PLMs follow the default setting of architecture\nhyper-parameters (e.g., the hidden dimension is a quarter of the intermediate\ndimension in feed-forward sub-networks) in BERT (Devlin et al., 2019). Few\nstudies have been conducted to explore the design of architecture\nhyper-parameters in BERT, especially for the more efficient PLMs with tiny\nsizes, which are essential for practical deployment on resource-constrained\ndevices. In this paper, we adopt the one-shot Neural Architecture Search (NAS)\nto automatically search architecture hyper-parameters. Specifically, we\ncarefully design the techniques of one-shot learning and the search space to\nprovide an adaptive and efficient development way of tiny PLMs for various\nlatency constraints. We name our method AutoTinyBERT and evaluate its\neffectiveness on the GLUE and SQuAD benchmarks. The extensive experiments show\nthat our method outperforms both the SOTA search-based baseline (NAS-BERT) and\nthe SOTA distillation-based methods (such as DistilBERT, TinyBERT, MiniLM and\nMobileBERT). In addition, based on the obtained architectures, we propose a\nmore efficient development method that is even faster than the development of a\nsingle PLM.\n",
+      "bm25_score": 13.182770725007074,
+      "rank": 27,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_39872",
+      "title": "Hybrid Neural Models For Sequence Modelling: The Best Of Three Worlds",
+      "abstract": "  We propose a neural architecture with the main characteristics of the most\nsuccessful neural models of the last years: bidirectional RNNs,\nencoder-decoder, and the Transformer model. Evaluation on three sequence\nlabelling tasks yields results that are close to the state-of-the-art for all\ntasks and better than it for some of them, showing the pertinence of this\nhybrid architecture for this kind of tasks.\n",
+      "similarity": 0.029217256085219374,
+      "distance": 33.226348876953125,
+      "rank": 28,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_21239",
+      "title": "MONAS: Multi-Objective Neural Architecture Search using Reinforcement\n  Learning",
+      "abstract": "  Recent studies on neural architecture search have shown that automatically\ndesigned neural networks perform as good as expert-crafted architectures. While\nmost existing works aim at finding architectures that optimize the prediction\naccuracy, these architectures may have complexity and is therefore not suitable\nbeing deployed on certain computing environment (e.g., with limited power\nbudgets). We propose MONAS, a framework for Multi-Objective Neural\nArchitectural Search that employs reward functions considering both prediction\naccuracy and other important objectives (e.g., power consumption) when\nsearching for neural network architectures. Experimental results showed that,\ncompared to the state-ofthe-arts, models found by MONAS achieve comparable or\nbetter classification accuracy on computer vision applications, while\nsatisfying the additional objectives such as peak power.\n",
+      "similarity": 0.029091874386368243,
+      "distance": 33.37385940551758,
+      "rank": 29,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_38877",
+      "title": "Automated Architecture Design for Deep Neural Networks",
+      "abstract": "  Machine learning has made tremendous progress in recent years and received\nlarge amounts of public attention. Though we are still far from designing a\nfull artificially intelligent agent, machine learning has brought us many\napplications in which computers solve human learning tasks remarkably well.\nMuch of this progress comes from a recent trend within machine learning, called\ndeep learning. Deep learning models are responsible for many state-of-the-art\napplications of machine learning. Despite their success, deep learning models\nare hard to train, very difficult to understand, and often times so complex\nthat training is only possible on very large GPU clusters. Lots of work has\nbeen done on enabling neural networks to learn efficiently. However, the design\nand architecture of such neural networks is often done manually through trial\nand error and expert knowledge. This thesis inspects different approaches,\nexisting and novel, to automate the design of deep feedforward neural networks\nin an attempt to create less complex models with good performance that take\naway the burden of deciding on an architecture and make it more efficient to\ndesign and train such deep networks.\n",
+      "bm25_score": 12.96508586080638,
+      "rank": 30,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_113722",
+      "title": "EmProx: Neural Network Performance Estimation For Neural Architecture Search",
+      "abstract": "Common Neural Architecture Search methods generate large amounts of candidate\narchitectures that need training in order to assess their performance and find\nan optimal architecture. To minimize the search time we use different\nperformance estimation strategies. The effectiveness of such strategies varies\nin terms of accuracy and fit and query time. This study proposes a new method,\nEmProx Score (Embedding Proximity Score). Similar to Neural Architecture\nOptimization (NAO), this method maps candidate architectures to a continuous\nembedding space using an encoder-decoder framework. The performance of\ncandidates is then estimated using weighted kNN based on the embedding vectors\nof architectures of which the performance is known. Performance estimations of\nthis method are comparable to the MLP performance predictor used in NAO in\nterms of accuracy, while being nearly nine times faster to train compared to\nNAO. Benchmarking against other performance estimation strategies currently\nused shows similar to better accuracy, while being five up to eighty times\nfaster.",
+      "similarity": 0.028905530946055632,
+      "distance": 33.595455169677734,
+      "rank": 31,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_49161",
+      "title": "Federated Neural Architecture Search",
+      "abstract": "  To preserve user privacy while enabling mobile intelligence, techniques have\nbeen proposed to train deep neural networks on decentralized data. However,\ntraining over decentralized data makes the design of neural architecture quite\ndifficult as it already was. Such difficulty is further amplified when\ndesigning and deploying different neural architectures for heterogeneous mobile\nplatforms. In this work, we propose an automatic neural architecture search\ninto the decentralized training, as a new DNN training paradigm called\nFederated Neural Architecture Search, namely federated NAS. To deal with the\nprimary challenge of limited on-client computational and communication\nresources, we present FedNAS, a highly optimized framework for efficient\nfederated NAS. FedNAS fully exploits the key opportunity of insufficient model\ncandidate re-training during the architecture search process, and incorporates\nthree key optimizations: parallel candidates training on partial clients, early\ndropping candidates with inferior performance, and dynamic round numbers.\nTested on large-scale datasets and typical CNN architectures, FedNAS achieves\ncomparable model accuracy as state-of-the-art NAS algorithm that trains models\nwith centralized data, and also reduces the client cost by up to two orders of\nmagnitude compared to a straightforward design of federated NAS.\n",
+      "bm25_score": 12.901023507987382,
+      "rank": 32,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_111732",
+      "title": "EmProx: Neural Network Performance Estimation For Neural Architecture\n  Search",
+      "abstract": "  Common Neural Architecture Search methods generate large amounts of candidate\narchitectures that need training in order to assess their performance and find\nan optimal architecture. To minimize the search time we use different\nperformance estimation strategies. The effectiveness of such strategies varies\nin terms of accuracy and fit and query time. This study proposes a new method,\nEmProx Score (Embedding Proximity Score). Similar to Neural Architecture\nOptimization (NAO), this method maps candidate architectures to a continuous\nembedding space using an encoder-decoder framework. The performance of\ncandidates is then estimated using weighted kNN based on the embedding vectors\nof architectures of which the performance is known. Performance estimations of\nthis method are comparable to the MLP performance predictor used in NAO in\nterms of accuracy, while being nearly nine times faster to train compared to\nNAO. Benchmarking against other performance estimation strategies currently\nused shows similar to better accuracy, while being five up to eighty times\nfaster.\n",
+      "similarity": 0.028905530946055632,
+      "distance": 33.595455169677734,
+      "rank": 33,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_57616",
+      "title": "Multi-fidelity Neural Architecture Search with Knowledge Distillation",
+      "abstract": "  Neural architecture search (NAS) targets at finding the optimal architecture\nof a neural network for a problem or a family of problems. Evaluations of\nneural architectures are very time-consuming. One of the possible ways to\nmitigate this issue is to use low-fidelity evaluations, namely training on a\npart of a dataset, fewer epochs, with fewer channels, etc. In this paper, we\npropose a bayesian multi-fidelity method for neural architecture search: MF-KD.\nThe method relies on a new approach to low-fidelity evaluations of neural\narchitectures by training for a few epochs using a knowledge distillation.\nKnowledge distillation adds to a loss function a term forcing a network to\nmimic some teacher network. We carry out experiments on CIFAR-10, CIFAR-100,\nand ImageNet-16-120. We show that training for a few epochs with such a\nmodified loss function leads to a better selection of neural architectures than\ntraining for a few epochs with a logistic loss. The proposed method outperforms\nseveral state-of-the-art baselines.\n",
+      "similarity": 0.0287172521074224,
+      "distance": 33.82227325439453,
+      "rank": 34,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_40744",
+      "title": "Automated design of error-resilient and hardware-efficient deep neural\n  networks",
+      "abstract": "  Applying deep neural networks (DNNs) in mobile and safety-critical systems,\nsuch as autonomous vehicles, demands a reliable and efficient execution on\nhardware. Optimized dedicated hardware accelerators are being developed to\nachieve this. However, the design of efficient and reliable hardware has become\nincreasingly difficult, due to the increased complexity of modern integrated\ncircuit technology and its sensitivity against hardware faults, such as random\nbit-flips. It is thus desirable to exploit optimization potential for error\nresilience and efficiency also at the algorithmic side, e.g., by optimizing the\narchitecture of the DNN. Since there are numerous design choices for the\narchitecture of DNNs, with partially opposing effects on the preferred\ncharacteristics (such as small error rates at low latency), multi-objective\noptimization strategies are necessary. In this paper, we develop an\nevolutionary optimization technique for the automated design of\nhardware-optimized DNN architectures. For this purpose, we derive a set of\neasily computable objective functions, which enable the fast evaluation of DNN\narchitectures with respect to their hardware efficiency and error resilience\nsolely based on the network topology. We observe a strong correlation between\npredicted error resilience and actual measurements obtained from fault\ninjection simulations. Furthermore, we analyze two different quantization\nschemes for efficient DNN computation and find significant differences\nregarding their effect on error resilience.\n",
+      "bm25_score": 12.742548040314109,
+      "rank": 35,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_15952",
+      "title": "Accelerating Training of Deep Neural Networks via Sparse Edge Processing",
+      "abstract": "  We propose a reconfigurable hardware architecture for deep neural networks\n(DNNs) capable of online training and inference, which uses algorithmically\npre-determined, structured sparsity to significantly lower memory and\ncomputational requirements. This novel architecture introduces the notion of\nedge-processing to provide flexibility and combines junction pipelining and\noperational parallelization to speed up training. The overall effect is to\nreduce network complexity by factors up to 30x and training time by up to 35x\nrelative to GPUs, while maintaining high fidelity of inference results. This\nhas the potential to enable extensive parameter searches and development of the\nlargely unexplored theoretical foundation of DNNs. The architecture\nautomatically adapts itself to different network sizes given available hardware\nresources. As proof of concept, we show results obtained for different bit\nwidths.\n",
+      "similarity": 0.02859142222431632,
+      "distance": 33.97552490234375,
+      "rank": 36,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_11041",
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "abstract": "  Neural networks are powerful and flexible models that work well for many\ndifficult learning tasks in image, speech and natural language understanding.\nDespite their success, neural networks are still hard to design. In this paper,\nwe use a recurrent network to generate the model descriptions of neural\nnetworks and train this RNN with reinforcement learning to maximize the\nexpected accuracy of the generated architectures on a validation set. On the\nCIFAR-10 dataset, our method, starting from scratch, can design a novel network\narchitecture that rivals the best human-invented architecture in terms of test\nset accuracy. Our CIFAR-10 model achieves a test error rate of 3.65, which is\n0.09 percent better and 1.05x faster than the previous state-of-the-art model\nthat used a similar architectural scheme. On the Penn Treebank dataset, our\nmodel can compose a novel recurrent cell that outperforms the widely-used LSTM\ncell, and other state-of-the-art baselines. Our cell achieves a test set\nperplexity of 62.4 on the Penn Treebank, which is 3.6 perplexity better than\nthe previous state-of-the-art model. The cell can also be transferred to the\ncharacter language modeling task on PTB and achieves a state-of-the-art\nperplexity of 1.214.\n",
+      "similarity": 0.0285417017798061,
+      "distance": 34.03645324707031,
+      "rank": 37,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_85556",
+      "title": "Poisoning the Search Space in Neural Architecture Search",
+      "abstract": "  Deep learning has proven to be a highly effective problem-solving tool for\nobject detection and image segmentation across various domains such as\nhealthcare and autonomous driving. At the heart of this performance lies neural\narchitecture design which relies heavily on domain knowledge and prior\nexperience on the researchers' behalf. More recently, this process of finding\nthe most optimal architectures, given an initial search space of possible\noperations, was automated by Neural Architecture Search (NAS). In this paper,\nwe evaluate the robustness of one such algorithm known as Efficient NAS (ENAS)\nagainst data agnostic poisoning attacks on the original search space with\ncarefully designed ineffective operations. By evaluating algorithm performance\non the CIFAR-10 dataset, we empirically demonstrate how our novel search space\npoisoning (SSP) approach and multiple-instance poisoning attacks exploit design\nflaws in the ENAS controller to result in inflated prediction error rates for\nchild networks. Our results provide insights into the challenges to surmount in\nusing NAS for more adversarially robust architecture search.\n",
+      "bm25_score": 12.59939088035529,
+      "rank": 38,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_9969",
+      "title": "Network Trimming: A Data-Driven Neuron Pruning Approach towards\n  Efficient Deep Architectures",
+      "abstract": "  State-of-the-art neural networks are getting deeper and wider. While their\nperformance increases with the increasing number of layers and neurons, it is\ncrucial to design an efficient deep architecture in order to reduce\ncomputational and memory costs. Designing an efficient neural network, however,\nis labor intensive requiring many experiments, and fine-tunings. In this paper,\nwe introduce network trimming which iteratively optimizes the network by\npruning unimportant neurons based on analysis of their outputs on a large\ndataset. Our algorithm is inspired by an observation that the outputs of a\nsignificant portion of neurons in a large network are mostly zero, regardless\nof what inputs the network received. These zero activation neurons are\nredundant, and can be removed without affecting the overall accuracy of the\nnetwork. After pruning the zero activation neurons, we retrain the network\nusing the weights before pruning as initialization. We alternate the pruning\nand retraining to further reduce zero activations in a network. Our experiments\non the LeNet and VGG-16 show that we can achieve high compression ratio of\nparameters without losing or even achieving higher accuracy than the original\nnetwork.\n",
+      "similarity": 0.028371302758004837,
+      "distance": 34.246883392333984,
+      "rank": 39,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_17523",
+      "title": "Efficient Neural Architecture Search via Parameter Sharing",
+      "abstract": "  We propose Efficient Neural Architecture Search (ENAS), a fast and\ninexpensive approach for automatic model design. In ENAS, a controller learns\nto discover neural network architectures by searching for an optimal subgraph\nwithin a large computational graph. The controller is trained with policy\ngradient to select a subgraph that maximizes the expected reward on the\nvalidation set. Meanwhile the model corresponding to the selected subgraph is\ntrained to minimize a canonical cross entropy loss. Thanks to parameter sharing\nbetween child models, ENAS is fast: it delivers strong empirical performances\nusing much fewer GPU-hours than all existing automatic model design approaches,\nand notably, 1000x less expensive than standard Neural Architecture Search. On\nthe Penn Treebank dataset, ENAS discovers a novel architecture that achieves a\ntest perplexity of 55.8, establishing a new state-of-the-art among all methods\nwithout post-training processing. On the CIFAR-10 dataset, ENAS designs novel\narchitectures that achieve a test error of 2.89%, which is on par with NASNet\n(Zoph et al., 2018), whose test error is 2.65%.\n",
+      "bm25_score": 12.583178481551865,
+      "rank": 40,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_13552",
+      "title": "Deriving Neural Architectures from Sequence and Graph Kernels",
+      "abstract": "  The design of neural architectures for structured objects is typically guided\nby experimental insights rather than a formal process. In this work, we appeal\nto kernels over combinatorial structures, such as sequences and graphs, to\nderive appropriate neural operations. We introduce a class of deep recurrent\nneural operations and formally characterize their associated kernel spaces. Our\nrecurrent modules compare the input to virtual reference objects (cf. filters\nin CNN) via the kernels. Similar to traditional neural operations, these\nreference objects are parameterized and directly optimized in end-to-end\ntraining. We empirically evaluate the proposed class of neural architectures on\nstandard applications such as language modeling and molecular graph regression,\nachieving state-of-the-art results across these applications.\n",
+      "similarity": 0.028357841639221365,
+      "distance": 34.263614654541016,
+      "rank": 41,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_95653",
+      "title": "Towards One Shot Search Space Poisoning in Neural Architecture Search",
+      "abstract": "  We evaluate the robustness of a Neural Architecture Search (NAS) algorithm\nknown as Efficient NAS (ENAS) against data agnostic poisoning attacks on the\noriginal search space with carefully designed ineffective operations. We\nempirically demonstrate how our one shot search space poisoning approach\nexploits design flaws in the ENAS controller to degrade predictive performance\non classification tasks. With just two poisoning operations injected into the\nsearch space, we inflate prediction error rates for child networks upto 90% on\nthe CIFAR-10 dataset.\n",
+      "bm25_score": 12.449898814295507,
+      "rank": 42,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_57339",
+      "title": "STONNE: A Detailed Architectural Simulator for Flexible Neural Network\n  Accelerators",
+      "abstract": "  The design of specialized architectures for accelerating the inference\nprocedure of Deep Neural Networks (DNNs) is a booming area of research\nnowadays. First-generation rigid proposals have been rapidly replaced by more\nadvanced flexible accelerator architectures able to efficiently support a\nvariety of layer types and dimensions. As the complexity of the designs grows,\nit is more and more appealing for researchers to have cycle-accurate simulation\ntools at their disposal to allow for fast and accurate design-space\nexploration, and rapid quantification of the efficacy of architectural\nenhancements during the early stages of a design. To this end, we present\nSTONNE (Simulation TOol of Neural Network Engines), a cycle-accurate,\nhighly-modular and highly-extensible simulation framework that enables\nend-to-end evaluation of flexible accelerator architectures running complete\ncontemporary DNN models. We use STONNE to model the recently proposed MAERI\narchitecture and show how it can closely approach the performance results of\nthe publicly available BSV-coded MAERI implementation. Then, we conduct a\ncomprehensive evaluation and demonstrate that the folding strategy implemented\nfor MAERI results in very low compute unit utilization (25% on average across 5\nDNN models) which in the end translates into poor performance.\n",
+      "similarity": 0.02831395936608114,
+      "distance": 34.318267822265625,
+      "rank": 43,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_92518",
+      "title": "Graph Neural Networks in Real-Time Fraud Detection with Lambda\n  Architecture",
+      "abstract": "  Transaction checkout fraud detection is an essential risk control components\nfor E-commerce marketplaces. In order to leverage graph networks to decrease\nfraud rate efficiently and guarantee the information flow passed through\nneighbors only from the past of the checkouts, we first present a novel\nDirected Dynamic Snapshot (DDS) linkage design for graph construction and a\nLambda Neural Networks (LNN) architecture for effective inference with Graph\nNeural Networks embeddings. Experiments show that our LNN on DDS graph,\noutperforms baseline models significantly and is computational efficient for\nreal-time fraud detection.\n",
+      "bm25_score": 12.427854252142673,
+      "rank": 44,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_2581",
+      "title": "Coupled Neural Associative Memories",
+      "abstract": "  We propose a novel architecture to design a neural associative memory that is\ncapable of learning a large number of patterns and recalling them later in\npresence of noise. It is based on dividing the neurons into local clusters and\nparallel plains, very similar to the architecture of the visual cortex of\nmacaque brain. The common features of our proposed architecture with those of\nspatially-coupled codes enable us to show that the performance of such networks\nin eliminating noise is drastically better than the previous approaches while\nmaintaining the ability of learning an exponentially large number of patterns.\nPrevious work either failed in providing good performance during the recall\nphase or in offering large pattern retrieval (storage) capacities. We also\npresent computational experiments that lend additional support to the\ntheoretical analysis.\n",
+      "similarity": 0.028152206457532636,
+      "distance": 34.52119445800781,
+      "rank": 45,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_56607",
+      "title": "Efficient Architecture Search for Continual Learning",
+      "abstract": "  Continual learning with neural networks is an important learning framework in\nAI that aims to learn a sequence of tasks well. However, it is often confronted\nwith three challenges: (1) overcome the catastrophic forgetting problem, (2)\nadapt the current network to new tasks, and meanwhile (3) control its model\ncomplexity. To reach these goals, we propose a novel approach named as\nContinual Learning with Efficient Architecture Search, or CLEAS in short. CLEAS\nworks closely with neural architecture search (NAS) which leverages\nreinforcement learning techniques to search for the best neural architecture\nthat fits a new task. In particular, we design a neuron-level NAS controller\nthat decides which old neurons from previous tasks should be reused (knowledge\ntransfer), and which new neurons should be added (to learn new knowledge). Such\na fine-grained controller allows one to find a very concise architecture that\ncan fit each new task well. Meanwhile, since we do not alter the weights of the\nreused neurons, we perfectly memorize the knowledge learned from previous\ntasks. We evaluate CLEAS on numerous sequential classification tasks, and the\nresults demonstrate that CLEAS outperforms other state-of-the-art alternative\nmethods, achieving higher classification accuracy while using simpler neural\narchitectures.\n",
+      "bm25_score": 12.337614671842552,
+      "rank": 46,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_19312",
+      "title": "Efficient Multi-objective Neural Architecture Search via Lamarckian\n  Evolution",
+      "abstract": "  Neural Architecture Search aims at automatically finding neural architectures\nthat are competitive with architectures designed by human experts. While recent\napproaches have achieved state-of-the-art predictive performance for image\nrecognition, they are problematic under resource constraints for two reasons:\n(1)the neural architectures found are solely optimized for high predictive\nperformance, without penalizing excessive resource consumption, (2) most\narchitecture search methods require vast computational resources. We address\nthe first shortcoming by proposing LEMONADE, an evolutionary algorithm for\nmulti-objective architecture search that allows approximating the entire\nPareto-front of architectures under multiple objectives, such as predictive\nperformance and number of parameters, in a single run of the method. We address\nthe second shortcoming by proposing a Lamarckian inheritance mechanism for\nLEMONADE which generates children networks that are warmstarted with the\npredictive performance of their trained parents. This is accomplished by using\n(approximate) network morphism operators for generating children. The\ncombination of these two contributions allows finding models that are on par or\neven outperform both hand-crafted as well as automatically-designed networks.\n",
+      "similarity": 0.02802928798846683,
+      "distance": 34.67696762084961,
+      "rank": 47,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_45023",
+      "title": "SGAS: Sequential Greedy Architecture Search",
+      "abstract": "  Architecture design has become a crucial component of successful deep\nlearning. Recent progress in automatic neural architecture search (NAS) shows a\nlot of promise. However, discovered architectures often fail to generalize in\nthe final evaluation. Architectures with a higher validation accuracy during\nthe search phase may perform worse in the evaluation. Aiming to alleviate this\ncommon issue, we introduce sequential greedy architecture search (SGAS), an\nefficient method for neural architecture search. By dividing the search\nprocedure into sub-problems, SGAS chooses and prunes candidate operations in a\ngreedy fashion. We apply SGAS to search architectures for Convolutional Neural\nNetworks (CNN) and Graph Convolutional Networks (GCN). Extensive experiments\nshow that SGAS is able to find state-of-the-art architectures for tasks such as\nimage classification, point cloud classification and node classification in\nprotein-protein interaction graphs with minimal computational cost. Please\nvisit https://www.deepgcns.org/auto/sgas for more information about SGAS.\n",
+      "bm25_score": 12.298265871743038,
+      "rank": 48,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_45135",
+      "title": "Neural Predictor for Neural Architecture Search",
+      "abstract": "  Neural Architecture Search methods are effective but often use complex\nalgorithms to come up with the best architecture. We propose an approach with\nthree basic steps that is conceptually much simpler. First we train N random\narchitectures to generate N (architecture, validation accuracy) pairs and use\nthem to train a regression model that predicts accuracy based on the\narchitecture. Next, we use this regression model to predict the validation\naccuracies of a large number of random architectures. Finally, we train the\ntop-K predicted architectures and deploy the model with the best validation\nresult. While this approach seems simple, it is more than 20 times as sample\nefficient as Regularized Evolution on the NASBench-101 benchmark and can\ncompete on ImageNet with more complex approaches based on weight sharing, such\nas ProxylessNAS.\n",
+      "similarity": 0.0280198716368704,
+      "distance": 34.68895721435547,
+      "rank": 49,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_46098",
+      "title": "Computationally Efficient Neural Image Compression",
+      "abstract": "  Image compression using neural networks have reached or exceeded non-neural\nmethods (such as JPEG, WebP, BPG). While these networks are state of the art in\nratedistortion performance, computational feasibility of these models remains a\nchallenge. We apply automatic network optimization techniques to reduce the\ncomputational complexity of a popular architecture used in neural image\ncompression, analyze the decoder complexity in execution runtime and explore\nthe trade-offs between two distortion metrics, rate-distortion performance and\nrun-time performance to design and research more computationally efficient\nneural image compression. We find that our method decreases the decoder\nrun-time requirements by over 50% for a stateof-the-art neural architecture.\n",
+      "bm25_score": 12.164539810140623,
+      "rank": 50,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_29209",
+      "title": "Fast Task-Aware Architecture Inference",
+      "abstract": "  Neural architecture search has been shown to hold great promise towards the\nautomation of deep learning. However in spite of its potential, neural\narchitecture search remains quite costly. To this point, we propose a novel\ngradient-based framework for efficient architecture search by sharing\ninformation across several tasks. We start by training many model architectures\non several related (training) tasks. When a new unseen task is presented, the\nframework performs architecture inference in order to quickly identify a good\ncandidate architecture, before any model is trained on the new task. At the\ncore of our framework lies a deep value network that can predict the\nperformance of input architectures on a task by utilizing task meta-features\nand the previous model training experiments performed on related tasks. We\nadopt a continuous parametrization of the model architecture which allows for\nefficient gradient-based optimization. Given a new task, an effective\narchitecture is quickly identified by maximizing the estimated performance with\nrespect to the model architecture parameters with simple gradient ascent. It is\nkey to point out that our goal is to achieve reasonable performance at the\nlowest cost. We provide experimental results showing the effectiveness of the\nframework despite its high computational efficiency.\n",
+      "similarity": 0.027994730484081243,
+      "distance": 34.72100830078125,
+      "rank": 51,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_46048",
+      "title": "Deep Radar Waveform Design for Efficient Automotive Radar Sensing",
+      "abstract": "  In radar systems, unimodular (or constant-modulus) waveform design plays an\nimportant role in achieving better clutter/interference rejection, as well as a\nmore accurate estimation of the target parameters. The design of such sequences\nhas been studied widely in the last few decades, with most design algorithms\nrequiring sophisticated a priori knowledge of environmental parameters which\nmay be difficult to obtain in real-time scenarios. In this paper, we propose a\nnovel hybrid model-driven and data-driven architecture that adapts to the ever\nchanging environment and allows for adaptive unimodular waveform design. In\nparticular, the approach lays the groundwork for developing extremely low-cost\nwaveform design and processing frameworks for radar systems deployed in\nautonomous vehicles. The proposed model-based deep architecture imitates a\nwell-known unimodular signal design algorithm in its structure, and can quickly\ninfer statistical information from the environment using the observed data. Our\nnumerical experiments portray the advantages of using the proposed method for\nefficient radar waveform design in time-varying environments.\n",
+      "bm25_score": 12.160034017660259,
+      "rank": 52,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_43844",
+      "title": "RAPDARTS: Resource-Aware Progressive Differentiable Architecture Search",
+      "abstract": "  Early neural network architectures were designed by so-called \"grad student\ndescent\". Since then, the field of Neural Architecture Search (NAS) has\ndeveloped with the goal of algorithmically designing architectures tailored for\na dataset of interest. Recently, gradient-based NAS approaches have been\ncreated to rapidly perform the search. Gradient-based approaches impose more\nstructure on the search, compared to alternative NAS methods, enabling faster\nsearch phase optimization. In the real-world, neural architecture performance\nis measured by more than just high accuracy. There is increasing need for\nefficient neural architectures, where resources such as model size or latency\nmust also be considered. Gradient-based NAS is also suitable for such\nmulti-objective optimization. In this work we extend a popular gradient-based\nNAS method to support one or more resource costs. We then perform in-depth\nanalysis on the discovery of architectures satisfying single-resource\nconstraints for classification of CIFAR-10.\n",
+      "similarity": 0.027818828689610324,
+      "distance": 34.946876525878906,
+      "rank": 53,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_96768",
+      "title": "Architecture Matters: Investigating the Influence of Differential\n  Privacy on Neural Network Design",
+      "abstract": "  One barrier to more widespread adoption of differentially private neural\nnetworks is the entailed accuracy loss. To address this issue, the relationship\nbetween neural network architectures and model accuracy under differential\nprivacy constraints needs to be better understood. As a first step, we test\nwhether extant knowledge on architecture design also holds in the\ndifferentially private setting. Our findings show that it does not;\narchitectures that perform well without differential privacy, do not\nnecessarily do so with differential privacy. Consequently, extant knowledge on\nneural network architecture design cannot be seamlessly translated into the\ndifferential privacy context. Future research is required to better understand\nthe relationship between neural network architectures and model accuracy to\nenable better architecture design choices under differential privacy\nconstraints.\n",
+      "bm25_score": 12.156115838003052,
+      "rank": 54,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_77596",
+      "title": "Trainless Model Performance Estimation for Neural Architecture Search",
+      "abstract": "  Neural architecture search has become an indispensable part of the deep\nlearning field. Modern methods allow to find one of the best performing\narchitectures, or to build one from scratch, but they typically make decisions\nbased on the trained accuracy information. In the present article we explore\ninstead how the architectural component of a neural network affects its\nprediction power. We focus on relationships between the trained accuracy of an\narchitecture and its accuracy prior to training, by considering statistics over\nmultiple initialisations. We observe that minimising the coefficient of\nvariation of the untrained accuracy, $CV_{U}$, consistently leads to better\nperforming architectures. We test the $CV_{U}$ as a neural architecture search\nscoring metric using the NAS-Bench-201 database of trained neural\narchitectures. The architectures with the lowest $CV_{U}$ value have on average\nan accuracy of $91.90 \\pm 2.27$, $64.08 \\pm 5.63$ and $38.76 \\pm 6.62$ for\nCIFAR-10, CIFAR-100 and a downscaled version of ImageNet, respectively. Since\nthese values are statistically above the random baseline, we make a conclusion\nthat a good architecture should be stable against weights initialisations. It\ntakes about $190$ s for CIFAR-10 and CIFAR-100 and $133.9$ s for ImageNet16-120\nto process $100$ architectures, on a batch of $256$ images, with $100$\ninitialisations.\n",
+      "similarity": 0.027676055520187672,
+      "distance": 35.13231658935547,
+      "rank": 55,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_94323",
+      "title": "Differentiable NAS Framework and Application to Ads CTR Prediction",
+      "abstract": "  Neural architecture search (NAS) methods aim to automatically find the\noptimal deep neural network (DNN) architecture as measured by a given objective\nfunction, typically some combination of task accuracy and inference efficiency.\nFor many areas, such as computer vision and natural language processing, this\nis a critical, yet still time consuming process. New NAS methods have recently\nmade progress in improving the efficiency of this process. We implement an\nextensible and modular framework for Differentiable Neural Architecture Search\n(DNAS) to help solve this problem. We include an overview of the major\ncomponents of our codebase and how they interact, as well as a section on\nimplementing extensions to it (including a sample), in order to help users\nadopt our framework for their applications across different categories of deep\nlearning models. To assess the capabilities of our methodology and\nimplementation, we apply DNAS to the problem of ads click-through rate (CTR)\nprediction, arguably the highest-value and most worked on AI problem at\nhyperscalers today. We develop and tailor novel search spaces to a Deep\nLearning Recommendation Model (DLRM) backbone for CTR prediction, and report\nstate-of-the-art results on the Criteo Kaggle CTR prediction dataset.\n",
+      "similarity": 0.027628358611339405,
+      "distance": 35.19469451904297,
+      "rank": 56,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_41731",
+      "title": "State of Compact Architecture Search For Deep Neural Networks",
+      "abstract": "  The design of compact deep neural networks is a crucial task to enable\nwidespread adoption of deep neural networks in the real-world, particularly for\nedge and mobile scenarios. Due to the time-consuming and challenging nature of\nmanually designing compact deep neural networks, there has been significant\nrecent research interest into algorithms that automatically search for compact\nnetwork architectures. A particularly interesting class of compact architecture\nsearch algorithms are those that are guided by baseline network architectures.\nSuch algorithms have been shown to be significantly more computationally\nefficient than unguided methods. In this study, we explore the current state of\ncompact architecture search for deep neural networks through both theoretical\nand empirical analysis of four different state-of-the-art compact architecture\nsearch algorithms: i) group lasso regularization, ii) variational dropout, iii)\nMorphNet, and iv) Generative Synthesis. We examine these methods in detail\nbased on a number of different factors such as efficiency, effectiveness, and\nscalability. Furthermore, empirical evaluations are conducted to compare the\nefficacy of these compact architecture search algorithms across three\nwell-known benchmark datasets. While by no means an exhaustive exploration, we\nhope that this study helps provide insights into the interesting state of this\nrelatively new area of research in terms of diversity and real, tangible gains\nalready achieved in architecture design improvements. Furthermore, the hope is\nthat this study would help in pushing the conversation forward towards a deeper\ntheoretical and empirical understanding where the research community currently\nstands in the landscape of compact architecture search for deep neural\nnetworks, and the practical challenges and considerations in leveraging such\napproaches for operational usage.\n",
+      "bm25_score": 12.021564055830519,
+      "rank": 57,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_57591",
+      "title": "Differentiable Neural Architecture Transformation for Reproducible\n  Architecture Improvement",
+      "abstract": "  Recently, Neural Architecture Search (NAS) methods are introduced and show\nimpressive performance on many benchmarks. Among those NAS studies, Neural\nArchitecture Transformer (NAT) aims to improve the given neural architecture to\nhave better performance while maintaining computational costs. However, NAT has\nlimitations about a lack of reproducibility. In this paper, we propose\ndifferentiable neural architecture transformation that is reproducible and\nefficient. The proposed method shows stable performance on various\narchitectures. Extensive reproducibility experiments on two datasets, i.e.,\nCIFAR-10 and Tiny Imagenet, present that the proposed method definitely\noutperforms NAT and be applicable to other models and datasets.\n",
+      "similarity": 0.027581246595666083,
+      "distance": 35.25651931762695,
+      "rank": 58,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_36681",
+      "title": "Video Action Recognition Via Neural Architecture Searching",
+      "abstract": "  Deep neural networks have achieved great success for video analysis and\nunderstanding. However, designing a high-performance neural architecture\nrequires substantial efforts and expertise. In this paper, we make the first\nattempt to let algorithm automatically design neural networks for video action\nrecognition tasks. Specifically, a spatio-temporal network is developed in a\ndifferentiable space modeled by a directed acyclic graph, thus a gradient-based\nstrategy can be performed to search an optimal architecture. Nonetheless, it is\ncomputationally expensive, since the computational burden to evaluate each\narchitecture candidate is still heavy. To alleviate this issue, we, for the\nvideo input, introduce a temporal segment approach to reduce the computational\ncost without losing global video information. For the architecture, we explore\nin an efficient search space by introducing pseudo 3D operators. Experiments\nshow that, our architecture outperforms popular neural architectures, under the\ntraining from scratch protocol, on the challenging UCF101 dataset,\nsurprisingly, with only around one percentage of parameters of its\nmanual-design counterparts.\n",
+      "bm25_score": 11.931813677153773,
+      "rank": 59,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_23296",
+      "title": "IL-Net: Using Expert Knowledge to Guide the Design of Furcated Neural\n  Networks",
+      "abstract": "  Deep neural networks (DNN) excel at extracting patterns. Through\nrepresentation learning and automated feature engineering on large datasets,\nsuch models have been highly successful in computer vision and natural language\napplications. Designing optimal network architectures from a principled or\nrational approach however has been less than successful, with the best\nsuccessful approaches utilizing an additional machine learning algorithm to\ntune the network hyperparameters. However, in many technical fields, there\nexist established domain knowledge and understanding about the subject matter.\nIn this work, we develop a novel furcated neural network architecture that\nutilizes domain knowledge as high-level design principles of the network. We\ndemonstrate proof-of-concept by developing IL-Net, a furcated network for\npredicting the properties of ionic liquids, which is a class of complex\nmulti-chemicals entities. Compared to existing state-of-the-art approaches, we\nshow that furcated networks can improve model accuracy by approximately 20-35%,\nwithout using additional labeled data. Lastly, we distill two key design\nprinciples for furcated networks that can be adapted to other domains.\n",
+      "similarity": 0.027482644336459007,
+      "distance": 35.386600494384766,
+      "rank": 60,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_39866",
+      "title": "Pose Neural Fabrics Search",
+      "abstract": "  Neural Architecture Search (NAS) technologies have emerged in many domains to\njointly learn the architectures and weights of the neural network. However,\nmost existing NAS works claim they are task-specific and focus only on\noptimizing a single architecture to replace a human-designed neural network, in\nfact, their search processes are almost independent of domain knowledge of the\ntasks. In this paper, we propose Pose Neural Fabrics Search (PoseNFS). We\nexplore a new solution for NAS and human pose estimation task: part-specific\nneural architecture search, which can be seen as a variant of multi-task\nlearning. Firstly, we design a new neural architecture search space, Cell-based\nNeural Fabric (CNF), to learn micro as well as macro neural architecture using\na differentiable search strategy. Then, we view locating human keypoints as\nmultiple disentangled prediction sub-tasks, and then use prior knowledge of\nbody structure as guidance to search for multiple part-specific neural\narchitectures for different human parts. After search, all these part-specific\nCNFs have distinct micro and macro architecture parameters. The results show\nthat such knowledge-guided NAS-based architectures have obvious performance\nimprovements to a hand-designed part-based baseline model. The experiments on\nMPII and MS-COCO datasets demonstrate that PoseNFS\\footnote{Code is available\nat \\url{https://github.com/yangsenius/PoseNFS}} can achieve comparable\nperformance to some efficient and state-of-the-art methods.\n",
+      "bm25_score": 11.904871567486092,
+      "rank": 61,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_106425",
+      "title": "SuperNet in Neural Architecture Search: A Taxonomic Survey",
+      "abstract": "  Deep Neural Networks (DNN) have made significant progress in a wide range of\nvisual recognition tasks such as image classification, object detection, and\nsemantic segmentation. The evolution of convolutional architectures has led to\nbetter performance by incurring expensive computational costs. In addition,\nnetwork design has become a difficult task, which is labor-intensive and\nrequires a high level of domain knowledge. To mitigate such issues, there have\nbeen studies for a variety of neural architecture search methods that\nautomatically search for optimal architectures, achieving models with\nimpressive performance that outperform human-designed counterparts. This survey\naims to provide an overview of existing works in this field of research and\nspecifically focus on the supernet optimization that builds a neural network\nthat assembles all the architectures as its sub models by using weight sharing.\nWe aim to accomplish that by categorizing supernet optimization by proposing\nthem as solutions to the common challenges found in the literature: data-side\noptimization, poor rank correlation alleviation, and transferable NAS for a\nnumber of deployment scenarios.\n",
+      "similarity": 0.027463848565807414,
+      "distance": 35.411502838134766,
+      "rank": 62,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_70293",
+      "title": "FactorizeNet: Progressive Depth Factorization for Efficient Network\n  Architecture Exploration Under Quantization Constraints",
+      "abstract": "  Depth factorization and quantization have emerged as two of the principal\nstrategies for designing efficient deep convolutional neural network (CNN)\narchitectures tailored for low-power inference on the edge. However, there is\nstill little detailed understanding of how different depth factorization\nchoices affect the final, trained distributions of each layer in a CNN,\nparticularly in the situation of quantized weights and activations. In this\nstudy, we introduce a progressive depth factorization strategy for efficient\nCNN architecture exploration under quantization constraints. By algorithmically\nincreasing the granularity of depth factorization in a progressive manner, the\nproposed strategy enables a fine-grained, low-level analysis of layer-wise\ndistributions. Thus enabling the gain of in-depth, layer-level insights on\nefficiency-accuracy tradeoffs under fixed-precision quantization. Such a\nprogressive depth factorization strategy also enables efficient identification\nof the optimal depth-factorized macroarchitecture design (which we will refer\nto here as FactorizeNet) based on the desired efficiency-accuracy requirements.\n",
+      "bm25_score": 11.795927701678286,
+      "rank": 63,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_83174",
+      "title": "Neural Architecture Search via Bregman Iterations",
+      "abstract": "  We propose a novel strategy for Neural Architecture Search (NAS) based on\nBregman iterations. Starting from a sparse neural network our gradient-based\none-shot algorithm gradually adds relevant parameters in an inverse scale space\nmanner. This allows the network to choose the best architecture in the search\nspace which makes it well-designed for a given task, e.g., by adding neurons or\nskip connections. We demonstrate that using our approach one can unveil, for\ninstance, residual autoencoders for denoising, deblurring, and classification\ntasks. Code is available at https://github.com/TimRoith/BregmanLearning.\n",
+      "similarity": 0.0274413235279955,
+      "distance": 35.44139099121094,
+      "rank": 64,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_19803",
+      "title": "Neural Architecture Search using Deep Neural Networks and Monte Carlo\n  Tree Search",
+      "abstract": "  Neural Architecture Search (NAS) has shown great success in automating the\ndesign of neural networks, but the prohibitive amount of computations behind\ncurrent NAS methods requires further investigations in improving the sample\nefficiency and the network evaluation cost to get better results in a shorter\ntime. In this paper, we present a novel scalable Monte Carlo Tree Search (MCTS)\nbased NAS agent, named AlphaX, to tackle these two aspects. AlphaX improves the\nsearch efficiency by adaptively balancing the exploration and exploitation at\nthe state level, and by a Meta-Deep Neural Network (DNN) to predict network\naccuracies for biasing the search toward a promising region. To amortize the\nnetwork evaluation cost, AlphaX accelerates MCTS rollouts with a distributed\ndesign and reduces the number of epochs in evaluating a network by transfer\nlearning, which is guided with the tree structure in MCTS. In 12 GPU days and\n1000 samples, AlphaX found an architecture that reaches 97.84\\% top-1 accuracy\non CIFAR-10, and 75.5\\% top-1 accuracy on ImageNet, exceeding SOTA NAS methods\nin both the accuracy and sampling efficiency. Particularly, we also evaluate\nAlphaX on NASBench-101, a large scale NAS dataset; AlphaX is 3x and 2.8x more\nsample efficient than Random Search and Regularized Evolution in finding the\nglobal optimum. Finally, we show the searched architecture improves a variety\nof vision applications from Neural Style Transfer, to Image Captioning and\nObject Detection.\n",
+      "bm25_score": 11.749322156980467,
+      "rank": 65,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_25527",
+      "title": "ReSet: Learning Recurrent Dynamic Routing in ResNet-like Neural Networks",
+      "abstract": "  Neural Network is a powerful Machine Learning tool that shows outstanding\nperformance in Computer Vision, Natural Language Processing, and Artificial\nIntelligence. In particular, recently proposed ResNet architecture and its\nmodifications produce state-of-the-art results in image classification\nproblems. ResNet and most of the previously proposed architectures have a fixed\nstructure and apply the same transformation to all input images. In this work,\nwe develop a ResNet-based model that dynamically selects Computational Units\n(CU) for each input object from a learned set of transformations. Dynamic\nselection allows the network to learn a sequence of useful transformations and\napply only required units to predict the image label. We compare our model to\nResNet-38 architecture and achieve better results than the original ResNet on\nCIFAR-10.1 test set. While examining the produced paths, we discovered that the\nnetwork learned different routes for images from different classes and similar\nroutes for similar images.\n",
+      "similarity": 0.027431801400722964,
+      "distance": 35.45404052734375,
+      "rank": 66,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_86419",
+      "title": "Does Form Follow Function? An Empirical Exploration of the Impact of\n  Deep Neural Network Architecture Design on Hardware-Specific Acceleration",
+      "abstract": "  The fine-grained relationship between form and function with respect to deep\nneural network architecture design and hardware-specific acceleration is one\narea that is not well studied in the research literature, with form often\ndictated by accuracy as opposed to hardware function. In this study, a\ncomprehensive empirical exploration is conducted to investigate the impact of\ndeep neural network architecture design on the degree of inference speedup that\ncan be achieved via hardware-specific acceleration. More specifically, we\nempirically study the impact of a variety of commonly used macro-architecture\ndesign patterns across different architectural depths through the lens of\nOpenVINO microprocessor-specific and GPU-specific acceleration. Experimental\nresults showed that while leveraging hardware-specific acceleration achieved an\naverage inference speed-up of 380%, the degree of inference speed-up varied\ndrastically depending on the macro-architecture design pattern, with the\ngreatest speedup achieved on the depthwise bottleneck convolution design\npattern at 550%. Furthermore, we conduct an in-depth exploration of the\ncorrelation between FLOPs requirement, level 3 cache efficacy, and network\nlatency with increasing architectural depth and width. Finally, we analyze the\ninference time reductions using hardware-specific acceleration when compared to\nnative deep learning frameworks across a wide variety of hand-crafted deep\nconvolutional neural network architecture designs as well as ones found via\nneural architecture search strategies. We found that the DARTS-derived\narchitecture to benefit from the greatest improvement from hardware-specific\nsoftware acceleration (1200%) while the depthwise bottleneck convolution-based\nMobileNet-V2 to have the lowest overall inference time of around 2.4 ms.\n",
+      "bm25_score": 11.649168066611889,
+      "rank": 67,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_47454",
+      "title": "BNAS:An Efficient Neural Architecture Search Approach Using Broad\n  Scalable Architecture",
+      "abstract": "  In this paper, we propose Broad Neural Architecture Search (BNAS) where we\nelaborately design broad scalable architecture dubbed Broad Convolutional\nNeural Network (BCNN) to solve the above issue. On one hand, the proposed broad\nscalable architecture has fast training speed due to its shallow topology.\nMoreover, we also adopt reinforcement learning and parameter sharing used in\nENAS as the optimization strategy of BNAS. Hence, the proposed approach can\nachieve higher search efficiency. On the other hand, the broad scalable\narchitecture extracts multi-scale features and enhancement representations, and\nfeeds them into global average pooling layer to yield more reasonable and\ncomprehensive representations. Therefore, the performance of broad scalable\narchitecture can be promised. In particular, we also develop two variants for\nBNAS who modify the topology of BCNN. In order to verify the effectiveness of\nBNAS, several experiments are performed and experimental results show that 1)\nBNAS delivers 0.19 days which is 2.37x less expensive than ENAS who ranks the\nbest in reinforcement learning-based NAS approaches, 2) compared with\nsmall-size (0.5 millions parameters) and medium-size (1.1 millions parameters)\nmodels, the architecture learned by BNAS obtains state-of-the-art performance\n(3.58% and 3.24% test error) on CIFAR-10, 3) the learned architecture achieves\n25.3% top-1 error on ImageNet just using 3.9 millions parameters.\n",
+      "bm25_score": 11.61347219660244,
+      "rank": 68,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_16871",
+      "title": "A Flexible Approach to Automated RNN Architecture Generation",
+      "abstract": "  The process of designing neural architectures requires expert knowledge and\nextensive trial and error. While automated architecture search may simplify\nthese requirements, the recurrent neural network (RNN) architectures generated\nby existing methods are limited in both flexibility and components. We propose\na domain-specific language (DSL) for use in automated architecture search which\ncan produce novel RNNs of arbitrary depth and width. The DSL is flexible enough\nto define standard architectures such as the Gated Recurrent Unit and Long\nShort Term Memory and allows the introduction of non-standard RNN components\nsuch as trigonometric curves and layer normalization. Using two different\ncandidate generation techniques, random search with a ranking function and\nreinforcement learning, we explore the novel architectures produced by the RNN\nDSL for language modeling and machine translation domains. The resulting\narchitectures do not follow human intuition yet perform well on their targeted\ntasks, suggesting the space of usable RNN architectures is far larger than\npreviously assumed.\n",
+      "similarity": 0.02738580880141434,
+      "distance": 35.515262603759766,
+      "rank": 69,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_106131",
+      "title": "QuadraLib: A Performant Quadratic Neural Network Library for\n  Architecture Optimization and Design Exploration",
+      "abstract": "  The significant success of Deep Neural Networks (DNNs) is highly promoted by\nthe multiple sophisticated DNN libraries. On the contrary, although some work\nhave proved that Quadratic Deep Neuron Networks (QDNNs) show better\nnon-linearity and learning capability than the first-order DNNs, their neuron\ndesign suffers certain drawbacks from theoretical performance to practical\ndeployment. In this paper, we first proposed a new QDNN neuron architecture\ndesign, and further developed QuadraLib, a QDNN library to provide architecture\noptimization and design exploration for QDNNs. Extensive experiments show that\nour design has good performance regarding prediction accuracy and computation\nconsumption on multiple learning tasks.\n",
+      "bm25_score": 11.612161204943764,
+      "rank": 70,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_105467",
+      "title": "AutoTS: Automatic Time Series Forecasting Model Design Based on\n  Two-Stage Pruning",
+      "abstract": "  Automatic Time Series Forecasting (TSF) model design which aims to help users\nto efficiently design suitable forecasting model for the given time series data\nscenarios, is a novel research topic to be urgently solved. In this paper, we\npropose AutoTS algorithm trying to utilize the existing design skills and\ndesign efficient search methods to effectively solve this problem. In AutoTS,\nwe extract effective design experience from the existing TSF works. We allow\nthe effective combination of design experience from different sources, so as to\ncreate an effective search space containing a variety of TSF models to support\ndifferent TSF tasks. Considering the huge search space, in AutoTS, we propose a\ntwo-stage pruning strategy to reduce the search difficulty and improve the\nsearch efficiency. In addition, in AutoTS, we introduce the knowledge graph to\nreveal associations between module options. We make full use of these\nrelational information to learn higher-level features of each module option, so\nas to further improve the search quality. Extensive experimental results show\nthat AutoTS is well-suited for the TSF area. It is more efficient than the\nexisting neural architecture search algorithms, and can quickly design powerful\nTSF model better than the manually designed ones.\n",
+      "bm25_score": 11.56580408819121,
+      "rank": 71,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_21903",
+      "title": "Automatically Designing CNN Architectures for Medical Image Segmentation",
+      "abstract": "  Deep neural network architectures have traditionally been designed and\nexplored with human expertise in a long-lasting trial-and-error process. This\nprocess requires huge amount of time, expertise, and resources. To address this\ntedious problem, we propose a novel algorithm to optimally find hyperparameters\nof a deep network architecture automatically. We specifically focus on\ndesigning neural architectures for medical image segmentation task. Our\nproposed method is based on a policy gradient reinforcement learning for which\nthe reward function is assigned a segmentation evaluation utility (i.e., dice\nindex). We show the efficacy of the proposed method with its low computational\ncost in comparison with the state-of-the-art medical image segmentation\nnetworks. We also present a new architecture design, a densely connected\nencoder-decoder CNN, as a strong baseline architecture to apply the proposed\nhyperparameter search algorithm. We apply the proposed algorithm to each layer\nof the baseline architectures. As an application, we train the proposed system\non cine cardiac MR images from Automated Cardiac Diagnosis Challenge (ACDC)\nMICCAI 2017. Starting from a baseline segmentation architecture, the resulting\nnetwork architecture obtains the state-of-the-art results in accuracy without\nperforming any trial-and-error based architecture design approaches or close\nsupervision of the hyperparameters changes.\n",
+      "similarity": 0.027307511492803475,
+      "distance": 35.61996078491211,
+      "rank": 72,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_67082",
+      "title": "AutoBSS: An Efficient Algorithm for Block Stacking Style Search",
+      "abstract": "  Neural network architecture design mostly focuses on the new convolutional\noperator or special topological structure of network block, little attention is\ndrawn to the configuration of stacking each block, called Block Stacking Style\n(BSS). Recent studies show that BSS may also have an unneglectable impact on\nnetworks, thus we design an efficient algorithm to search it automatically. The\nproposed method, AutoBSS, is a novel AutoML algorithm based on Bayesian\noptimization by iteratively refining and clustering Block Stacking Style Code\n(BSSC), which can find optimal BSS in a few trials without biased evaluation.\nOn ImageNet classification task, ResNet50/MobileNetV2/EfficientNet-B0 with our\nsearched BSS achieve 79.29%/74.5%/77.79%, which outperform the original\nbaselines by a large margin. More importantly, experimental results on model\ncompression, object detection and instance segmentation show the strong\ngeneralizability of the proposed AutoBSS, and further verify the unneglectable\nimpact of BSS on neural networks.\n",
+      "bm25_score": 11.526694877170643,
+      "rank": 73,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_60093",
+      "title": "Accuracy Prediction with Non-neural Model for Neural Architecture Search",
+      "abstract": "  Neural architecture search (NAS) with an accuracy predictor that predicts the\naccuracy of candidate architectures has drawn increasing attention due to its\nsimplicity and effectiveness. Previous works usually employ neural\nnetwork-based predictors which require more delicate design and are easy to\noverfit. Considering that most architectures are represented as sequences of\ndiscrete symbols which are more like tabular data and preferred by non-neural\npredictors, in this paper, we study an alternative approach which uses\nnon-neural model for accuracy prediction. Specifically, as decision tree based\nmodels can better handle tabular data, we leverage gradient boosting decision\ntree (GBDT) as the predictor for NAS. We demonstrate that the GBDT predictor\ncan achieve comparable (if not better) prediction accuracy than neural network\nbased predictors. Moreover, considering that a compact search space can ease\nthe search process, we propose to prune the search space gradually according to\nimportant features derived from GBDT. In this way, NAS can be performed by\nfirst pruning the search space and then searching a neural architecture, which\nis more efficient and effective. Experiments on NASBench-101 and ImageNet\ndemonstrate the effectiveness of using GBDT as predictor for NAS: (1) On\nNASBench-101, it is 22x, 8x, and 6x more sample efficient than random search,\nregularized evolution, and Monte Carlo Tree Search (MCTS) in finding the global\noptimum; (2) It achieves 24.2% top-1 error rate on ImageNet, and further\nachieves 23.4% top-1 error rate on ImageNet when enhanced with search space\npruning. Code is provided at https://github.com/renqianluo/GBDT-NAS.\n",
+      "similarity": 0.027254743541184925,
+      "distance": 35.690860748291016,
+      "rank": 74,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_74429",
+      "title": "Apollo: Transferable Architecture Exploration",
+      "abstract": "  The looming end of Moore's Law and ascending use of deep learning drives the\ndesign of custom accelerators that are optimized for specific neural\narchitectures. Architecture exploration for such accelerators forms a\nchallenging constrained optimization problem over a complex, high-dimensional,\nand structured input space with a costly to evaluate objective function.\nExisting approaches for accelerator design are sample-inefficient and do not\ntransfer knowledge between related optimizations tasks with different design\nconstraints, such as area and/or latency budget, or neural architecture\nconfigurations. In this work, we propose a transferable architecture\nexploration framework, dubbed Apollo, that leverages recent advances in\nblack-box function optimization for sample-efficient accelerator design. We use\nthis framework to optimize accelerator configurations of a diverse set of\nneural architectures with alternative design constraints. We show that our\nframework finds high reward design configurations (up to 24.6% speedup) more\nsample-efficiently than a baseline black-box optimization approach. We further\nshow that by transferring knowledge between target architectures with different\ndesign constraints, Apollo is able to find optimal configurations faster and\noften with better objective value (up to 25% improvements). This encouraging\noutcome portrays a promising path forward to facilitate generating higher\nquality accelerators.\n",
+      "bm25_score": 11.487989418336031,
+      "rank": 75,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_57282",
+      "title": "Does Unsupervised Architecture Representation Learning Help Neural\n  Architecture Search?",
+      "abstract": "  Existing Neural Architecture Search (NAS) methods either encode neural\narchitectures using discrete encodings that do not scale well, or adopt\nsupervised learning-based methods to jointly learn architecture representations\nand optimize architecture search on such representations which incurs search\nbias. Despite the widespread use, architecture representations learned in NAS\nare still poorly understood. We observe that the structural properties of\nneural architectures are hard to preserve in the latent space if architecture\nrepresentation learning and search are coupled, resulting in less effective\nsearch performance. In this work, we find empirically that pre-training\narchitecture representations using only neural architectures without their\naccuracies as labels considerably improve the downstream architecture search\nefficiency. To explain these observations, we visualize how unsupervised\narchitecture representation learning better encourages neural architectures\nwith similar connections and operators to cluster together. This helps to map\nneural architectures with similar performance to the same regions in the latent\nspace and makes the transition of architectures in the latent space relatively\nsmooth, which considerably benefits diverse downstream search strategies.\n",
+      "similarity": 0.027246299085255898,
+      "distance": 35.702232360839844,
+      "rank": 76,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_87661",
+      "title": "Homogeneous Architecture Augmentation for Neural Predictor",
+      "abstract": "  Neural Architecture Search (NAS) can automatically design well-performed\narchitectures of Deep Neural Networks (DNNs) for the tasks at hand. However,\none bottleneck of NAS is the prohibitively computational cost largely due to\nthe expensive performance evaluation. The neural predictors can directly\nestimate the performance without any training of the DNNs to be evaluated, thus\nhave drawn increasing attention from researchers. Despite their popularity,\nthey also suffer a severe limitation: the shortage of annotated DNN\narchitectures for effectively training the neural predictors. In this paper, we\nproposed Homogeneous Architecture Augmentation for Neural Predictor (HAAP) of\nDNN architectures to address the issue aforementioned. Specifically, a\nhomogeneous architecture augmentation algorithm is proposed in HAAP to generate\nsufficient training data taking the use of homogeneous representation.\nFurthermore, the one-hot encoding strategy is introduced into HAAP to make the\nrepresentation of DNN architectures more effective. The experiments have been\nconducted on both NAS-Benchmark-101 and NAS-Bench-201 dataset. The experimental\nresults demonstrate that the proposed HAAP algorithm outperforms the state of\nthe arts compared, yet with much less training data. In addition, the ablation\nstudies on both benchmark datasets have also shown the universality of the\nhomogeneous architecture augmentation.\n",
+      "similarity": 0.02723067888991854,
+      "distance": 35.72328567504883,
+      "rank": 77,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_60754",
+      "title": "Neural Architecture Search For LF-MMI Trained Time Delay Neural Networks",
+      "abstract": "  Deep neural networks (DNNs) based automatic speech recognition (ASR) systems\nare often designed using expert knowledge and empirical evaluation. In this\npaper, a range of neural architecture search (NAS) techniques are used to\nautomatically learn two types of hyper-parameters of state-of-the-art factored\ntime delay neural networks (TDNNs): i) the left and right splicing context\noffsets; and ii) the dimensionality of the bottleneck linear projection at each\nhidden layer. These include the DARTS method integrating architecture selection\nwith lattice-free MMI (LF-MMI) TDNN training; Gumbel-Softmax and pipelined\nDARTS reducing the confusion over candidate architectures and improving the\ngeneralization of architecture selection; and Penalized DARTS incorporating\nresource constraints to adjust the trade-off between performance and system\ncomplexity. Parameter sharing among candidate architectures allows efficient\nsearch over up to $7^{28}$ different TDNN systems. Experiments conducted on the\n300-hour Switchboard corpus suggest the auto-configured systems consistently\noutperform the baseline LF-MMI TDNN systems using manual network design or\nrandom architecture search after LHUC speaker adaptation and RNNLM rescoring.\nAbsolute word error rate (WER) reductions up to 1.0\\% and relative model size\nreduction of 28\\% were obtained. Consistent performance improvements were also\nobtained on a UASpeech disordered speech recognition task using the proposed\nNAS approaches.\n",
+      "bm25_score": 11.433854972746348,
+      "rank": 78,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_29078",
+      "title": "Capacity allocation analysis of neural networks: A tool for principled\n  architecture design",
+      "abstract": "  Designing neural network architectures is a task that lies somewhere between\nscience and art. For a given task, some architectures are eventually preferred\nover others, based on a mix of intuition, experience, experimentation and luck.\nFor many tasks, the final word is attributed to the loss function, while for\nsome others a further perceptual evaluation is necessary to assess and compare\nperformance across models. In this paper, we introduce the concept of capacity\nallocation analysis, with the aim of shedding some light on what network\narchitectures focus their modelling capacity on, when used on a given task. We\nfocus more particularly on spatial capacity allocation, which analyzes a\nposteriori the effective number of parameters that a given model has allocated\nfor modelling dependencies on a given point or region in the input space, in\nlinear settings. We use this framework to perform a quantitative comparison\nbetween some classical architectures on various synthetic tasks. Finally, we\nconsider how capacity allocation might translate in non-linear settings.\n",
+      "similarity": 0.02719843954265319,
+      "distance": 35.766815185546875,
+      "rank": 79,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_86797",
+      "title": "Core-set Sampling for Efficient Neural Architecture Search",
+      "abstract": "  Neural architecture search (NAS), an important branch of automatic machine\nlearning, has become an effective approach to automate the design of deep\nlearning models. However, the major issue in NAS is how to reduce the large\nsearch time imposed by the heavy computational burden. While most recent\napproaches focus on pruning redundant sets or developing new search\nmethodologies, this paper attempts to formulate the problem based on the data\ncuration manner. Our key strategy is to search the architecture using\nsummarized data distribution, i.e., core-set. Typically, many NAS algorithms\nseparate searching and training stages, and the proposed core-set methodology\nis only used in search stage, thus their performance degradation can be\nminimized. In our experiments, we were able to save overall computational time\nfrom 30.8 hours to 3.5 hours, 8.8x reduction, on a single RTX 3090 GPU without\nsacrificing accuracy.\n",
+      "bm25_score": 11.411097135100299,
+      "rank": 80,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_58131",
+      "title": "Differentially-private Federated Neural Architecture Search",
+      "abstract": "  Neural architecture search, which aims to automatically search for\narchitectures (e.g., convolution, max pooling) of neural networks that maximize\nvalidation performance, has achieved remarkable progress recently. In many\napplication scenarios, several parties would like to collaboratively search for\na shared neural architecture by leveraging data from all parties. However, due\nto privacy concerns, no party wants its data to be seen by other parties. To\naddress this problem, we propose federated neural architecture search (FNAS),\nwhere different parties collectively search for a differentiable architecture\nby exchanging gradients of architecture variables without exposing their data\nto other parties. To further preserve privacy, we study differentially-private\nFNAS (DP-FNAS), which adds random noise to the gradients of architecture\nvariables. We provide theoretical guarantees of DP-FNAS in achieving\ndifferential privacy. Experiments show that DP-FNAS can search\nhighly-performant neural architectures while protecting the privacy of\nindividual parties. The code is available at\nhttps://github.com/UCSD-AI4H/DP-FNAS\n",
+      "similarity": 0.027171919420017836,
+      "distance": 35.80270004272461,
+      "rank": 81,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_108404",
+      "title": "$\\alpha$NAS: Neural Architecture Search using Property Guided Synthesis",
+      "abstract": "  In the past few years, neural architecture search (NAS) has become an\nincreasingly important tool within the deep learning community. Despite the\nmany recent successes of NAS, however, most existing approaches operate within\nhighly structured design spaces, and hence explore only a small fraction of the\nfull search space of neural architectures while also requiring significant\nmanual effort from domain experts. In this work, we develop techniques that\nenable efficient NAS in a significantly larger design space. To accomplish\nthis, we propose to perform NAS in an abstract search space of program\nproperties. Our key insights are as follows: (1) the abstract search space is\nsignificantly smaller than the original search space, and (2) architectures\nwith similar program properties also have similar performance; thus, we can\nsearch more efficiently in the abstract search space. To enable this approach,\nwe also propose a novel efficient synthesis procedure, which accepts a set of\npromising program properties, and returns a satisfying neural architecture. We\nimplement our approach, $\\alpha$NAS, within an evolutionary framework, where\nthe mutations are guided by the program properties. Starting with a ResNet-34\nmodel, $\\alpha$NAS produces a model with slightly improved accuracy on CIFAR-10\nbut 96% fewer parameters. On ImageNet, $\\alpha$NAS is able to improve over\nVision Transformer (30% fewer FLOPS and parameters), ResNet-50 (23% fewer\nFLOPS, 14% fewer parameters), and EfficientNet (7% fewer FLOPS and parameters)\nwithout any degradation in accuracy.\n",
+      "bm25_score": 11.342296828257028,
+      "rank": 82,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_117052",
+      "title": "$α$NAS: Neural Architecture Search using Property Guided Synthesis",
+      "abstract": "In the past few years, neural architecture search (NAS) has become an\nincreasingly important tool within the deep learning community. Despite the\nmany recent successes of NAS, however, most existing approaches operate within\nhighly structured design spaces, and hence explore only a small fraction of the\nfull search space of neural architectures while also requiring significant\nmanual effort from domain experts. In this work, we develop techniques that\nenable efficient NAS in a significantly larger design space. To accomplish\nthis, we propose to perform NAS in an abstract search space of program\nproperties. Our key insights are as follows: (1) the abstract search space is\nsignificantly smaller than the original search space, and (2) architectures\nwith similar program properties also have similar performance; thus, we can\nsearch more efficiently in the abstract search space. To enable this approach,\nwe also propose a novel efficient synthesis procedure, which accepts a set of\npromising program properties, and returns a satisfying neural architecture. We\nimplement our approach, $\\alpha$NAS, within an evolutionary framework, where\nthe mutations are guided by the program properties. Starting with a ResNet-34\nmodel, $\\alpha$NAS produces a model with slightly improved accuracy on CIFAR-10\nbut 96% fewer parameters. On ImageNet, $\\alpha$NAS is able to improve over\nVision Transformer (30% fewer FLOPS and parameters), ResNet-50 (23% fewer\nFLOPS, 14% fewer parameters), and EfficientNet (7% fewer FLOPS and parameters)\nwithout any degradation in accuracy.",
+      "bm25_score": 11.342296828257028,
+      "rank": 83,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_93249",
+      "title": "NeuralArTS: Structuring Neural Architecture Search with Type Theory",
+      "abstract": "  Neural Architecture Search (NAS) algorithms automate the task of finding\noptimal deep learning architectures given an initial search space of possible\noperations. Developing these search spaces is usually a manual affair with\npre-optimized search spaces being more efficient, rather than searching from\nscratch. In this paper we present a new framework called Neural Architecture\nType System (NeuralArTS) that categorizes the infinite set of network\noperations in a structured type system. We further demonstrate how NeuralArTS\ncan be applied to convolutional layers and propose several future directions.\n",
+      "similarity": 0.027118933027892225,
+      "distance": 35.87460708618164,
+      "rank": 84,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_75546",
+      "title": "EPE-NAS: Efficient Performance Estimation Without Training for Neural\n  Architecture Search",
+      "abstract": "  Neural Architecture Search (NAS) has shown excellent results in designing\narchitectures for computer vision problems. NAS alleviates the need for\nhuman-defined settings by automating architecture design and engineering.\nHowever, NAS methods tend to be slow, as they require large amounts of GPU\ncomputation. This bottleneck is mainly due to the performance estimation\nstrategy, which requires the evaluation of the generated architectures, mainly\nby training them, to update the sampler method. In this paper, we propose\nEPE-NAS, an efficient performance estimation strategy, that mitigates the\nproblem of evaluating networks, by scoring untrained networks and creating a\ncorrelation with their trained performance. We perform this process by looking\nat intra and inter-class correlations of an untrained network. We show that\nEPE-NAS can produce a robust correlation and that by incorporating it into a\nsimple random sampling strategy, we are able to search for competitive\nnetworks, without requiring any training, in a matter of seconds using a single\nGPU. Moreover, EPE-NAS is agnostic to the search method, since it focuses on\nthe evaluation of untrained networks, making it easy to integrate into almost\nany NAS method.\n",
+      "bm25_score": 11.336783681693149,
+      "rank": 85,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_90561",
+      "title": "How to Simplify Search: Classification-wise Pareto Evolution for\n  One-shot Neural Architecture Search",
+      "abstract": "  In the deployment of deep neural models, how to effectively and automatically\nfind feasible deep models under diverse design objectives is fundamental. Most\nexisting neural architecture search (NAS) methods utilize surrogates to predict\nthe detailed performance (e.g., accuracy and model size) of a candidate\narchitecture during the search, which however is complicated and inefficient.\nIn contrast, we aim to learn an efficient Pareto classifier to simplify the\nsearch process of NAS by transforming the complex multi-objective NAS task into\na simple Pareto-dominance classification task. To this end, we propose a\nclassification-wise Pareto evolution approach for one-shot NAS, where an online\nclassifier is trained to predict the dominance relationship between the\ncandidate and constructed reference architectures, instead of using surrogates\nto fit the objective functions. The main contribution of this study is to\nchange supernet adaption into a Pareto classifier. Besides, we design two\nadaptive schemes to select the reference set of architectures for constructing\nclassification boundary and regulate the rate of positive samples over negative\nones, respectively. We compare the proposed evolution approach with\nstate-of-the-art approaches on widely-used benchmark datasets, and experimental\nresults indicate that the proposed approach outperforms other approaches and\nhave found a number of neural architectures with different model sizes ranging\nfrom 2M to 6M under diverse objectives and constraints.\n",
+      "bm25_score": 11.331249398835093,
+      "rank": 86,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_22563",
+      "title": "Optimizing Deep Neural Network Architecture: A Tabu Search Based\n  Approach",
+      "abstract": "  The performance of Feedforward neural network (FNN) fully de-pends upon the\nselection of architecture and training algorithm. FNN architecture can be\ntweaked using several parameters, such as the number of hidden layers, number\nof hidden neurons at each hidden layer and number of connections between\nlayers. There may be exponential combinations for these architectural\nattributes which may be unmanageable manually, so it requires an algorithm\nwhich can automatically design an optimal architecture with high generalization\nability. Numerous optimization algorithms have been utilized for FNN\narchitecture determination. This paper proposes a new methodology which can\nwork on the estimation of hidden layers and their respective neurons for FNN.\nThis work combines the advantages of Tabu search (TS) and Gradient descent with\nmomentum backpropagation (GDM) training algorithm to demonstrate how Tabu\nsearch can automatically select the best architecture from the populated\narchitectures based on minimum testing error criteria. The proposed approach\nhas been tested on four classification benchmark dataset of different size.\n",
+      "similarity": 0.027069501179716172,
+      "distance": 35.94194412231445,
+      "rank": 87,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_74797",
+      "title": "LightSpeech: Lightweight and Fast Text to Speech with Neural\n  Architecture Search",
+      "abstract": "  Text to speech (TTS) has been broadly used to synthesize natural and\nintelligible speech in different scenarios. Deploying TTS in various end\ndevices such as mobile phones or embedded devices requires extremely small\nmemory usage and inference latency. While non-autoregressive TTS models such as\nFastSpeech have achieved significantly faster inference speed than\nautoregressive models, their model size and inference latency are still large\nfor the deployment in resource constrained devices. In this paper, we propose\nLightSpeech, which leverages neural architecture search~(NAS) to automatically\ndesign more lightweight and efficient models based on FastSpeech. We first\nprofile the components of current FastSpeech model and carefully design a novel\nsearch space containing various lightweight and potentially effective\narchitectures. Then NAS is utilized to automatically discover well performing\narchitectures within the search space. Experiments show that the model\ndiscovered by our method achieves 15x model compression ratio and 6.5x\ninference speedup on CPU with on par voice quality. Audio demos are provided at\nhttps://speechresearch.github.io/lightspeech.\n",
+      "bm25_score": 11.292833099031096,
+      "rank": 88,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_84592",
+      "title": "A Spiking Neural Network for Image Segmentation",
+      "abstract": "  We seek to investigate the scalability of neuromorphic computing for computer\nvision, with the objective of replicating non-neuromorphic performance on\ncomputer vision tasks while reducing power consumption. We convert the deep\nArtificial Neural Network (ANN) architecture U-Net to a Spiking Neural Network\n(SNN) architecture using the Nengo framework. Both rate-based and spike-based\nmodels are trained and optimized for benchmarking performance and power, using\na modified version of the ISBI 2D EM Segmentation dataset consisting of\nmicroscope images of cells. We propose a partitioning method to optimize\ninter-chip communication to improve speed and energy efficiency when deploying\nmulti-chip networks on the Loihi neuromorphic chip. We explore the advantages\nof regularizing firing rates of Loihi neurons for converting ANN to SNN with\nminimum accuracy loss and optimized energy consumption. We propose a percentile\nbased regularization loss function to limit the spiking rate of the neuron\nbetween a desired range. The SNN is converted directly from the corresponding\nANN, and demonstrates similar semantic segmentation as the ANN using the same\nnumber of neurons and weights. However, the neuromorphic implementation on the\nIntel Loihi neuromorphic chip is over 2x more energy-efficient than\nconventional hardware (CPU, GPU) when running online (one image at a time).\nThese power improvements are achieved without sacrificing the task performance\naccuracy of the network, and when all weights (Loihi, CPU, and GPU networks)\nare quantized to 8 bits.\n",
+      "similarity": 0.027020015265137712,
+      "distance": 36.00960159301758,
+      "rank": 89,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_36682",
+      "title": "EPNAS: Efficient Progressive Neural Architecture Search",
+      "abstract": "  In this paper, we propose Efficient Progressive Neural Architecture Search\n(EPNAS), a neural architecture search (NAS) that efficiently handles large\nsearch space through a novel progressive search policy with performance\nprediction based on REINFORCE~\\cite{Williams.1992.PG}. EPNAS is designed to\nsearch target networks in parallel, which is more scalable on parallel systems\nsuch as GPU/TPU clusters. More importantly, EPNAS can be generalized to\narchitecture search with multiple resource constraints, \\eg, model size,\ncompute complexity or intensity, which is crucial for deployment in widespread\nplatforms such as mobile and cloud. We compare EPNAS against other\nstate-of-the-art (SoTA) network architectures (\\eg,\nMobileNetV2~\\cite{mobilenetv2}) and efficient NAS algorithms (\\eg,\nENAS~\\cite{pham2018efficient}, and PNAS~\\cite{Liu2017b}) on image recognition\ntasks using CIFAR10 and ImageNet. On both datasets, EPNAS is superior \\wrt\narchitecture searching speed and recognition accuracy.\n",
+      "bm25_score": 11.275846380251762,
+      "rank": 90,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_65664",
+      "title": "Robust High-dimensional Memory-augmented Neural Networks",
+      "abstract": "  Traditional neural networks require enormous amounts of data to build their\ncomplex mappings during a slow training procedure that hinders their abilities\nfor relearning and adapting to new data. Memory-augmented neural networks\nenhance neural networks with an explicit memory to overcome these issues.\nAccess to this explicit memory, however, occurs via soft read and write\noperations involving every individual memory entry, resulting in a bottleneck\nwhen implemented using the conventional von Neumann computer architecture. To\novercome this bottleneck, we propose a robust architecture that employs a\ncomputational memory unit as the explicit memory performing analog in-memory\ncomputation on high-dimensional (HD) vectors, while closely matching 32-bit\nsoftware-equivalent accuracy. This is achieved by a content-based attention\nmechanism that represents unrelated items in the computational memory with\nuncorrelated HD vectors, whose real-valued components can be readily\napproximated by binary, or bipolar components. Experimental results demonstrate\nthe efficacy of our approach on few-shot image classification tasks on the\nOmniglot dataset using more than 256,000 phase-change memory devices. Our\napproach effectively merges the richness of deep neural network representations\nwith HD computing that paves the way for robust vector-symbolic manipulations\napplicable in reasoning, fusion, and compression.\n",
+      "similarity": 0.02697995070527195,
+      "distance": 36.06455993652344,
+      "rank": 91,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_49344",
+      "title": "A Computationally Efficient Neural Network Invariant to the Action of\n  Symmetry Subgroups",
+      "abstract": "  We introduce a method to design a computationally efficient $G$-invariant\nneural network that approximates functions invariant to the action of a given\npermutation subgroup $G \\leq S_n$ of the symmetric group on input data. The key\nelement of the proposed network architecture is a new $G$-invariant\ntransformation module, which produces a $G$-invariant latent representation of\nthe input data. This latent representation is then processed with a multi-layer\nperceptron in the network. We prove the universality of the proposed\narchitecture, discuss its properties and highlight its computational and memory\nefficiency. Theoretical considerations are supported by numerical experiments\ninvolving different network configurations, which demonstrate the effectiveness\nand strong generalization properties of the proposed method in comparison to\nother $G$-invariant neural networks.\n",
+      "bm25_score": 11.263874462327662,
+      "rank": 92,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_45220",
+      "title": "Multi-Objective Evolutionary Design of Deep Convolutional Neural\n  Networks for Image Classification",
+      "abstract": "  Early advancements in convolutional neural networks (CNNs) architectures are\nprimarily driven by human expertise and by elaborate design processes.\nRecently, neural architecture search was proposed with the aim of automating\nthe network design process and generating task-dependent architectures. While\nexisting approaches have achieved competitive performance in image\nclassification, they are not well suited to problems where the computational\nbudget is limited for two reasons: (1) the obtained architectures are either\nsolely optimized for classification performance, or only for one deployment\nscenario; (2) the search process requires vast computational resources in most\napproaches. To overcome these limitations, we propose an evolutionary algorithm\nfor searching neural architectures under multiple objectives, such as\nclassification performance and floating-point operations (FLOPs). The proposed\nmethod addresses the first shortcoming by populating a set of architectures to\napproximate the entire Pareto frontier through genetic operations that\nrecombine and modify architectural components progressively. Our approach\nimproves computational efficiency by carefully down-scaling the architectures\nduring the search as well as reinforcing the patterns commonly shared among\npast successful architectures through Bayesian model learning. The integration\nof these two main contributions allows an efficient design of architectures\nthat are competitive and in most cases outperform both manually and\nautomatically designed architectures on benchmark image classification\ndatasets: CIFAR, ImageNet, and human chest X-ray. The flexibility provided from\nsimultaneously obtaining multiple architecture choices for different compute\nrequirements further differentiates our approach from other methods in the\nliterature. Code is available at https://github.com/mikelzc1990/nsganetv1\n",
+      "bm25_score": 11.258045995831699,
+      "rank": 93,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_107663",
+      "title": "MAPLE-Edge: A Runtime Latency Predictor for Edge Devices",
+      "abstract": "  Neural Architecture Search (NAS) has enabled automatic discovery of more\nefficient neural network architectures, especially for mobile and embedded\nvision applications. Although recent research has proposed ways of quickly\nestimating latency on unseen hardware devices with just a few samples, little\nfocus has been given to the challenges of estimating latency on runtimes using\noptimized graphs, such as TensorRT and specifically for edge devices. In this\nwork, we propose MAPLE-Edge, an edge device-oriented extension of MAPLE, the\nstate-of-the-art latency predictor for general purpose hardware, where we train\na regression network on architecture-latency pairs in conjunction with a\nhardware-runtime descriptor to effectively estimate latency on a diverse pool\nof edge devices. Compared to MAPLE, MAPLE-Edge can describe the runtime and\ntarget device platform using a much smaller set of CPU performance counters\nthat are widely available on all Linux kernels, while still achieving up to\n+49.6% accuracy gains against previous state-of-the-art baseline methods on\noptimized edge device runtimes, using just 10 measurements from an unseen\ntarget device. We also demonstrate that unlike MAPLE which performs best when\ntrained on a pool of devices sharing a common runtime, MAPLE-Edge can\neffectively generalize across runtimes by applying a trick of normalizing\nperformance counters by the operator latency, in the measured hardware-runtime\ndescriptor. Lastly, we show that for runtimes exhibiting lower than desired\naccuracy, performance can be boosted by collecting additional samples from the\ntarget device, with an extra 90 samples translating to gains of nearly +40%.\n",
+      "similarity": 0.026839670381031706,
+      "distance": 36.25828170776367,
+      "rank": 94,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_55953",
+      "title": "HAT: Hardware-Aware Transformers for Efficient Natural Language\n  Processing",
+      "abstract": "  Transformers are ubiquitous in Natural Language Processing (NLP) tasks, but\nthey are difficult to be deployed on hardware due to the intensive computation.\nTo enable low-latency inference on resource-constrained hardware platforms, we\npropose to design Hardware-Aware Transformers (HAT) with neural architecture\nsearch. We first construct a large design space with $\\textit{arbitrary\nencoder-decoder attention}$ and $\\textit{heterogeneous layers}$. Then we train\na $\\textit{SuperTransformer}$ that covers all candidates in the design space,\nand efficiently produces many $\\textit{SubTransformers}$ with weight sharing.\nFinally, we perform an evolutionary search with a hardware latency constraint\nto find a specialized $\\textit{SubTransformer}$ dedicated to run fast on the\ntarget hardware. Extensive experiments on four machine translation tasks\ndemonstrate that HAT can discover efficient models for different hardware (CPU,\nGPU, IoT device). When running WMT'14 translation task on Raspberry Pi-4, HAT\ncan achieve $\\textbf{3}\\times$ speedup, $\\textbf{3.7}\\times$ smaller size over\nbaseline Transformer; $\\textbf{2.7}\\times$ speedup, $\\textbf{3.6}\\times$\nsmaller size over Evolved Transformer with $\\textbf{12,041}\\times$ less search\ncost and no performance loss. HAT code is\nhttps://github.com/mit-han-lab/hardware-aware-transformers.git\n",
+      "bm25_score": 11.196055338639203,
+      "rank": 95,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_47033",
+      "title": "Performance-Oriented Neural Architecture Search",
+      "abstract": "  Hardware-Software Co-Design is a highly successful strategy for improving\nperformance of domain-specific computing systems. We argue for the application\nof the same methodology to deep learning; specifically, we propose to extend\nneural architecture search with information about the hardware to ensure that\nthe model designs produced are highly efficient in addition to the typical\ncriteria around accuracy. Using the task of keyword spotting in audio on edge\ncomputing devices, we demonstrate that our approach results in neural\narchitecture that is not only highly accurate, but also efficiently mapped to\nthe computing platform which will perform the inference. Using our modified\nneural architecture search, we demonstrate $0.88\\%$ increase in TOP-1 accuracy\nwith $1.85\\times$ reduction in latency for keyword spotting in audio on an\nembedded SoC, and $1.59\\times$ on a high-end GPU.\n",
+      "similarity": 0.026834277169470195,
+      "distance": 36.265769958496094,
+      "rank": 96,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_92956",
+      "title": "How Does Momentum Benefit Deep Neural Networks Architecture Design? A\n  Few Case Studies",
+      "abstract": "  We present and review an algorithmic and theoretical framework for improving\nneural network architecture design via momentum. As case studies, we consider\nhow momentum can improve the architecture design for recurrent neural networks\n(RNNs), neural ordinary differential equations (ODEs), and transformers. We\nshow that integrating momentum into neural network architectures has several\nremarkable theoretical and empirical benefits, including 1) integrating\nmomentum into RNNs and neural ODEs can overcome the vanishing gradient issues\nin training RNNs and neural ODEs, resulting in effective learning long-term\ndependencies. 2) momentum in neural ODEs can reduce the stiffness of the ODE\ndynamics, which significantly enhances the computational efficiency in training\nand testing. 3) momentum can improve the efficiency and accuracy of\ntransformers.\n",
+      "bm25_score": 11.134069923387994,
+      "rank": 97,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_39250",
+      "title": "Random Error Sampling-based Recurrent Neural Network Architecture\n  Optimization",
+      "abstract": "  Recurrent neural networks are good at solving prediction problems. However,\nfinding a network that suits a problem is quite hard because their performance\nis strongly affected by their architecture configuration. Automatic\narchitecture optimization methods help to find the most suitable design, but\nthey are not extensively adopted because of their high computational cost. In\nthis work, we introduce the Random Error Sampling-based Neuroevolution (RESN),\nan evolutionary algorithm that uses the mean absolute error random sampling, a\ntraining-free approach to predict the expected performance of an artificial\nneural network, to optimize the architecture of a network. We empirically\nvalidate our proposal on three prediction problems, and compare our technique\nto training-based architecture optimization techniques and to neuroevolutionary\napproaches. Our findings show that we can achieve state-of-the-art error\nperformance and that we reduce by half the time needed to perform the\noptimization.\n",
+      "similarity": 0.02681903514739809,
+      "distance": 36.286949157714844,
+      "rank": 98,
+      "hybrid_score": 0.008620689655172414
+    },
+    {
+      "id": "arxiv_54955",
+      "title": "Binarizing MobileNet via Evolution-based Searching",
+      "abstract": "  Binary Neural Networks (BNNs), known to be one among the effectively compact\nnetwork architectures, have achieved great outcomes in the visual tasks.\nDesigning efficient binary architectures is not trivial due to the binary\nnature of the network. In this paper, we propose a use of evolutionary search\nto facilitate the construction and training scheme when binarizing MobileNet, a\ncompact network with separable depth-wise convolution. Inspired by one-shot\narchitecture search frameworks, we manipulate the idea of group convolution to\ndesign efficient 1-Bit Convolutional Neural Networks (CNNs), assuming an\napproximately optimal trade-off between computational cost and model accuracy.\nOur objective is to come up with a tiny yet efficient binary neural\narchitecture by exploring the best candidates of the group convolution while\noptimizing the model performance in terms of complexity and latency. The\napproach is threefold. First, we train strong baseline binary networks with a\nwide range of random group combinations at each convolutional layer. This\nset-up gives the binary neural networks a capability of preserving essential\ninformation through layers. Second, to find a good set of hyperparameters for\ngroup convolutions we make use of the evolutionary search which leverages the\nexploration of efficient 1-bit models. Lastly, these binary models are trained\nfrom scratch in a usual manner to achieve the final binary model. Various\nexperiments on ImageNet are conducted to show that following our construction\nguideline, the final model achieves 60.09% Top-1 accuracy and outperforms the\nstate-of-the-art CI-BCNN with the same computational cost.\n",
+      "bm25_score": 11.071477379646202,
+      "rank": 99,
+      "hybrid_score": 0.008620689655172414
+    },
+    {
+      "id": "arxiv_57151",
+      "title": "Convolutional neural networks compression with low rank and sparse\n  tensor decompositions",
+      "abstract": "  Convolutional neural networks show outstanding results in a variety of\ncomputer vision tasks. However, a neural network architecture design usually\nfaces a trade-off between model performance and computational/memory\ncomplexity. For some real-world applications, it is crucial to develop models,\nwhich can be fast and light enough to run on edge systems and mobile devices.\nHowever, many modern architectures that demonstrate good performance don't\nsatisfy inference time and storage limitation requirements. Thus, arises a\nproblem of neural network compression to obtain a smaller and faster model,\nwhich is on par with the initial one.\n  In this work, we consider a neural network compression method based on tensor\ndecompositions. Namely, we propose to approximate the convolutional layer\nweight with a tensor, which can be represented as a sum of low-rank and sparse\ncomponents. The motivation for such approximation is based on the assumption\nthat low-rank and sparse terms allow eliminating two different types of\nredundancy and thus yield a better compression rate. An efficient CPU\nimplementation for the proposed method has been developed. Our algorithm has\ndemonstrated up to 3.5x CPU layer speedup and 11x layer size reduction when\ncompressing Resnet50 architecture for the image classification task.\n",
+      "similarity": 0.02681654404325608,
+      "distance": 36.29041290283203,
+      "rank": 100,
+      "hybrid_score": 0.008547008547008548
+    }
+  ]
+}

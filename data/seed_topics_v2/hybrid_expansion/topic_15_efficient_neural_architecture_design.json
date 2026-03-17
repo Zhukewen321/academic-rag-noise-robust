@@ -1,0 +1,861 @@
+{
+  "topic": "efficient neural architecture design",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_46227",
+      "title": "Taxonomy and Evaluation of Structured Compression of Convolutional\n  Neural Networks",
+      "abstract": "  The success of deep neural networks in many real-world applications is\nleading to new challenges in building more efficient architectures. One\neffective way of making networks more efficient is neural network compression.\nWe provide an overview of existing neural network compression methods that can\nbe used to make neural networks more efficient by changing the architecture of\nthe network. First, we introduce a new way to categorize all published\ncompression methods, based on the amount of data and compute needed to make the\nmethods work in practice. These are three 'levels of compression solutions'.\nSecond, we provide a taxonomy of tensor factorization based and probabilistic\ncompression methods. Finally, we perform an extensive evaluation of different\ncompression techniques from the literature for models trained on ImageNet. We\nshow that SVD and probabilistic compression or pruning methods are\ncomplementary and give the best results of all the considered methods. We also\nprovide practical ways to combine them.\n",
+      "similarity": 0.035084518954672884,
+      "distance": 27.502599716186523,
+      "rank": 1,
+      "hybrid_score": 0.029236022193768675
+    },
+    {
+      "id": "arxiv_26978",
+      "title": "A Low Effort Approach to Structured CNN Design Using PCA",
+      "abstract": "  Deep learning models hold state of the art performance in many fields, yet\ntheir design is still based on heuristics or grid search methods that often\nresult in overparametrized networks. This work proposes a method to analyze a\ntrained network and deduce an optimized, compressed architecture that preserves\naccuracy while keeping computational costs tractable. Model compression is an\nactive field of research that targets the problem of realizing deep learning\nmodels in hardware. However, most pruning methodologies tend to be\nexperimental, requiring large compute and time intensive iterations of\nretraining the entire network. We introduce structure into model design by\nproposing a single shot analysis of a trained network that serves as a first\norder, low effort approach to dimensionality reduction, by using PCA (Principal\nComponent Analysis). The proposed method simultaneously analyzes the\nactivations of each layer and considers the dimensionality of the space\ndescribed by the filters generating these activations. It optimizes the\narchitecture in terms of number of layers, and number of filters per layer\nwithout any iterative retraining procedures, making it a viable, low effort\ntechnique to design efficient networks. We demonstrate the proposed methodology\non AlexNet and VGG style networks on the CIFAR-10, CIFAR-100 and ImageNet\ndatasets, and successfully achieve an optimized architecture with a reduction\nof up to 3.8X and 9X in the number of operations and parameters respectively,\nwhile trading off less than 1% accuracy. We also apply the method to MobileNet,\nand achieve 1.7X and 3.9X reduction in the number of operations and parameters\nrespectively, while improving accuracy by almost one percentage point.\n",
+      "similarity": 0.03603126868224181,
+      "distance": 26.753671646118164,
+      "rank": 2,
+      "hybrid_score": 0.028283227848101264
+    },
+    {
+      "id": "arxiv_25991",
+      "title": "Joint Neural Architecture Search and Quantization",
+      "abstract": "  Designing neural architectures is a fundamental step in deep learning\napplications. As a partner technique, model compression on neural networks has\nbeen widely investigated to gear the needs that the deep learning algorithms\ncould be run with the limited computation resources on mobile devices.\nCurrently, both the tasks of architecture design and model compression require\nexpertise tricks and tedious trials. In this paper, we integrate these two\ntasks into one unified framework, which enables the joint architecture search\nwith quantization (compression) policies for neural networks. This method is\nnamed JASQ. Here our goal is to automatically find a compact neural network\nmodel with high performance that is suitable for mobile devices. Technically, a\nmulti-objective evolutionary search algorithm is introduced to search the\nmodels under the balance between model size and performance accuracy. In\nexperiments, we find that our approach outperforms the methods that search only\nfor architectures or only for quantization policies. 1) Specifically, given\nexisting networks, our approach can provide them with learning-based\nquantization policies, and outperforms their 2 bits, 4 bits, 8 bits, and 16\nbits counterparts. It can yield higher accuracies than the float models, for\nexample, over 1.02% higher accuracy on MobileNet-v1. 2) What is more, under the\nbalance between model size and performance accuracy, two models are obtained\nwith joint search of architectures and quantization policies: a high-accuracy\nmodel and a small model, JASQNet and JASQNet-Small that achieves 2.97% error\nrate with 0.9 MB on CIFAR-10.\n",
+      "similarity": 0.034851202300936614,
+      "distance": 27.69341468811035,
+      "rank": 3,
+      "hybrid_score": 0.028006267136701922
+    },
+    {
+      "id": "arxiv_46098",
+      "title": "Computationally Efficient Neural Image Compression",
+      "abstract": "  Image compression using neural networks have reached or exceeded non-neural\nmethods (such as JPEG, WebP, BPG). While these networks are state of the art in\nratedistortion performance, computational feasibility of these models remains a\nchallenge. We apply automatic network optimization techniques to reduce the\ncomputational complexity of a popular architecture used in neural image\ncompression, analyze the decoder complexity in execution runtime and explore\nthe trade-offs between two distortion metrics, rate-distortion performance and\nrun-time performance to design and research more computationally efficient\nneural image compression. We find that our method decreases the decoder\nrun-time requirements by over 50% for a stateof-the-art neural architecture.\n",
+      "similarity": 0.03326390663610775,
+      "distance": 29.06261444091797,
+      "rank": 4,
+      "hybrid_score": 0.027893738140417457
+    },
+    {
+      "id": "arxiv_28607",
+      "title": "Learnable Embedding Space for Efficient Neural Architecture Compression",
+      "abstract": "  We propose a method to incrementally learn an embedding space over the domain\nof network architectures, to enable the careful selection of architectures for\nevaluation during compressed architecture search. Given a teacher network, we\nsearch for a compressed network architecture by using Bayesian Optimization\n(BO) with a kernel function defined over our proposed embedding space to select\narchitectures for evaluation. We demonstrate that our search algorithm can\nsignificantly outperform various baseline methods, such as random search and\nreinforcement learning (Ashok et al., 2018). The compressed architectures found\nby our method are also better than the state-of-the-art manually-designed\ncompact architecture ShuffleNet (Zhang et al., 2018). We also demonstrate that\nthe learned embedding space can be transferred to new settings for architecture\nsearch, such as a larger teacher network or a teacher network in a different\narchitecture family, without any training. Code is publicly available here:\nhttps://github.com/Friedrich1006/ESNAC .\n",
+      "similarity": 0.03333958001087774,
+      "distance": 28.9943790435791,
+      "rank": 5,
+      "hybrid_score": 0.027432808155699723
+    },
+    {
+      "id": "arxiv_83980",
+      "title": "DECORE: Deep Compression with Reinforcement Learning",
+      "abstract": "  Deep learning has become an increasingly popular and powerful methodology for\nmodern pattern recognition systems. However, many deep neural networks have\nmillions or billions of parameters, making them untenable for real-world\napplications due to constraints on memory size or latency requirements. As a\nresult, efficient network compression techniques are often required for the\nwidespread adoption of deep learning methods. We present DECORE, a\nreinforcement learning-based approach to automate the network compression\nprocess. DECORE assigns an agent to each channel in the network along with a\nlight policy gradient method to learn which neurons or channels to be kept or\nremoved. Each agent in the network has just one parameter (keep or drop) to\nlearn, which leads to a much faster training process compared to existing\napproaches. DECORE provides state-of-the-art compression results on various\nnetwork architectures and various datasets. For example, on the ResNet-110\narchitecture, it achieves a 64.8% compression and 61.8% FLOPs reduction as\ncompared to the baseline model without any accuracy loss on the CIFAR-10\ndataset. It can reduce the size of regular architectures like the VGG network\nby up to 99% with just a small accuracy drop of 2.28%. For a larger dataset\nlike ImageNet with just 30 epochs of training, it can compress the ResNet-50\narchitecture by 44.7% and reduce FLOPs by 42.3%, with just a 0.69% drop on\nTop-5 accuracy of the uncompressed model. We also demonstrate that DECORE can\nbe used to search for compressed network architectures based on various\nconstraints, such as memory and FLOPs.\n",
+      "similarity": 0.03671041138237853,
+      "distance": 26.2402286529541,
+      "rank": 6,
+      "hybrid_score": 0.02623004235907462
+    },
+    {
+      "id": "arxiv_28946",
+      "title": "Architecture Compression",
+      "abstract": "  In this paper we propose a novel approach to model compression termed\nArchitecture Compression. Instead of operating on the weight or filter space of\nthe network like classical model compression methods, our approach operates on\nthe architecture space. A 1-D CNN encoder-decoder is trained to learn a mapping\nfrom discrete architecture space to a continuous embedding and back.\nAdditionally, this embedding is jointly trained to regress accuracy and\nparameter count in order to incorporate information about the architecture's\neffectiveness on the dataset. During the compression phase, we first encode the\nnetwork and then perform gradient descent in continuous space to optimize a\ncompression objective function that maximizes accuracy and minimizes parameter\ncount. The final continuous feature is then mapped to a discrete architecture\nusing the decoder. We demonstrate the merits of this approach on visual\nrecognition tasks such as CIFAR-10, CIFAR-100, Fashion-MNIST and SVHN and\nachieve a greater than 20x compression on CIFAR-10.\n",
+      "similarity": 0.032416153048798774,
+      "distance": 29.848817825317383,
+      "rank": 7,
+      "hybrid_score": 0.02252925068459049
+    },
+    {
+      "id": "arxiv_15191",
+      "title": "N2N Learning: Network to Network Compression via Policy Gradient\n  Reinforcement Learning",
+      "abstract": "  While bigger and deeper neural network architectures continue to advance the\nstate-of-the-art for many computer vision tasks, real-world adoption of these\nnetworks is impeded by hardware and speed constraints. Conventional model\ncompression methods attempt to address this problem by modifying the\narchitecture manually or using pre-defined heuristics. Since the space of all\nreduced architectures is very large, modifying the architecture of a deep\nneural network in this way is a difficult task. In this paper, we tackle this\nissue by introducing a principled method for learning reduced network\narchitectures in a data-driven way using reinforcement learning. Our approach\ntakes a larger `teacher' network as input and outputs a compressed `student'\nnetwork derived from the `teacher' network. In the first stage of our method, a\nrecurrent policy network aggressively removes layers from the large `teacher'\nmodel. In the second stage, another recurrent policy network carefully reduces\nthe size of each remaining layer. The resulting network is then evaluated to\nobtain a reward -- a score based on the accuracy and compression of the\nnetwork. Our approach uses this reward signal with policy gradients to train\nthe policies to find a locally optimal student network. Our experiments show\nthat we can achieve compression rates of more than 10x for models such as\nResNet-34 while maintaining similar performance to the input `teacher' network.\nWe also present a valuable transfer learning result which shows that policies\nwhich are pre-trained on smaller `teacher' networks can be used to rapidly\nspeed up training on larger `teacher' networks.\n",
+      "similarity": 0.033064088916244974,
+      "distance": 29.244293212890625,
+      "rank": 8,
+      "hybrid_score": 0.01946358726019743
+    },
+    {
+      "id": "arxiv_15647",
+      "title": "Deep Neural Network Approximation using Tensor Sketching",
+      "abstract": "  Deep neural networks are powerful learning models that achieve\nstate-of-the-art performance on many computer vision, speech, and language\nprocessing tasks. In this paper, we study a fundamental question that arises\nwhen designing deep network architectures: Given a target network architecture\ncan we design a smaller network architecture that approximates the operation of\nthe target network? The question is, in part, motivated by the challenge of\nparameter reduction (compression) in modern deep neural networks, as the ever\nincreasing storage and memory requirements of these networks pose a problem in\nresource constrained environments.\n  In this work, we focus on deep convolutional neural network architectures,\nand propose a novel randomized tensor sketching technique that we utilize to\ndevelop a unified framework for approximating the operation of both the\nconvolutional and fully connected layers. By applying the sketching technique\nalong different tensor dimensions, we design changes to the convolutional and\nfully connected layers that substantially reduce the number of effective\nparameters in a network. We show that the resulting smaller network can be\ntrained directly, and has a classification accuracy that is comparable to the\noriginal network.\n",
+      "similarity": 0.037068179933332314,
+      "distance": 25.97731590270996,
+      "rank": 9,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_76783",
+      "title": "Differentiable Neural Architecture Learning for Efficient Neural Network\n  Design",
+      "abstract": "  Automated neural network design has received ever-increasing attention with\nthe evolution of deep convolutional neural networks (CNNs), especially\ninvolving their deployment on embedded and mobile platforms. One of the biggest\nproblems that neural architecture search (NAS) confronts is that a large number\nof candidate neural architectures are required to train, using, for instance,\nreinforcement learning and evolutionary optimisation algorithms, at a vast\ncomputation cost. Even recent differentiable neural architecture search (DNAS)\nsamples a small number of candidate neural architectures based on the\nprobability distribution of learned architecture parameters to select the final\nneural architecture. To address this computational complexity issue, we\nintroduce a novel \\emph{architecture parameterisation} based on scaled sigmoid\nfunction, and propose a general \\emph{Differentiable Neural Architecture\nLearning} (DNAL) method to optimize the neural architecture without the need to\nevaluate candidate neural networks. Specifically, for stochastic supernets as\nwell as conventional CNNs, we build a new channel-wise module layer with the\narchitecture components controlled by a scaled sigmoid function. We train these\nneural network models from scratch. The network optimization is decoupled into\nthe weight optimization and the architecture optimization. We address the\nnon-convex optimization problem of neural architecture by the continuous scaled\nsigmoid method with convergence guarantees. Extensive experiments demonstrate\nour DNAL method delivers superior performance in terms of neural architecture\nsearch cost. The optimal networks learned by DNAL surpass those produced by the\nstate-of-the-art methods on the benchmark CIFAR-10 and ImageNet-1K dataset in\naccuracy, model size and computational complexity.\n",
+      "bm25_score": 26.922114896999904,
+      "rank": 10,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_30972",
+      "title": "Data-Free Learning of Student Networks",
+      "abstract": "  Learning portable neural networks is very essential for computer vision for\nthe purpose that pre-trained heavy deep models can be well applied on edge\ndevices such as mobile phones and micro sensors. Most existing deep neural\nnetwork compression and speed-up methods are very effective for training\ncompact deep models, when we can directly access the training dataset. However,\ntraining data for the given deep network are often unavailable due to some\npractice problems (e.g. privacy, legal issue, and transmission), and the\narchitecture of the given network are also unknown except some interfaces. To\nthis end, we propose a novel framework for training efficient deep neural\nnetworks by exploiting generative adversarial networks (GANs). To be specific,\nthe pre-trained teacher networks are regarded as a fixed discriminator and the\ngenerator is utilized for derivating training samples which can obtain the\nmaximum response on the discriminator. Then, an efficient network with smaller\nmodel size and computational complexity is trained using the generated data and\nthe teacher network, simultaneously. Efficient student networks learned using\nthe proposed Data-Free Learning (DAFL) method achieve 92.22% and 74.47%\naccuracies using ResNet-18 without any training data on the CIFAR-10 and\nCIFAR-100 datasets, respectively. Meanwhile, our student network obtains an\n80.56% accuracy on the CelebA benchmark.\n",
+      "similarity": 0.03128540424615249,
+      "distance": 30.963787078857422,
+      "rank": 11,
+      "hybrid_score": 0.0161907190209077
+    },
+    {
+      "id": "arxiv_87449",
+      "title": "Compressing Neural Networks: Towards Determining the Optimal Layer-wise\n  Decomposition",
+      "abstract": "  We present a novel global compression framework for deep neural networks that\nautomatically analyzes each layer to identify the optimal per-layer compression\nratio, while simultaneously achieving the desired overall compression. Our\nalgorithm hinges on the idea of compressing each convolutional (or\nfully-connected) layer by slicing its channels into multiple groups and\ndecomposing each group via low-rank decomposition. At the core of our algorithm\nis the derivation of layer-wise error bounds from the Eckart Young Mirsky\ntheorem. We then leverage these bounds to frame the compression problem as an\noptimization problem where we wish to minimize the maximum compression error\nacross layers and propose an efficient algorithm towards a solution. Our\nexperiments indicate that our method outperforms existing low-rank compression\napproaches across a wide range of networks and data sets. We believe that our\nresults open up new avenues for future research into the global\nperformance-size trade-offs of modern neural networks. Our code is available at\nhttps://github.com/lucaslie/torchprune.\n",
+      "similarity": 0.03613095901395715,
+      "distance": 26.677095413208008,
+      "rank": 12,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_106131",
+      "title": "QuadraLib: A Performant Quadratic Neural Network Library for\n  Architecture Optimization and Design Exploration",
+      "abstract": "  The significant success of Deep Neural Networks (DNNs) is highly promoted by\nthe multiple sophisticated DNN libraries. On the contrary, although some work\nhave proved that Quadratic Deep Neuron Networks (QDNNs) show better\nnon-linearity and learning capability than the first-order DNNs, their neuron\ndesign suffers certain drawbacks from theoretical performance to practical\ndeployment. In this paper, we first proposed a new QDNN neuron architecture\ndesign, and further developed QuadraLib, a QDNN library to provide architecture\noptimization and design exploration for QDNNs. Extensive experiments show that\nour design has good performance regarding prediction accuracy and computation\nconsumption on multiple learning tasks.\n",
+      "bm25_score": 24.748455224125056,
+      "rank": 13,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_89393",
+      "title": "DKM: Differentiable K-Means Clustering Layer for Neural Network\n  Compression",
+      "abstract": "  Deep neural network (DNN) model compression for efficient on-device inference\nis becoming increasingly important to reduce memory requirements and keep user\ndata on-device. To this end, we propose a novel differentiable k-means\nclustering layer (DKM) and its application to train-time weight\nclustering-based DNN model compression. DKM casts k-means clustering as an\nattention problem and enables joint optimization of the DNN parameters and\nclustering centroids. Unlike prior works that rely on additional regularizers\nand parameters, DKM-based compression keeps the original loss function and\nmodel architecture fixed. We evaluated DKM-based compression on various DNN\nmodels for computer vision and natural language processing (NLP) tasks. Our\nresults demonstrate that DKM delivers superior compression and accuracy\ntrade-off on ImageNet1k and GLUE benchmarks. For example, DKM-based compression\ncan offer 74.5% top-1 ImageNet1k accuracy on ResNet50 DNN model with 3.3MB\nmodel size (29.4x model compression factor). For MobileNet-v1, which is a\nchallenging DNN to compress, DKM delivers 63.9% top-1 ImageNet1k accuracy with\n0.72 MB model size (22.4x model compression factor). This result is 6.8% higher\ntop-1accuracy and 33% relatively smaller model size than the current\nstate-of-the-art DNN compression algorithms. Additionally, DKM enables\ncompression of DistilBERT model by 11.8x with minimal (1.1%) accuracy loss on\nGLUE NLP benchmarks.\n",
+      "bm25_score": 24.53726955889207,
+      "rank": 14,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_68897",
+      "title": "Neural Network Compression Via Sparse Optimization",
+      "abstract": "  The compression of deep neural networks (DNNs) to reduce inference cost\nbecomes increasingly important to meet realistic deployment requirements of\nvarious applications. There have been a significant amount of work regarding\nnetwork compression, while most of them are heuristic rule-based or typically\nnot friendly to be incorporated into varying scenarios. On the other hand,\nsparse optimization yielding sparse solutions naturally fits the compression\nrequirement, but due to the limited study of sparse optimization in stochastic\nlearning, its extension and application onto model compression is rarely well\nexplored. In this work, we propose a model compression framework based on the\nrecent progress on sparse stochastic optimization. Compared to existing model\ncompression techniques, our method is effective and requires fewer extra\nengineering efforts to incorporate with varying applications, and has been\nnumerically demonstrated on benchmark compression tasks. Particularly, we\nachieve up to 7.2 and 2.9 times FLOPs reduction with the same level of\nevaluation accuracy on VGG16 for CIFAR10 and ResNet50 for ImageNet compared to\nthe baseline heavy models, respectively.\n",
+      "similarity": 0.03549769029529974,
+      "distance": 27.170846939086914,
+      "rank": 15,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_57151",
+      "title": "Convolutional neural networks compression with low rank and sparse\n  tensor decompositions",
+      "abstract": "  Convolutional neural networks show outstanding results in a variety of\ncomputer vision tasks. However, a neural network architecture design usually\nfaces a trade-off between model performance and computational/memory\ncomplexity. For some real-world applications, it is crucial to develop models,\nwhich can be fast and light enough to run on edge systems and mobile devices.\nHowever, many modern architectures that demonstrate good performance don't\nsatisfy inference time and storage limitation requirements. Thus, arises a\nproblem of neural network compression to obtain a smaller and faster model,\nwhich is on par with the initial one.\n  In this work, we consider a neural network compression method based on tensor\ndecompositions. Namely, we propose to approximate the convolutional layer\nweight with a tensor, which can be represented as a sum of low-rank and sparse\ncomponents. The motivation for such approximation is based on the assumption\nthat low-rank and sparse terms allow eliminating two different types of\nredundancy and thus yield a better compression rate. An efficient CPU\nimplementation for the proposed method has been developed. Our algorithm has\ndemonstrated up to 3.5x CPU layer speedup and 11x layer size reduction when\ncompressing Resnet50 architecture for the image classification task.\n",
+      "bm25_score": 24.150709109815168,
+      "rank": 16,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_22724",
+      "title": "Spectral Pruning: Compressing Deep Neural Networks via Spectral Analysis\n  and its Generalization Error",
+      "abstract": "  Compression techniques for deep neural network models are becoming very\nimportant for the efficient execution of high-performance deep learning systems\non edge-computing devices. The concept of model compression is also important\nfor analyzing the generalization error of deep learning, known as the\ncompression-based error bound. However, there is still huge gap between a\npractically effective compression method and its rigorous background of\nstatistical learning theory. To resolve this issue, we develop a new\ntheoretical framework for model compression and propose a new pruning method\ncalled {\\it spectral pruning} based on this framework. We define the ``degrees\nof freedom'' to quantify the intrinsic dimensionality of a model by using the\neigenvalue distribution of the covariance matrix across the internal nodes and\nshow that the compression ability is essentially controlled by this quantity.\nMoreover, we present a sharp generalization error bound of the compressed model\nand characterize the bias--variance tradeoff induced by the compression\nprocedure. We apply our method to several datasets to justify our theoretical\nanalyses and show the superiority of the the proposed method.\n",
+      "similarity": 0.03492660847608182,
+      "distance": 27.631465911865234,
+      "rank": 17,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_10338",
+      "title": "Neural Network Architecture Optimization through Submodularity and\n  Supermodularity",
+      "abstract": "  Deep learning models' architectures, including depth and width, are key\nfactors influencing models' performance, such as test accuracy and computation\ntime. This paper solves two problems: given computation time budget, choose an\narchitecture to maximize accuracy, and given accuracy requirement, choose an\narchitecture to minimize computation time. We convert this architecture\noptimization into a subset selection problem. With accuracy's submodularity and\ncomputation time's supermodularity, we propose efficient greedy optimization\nalgorithms. The experiments demonstrate our algorithm's ability to find more\naccurate models or faster models. By analyzing architecture evolution with\ngrowing time budget, we discuss relationships among accuracy, time and\narchitecture, and give suggestions on neural network architecture design.\n",
+      "bm25_score": 24.141266116072153,
+      "rank": 18,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_13752",
+      "title": "DeepIoT: Compressing Deep Neural Network Structures for Sensing Systems\n  with a Compressor-Critic Framework",
+      "abstract": "  Recent advances in deep learning motivate the use of deep neutral networks in\nsensing applications, but their excessive resource needs on constrained\nembedded devices remain an important impediment. A recently explored solution\nspace lies in compressing (approximating or simplifying) deep neural networks\nin some manner before use on the device. We propose a new compression solution,\ncalled DeepIoT, that makes two key contributions in that space. First, unlike\ncurrent solutions geared for compressing specific types of neural networks,\nDeepIoT presents a unified approach that compresses all commonly used deep\nlearning structures for sensing applications, including fully-connected,\nconvolutional, and recurrent neural networks, as well as their combinations.\nSecond, unlike solutions that either sparsify weight matrices or assume linear\nstructure within weight matrices, DeepIoT compresses neural network structures\ninto smaller dense matrices by finding the minimum number of non-redundant\nhidden elements, such as filters and dimensions required by each layer, while\nkeeping the performance of sensing applications the same. Importantly, it does\nso using an approach that obtains a global view of parameter redundancies,\nwhich is shown to produce superior compression. We conduct experiments with\nfive different sensing-related tasks on Intel Edison devices. DeepIoT\noutperforms all compared baseline algorithms with respect to execution time and\nenergy consumption by a significant margin. It reduces the size of deep neural\nnetworks by 90% to 98.9%. It is thus able to shorten execution time by 71.4% to\n94.5%, and decrease energy consumption by 72.2% to 95.7%. These improvements\nare achieved without loss of accuracy. The results underscore the potential of\nDeepIoT for advancing the exploitation of deep neural networks on\nresource-constrained embedded devices.\n",
+      "similarity": 0.034921097361488525,
+      "distance": 27.635984420776367,
+      "rank": 19,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_22642",
+      "title": "Neural Architecture Optimization",
+      "abstract": "  Automatic neural architecture design has shown its potential in discovering\npowerful neural network architectures. Existing methods, no matter based on\nreinforcement learning or evolutionary algorithms (EA), conduct architecture\nsearch in a discrete space, which is highly inefficient. In this paper, we\npropose a simple and efficient method to automatic neural architecture design\nbased on continuous optimization. We call this new approach neural architecture\noptimization (NAO). There are three key components in our proposed approach:\n(1) An encoder embeds/maps neural network architectures into a continuous\nspace. (2) A predictor takes the continuous representation of a network as\ninput and predicts its accuracy. (3) A decoder maps a continuous representation\nof a network back to its architecture. The performance predictor and the\nencoder enable us to perform gradient based optimization in the continuous\nspace to find the embedding of a new architecture with potentially better\naccuracy. Such a better embedding is then decoded to a network by the decoder.\nExperiments show that the architecture discovered by our method is very\ncompetitive for image classification task on CIFAR-10 and language modeling\ntask on PTB, outperforming or on par with the best results of previous\narchitecture search methods with a significantly reduction of computational\nresources. Specifically we obtain 1.93% test set error rate for CIFAR-10 image\nclassification task and 56.0 test set perplexity of PTB language modeling task.\nFurthermore, combined with the recent proposed weight sharing mechanism, we\ndiscover powerful architecture on CIFAR-10 (with error rate 2.93%) and on PTB\n(with test set perplexity 56.6), with very limited computational resources\n(less than 10 GPU hours) for both tasks.\n",
+      "bm25_score": 23.94911098859076,
+      "rank": 20,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_14352",
+      "title": "Efficient Architecture Search by Network Transformation",
+      "abstract": "  Techniques for automatically designing deep neural network architectures such\nas reinforcement learning based approaches have recently shown promising\nresults. However, their success is based on vast computational resources (e.g.\nhundreds of GPUs), making them difficult to be widely used. A noticeable\nlimitation is that they still design and train each network from scratch during\nthe exploration of the architecture space, which is highly inefficient. In this\npaper, we propose a new framework toward efficient architecture search by\nexploring the architecture space based on the current network and reusing its\nweights. We employ a reinforcement learning agent as the meta-controller, whose\naction is to grow the network depth or layer width with function-preserving\ntransformations. As such, the previously validated networks can be reused for\nfurther exploration, thus saves a large amount of computational cost. We apply\nour method to explore the architecture space of the plain convolutional neural\nnetworks (no skip-connections, branching etc.) on image benchmark datasets\n(CIFAR-10, SVHN) with restricted computational resources (5 GPUs). Our method\ncan design highly competitive networks that outperform existing networks using\nthe same design scheme. On CIFAR-10, our model without skip-connections\nachieves 4.23\\% test error rate, exceeding a vast majority of modern\narchitectures and approaching DenseNet. Furthermore, by applying our method to\nexplore the DenseNet architecture space, we are able to achieve more accurate\nnetworks with fewer parameters.\n",
+      "bm25_score": 23.720590893029787,
+      "rank": 21,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_93077",
+      "title": "Provable Regret Bounds for Deep Online Learning and Control",
+      "abstract": "  The theory of deep learning focuses almost exclusively on supervised\nlearning, non-convex optimization using stochastic gradient descent, and\noverparametrized neural networks. It is common belief that the optimizer\ndynamics, network architecture, initialization procedure, and other factors tie\ntogether and are all components of its success. This presents theoretical\nchallenges for analyzing state-based and/or online deep learning.\n  Motivated by applications in control, we give a general black-box reduction\nfrom deep learning to online convex optimization. This allows us to decouple\noptimization, regret, expressiveness, and derive agnostic online learning\nguarantees for fully-connected deep neural networks with ReLU activations. We\nquantify convergence and regret guarantees for any range of parameters and\nallow any optimization procedure, such as adaptive gradient methods and second\norder methods. As an application, we derive provable algorithms for deep\ncontrol in the online episodic setting.\n",
+      "similarity": 0.03478231563706865,
+      "distance": 27.750242233276367,
+      "rank": 22,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_67596",
+      "title": "MARS: Multi-macro Architecture SRAM CIM-Based Accelerator with\n  Co-designed Compressed Neural Networks",
+      "abstract": "  Convolutional neural networks (CNNs) play a key role in deep learning\napplications. However, the large storage overheads and the substantial\ncomputation cost of CNNs are problematic in hardware accelerators.\nComputing-in-memory (CIM) architecture has demonstrated great potential to\neffectively compute large-scale matrix-vector multiplication. However, the\nintensive multiply and accumulation (MAC) operations executed at the crossbar\narray and the limited capacity of CIM macros remain bottlenecks for further\nimprovement of energy efficiency and throughput. To reduce computation costs,\nnetwork pruning and quantization are two widely studied compression methods to\nshrink the model size. However, most of the model compression algorithms can\nonly be implemented in digital-based CNN accelerators. For implementation in a\nstatic random access memory (SRAM) CIM-based accelerator, the model compression\nalgorithm must consider the hardware limitations of CIM macros, such as the\nnumber of word lines and bit lines that can be turned on at the same time, as\nwell as how to map the weight to the SRAM CIM macro. In this study, a software\nand hardware co-design approach is proposed to design an SRAM CIM-based CNN\naccelerator and an SRAM CIM-aware model compression algorithm. To lessen the\nhigh-precision MAC required by batch normalization (BN), a quantization\nalgorithm that can fuse BN into the weights is proposed. Furthermore, to reduce\nthe number of network parameters, a sparsity algorithm that considers a CIM\narchitecture is proposed. Last, MARS, a CIM-based CNN accelerator that can\nutilize multiple SRAM CIM macros as processing units and support a sparsity\nneural network, is proposed.\n",
+      "bm25_score": 23.469099855340357,
+      "rank": 23,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_98997",
+      "title": "Resource-Efficient Deep Learning: A Survey on Model-, Arithmetic-, and\n  Implementation-Level Techniques",
+      "abstract": "  Deep learning is pervasive in our daily life, including self-driving cars,\nvirtual assistants, social network services, healthcare services, face\nrecognition, etc. However, deep neural networks demand substantial compute\nresources during training and inference. The machine learning community has\nmainly focused on model-level optimizations such as architectural compression\nof deep learning models, while the system community has focused on\nimplementation-level optimization. In between, various arithmetic-level\noptimization techniques have been proposed in the arithmetic community. This\narticle provides a survey on resource-efficient deep learning techniques in\nterms of model-, arithmetic-, and implementation-level techniques and\nidentifies the research gaps for resource-efficient deep learning techniques\nacross the three different level techniques. Our survey clarifies the influence\nfrom higher to lower-level techniques based on our resource-efficiency metric\ndefinition and discusses the future trend for resource-efficient deep learning\nresearch.\n",
+      "similarity": 0.03444146108449532,
+      "distance": 28.034772872924805,
+      "rank": 24,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_17194",
+      "title": "Deep learning for determining a near-optimal topological design without\n  any iteration",
+      "abstract": "  In this study, we propose a novel deep learning-based method to predict an\noptimized structure for a given boundary condition and optimization setting\nwithout using any iterative scheme. For this purpose, first, using open-source\ntopology optimization code, datasets of the optimized structures paired with\nthe corresponding information on boundary conditions and optimization settings\nare generated at low (32 x 32) and high (128 x 128) resolutions. To construct\nthe artificial neural network for the proposed method, a convolutional neural\nnetwork (CNN)-based encoder and decoder network is trained using the training\ndataset generated at low resolution. Then, as a two-stage refinement, the\nconditional generative adversarial network (cGAN) is trained with the optimized\nstructures paired at both low and high resolutions, and is connected to the\ntrained CNN-based encoder and decoder network. The performance evaluation\nresults of the integrated network demonstrate that the proposed method can\ndetermine a near-optimal structure in terms of pixel values and compliance with\nnegligible computational time.\n",
+      "similarity": 0.03442351278879513,
+      "distance": 28.049911499023438,
+      "rank": 25,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_83244",
+      "title": "Encoder-Decoder Neural Architecture Optimization for Keyword Spotting",
+      "abstract": "  Keyword spotting aims to identify specific keyword audio utterances. In\nrecent years, deep convolutional neural networks have been widely utilized in\nkeyword spotting systems. However, their model architectures are mainly based\non off-the shelfbackbones such as VGG-Net or ResNet, instead of specially\ndesigned for the task. In this paper, we utilize neural architecture search to\ndesign convolutional neural network models that can boost the performance of\nkeyword spotting while maintaining an acceptable memory footprint.\nSpecifically, we search the model operators and their connections in a specific\nsearch space with Encoder-Decoder neural architecture optimization. Extensive\nevaluations on Google's Speech Commands Dataset show that the model\narchitecture searched by our approach achieves a state-of-the-art accuracy of\nover 97%.\n",
+      "bm25_score": 23.007828445022156,
+      "rank": 26,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_64132",
+      "title": "Applications of Deep Neural Networks with Keras",
+      "abstract": "  Deep learning is a group of exciting new technologies for neural networks.\nThrough a combination of advanced training techniques and neural network\narchitectural components, it is now possible to create neural networks that can\nhandle tabular data, images, text, and audio as both input and output. Deep\nlearning allows a neural network to learn hierarchies of information in a way\nthat is like the function of the human brain. This course will introduce the\nstudent to classic neural network structures, Convolution Neural Networks\n(CNN), Long Short-Term Memory (LSTM), Gated Recurrent Neural Networks (GRU),\nGeneral Adversarial Networks (GAN), and reinforcement learning. Application of\nthese architectures to computer vision, time series, security, natural language\nprocessing (NLP), and data generation will be covered. High-Performance\nComputing (HPC) aspects will demonstrate how deep learning can be leveraged\nboth on graphical processing units (GPUs), as well as grids. Focus is primarily\nupon the application of deep learning to problems, with some introduction to\nmathematical foundations. Readers will use the Python programming language to\nimplement deep learning using Google TensorFlow and Keras. It is not necessary\nto know Python prior to this book; however, familiarity with at least one\nprogramming language is assumed.\n",
+      "similarity": 0.03435534355769487,
+      "distance": 28.107553482055664,
+      "rank": 27,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_82433",
+      "title": "NAAS: Neural Accelerator Architecture Search",
+      "abstract": "  Data-driven, automatic design space exploration of neural accelerator\narchitecture is desirable for specialization and productivity. Previous\nframeworks focus on sizing the numerical architectural hyper-parameters while\nneglect searching the PE connectivities and compiler mappings. To tackle this\nchallenge, we propose Neural Accelerator Architecture Search (NAAS) which\nholistically searches the neural network architecture, accelerator\narchitecture, and compiler mapping in one optimization loop. NAAS composes\nhighly matched architectures together with efficient mapping. As a data-driven\napproach, NAAS rivals the human design Eyeriss by 4.4x EDP reduction with 2.7%\naccuracy improvement on ImageNet under the same computation resource, and\noffers 1.4x to 3.5x EDP reduction than only sizing the architectural\nhyper-parameters.\n",
+      "bm25_score": 22.959630455110442,
+      "rank": 28,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_61712",
+      "title": "Learning to Learn to Compress",
+      "abstract": "  In this paper we present an end-to-end meta-learned system for image\ncompression. Traditional machine learning based approaches to image compression\ntrain one or more neural network for generalization performance. However, at\ninference time, the encoder or the latent tensor output by the encoder can be\noptimized for each test image. This optimization can be regarded as a form of\nadaptation or benevolent overfitting to the input content. In order to reduce\nthe gap between training and inference conditions, we propose a new training\nparadigm for learned image compression, which is based on meta-learning. In a\nfirst phase, the neural networks are trained normally. In a second phase, the\nModel-Agnostic Meta-learning approach is adapted to the specific case of image\ncompression, where the inner-loop performs latent tensor overfitting, and the\nouter loop updates both encoder and decoder neural networks based on the\noverfitting performance. Furthermore, after meta-learning, we propose to\noverfit and cluster the bias terms of the decoder on training image patches, so\nthat at inference time the optimal content-specific bias terms can be selected\nat encoder-side. Finally, we propose a new probability model for lossless\ncompression, which combines concepts from both multi-scale and super-resolution\nprobability model approaches. We show the benefits of all our proposed ideas\nvia carefully designed experiments.\n",
+      "similarity": 0.03385642262254895,
+      "distance": 28.5364933013916,
+      "rank": 29,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_106469",
+      "title": "Dimensionality Reduction in Deep Learning via Kronecker Multi-layer\n  Architectures",
+      "abstract": "  Deep learning using neural networks is an effective technique for generating\nmodels of complex data. However, training such models can be expensive when\nnetworks have large model capacity resulting from a large number of layers and\nnodes. For training in such a computationally prohibitive regime,\ndimensionality reduction techniques ease the computational burden, and allow\nimplementations of more robust networks. We propose a novel type of such\ndimensionality reduction via a new deep learning architecture based on fast\nmatrix multiplication of a Kronecker product decomposition; in particular our\nnetwork construction can be viewed as a Kronecker product-induced\nsparsification of an \"extended\" fully connected network. Analysis and practical\nexamples show that this architecture allows a neural network to be trained and\nimplemented with a significant reduction in computational time and resources,\nwhile achieving a similar error level compared to a traditional feedforward\nneural network.\n",
+      "similarity": 0.03383418495080637,
+      "distance": 28.555906295776367,
+      "rank": 30,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_69636",
+      "title": "Effective, Efficient and Robust Neural Architecture Search",
+      "abstract": "  Recent advances in adversarial attacks show the vulnerability of deep neural\nnetworks searched by Neural Architecture Search (NAS). Although NAS methods can\nfind network architectures with the state-of-the-art performance, the\nadversarial robustness and resource constraint are often ignored in NAS. To\nsolve this problem, we propose an Effective, Efficient, and Robust Neural\nArchitecture Search (E2RNAS) method to search a neural network architecture by\ntaking the performance, robustness, and resource constraint into consideration.\nThe objective function of the proposed E2RNAS method is formulated as a\nbi-level multi-objective optimization problem with the upper-level problem as a\nmulti-objective optimization problem, which is different from existing NAS\nmethods. To solve the proposed objective function, we integrate the\nmultiple-gradient descent algorithm, a widely studied gradient-based\nmulti-objective optimization algorithm, with the bi-level optimization.\nExperiments on benchmark datasets show that the proposed E2RNAS method can find\nadversarially robust architectures with optimized model size and comparable\nclassification accuracy.\n",
+      "bm25_score": 22.72181850698295,
+      "rank": 31,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_15509",
+      "title": "Deep Learning for Case-Based Reasoning through Prototypes: A Neural\n  Network that Explains Its Predictions",
+      "abstract": "  Deep neural networks are widely used for classification. These deep models\noften suffer from a lack of interpretability -- they are particularly difficult\nto understand because of their non-linear nature. As a result, neural networks\nare often treated as \"black box\" models, and in the past, have been trained\npurely to optimize the accuracy of predictions. In this work, we create a novel\nnetwork architecture for deep learning that naturally explains its own\nreasoning for each prediction. This architecture contains an autoencoder and a\nspecial prototype layer, where each unit of that layer stores a weight vector\nthat resembles an encoded training input. The encoder of the autoencoder allows\nus to do comparisons within the latent space, while the decoder allows us to\nvisualize the learned prototypes. The training objective has four terms: an\naccuracy term, a term that encourages every prototype to be similar to at least\none encoded input, a term that encourages every encoded input to be close to at\nleast one prototype, and a term that encourages faithful reconstruction by the\nautoencoder. The distances computed in the prototype layer are used as part of\nthe classification process. Since the prototypes are learned during training,\nthe learned network naturally comes with explanations for each prediction, and\nthe explanations are loyal to what the network actually computes.\n",
+      "similarity": 0.03381400671032813,
+      "distance": 28.573543548583984,
+      "rank": 32,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_40744",
+      "title": "Automated design of error-resilient and hardware-efficient deep neural\n  networks",
+      "abstract": "  Applying deep neural networks (DNNs) in mobile and safety-critical systems,\nsuch as autonomous vehicles, demands a reliable and efficient execution on\nhardware. Optimized dedicated hardware accelerators are being developed to\nachieve this. However, the design of efficient and reliable hardware has become\nincreasingly difficult, due to the increased complexity of modern integrated\ncircuit technology and its sensitivity against hardware faults, such as random\nbit-flips. It is thus desirable to exploit optimization potential for error\nresilience and efficiency also at the algorithmic side, e.g., by optimizing the\narchitecture of the DNN. Since there are numerous design choices for the\narchitecture of DNNs, with partially opposing effects on the preferred\ncharacteristics (such as small error rates at low latency), multi-objective\noptimization strategies are necessary. In this paper, we develop an\nevolutionary optimization technique for the automated design of\nhardware-optimized DNN architectures. For this purpose, we derive a set of\neasily computable objective functions, which enable the fast evaluation of DNN\narchitectures with respect to their hardware efficiency and error resilience\nsolely based on the network topology. We observe a strong correlation between\npredicted error resilience and actual measurements obtained from fault\ninjection simulations. Furthermore, we analyze two different quantization\nschemes for efficient DNN computation and find significant differences\nregarding their effect on error resilience.\n",
+      "bm25_score": 22.689932456851402,
+      "rank": 33,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_9204",
+      "title": "Accelerating Deep Learning with Shrinkage and Recall",
+      "abstract": "  Deep Learning is a very powerful machine learning model. Deep Learning trains\na large number of parameters for multiple layers and is very slow when data is\nin large scale and the architecture size is large. Inspired from the shrinking\ntechnique used in accelerating computation of Support Vector Machines (SVM)\nalgorithm and screening technique used in LASSO, we propose a shrinking Deep\nLearning with recall (sDLr) approach to speed up deep learning computation. We\nexperiment shrinking Deep Learning with recall (sDLr) using Deep Neural Network\n(DNN), Deep Belief Network (DBN) and Convolution Neural Network (CNN) on 4 data\nsets. Results show that the speedup using shrinking Deep Learning with recall\n(sDLr) can reach more than 2.0 while still giving competitive classification\nperformance.\n",
+      "similarity": 0.0336335984950689,
+      "distance": 28.732173919677734,
+      "rank": 34,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_21234",
+      "title": "Auto-Keras: An Efficient Neural Architecture Search System",
+      "abstract": "  Neural architecture search (NAS) has been proposed to automatically tune deep\nneural networks, but existing search algorithms, e.g., NASNet, PNAS, usually\nsuffer from expensive computational cost. Network morphism, which keeps the\nfunctionality of a neural network while changing its neural architecture, could\nbe helpful for NAS by enabling more efficient training during the search. In\nthis paper, we propose a novel framework enabling Bayesian optimization to\nguide the network morphism for efficient neural architecture search. The\nframework develops a neural network kernel and a tree-structured acquisition\nfunction optimization algorithm to efficiently explores the search space.\nIntensive experiments on real-world benchmark datasets have been done to\ndemonstrate the superior performance of the developed framework over the\nstate-of-the-art methods. Moreover, we build an open-source AutoML system based\non our method, namely Auto-Keras. The system runs in parallel on CPU and GPU,\nwith an adaptive search strategy for different GPU memory limits.\n",
+      "bm25_score": 22.543600647906914,
+      "rank": 35,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_29788",
+      "title": "A block-random algorithm for learning on distributed, heterogeneous data",
+      "abstract": "  Most deep learning models are based on deep neural networks with multiple\nlayers between input and output. The parameters defining these layers are\ninitialized using random values and are \"learned\" from data, typically using\nstochastic gradient descent based algorithms. These algorithms rely on data\nbeing randomly shuffled before optimization. The randomization of the data\nprior to processing in batches that is formally required for stochastic\ngradient descent algorithm to effectively derive a useful deep learning model\nis expected to be prohibitively expensive for in situ model training because of\nthe resulting data communications across the processor nodes. We show that the\nstochastic gradient descent (SGD) algorithm can still make useful progress if\nthe batches are defined on a per-processor basis and processed in random order\neven though (i) the batches are constructed from data samples from a single\nclass or specific flow region, and (ii) the overall data samples are\nheterogeneous. We present block-random gradient descent, a new algorithm that\nworks on distributed, heterogeneous data without having to pre-shuffle. This\nalgorithm enables in situ learning for exascale simulations. The performance of\nthis algorithm is demonstrated on a set of benchmark classification models and\nthe construction of a subgrid scale large eddy simulations (LES) model for\nturbulent channel flow using a data model similar to that which will be\nencountered in exascale simulation.\n",
+      "similarity": 0.033610960796080655,
+      "distance": 28.752199172973633,
+      "rank": 36,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_10946",
+      "title": "Deep Model Compression: Distilling Knowledge from Noisy Teachers",
+      "abstract": "  The remarkable successes of deep learning models across various applications\nhave resulted in the design of deeper networks that can solve complex problems.\nHowever, the increasing depth of such models also results in a higher storage\nand runtime complexity, which restricts the deployability of such very deep\nmodels on mobile and portable devices, which have limited storage and battery\ncapacity. While many methods have been proposed for deep model compression in\nrecent years, almost all of them have focused on reducing storage complexity.\nIn this work, we extend the teacher-student framework for deep model\ncompression, since it has the potential to address runtime and train time\ncomplexity too. We propose a simple methodology to include a noise-based\nregularizer while training the student from the teacher, which provides a\nhealthy improvement in the performance of the student network. Our experiments\non the CIFAR-10, SVHN and MNIST datasets show promising improvement, with the\nbest performance on the CIFAR-10 dataset. We also conduct a comprehensive\nempirical evaluation of the proposed method under related settings on the\nCIFAR-10 dataset to show the promise of the proposed approach.\n",
+      "similarity": 0.03355399821391109,
+      "distance": 28.80270767211914,
+      "rank": 37,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_8066",
+      "title": "Efficient Deep Feature Learning and Extraction via StochasticNets",
+      "abstract": "  Deep neural networks are a powerful tool for feature learning and extraction\ngiven their ability to model high-level abstractions in highly complex data.\nOne area worth exploring in feature learning and extraction using deep neural\nnetworks is efficient neural connectivity formation for faster feature learning\nand extraction. Motivated by findings of stochastic synaptic connectivity\nformation in the brain as well as the brain's uncanny ability to efficiently\nrepresent information, we propose the efficient learning and extraction of\nfeatures via StochasticNets, where sparsely-connected deep neural networks can\nbe formed via stochastic connectivity between neurons. To evaluate the\nfeasibility of such a deep neural network architecture for feature learning and\nextraction, we train deep convolutional StochasticNets to learn abstract\nfeatures using the CIFAR-10 dataset, and extract the learned features from\nimages to perform classification on the SVHN and STL-10 datasets. Experimental\nresults show that features learned using deep convolutional StochasticNets,\nwith fewer neural connections than conventional deep convolutional neural\nnetworks, can allow for better or comparable classification accuracy than\nconventional deep neural networks: relative test error decrease of ~4.5% for\nclassification on the STL-10 dataset and ~1% for classification on the SVHN\ndataset. Furthermore, it was shown that the deep features extracted using deep\nconvolutional StochasticNets can provide comparable classification accuracy\neven when only 10% of the training data is used for feature learning. Finally,\nit was also shown that significant gains in feature extraction speed can be\nachieved in embedded applications using StochasticNets. As such, StochasticNets\nallow for faster feature learning and extraction performance while facilitate\nfor better or comparable accuracy performances.\n",
+      "similarity": 0.033529516082481045,
+      "distance": 28.8244686126709,
+      "rank": 38,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_19207",
+      "title": "GNAS: A Greedy Neural Architecture Search Method for Multi-Attribute\n  Learning",
+      "abstract": "  A key problem in deep multi-attribute learning is to effectively discover the\ninter-attribute correlation structures. Typically, the conventional deep\nmulti-attribute learning approaches follow the pipeline of manually designing\nthe network architectures based on task-specific expertise prior knowledge and\ncareful network tunings, leading to the inflexibility for various complicated\nscenarios in practice. Motivated by addressing this problem, we propose an\nefficient greedy neural architecture search approach (GNAS) to automatically\ndiscover the optimal tree-like deep architecture for multi-attribute learning.\nIn a greedy manner, GNAS divides the optimization of global architecture into\nthe optimizations of individual connections step by step. By iteratively\nupdating the local architectures, the global tree-like architecture gets\nconverged where the bottom layers are shared across relevant attributes and the\nbranches in top layers more encode attribute-specific features. Experiments on\nthree benchmark multi-attribute datasets show the effectiveness and compactness\nof neural architectures derived by GNAS, and also demonstrate the efficiency of\nGNAS in searching neural architectures.\n",
+      "bm25_score": 22.19872256648185,
+      "rank": 39,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_55943",
+      "title": "Exploiting Non-Linear Redundancy for Neural Model Compression",
+      "abstract": "  Deploying deep learning models, comprising of non-linear combination of\nmillions, even billions, of parameters is challenging given the memory, power\nand compute constraints of the real world. This situation has led to research\ninto model compression techniques most of which rely on suboptimal heuristics\nand do not consider the parameter redundancies due to linear dependence between\nneuron activations in overparametrized networks. In this paper, we propose a\nnovel model compression approach based on exploitation of linear dependence,\nthat compresses networks by elimination of entire neurons and redistribution of\ntheir activations over other neurons in a manner that is provably lossless\nwhile training. We combine this approach with an annealing algorithm that may\nbe applied during training, or even on a trained model, and demonstrate, using\npopular datasets, that our method results in a reduction of up to 99\\% in\noverall network size with small loss in performance. Furthermore, we provide\ntheoretical results showing that in overparametrized, locally linear (ReLU)\nneural networks where redundant features exist, and with correct hyperparameter\nselection, our method is indeed able to capture and suppress those\ndependencies.\n",
+      "similarity": 0.03343672616410047,
+      "distance": 28.90723419189453,
+      "rank": 40,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_93497",
+      "title": "NAS-HPO-Bench-II: A Benchmark Dataset on Joint Optimization of\n  Convolutional Neural Network Architecture and Training Hyperparameters",
+      "abstract": "  The benchmark datasets for neural architecture search (NAS) have been\ndeveloped to alleviate the computationally expensive evaluation process and\nensure a fair comparison. Recent NAS benchmarks only focus on architecture\noptimization, although the training hyperparameters affect the obtained model\nperformances. Building the benchmark dataset for joint optimization of\narchitecture and training hyperparameters is essential to further NAS research.\nThe existing NAS-HPO-Bench is a benchmark for joint optimization, but it does\nnot consider the network connectivity design as done in modern NAS algorithms.\nThis paper introduces the first benchmark dataset for joint optimization of\nnetwork connections and training hyperparameters, which we call\nNAS-HPO-Bench-II. We collect the performance data of 4K cell-based\nconvolutional neural network architectures trained on the CIFAR-10 dataset with\ndifferent learning rate and batch size settings, resulting in the data of 192K\nconfigurations. The dataset includes the exact data for 12 epoch training. We\nfurther build the surrogate model predicting the accuracies after 200 epoch\ntraining to provide the performance data of longer training epoch. By analyzing\nNAS-HPO-Bench-II, we confirm the dependency between architecture and training\nhyperparameters and the necessity of joint optimization. Finally, we\ndemonstrate the benchmarking of the baseline optimization algorithms using\nNAS-HPO-Bench-II.\n",
+      "bm25_score": 22.155771362826933,
+      "rank": 41,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_65549",
+      "title": "A Variational Information Bottleneck Based Method to Compress Sequential\n  Networks for Human Action Recognition",
+      "abstract": "  In the last few years, compression of deep neural networks has become an\nimportant strand of machine learning and computer vision research. Deep models\nrequire sizeable computational complexity and storage, when used for instance\nfor Human Action Recognition (HAR) from videos, making them unsuitable to be\ndeployed on edge devices. In this paper, we address this issue and propose a\nmethod to effectively compress Recurrent Neural Networks (RNNs) such as Gated\nRecurrent Units (GRUs) and Long-Short-Term-Memory Units (LSTMs) that are used\nfor HAR. We use a Variational Information Bottleneck (VIB) theory-based pruning\napproach to limit the information flow through the sequential cells of RNNs to\na small subset. Further, we combine our pruning method with a specific\ngroup-lasso regularization technique that significantly improves compression.\nThe proposed techniques reduce model parameters and memory footprint from\nlatent representations, with little or no reduction in the validation accuracy\nwhile increasing the inference speed several-fold. We perform experiments on\nthe three widely used Action Recognition datasets, viz. UCF11, HMDB51, and\nUCF101, to validate our approach. It is shown that our method achieves over 70\ntimes greater compression than the nearest competitor with comparable accuracy\nfor the task of action recognition on UCF11.\n",
+      "similarity": 0.033419204530786624,
+      "distance": 28.922914505004883,
+      "rank": 42,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_24570",
+      "title": "To Compress, or Not to Compress: Characterizing Deep Learning Model\n  Compression for Embedded Inference",
+      "abstract": "  The recent advances in deep neural networks (DNNs) make them attractive for\nembedded systems. However, it can take a long time for DNNs to make an\ninference on resource-constrained computing devices. Model compression\ntechniques can address the computation issue of deep inference on embedded\ndevices. This technique is highly attractive, as it does not rely on\nspecialized hardware, or computation-offloading that is often infeasible due to\nprivacy concerns or high latency. However, it remains unclear how model\ncompression techniques perform across a wide range of DNNs. To design efficient\nembedded deep learning solutions, we need to understand their behaviors. This\nwork develops a quantitative approach to characterize model compression\ntechniques on a representative embedded deep learning architecture, the NVIDIA\nJetson Tx2. We perform extensive experiments by considering 11 influential\nneural network architectures from the image classification and the natural\nlanguage processing domains. We experimentally show that how two mainstream\ncompression techniques, data quantization and pruning, perform on these network\narchitectures and the implications of compression techniques to the model\nstorage size, inference time, energy consumption and performance metrics. We\ndemonstrate that there are opportunities to achieve fast deep inference on\nembedded systems, but one must carefully choose the compression settings. Our\nresults provide insights on when and how to apply model compression techniques\nand guidelines for designing efficient embedded deep learning systems.\n",
+      "bm25_score": 22.078987440971744,
+      "rank": 43,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_69806",
+      "title": "Third ArchEdge Workshop: Exploring the Design Space of Efficient Deep\n  Neural Networks",
+      "abstract": "  This paper gives an overview of our ongoing work on the design space\nexploration of efficient deep neural networks (DNNs). Specifically, we cover\ntwo aspects: (1) static architecture design efficiency and (2) dynamic model\nexecution efficiency. For static architecture design, different from existing\nend-to-end hardware modeling assumptions, we conduct full-stack profiling at\nthe GPU core level to identify better accuracy-latency trade-offs for DNN\ndesigns. For dynamic model execution, different from prior work that tackles\nmodel redundancy at the DNN-channels level, we explore a new dimension of DNN\nfeature map redundancy to be dynamically traversed at runtime. Last, we\nhighlight several open questions that are poised to draw research attention in\nthe next few years.\n",
+      "bm25_score": 21.919866620401475,
+      "rank": 44,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_46733",
+      "title": "Lossless Compression of Deep Neural Networks",
+      "abstract": "  Deep neural networks have been successful in many predictive modeling tasks,\nsuch as image and language recognition, where large neural networks are often\nused to obtain good accuracy. Consequently, it is challenging to deploy these\nnetworks under limited computational resources, such as in mobile devices. In\nthis work, we introduce an algorithm that removes units and layers of a neural\nnetwork while not changing the output that is produced, which thus implies a\nlossless compression. This algorithm, which we denote as LEO (Lossless\nExpressiveness Optimization), relies on Mixed-Integer Linear Programming (MILP)\nto identify Rectified Linear Units (ReLUs) with linear behavior over the input\ndomain. By using L1 regularization to induce such behavior, we can benefit from\ntraining over a larger architecture than we would later use in the environment\nwhere the trained neural network is deployed.\n",
+      "similarity": 0.03331169051072889,
+      "distance": 29.01949119567871,
+      "rank": 45,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_86419",
+      "title": "Does Form Follow Function? An Empirical Exploration of the Impact of\n  Deep Neural Network Architecture Design on Hardware-Specific Acceleration",
+      "abstract": "  The fine-grained relationship between form and function with respect to deep\nneural network architecture design and hardware-specific acceleration is one\narea that is not well studied in the research literature, with form often\ndictated by accuracy as opposed to hardware function. In this study, a\ncomprehensive empirical exploration is conducted to investigate the impact of\ndeep neural network architecture design on the degree of inference speedup that\ncan be achieved via hardware-specific acceleration. More specifically, we\nempirically study the impact of a variety of commonly used macro-architecture\ndesign patterns across different architectural depths through the lens of\nOpenVINO microprocessor-specific and GPU-specific acceleration. Experimental\nresults showed that while leveraging hardware-specific acceleration achieved an\naverage inference speed-up of 380%, the degree of inference speed-up varied\ndrastically depending on the macro-architecture design pattern, with the\ngreatest speedup achieved on the depthwise bottleneck convolution design\npattern at 550%. Furthermore, we conduct an in-depth exploration of the\ncorrelation between FLOPs requirement, level 3 cache efficacy, and network\nlatency with increasing architectural depth and width. Finally, we analyze the\ninference time reductions using hardware-specific acceleration when compared to\nnative deep learning frameworks across a wide variety of hand-crafted deep\nconvolutional neural network architecture designs as well as ones found via\nneural architecture search strategies. We found that the DARTS-derived\narchitecture to benefit from the greatest improvement from hardware-specific\nsoftware acceleration (1200%) while the depthwise bottleneck convolution-based\nMobileNet-V2 to have the lowest overall inference time of around 2.4 ms.\n",
+      "bm25_score": 21.905525750665845,
+      "rank": 46,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_35468",
+      "title": "A Study of the Learning Progress in Neural Architecture Search\n  Techniques",
+      "abstract": "  In neural architecture search, the structure of the neural network to best\nmodel a given dataset is determined by an automated search process. Efficient\nNeural Architecture Search (ENAS), proposed by Pham et al. (2018), has recently\nreceived considerable attention due to its ability to find excellent\narchitectures within a comparably short search time. In this work, which is\nmotivated by the quest to further improve the learning speed of architecture\nsearch, we evaluate the learning progress of the controller which generates the\narchitectures in ENAS. We measure the progress by comparing the architectures\ngenerated by it at different controller training epochs, where architectures\nare evaluated after having re-trained them from scratch. As a surprising\nresult, we find that the learning curves are completely flat, i.e., there is no\nobservable progress of the controller in terms of the performance of its\ngenerated architectures. This observation is consistent across the CIFAR-10 and\nCIFAR-100 datasets and two different search spaces. We conclude that the high\nquality of the models generated by ENAS is a result of the search space design\nrather than the controller training, and our results indicate that one-shot\narchitecture design is an efficient alternative to architecture search by ENAS.\n",
+      "bm25_score": 21.851630680971084,
+      "rank": 47,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_9097",
+      "title": "Deep Adaptive Network: An Efficient Deep Neural Network with Sparse\n  Binary Connections",
+      "abstract": "  Deep neural networks are state-of-the-art models for understanding the\ncontent of images, video and raw input data. However, implementing a deep\nneural network in embedded systems is a challenging task, because a typical\ndeep neural network, such as a Deep Belief Network using 128x128 images as\ninput, could exhaust Giga bytes of memory and result in bandwidth and computing\nbottleneck. To address this challenge, this paper presents a hardware-oriented\ndeep learning algorithm, named as the Deep Adaptive Network, which attempts to\nexploit the sparsity in the neural connections. The proposed method adaptively\nreduces the weights associated with negligible features to zero, leading to\nsparse feedforward network architecture. Furthermore, since the small\nproportion of important weights are significantly larger than zero, they can be\nrobustly thresholded and represented using single-bit integers (-1 and +1),\nleading to implementations of deep neural networks with sparse and binary\nconnections. Our experiments showed that, for the application of recognizing\nMNIST handwritten digits, the features extracted by a two-layer Deep Adaptive\nNetwork with about 25% reserved important connections achieved 97.2%\nclassification accuracy, which was almost the same with the standard Deep\nBelief Network (97.3%). Furthermore, for efficient hardware implementations,\nthe sparse-and-binary-weighted deep neural network could save about 99.3%\nmemory and 99.9% computation units without significant loss of classification\naccuracy for pattern recognition applications.\n",
+      "similarity": 0.0332299355649006,
+      "distance": 29.093347549438477,
+      "rank": 48,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_73935",
+      "title": "An Efficient Statistical-based Gradient Compression Technique for\n  Distributed Training Systems",
+      "abstract": "  The recent many-fold increase in the size of deep neural networks makes\nefficient distributed training challenging. Many proposals exploit the\ncompressibility of the gradients and propose lossy compression techniques to\nspeed up the communication stage of distributed training. Nevertheless,\ncompression comes at the cost of reduced model quality and extra computation\noverhead. In this work, we design an efficient compressor with minimal\noverhead. Noting the sparsity of the gradients, we propose to model the\ngradients as random variables distributed according to some sparsity-inducing\ndistributions (SIDs). We empirically validate our assumption by studying the\nstatistical characteristics of the evolution of gradient vectors over the\ntraining process. We then propose Sparsity-Inducing Distribution-based\nCompression (SIDCo), a threshold-based sparsification scheme that enjoys\nsimilar threshold estimation quality to deep gradient compression (DGC) while\nbeing faster by imposing lower compression overhead. Our extensive evaluation\nof popular machine learning benchmarks involving both recurrent neural network\n(RNN) and convolution neural network (CNN) models shows that SIDCo speeds up\ntraining by up to 41:7%, 7:6%, and 1:9% compared to the no-compression\nbaseline, Topk, and DGC compressors, respectively.\n",
+      "bm25_score": 21.80942017452859,
+      "rank": 49,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_99283",
+      "title": "The Effect of Model Compression on Fairness in Facial Expression\n  Recognition",
+      "abstract": "  Deep neural networks have proved hugely successful, achieving human-like\nperformance on a variety of tasks. However, they are also computationally\nexpensive, which has motivated the development of model compression techniques\nwhich reduce the resource consumption associated with deep learning models.\nNevertheless, recent studies have suggested that model compression can have an\nadverse effect on algorithmic fairness, amplifying existing biases in machine\nlearning models. With this project we aim to extend those studies to the\ncontext of facial expression recognition. To do that, we set up a neural\nnetwork classifier to perform facial expression recognition and implement\nseveral model compression techniques on top of it. We then run experiments on\ntwo facial expression datasets, namely the Extended Cohn-Kanade Dataset (CK+DB)\nand the Real-World Affective Faces Database (RAF-DB), to examine the individual\nand combined effect that compression techniques have on the model size,\naccuracy and fairness. Our experimental results show that: (i) Compression and\nquantisation achieve significant reduction in model size with minimal impact on\noverall accuracy for both CK+DB and RAF-DB; (ii) in terms of model accuracy,\nthe classifier trained and tested on RAF-DB seems more robust to compression\ncompared to the CK+ DB; (iii) for RAF-DB, the different compression strategies\ndo not seem to increase the gap in predictive performance across the sensitive\nattributes of gender, race and age which is in contrast with the results on the\nCK+DB, where compression seems to amplify existing biases for gender. We\nanalyse the results and discuss the potential reasons for our findings.\n",
+      "similarity": 0.033172383798143294,
+      "distance": 29.145557403564453,
+      "rank": 50,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_107494",
+      "title": "Automating Neural Architecture Design without Search",
+      "abstract": "  Neural structure search (NAS), as the mainstream approach to automate deep\nneural architecture design, has achieved much success in recent years. However,\nthe performance estimation component adhering to NAS is often prohibitively\ncostly, which leads to the enormous computational demand. Though a large number\nof efforts have been dedicated to alleviating this pain point, no consensus has\nbeen made yet on which is optimal. In this paper, we study the automated\narchitecture design from a new perspective that eliminates the need to\nsequentially evaluate each neural architecture generated during algorithm\nexecution. Specifically, the proposed approach is built by learning the\nknowledge of high-level experts in designing state-of-the-art architectures,\nand then the new architecture is directly generated upon the knowledge learned.\nWe implemented the proposed approach by using a graph neural network for link\nprediction and acquired the knowledge from NAS-Bench-101. Compared to existing\npeer competitors, we found a competitive network with minimal cost. In\naddition, we also utilized the learned knowledge from NAS-Bench-101 to automate\narchitecture design in the DARTS search space, and achieved 97.82% accuracy on\nCIFAR10, and 76.51% top-1 accuracy on ImageNet consuming only $2\\times10^{-4}$\nGPU days. This also demonstrates the high transferability of the proposed\napproach, and can potentially lead to a new, more computationally efficient\nparadigm in this research direction.\n",
+      "bm25_score": 21.804769067032247,
+      "rank": 51,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_30218",
+      "title": "Cascaded Projection: End-to-End Network Compression and Acceleration",
+      "abstract": "  We propose a data-driven approach for deep convolutional neural network\ncompression that achieves high accuracy with high throughput and low memory\nrequirements. Current network compression methods either find a low-rank\nfactorization of the features that requires more memory, or select only a\nsubset of features by pruning entire filter channels. We propose the Cascaded\nProjection (CaP) compression method that projects the output and input filter\nchannels of successive layers to a unified low dimensional space based on a\nlow-rank projection. We optimize the projection to minimize classification loss\nand the difference between the next layer's features in the compressed and\nuncompressed networks. To solve this non-convex optimization problem we propose\na new optimization method of a proxy matrix using backpropagation and\nStochastic Gradient Descent (SGD) with geometric constraints. Our cascaded\nprojection approach leads to improvements in all critical areas of network\ncompression: high accuracy, low memory consumption, low parameter count and\nhigh processing speed. The proposed CaP method demonstrates state-of-the-art\nresults compressing VGG16 and ResNet networks with over 4x reduction in the\nnumber of computations and excellent performance in top-5 accuracy on the\nImageNet dataset before and after fine-tuning.\n",
+      "similarity": 0.033111709896131186,
+      "distance": 29.200796127319336,
+      "rank": 52,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_74429",
+      "title": "Apollo: Transferable Architecture Exploration",
+      "abstract": "  The looming end of Moore's Law and ascending use of deep learning drives the\ndesign of custom accelerators that are optimized for specific neural\narchitectures. Architecture exploration for such accelerators forms a\nchallenging constrained optimization problem over a complex, high-dimensional,\nand structured input space with a costly to evaluate objective function.\nExisting approaches for accelerator design are sample-inefficient and do not\ntransfer knowledge between related optimizations tasks with different design\nconstraints, such as area and/or latency budget, or neural architecture\nconfigurations. In this work, we propose a transferable architecture\nexploration framework, dubbed Apollo, that leverages recent advances in\nblack-box function optimization for sample-efficient accelerator design. We use\nthis framework to optimize accelerator configurations of a diverse set of\nneural architectures with alternative design constraints. We show that our\nframework finds high reward design configurations (up to 24.6% speedup) more\nsample-efficiently than a baseline black-box optimization approach. We further\nshow that by transferring knowledge between target architectures with different\ndesign constraints, Apollo is able to find optimal configurations faster and\noften with better objective value (up to 25% improvements). This encouraging\noutcome portrays a promising path forward to facilitate generating higher\nquality accelerators.\n",
+      "bm25_score": 21.580813118284453,
+      "rank": 53,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_77151",
+      "title": "CDLNet: Robust and Interpretable Denoising Through Deep Convolutional\n  Dictionary Learning",
+      "abstract": "  Deep learning based methods hold state-of-the-art results in image denoising,\nbut remain difficult to interpret due to their construction from poorly\nunderstood building blocks such as batch-normalization, residual learning, and\nfeature domain processing. Unrolled optimization networks propose an\ninterpretable alternative to constructing deep neural networks by deriving\ntheir architecture from classical iterative optimization methods, without use\nof tricks from the standard deep learning tool-box. So far, such methods have\ndemonstrated performance close to that of state-of-the-art models while using\ntheir interpretable construction to achieve a comparably low learned parameter\ncount. In this work, we propose an unrolled convolutional dictionary learning\nnetwork (CDLNet) and demonstrate its competitive denoising performance in both\nlow and high parameter count regimes. Specifically, we show that the proposed\nmodel outperforms the state-of-the-art denoising models when scaled to similar\nparameter count. In addition, we leverage the model's interpretable\nconstruction to propose an augmentation of the network's thresholds that\nenables state-of-the-art blind denoising performance and near-perfect\ngeneralization on noise-levels unseen during training.\n",
+      "similarity": 0.03310456584480265,
+      "distance": 29.207313537597656,
+      "rank": 54,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_62250",
+      "title": "RARTS: a Relaxed Architecture Search Method",
+      "abstract": "  Differentiable architecture search (DARTS) is an effective method for\ndata-driven neural network design based on solving a bilevel optimization\nproblem. In this paper, we formulate a single level alternative and a relaxed\narchitecture search (RARTS) method that utilizes training and validation\ndatasets in architecture learning without involving mixed second derivatives of\nthe corresponding loss functions. Through weight/architecture variable\nsplitting and Gauss-Seidel iterations, the core algorithm outperforms DARTS\nsignificantly in accuracy and search efficiency, as shown in both a solvable\nmodel and CIFAR-10 based architecture search. Our model continues to\nout-perform DARTS upon transfer to ImageNet and is on par with recent variants\nof DARTS even though our innovation is purely on the training algorithm.\n",
+      "bm25_score": 21.533438507988976,
+      "rank": 55,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_22727",
+      "title": "Deep Learning: Computational Aspects",
+      "abstract": "  In this article we review computational aspects of Deep Learning (DL). Deep\nlearning uses network architectures consisting of hierarchical layers of latent\nvariables to construct predictors for high-dimensional input-output models.\nTraining a deep learning architecture is computationally intensive, and\nefficient linear algebra libraries is the key for training and inference.\nStochastic gradient descent (SGD) optimization and batch sampling are used to\nlearn from massive data sets.\n",
+      "similarity": 0.03306565495934055,
+      "distance": 29.242860794067383,
+      "rank": 56,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_47939",
+      "title": "Bayesian Neural Architecture Search using A Training-Free Performance\n  Metric",
+      "abstract": "  Recurrent neural networks (RNNs) are a powerful approach for time series\nprediction. However, their performance is strongly affected by their\narchitecture and hyperparameter settings. The architecture optimization of RNNs\nis a time-consuming task, where the search space is typically a mixture of\nreal, integer and categorical values. To allow for shrinking and expanding the\nsize of the network, the representation of architectures often has a variable\nlength. In this paper, we propose to tackle the architecture optimization\nproblem with a variant of the Bayesian Optimization (BO) algorithm. To reduce\nthe evaluation time of candidate architectures the Mean Absolute Error Random\nSampling (MRS), a training-free method to estimate the network performance, is\nadopted as the objective function for BO. Also, we propose three fixed-length\nencoding schemes to cope with the variable-length architecture representation.\nThe result is a new perspective on accurate and efficient design of RNNs, that\nwe validate on three problems. Our findings show that 1) the BO algorithm can\nexplore different network architectures using the proposed encoding schemes and\nsuccessfully designs well-performing architectures, and 2) the optimization\ntime is significantly reduced by using MRS, without compromising the\nperformance as compared to the architectures obtained from the actual training\nprocedure.\n",
+      "bm25_score": 21.51409629320608,
+      "rank": 57,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_96768",
+      "title": "Architecture Matters: Investigating the Influence of Differential\n  Privacy on Neural Network Design",
+      "abstract": "  One barrier to more widespread adoption of differentially private neural\nnetworks is the entailed accuracy loss. To address this issue, the relationship\nbetween neural network architectures and model accuracy under differential\nprivacy constraints needs to be better understood. As a first step, we test\nwhether extant knowledge on architecture design also holds in the\ndifferentially private setting. Our findings show that it does not;\narchitectures that perform well without differential privacy, do not\nnecessarily do so with differential privacy. Consequently, extant knowledge on\nneural network architecture design cannot be seamlessly translated into the\ndifferential privacy context. Future research is required to better understand\nthe relationship between neural network architectures and model accuracy to\nenable better architecture design choices under differential privacy\nconstraints.\n",
+      "bm25_score": 21.45423334356731,
+      "rank": 58,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_33124",
+      "title": "Compressed Learning of Deep Neural Networks for OpenCL-Capable Embedded\n  Systems",
+      "abstract": "  Deep neural networks (DNNs) have been quite successful in solving many\ncomplex learning problems. However, DNNs tend to have a large number of\nlearning parameters, leading to a large memory and computation requirement. In\nthis paper, we propose a model compression framework for efficient training and\ninference of deep neural networks on embedded systems. Our framework provides\ndata structures and kernels for OpenCL-based parallel forward and backward\ncomputation in a compressed form. In particular, our method learns sparse\nrepresentations of parameters using $\\ell_1$-based sparse coding while\ntraining, storing them in compressed sparse matrices. Unlike the previous\nworks, our method does not require a pre-trained model as an input and\ntherefore can be more versatile for different application environments. Even\nthough the use of $\\ell_1$-based sparse coding for model compression is not\nnew, we show that it can be far more effective than previously reported when we\nuse proximal point algorithms and the technique of debiasing. Our experiments\nshow that our method can produce minimal learning models suitable for small\nembedded devices.\n",
+      "similarity": 0.032953410303484414,
+      "distance": 29.34587287902832,
+      "rank": 59,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_58971",
+      "title": "AutoSNAP: Automatically Learning Neural Architectures for Instrument\n  Pose Estimation",
+      "abstract": "  Despite recent successes, the advances in Deep Learning have not yet been\nfully translated to Computer Assisted Intervention (CAI) problems such as pose\nestimation of surgical instruments. Currently, neural architectures for\nclassification and segmentation tasks are adopted ignoring significant\ndiscrepancies between CAI and these tasks. We propose an automatic framework\n(AutoSNAP) for instrument pose estimation problems, which discovers and learns\nthe architectures for neural networks. We introduce 1)~an efficient testing\nenvironment for pose estimation, 2)~a powerful architecture representation\nbased on novel Symbolic Neural Architecture Patterns (SNAPs), and 3)~an\noptimization of the architecture using an efficient search scheme. Using\nAutoSNAP, we discover an improved architecture (SNAPNet) which outperforms both\nthe hand-engineered i3PosNet and the state-of-the-art architecture search\nmethod DARTS.\n",
+      "bm25_score": 21.33748151017936,
+      "rank": 60,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_56423",
+      "title": "Nimble: Efficiently Compiling Dynamic Neural Networks for Model\n  Inference",
+      "abstract": "  Modern deep neural networks increasingly make use of features such as dynamic\ncontrol flow, data structures and dynamic tensor shapes. Existing deep learning\nsystems focus on optimizing and executing static neural networks which assume a\npre-determined model architecture and input data shapes--assumptions which are\nviolated by dynamic neural networks. Therefore, executing dynamic models with\ndeep learning systems is currently both inflexible and sub-optimal, if not\nimpossible. Optimizing dynamic neural networks is more challenging than static\nneural networks; optimizations must consider all possible execution paths and\ntensor shapes. This paper proposes Nimble, a high-performance and flexible\nsystem to optimize, compile, and execute dynamic neural networks on multiple\nplatforms. Nimble handles model dynamism by introducing a dynamic type system,\na set of dynamism-oriented optimizations, and a light-weight virtual machine\nruntime. Our evaluation demonstrates that Nimble outperforms state-of-the-art\ndeep learning frameworks and runtime systems for dynamic neural networks by up\nto 20x on hardware platforms including Intel CPUs, ARM CPUs, and Nvidia GPUs.\n",
+      "similarity": 0.032894710424555385,
+      "distance": 29.4000244140625,
+      "rank": 61,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_60711",
+      "title": "FTRANS: Energy-Efficient Acceleration of Transformers using FPGA",
+      "abstract": "  In natural language processing (NLP), the \"Transformer\" architecture was\nproposed as the first transduction model replying entirely on self-attention\nmechanisms without using sequence-aligned recurrent neural networks (RNNs) or\nconvolution, and it achieved significant improvements for sequence to sequence\ntasks. The introduced intensive computation and storage of these pre-trained\nlanguage representations has impeded their popularity into computation and\nmemory-constrained devices. The field-programmable gate array (FPGA) is widely\nused to accelerate deep learning algorithms for its high parallelism and low\nlatency. However, the trained models are still too large to accommodate to an\nFPGA fabric. In this paper, we propose an efficient acceleration framework,\nFtrans, for transformer-based large scale language representations. Our\nframework includes enhanced block-circulant matrix (BCM)-based weight\nrepresentation to enable model compression on large-scale language\nrepresentations at the algorithm level with few accuracy degradation, and an\nacceleration design at the architecture level. Experimental results show that\nour proposed framework significantly reduces the model size of NLP models by up\nto 16 times. Our FPGA design achieves 27.07x and 81x improvement in performance\nand energy efficiency compared to CPU, and up to 8.80x improvement in energy\nefficiency compared to GPU.\n",
+      "bm25_score": 21.2884067170567,
+      "rank": 62,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_25964",
+      "title": "HyperAdam: A Learnable Task-Adaptive Adam for Network Training",
+      "abstract": "  Deep neural networks are traditionally trained using human-designed\nstochastic optimization algorithms, such as SGD and Adam. Recently, the\napproach of learning to optimize network parameters has emerged as a promising\nresearch topic. However, these learned black-box optimizers sometimes do not\nfully utilize the experience in human-designed optimizers, therefore have\nlimitation in generalization ability. In this paper, a new optimizer, dubbed as\n\\textit{HyperAdam}, is proposed that combines the idea of \"learning to\noptimize\" and traditional Adam optimizer. Given a network for training, its\nparameter update in each iteration generated by HyperAdam is an adaptive\ncombination of multiple updates generated by Adam with varying decay rates. The\ncombination weights and decay rates in HyperAdam are adaptively learned\ndepending on the task. HyperAdam is modeled as a recurrent neural network with\nAdamCell, WeightCell and StateCell. It is justified to be state-of-the-art for\nvarious network training, such as multilayer perceptron, CNN and LSTM.\n",
+      "similarity": 0.032888748986356596,
+      "distance": 29.405534744262695,
+      "rank": 63,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_41731",
+      "title": "State of Compact Architecture Search For Deep Neural Networks",
+      "abstract": "  The design of compact deep neural networks is a crucial task to enable\nwidespread adoption of deep neural networks in the real-world, particularly for\nedge and mobile scenarios. Due to the time-consuming and challenging nature of\nmanually designing compact deep neural networks, there has been significant\nrecent research interest into algorithms that automatically search for compact\nnetwork architectures. A particularly interesting class of compact architecture\nsearch algorithms are those that are guided by baseline network architectures.\nSuch algorithms have been shown to be significantly more computationally\nefficient than unguided methods. In this study, we explore the current state of\ncompact architecture search for deep neural networks through both theoretical\nand empirical analysis of four different state-of-the-art compact architecture\nsearch algorithms: i) group lasso regularization, ii) variational dropout, iii)\nMorphNet, and iv) Generative Synthesis. We examine these methods in detail\nbased on a number of different factors such as efficiency, effectiveness, and\nscalability. Furthermore, empirical evaluations are conducted to compare the\nefficacy of these compact architecture search algorithms across three\nwell-known benchmark datasets. While by no means an exhaustive exploration, we\nhope that this study helps provide insights into the interesting state of this\nrelatively new area of research in terms of diversity and real, tangible gains\nalready achieved in architecture design improvements. Furthermore, the hope is\nthat this study would help in pushing the conversation forward towards a deeper\ntheoretical and empirical understanding where the research community currently\nstands in the landscape of compact architecture search for deep neural\nnetworks, and the practical challenges and considerations in leveraging such\napproaches for operational usage.\n",
+      "bm25_score": 21.272602650049198,
+      "rank": 64,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_13709",
+      "title": "Deep Learning: A Bayesian Perspective",
+      "abstract": "  Deep learning is a form of machine learning for nonlinear high dimensional\npattern matching and prediction. By taking a Bayesian probabilistic\nperspective, we provide a number of insights into more efficient algorithms for\noptimisation and hyper-parameter tuning. Traditional high-dimensional data\nreduction techniques, such as principal component analysis (PCA), partial least\nsquares (PLS), reduced rank regression (RRR), projection pursuit regression\n(PPR) are all shown to be shallow learners. Their deep learning counterparts\nexploit multiple deep layers of data reduction which provide predictive\nperformance gains. Stochastic gradient descent (SGD) training optimisation and\nDropout (DO) regularization provide estimation and variable selection. Bayesian\nregularization is central to finding weights and connections in networks to\noptimize the predictive bias-variance trade-off. To illustrate our methodology,\nwe provide an analysis of international bookings on Airbnb. Finally, we\nconclude with directions for future research.\n",
+      "similarity": 0.03281132735777594,
+      "distance": 29.477279663085938,
+      "rank": 65,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_88848",
+      "title": "AIRCHITECT: Learning Custom Architecture Design and Mapping Space",
+      "abstract": "  Design space exploration is an important but costly step involved in the\ndesign/deployment of custom architectures to squeeze out maximum possible\nperformance and energy efficiency. Conventionally, optimizations require\niterative sampling of the design space using simulation or heuristic tools. In\nthis paper we investigate the possibility of learning the optimization task\nusing machine learning and hence using the learnt model to predict optimal\nparameters for the design and mapping space of custom architectures, bypassing\nany exploration step. We use three case studies involving the optimal array\ndesign, SRAM buffer sizing, mapping, and schedule determination for\nsystolic-array-based custom architecture design and mapping space. Within the\npurview of these case studies, we show that it is possible to capture the\ndesign space and train a model to \"generalize\" prediction the optimal design\nand mapping parameters when queried with workload and design constraints. We\nperform systematic design-aware and statistical analysis of the optimization\nspace for our case studies and highlight the patterns in the design space. We\nformulate the architecture design and mapping as a machine learning problem\nthat allows us to leverage existing ML models for training and inference. We\ndesign and train a custom network architecture called AIRCHITECT, which is\ncapable of learning the architecture design space with as high as 94.3% test\naccuracy and predicting optimal configurations which achieve on average\n(GeoMean) of 99.9% the best possible performance on a test dataset with $10^5$\nGEMM workloads.\n",
+      "bm25_score": 21.22062592657894,
+      "rank": 66,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_23357",
+      "title": "Comparison of Deep Learning and the Classical Machine Learning Algorithm\n  for the Malware Detection",
+      "abstract": "  Recently, Deep Learning has been showing promising results in various\nArtificial Intelligence applications like image recognition, natural language\nprocessing, language modeling, neural machine translation, etc. Although, in\ngeneral, it is computationally more expensive as compared to classical machine\nlearning techniques, their results are found to be more effective in some\ncases. Therefore, in this paper, we investigated and compared one of the Deep\nLearning Architecture called Deep Neural Network (DNN) with the classical\nRandom Forest (RF) machine learning algorithm for the malware classification.\nWe studied the performance of the classical RF and DNN with 2, 4 & 7 layers\narchitectures with the four different feature sets, and found that irrespective\nof the features inputs, the classical RF accuracy outperforms the DNN.\n",
+      "similarity": 0.03265490178858659,
+      "distance": 29.623273849487305,
+      "rank": 67,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_26711",
+      "title": "ShuffleNASNets: Efficient CNN models through modified Efficient Neural\n  Architecture Search",
+      "abstract": "  Neural network architectures found by sophistic search algorithms achieve\nstrikingly good test performance, surpassing most human-crafted network models\nby significant margins. Although computationally efficient, their design is\noften very complex, impairing execution speed. Additionally, finding models\noutside of the search space is not possible by design. While our space is still\nlimited, we implement undiscoverable expert knowledge into the economic search\nalgorithm Efficient Neural Architecture Search (ENAS), guided by the design\nprinciples and architecture of ShuffleNet V2. While maintaining baseline-like\n2.85% test error on CIFAR-10, our ShuffleNASNets are significantly less\ncomplex, require fewer parameters, and are two times faster than the ENAS\nbaseline in a classification task. These models also scale well to a low\nparameter space, achieving less than 5% test error with little regularization\nand only 236K parameters.\n",
+      "bm25_score": 21.15316036913218,
+      "rank": 68,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_61483",
+      "title": "A Comparison of Optimization Algorithms for Deep Learning",
+      "abstract": "  In recent years, we have witnessed the rise of deep learning. Deep neural\nnetworks have proved their success in many areas. However, the optimization of\nthese networks has become more difficult as neural networks going deeper and\ndatasets becoming bigger. Therefore, more advanced optimization algorithms have\nbeen proposed over the past years. In this study, widely used optimization\nalgorithms for deep learning are examined in detail. To this end, these\nalgorithms called adaptive gradient methods are implemented for both supervised\nand unsupervised tasks. The behaviour of the algorithms during training and\nresults on four image datasets, namely, MNIST, CIFAR-10, Kaggle Flowers and\nLabeled Faces in the Wild are compared by pointing out their differences\nagainst basic optimization algorithms.\n",
+      "similarity": 0.03264645927253207,
+      "distance": 29.631193161010742,
+      "rank": 69,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_74797",
+      "title": "LightSpeech: Lightweight and Fast Text to Speech with Neural\n  Architecture Search",
+      "abstract": "  Text to speech (TTS) has been broadly used to synthesize natural and\nintelligible speech in different scenarios. Deploying TTS in various end\ndevices such as mobile phones or embedded devices requires extremely small\nmemory usage and inference latency. While non-autoregressive TTS models such as\nFastSpeech have achieved significantly faster inference speed than\nautoregressive models, their model size and inference latency are still large\nfor the deployment in resource constrained devices. In this paper, we propose\nLightSpeech, which leverages neural architecture search~(NAS) to automatically\ndesign more lightweight and efficient models based on FastSpeech. We first\nprofile the components of current FastSpeech model and carefully design a novel\nsearch space containing various lightweight and potentially effective\narchitectures. Then NAS is utilized to automatically discover well performing\narchitectures within the search space. Experiments show that the model\ndiscovered by our method achieves 15x model compression ratio and 6.5x\ninference speedup on CPU with on par voice quality. Audio demos are provided at\nhttps://speechresearch.github.io/lightspeech.\n",
+      "bm25_score": 21.151873694799736,
+      "rank": 70,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_102159",
+      "title": "An Introduction to Neural Data Compression",
+      "abstract": "  Neural compression is the application of neural networks and other machine\nlearning methods to data compression. While machine learning deals with many\nconcepts closely related to compression, entering the field of neural\ncompression can be difficult due to its reliance on information theory,\nperceptual metrics, and other knowledge specific to the field. This\nintroduction hopes to fill in the necessary background by reviewing basic\ncoding topics such as entropy coding and rate-distortion theory, related\nmachine learning ideas such as bits-back coding and perceptual metrics, and\nproviding a guide through the representative works in the literature so far.\n",
+      "similarity": 0.03261877116061339,
+      "distance": 29.657194137573242,
+      "rank": 71,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_93218",
+      "title": "DPNAS: Neural Architecture Search for Deep Learning with Differential\n  Privacy",
+      "abstract": "  Training deep neural networks (DNNs) for meaningful differential privacy (DP)\nguarantees severely degrades model utility. In this paper, we demonstrate that\nthe architecture of DNNs has a significant impact on model utility in the\ncontext of private deep learning, whereas its effect is largely unexplored in\nprevious studies. In light of this missing, we propose the very first framework\nthat employs neural architecture search to automatic model design for private\ndeep learning, dubbed as DPNAS. To integrate private learning with architecture\nsearch, we delicately design a novel search space and propose a DP-aware method\nfor training candidate models. We empirically certify the effectiveness of the\nproposed framework. The searched model DPNASNet achieves state-of-the-art\nprivacy/utility trade-offs, e.g., for the privacy budget of $(\\epsilon,\n\\delta)=(3, 1\\times10^{-5})$, our model obtains test accuracy of $98.57\\%$ on\nMNIST, $88.09\\%$ on FashionMNIST, and $68.33\\%$ on CIFAR-10. Furthermore, by\nstudying the generated architectures, we provide several intriguing findings of\ndesigning private-learning-friendly DNNs, which can shed new light on model\ndesign for deep learning with differential privacy.\n",
+      "bm25_score": 21.14440667873492,
+      "rank": 72,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_106149",
+      "title": "The First Principles of Deep Learning and Compression",
+      "abstract": "  The deep learning revolution incited by the 2012 Alexnet paper has been\ntransformative for the field of computer vision. Many problems which were\nseverely limited using classical solutions are now seeing unprecedented\nsuccess. The rapid proliferation of deep learning methods has led to a sharp\nincrease in their use in consumer and embedded applications. One consequence of\nconsumer and embedded applications is lossy multimedia compression which is\nrequired to engineer the efficient storage and transmission of data in these\nreal-world scenarios. As such, there has been increased interest in a deep\nlearning solution for multimedia compression which would allow for higher\ncompression ratios and increased visual quality.\n  The deep learning approach to multimedia compression, so called Learned\nMultimedia Compression, involves computing a compressed representation of an\nimage or video using a deep network for the encoder and the decoder. While\nthese techniques have enjoyed impressive academic success, their industry\nadoption has been essentially non-existent. Classical compression techniques\nlike JPEG and MPEG are too entrenched in modern computing to be easily\nreplaced. This dissertation takes an orthogonal approach and leverages deep\nlearning to improve the compression fidelity of these classical algorithms.\nThis allows the incredible advances in deep learning to be used for multimedia\ncompression without threatening the ubiquity of the classical methods.\n  The key insight of this work is that methods which are motivated by first\nprinciples, i.e., the underlying engineering decisions that were made when the\ncompression algorithms were developed, are more effective than general methods.\nBy encoding prior knowledge into the design of the algorithm, the flexibility,\nperformance, and/or accuracy are improved at the cost of generality...\n",
+      "similarity": 0.03261816032600243,
+      "distance": 29.65776824951172,
+      "rank": 73,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_25114",
+      "title": "Online Embedding Compression for Text Classification using Low Rank\n  Matrix Factorization",
+      "abstract": "  Deep learning models have become state of the art for natural language\nprocessing (NLP) tasks, however deploying these models in production system\nposes significant memory constraints. Existing compression methods are either\nlossy or introduce significant latency. We propose a compression method that\nleverages low rank matrix factorization during training,to compress the word\nembedding layer which represents the size bottleneck for most NLP models. Our\nmodels are trained, compressed and then further re-trained on the downstream\ntask to recover accuracy while maintaining the reduced size. Empirically, we\nshow that the proposed method can achieve 90% compression with minimal impact\nin accuracy for sentence classification tasks, and outperforms alternative\nmethods like fixed-point quantization or offline word embedding compression. We\nalso analyze the inference time and storage space for our method through FLOP\ncalculations, showing that we can compress DNN models by a configurable ratio\nand regain accuracy loss without introducing additional latency compared to\nfixed point quantization. Finally, we introduce a novel learning rate schedule,\nthe Cyclically Annealed Learning Rate (CALR), which we empirically demonstrate\nto outperform other popular adaptive learning rate algorithms on a sentence\nclassification benchmark.\n",
+      "similarity": 0.03261719846006968,
+      "distance": 29.658672332763672,
+      "rank": 74,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_107477",
+      "title": "Enable Deep Learning on Mobile Devices: Methods, Systems, and\n  Applications",
+      "abstract": "  Deep neural networks (DNNs) have achieved unprecedented success in the field\nof artificial intelligence (AI), including computer vision, natural language\nprocessing and speech recognition. However, their superior performance comes at\nthe considerable cost of computational complexity, which greatly hinders their\napplications in many resource-constrained devices, such as mobile phones and\nInternet of Things (IoT) devices. Therefore, methods and techniques that are\nable to lift the efficiency bottleneck while preserving the high accuracy of\nDNNs are in great demand in order to enable numerous edge AI applications. This\npaper provides an overview of efficient deep learning methods, systems and\napplications. We start from introducing popular model compression methods,\nincluding pruning, factorization, quantization as well as compact model design.\nTo reduce the large design cost of these manual solutions, we discuss the\nAutoML framework for each of them, such as neural architecture search (NAS) and\nautomated pruning and quantization. We then cover efficient on-device training\nto enable user customization based on the local data on mobile devices. Apart\nfrom general acceleration techniques, we also showcase several task-specific\naccelerations for point cloud, video and natural language processing by\nexploiting their spatial sparsity and temporal/token redundancy. Finally, to\nsupport all these algorithmic advancements, we introduce the efficient deep\nlearning system design from both software and hardware perspectives.\n",
+      "bm25_score": 21.114822949275514,
+      "rank": 75,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_87659",
+      "title": "Insights from Generative Modeling for Neural Video Compression",
+      "abstract": "  While recent machine learning research has revealed connections between deep\ngenerative models such as VAEs and rate-distortion losses used in learned\ncompression, most of this work has focused on images. In a similar spirit, we\nview recently proposed neural video coding algorithms through the lens of deep\nautoregressive and latent variable modeling. We present recent neural video\ncodecs as instances of a generalized stochastic temporal autoregressive\ntransform, and propose new avenues for further improvements inspired by\nnormalizing flows and structured priors. We propose several architectures that\nyield state-of-the-art video compression performance on full-resolution video\nand discuss their tradeoffs and ablations. In particular, we propose (i)\nimproved temporal autoregressive transforms, (ii) improved entropy models with\nstructured and temporal dependencies, and (iii) variable bitrate versions of\nour algorithms. Since our improvements are compatible with a large class of\nexisting models, we provide further evidence that the generative modeling\nviewpoint can advance the neural video coding field.\n",
+      "similarity": 0.032573809200587625,
+      "distance": 29.69951057434082,
+      "rank": 76,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_9969",
+      "title": "Network Trimming: A Data-Driven Neuron Pruning Approach towards\n  Efficient Deep Architectures",
+      "abstract": "  State-of-the-art neural networks are getting deeper and wider. While their\nperformance increases with the increasing number of layers and neurons, it is\ncrucial to design an efficient deep architecture in order to reduce\ncomputational and memory costs. Designing an efficient neural network, however,\nis labor intensive requiring many experiments, and fine-tunings. In this paper,\nwe introduce network trimming which iteratively optimizes the network by\npruning unimportant neurons based on analysis of their outputs on a large\ndataset. Our algorithm is inspired by an observation that the outputs of a\nsignificant portion of neurons in a large network are mostly zero, regardless\nof what inputs the network received. These zero activation neurons are\nredundant, and can be removed without affecting the overall accuracy of the\nnetwork. After pruning the zero activation neurons, we retrain the network\nusing the weights before pruning as initialization. We alternate the pruning\nand retraining to further reduce zero activations in a network. Our experiments\non the LeNet and VGG-16 show that we can achieve high compression ratio of\nparameters without losing or even achieving higher accuracy than the original\nnetwork.\n",
+      "bm25_score": 21.102607834640814,
+      "rank": 77,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_75661",
+      "title": "Training Aware Sigmoidal Optimizer",
+      "abstract": "  Proper optimization of deep neural networks is an open research question\nsince an optimal procedure to change the learning rate throughout training is\nstill unknown. Manually defining a learning rate schedule involves troublesome\ntime-consuming try and error procedures to determine hyperparameters such as\nlearning rate decay epochs and learning rate decay rates. Although adaptive\nlearning rate optimizers automatize this process, recent studies suggest they\nmay produce overffiting and reduce performance when compared to fine-tuned\nlearning rate schedules. Considering that deep neural networks loss functions\npresent landscapes with much more saddle points than local minima, we proposed\nthe Training Aware Sigmoidal Optimizer (TASO), which consists of a two-phases\nautomated learning rate schedule. The first phase uses a high learning rate to\nfast traverse the numerous saddle point, while the second phase uses low\nlearning rate to slowly approach the center of the local minimum previously\nfound. We compared the proposed approach with commonly used adaptive learning\nrate schedules such as Adam, RMSProp, and Adagrad. Our experiments showed that\nTASO outperformed all competing methods in both optimal (i.e., performing\nhyperparameter validation) and suboptimal (i.e., using default hyperparameters)\nscenarios.\n",
+      "similarity": 0.03247473085401082,
+      "distance": 29.79317283630371,
+      "rank": 78,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_38877",
+      "title": "Automated Architecture Design for Deep Neural Networks",
+      "abstract": "  Machine learning has made tremendous progress in recent years and received\nlarge amounts of public attention. Though we are still far from designing a\nfull artificially intelligent agent, machine learning has brought us many\napplications in which computers solve human learning tasks remarkably well.\nMuch of this progress comes from a recent trend within machine learning, called\ndeep learning. Deep learning models are responsible for many state-of-the-art\napplications of machine learning. Despite their success, deep learning models\nare hard to train, very difficult to understand, and often times so complex\nthat training is only possible on very large GPU clusters. Lots of work has\nbeen done on enabling neural networks to learn efficiently. However, the design\nand architecture of such neural networks is often done manually through trial\nand error and expert knowledge. This thesis inspects different approaches,\nexisting and novel, to automate the design of deep feedforward neural networks\nin an attempt to create less complex models with good performance that take\naway the burden of deciding on an architecture and make it more efficient to\ndesign and train such deep networks.\n",
+      "bm25_score": 21.009754955980423,
+      "rank": 79,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_47454",
+      "title": "BNAS:An Efficient Neural Architecture Search Approach Using Broad\n  Scalable Architecture",
+      "abstract": "  In this paper, we propose Broad Neural Architecture Search (BNAS) where we\nelaborately design broad scalable architecture dubbed Broad Convolutional\nNeural Network (BCNN) to solve the above issue. On one hand, the proposed broad\nscalable architecture has fast training speed due to its shallow topology.\nMoreover, we also adopt reinforcement learning and parameter sharing used in\nENAS as the optimization strategy of BNAS. Hence, the proposed approach can\nachieve higher search efficiency. On the other hand, the broad scalable\narchitecture extracts multi-scale features and enhancement representations, and\nfeeds them into global average pooling layer to yield more reasonable and\ncomprehensive representations. Therefore, the performance of broad scalable\narchitecture can be promised. In particular, we also develop two variants for\nBNAS who modify the topology of BCNN. In order to verify the effectiveness of\nBNAS, several experiments are performed and experimental results show that 1)\nBNAS delivers 0.19 days which is 2.37x less expensive than ENAS who ranks the\nbest in reinforcement learning-based NAS approaches, 2) compared with\nsmall-size (0.5 millions parameters) and medium-size (1.1 millions parameters)\nmodels, the architecture learned by BNAS obtains state-of-the-art performance\n(3.58% and 3.24% test error) on CIFAR-10, 3) the learned architecture achieves\n25.3% top-1 error on ImageNet just using 3.9 millions parameters.\n",
+      "bm25_score": 20.958900811092242,
+      "rank": 80,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_116623",
+      "title": "A Comprehensive Survey on Model Quantization for Deep Neural Networks",
+      "abstract": "Recent advances in machine learning by deep neural networks are significant.\nBut using these networks has been accompanied by a huge number of parameters\nfor storage and computations that leads to an increase in the hardware cost and\nposing challenges. Therefore, compression approaches have been proposed to\ndesign efficient accelerators. One important approach for deep neural network\ncompression is quantization that full-precision values are stored in low\nbit-width. In this way, in addition to memory saving, the operations will be\nreplaced by simple ones with low cost. Many methods are suggested for DNNs\nQuantization in recent years, because of flexibility and influence in designing\nefficient hardware. Therefore, an integrated report is essential for better\nunderstanding, analysis, and comparison. In this paper, we provide a\ncomprehensive survey. We describe the quantization concepts and categorize the\nmethods from different perspectives. We discuss using the scale factor to match\nthe quantization levels with the distribution of the full-precision values and\ndescribe the clustering-based methods. For the first time, we review the\ntraining of a quantized deep neural network and using Straight-Through\nEstimator comprehensively. Also, we describe the simplicity of operations in\nquantized deep convolutional neural networks and explain the sensitivity of the\ndifferent layers in quantization. Finally, we discuss the evaluation of the\nquantization methods and compare the accuracy of previous methods with various\nbit-width for weights and activations on CIFAR-10 and the large-scale dataset,\nImageNet.",
+      "similarity": 0.03240287628925362,
+      "distance": 29.86145782470703,
+      "rank": 81,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_27316",
+      "title": "Towards a Theoretical Understanding of Hashing-Based Neural Nets",
+      "abstract": "  Parameter reduction has been an important topic in deep learning due to the\never-increasing size of deep neural network models and the need to train and\nrun them on resource limited machines. Despite many efforts in this area, there\nwere no rigorous theoretical guarantees on why existing neural net compression\nmethods should work. In this paper, we provide provable guarantees on some\nhashing-based parameter reduction methods in neural nets. First, we introduce a\nneural net compression scheme based on random linear sketching (which is\nusually implemented efficiently via hashing), and show that the sketched\n(smaller) network is able to approximate the original network on all input data\ncoming from any smooth and well-conditioned low-dimensional manifold. The\nsketched network can also be trained directly via back-propagation. Next, we\nstudy the previously proposed HashedNets architecture and show that the\noptimization landscape of one-hidden-layer HashedNets has a local strong\nconvexity property similar to a normal fully connected neural network. We\ncomplement our theoretical results with empirical verifications.\n",
+      "bm25_score": 20.918464518385406,
+      "rank": 82,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_108952",
+      "title": "A Comprehensive Survey on Model Quantization for Deep Neural Networks",
+      "abstract": "  Recent advances in machine learning by deep neural networks are significant.\nBut using these networks has been accompanied by a huge number of parameters\nfor storage and computations that leads to an increase in the hardware cost and\nposing challenges. Therefore, compression approaches have been proposed to\ndesign efficient accelerators. One important approach for deep neural network\ncompression is quantization that full-precision values are stored in low\nbit-width. In this way, in addition to memory saving, the operations will be\nreplaced by simple ones with low cost. Many methods are suggested for DNNs\nQuantization in recent years, because of flexibility and influence in designing\nefficient hardware. Therefore, an integrated report is essential for better\nunderstanding, analysis, and comparison. In this paper, we provide a\ncomprehensive survey. We describe the quantization concepts and categorize the\nmethods from different perspectives. We discuss using the scale factor to match\nthe quantization levels with the distribution of the full-precision values and\ndescribe the clustering-based methods. For the first time, we review the\ntraining of a quantized deep neural network and using Straight-Through\nEstimator comprehensively. Also, we describe the simplicity of operations in\nquantized deep convolutional neural networks and explain the sensitivity of the\ndifferent layers in quantization. Finally, we discuss the evaluation of the\nquantization methods and compare the accuracy of previous methods with various\nbit-width for weights and activations on CIFAR-10 and the large-scale dataset,\nImageNet.\n",
+      "similarity": 0.03240287628925362,
+      "distance": 29.86145782470703,
+      "rank": 83,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_36918",
+      "title": "Reinforcement Learning with Chromatic Networks for Compact Architecture\n  Search",
+      "abstract": "  We present a neural architecture search algorithm to construct compact\nreinforcement learning (RL) policies, by combining ENAS and ES in a highly\nscalable and intuitive way. By defining the combinatorial search space of NAS\nto be the set of different edge-partitionings (colorings) into same-weight\nclasses, we represent compact architectures via efficient learned\nedge-partitionings. For several RL tasks, we manage to learn colorings\ntranslating to effective policies parameterized by as few as $17$ weight\nparameters, providing >90% compression over vanilla policies and 6x compression\nover state-of-the-art compact policies based on Toeplitz matrices, while still\nmaintaining good reward. We believe that our work is one of the first attempts\nto propose a rigorous approach to training structured neural network\narchitectures for RL problems that are of interest especially in mobile\nrobotics with limited storage and computational resources.\n",
+      "bm25_score": 20.9057428073178,
+      "rank": 84,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_29053",
+      "title": "Effective Network Compression Using Simulation-Guided Iterative Pruning",
+      "abstract": "  Existing high-performance deep learning models require very intensive\ncomputing. For this reason, it is difficult to embed a deep learning model into\na system with limited resources. In this paper, we propose the novel idea of\nthe network compression as a method to solve this limitation. The principle of\nthis idea is to make iterative pruning more effective and sophisticated by\nsimulating the reduced network. A simple experiment was conducted to evaluate\nthe method; the results showed that the proposed method achieved higher\nperformance than existing methods at the same pruning level.\n",
+      "similarity": 0.032319223344444876,
+      "distance": 29.94133758544922,
+      "rank": 85,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_67273",
+      "title": "Unfolding Neural Networks for Compressive Multichannel Blind\n  Deconvolution",
+      "abstract": "  We propose a learned-structured unfolding neural network for the problem of\ncompressive sparse multichannel blind-deconvolution. In this problem, each\nchannel's measurements are given as convolution of a common source signal and\nsparse filter. Unlike prior works where the compression is achieved either\nthrough random projections or by applying a fixed structured compression\nmatrix, this paper proposes to learn the compression matrix from data. Given\nthe full measurements, the proposed network is trained in an unsupervised\nfashion to learn the source and estimate sparse filters. Then, given the\nestimated source, we learn a structured compression operator while optimizing\nfor signal reconstruction and sparse filter recovery. The efficient structure\nof the compression allows its practical hardware implementation. The proposed\nneural network is an autoencoder constructed based on an unfolding approach:\nupon training, the encoder maps the compressed measurements into an estimate of\nsparse filters using the compression operator and the source, and the linear\nconvolutional decoder reconstructs the full measurements. We demonstrate that\nour method is superior to classical structured compressive sparse multichannel\nblind-deconvolution methods in terms of accuracy and speed of sparse filter\nrecovery.\n",
+      "similarity": 0.032306228898105624,
+      "distance": 29.95378303527832,
+      "rank": 86,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_67880",
+      "title": "Neural Architecture Search of SPD Manifold Networks",
+      "abstract": "  In this paper, we propose a new neural architecture search (NAS) problem of\nSymmetric Positive Definite (SPD) manifold networks, aiming to automate the\ndesign of SPD neural architectures. To address this problem, we first introduce\na geometrically rich and diverse SPD neural architecture search space for an\nefficient SPD cell design. Further, we model our new NAS problem with a\none-shot training process of a single supernet. Based on the supernet modeling,\nwe exploit a differentiable NAS algorithm on our relaxed continuous search\nspace for SPD neural architecture search. Statistical evaluation of our method\non drone, action, and emotion recognition tasks mostly provides better results\nthan the state-of-the-art SPD networks and traditional NAS algorithms.\nEmpirical results show that our algorithm excels in discovering better\nperforming SPD network design and provides models that are more than three\ntimes lighter than searched by the state-of-the-art NAS algorithms.\n",
+      "bm25_score": 20.821443352284266,
+      "rank": 87,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_82182",
+      "title": "Gradient Descent in Materio",
+      "abstract": "  Deep learning, a multi-layered neural network approach inspired by the brain,\nhas revolutionized machine learning. One of its key enablers has been\nbackpropagation, an algorithm that computes the gradient of a loss function\nwith respect to the weights in the neural network model, in combination with\nits use in gradient descent. However, the implementation of deep learning in\ndigital computers is intrinsically wasteful, with energy consumption becoming\nprohibitively high for many applications. This has stimulated the development\nof specialized hardware, ranging from neuromorphic CMOS integrated circuits and\nintegrated photonic tensor cores to unconventional, material-based computing\nsystems. The learning process in these material systems, taking place, e.g., by\nartificial evolution or surrogate neural network modelling, is still a\ncomplicated and time-consuming process. Here, we demonstrate an efficient and\naccurate homodyne gradient extraction method for performing gradient descent on\nthe loss function directly in the material system. We demonstrate the method in\nour recently developed dopant network processing units, where we readily\nrealize all Boolean gates. This shows that gradient descent can in principle be\nfully implemented in materio using simple electronics, opening up the way to\nautonomously learning material systems.\n",
+      "similarity": 0.03229525200882852,
+      "distance": 29.964303970336914,
+      "rank": 88,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_51985",
+      "title": "NPENAS: Neural Predictor Guided Evolution for Neural Architecture Search",
+      "abstract": "  Neural architecture search (NAS) is a promising method for automatically\ndesign neural architectures. NAS adopts a search strategy to explore the\npredefined search space to find outstanding performance architecture with the\nminimum searching costs. Bayesian optimization and evolutionary algorithms are\ntwo commonly used search strategies, but they suffer from computationally\nexpensive, challenge to implement or inefficient exploration ability. In this\npaper, we propose a neural predictor guided evolutionary algorithm to enhance\nthe exploration ability of EA for NAS (NPENAS) and design two kinds of neural\npredictors. The first predictor is defined from Bayesian optimization and we\npropose a graph-based uncertainty estimation network as a surrogate model that\nis easy to implement and computationally efficient. The second predictor is a\ngraph-based neural network that directly outputs the performance prediction of\nthe input neural architecture. The NPENAS using the two neural predictors are\ndenoted as NPENAS-BO and NPENAS-NP respectively. In addition, we introduce a\nnew random architecture sampling method to overcome the drawbacks of the\nexisting sampling method. Extensive experiments demonstrate the superiority of\nNPENAS. Quantitative results on three NAS search spaces indicate that both\nNPENAS-BO and NPENAS-NP outperform most existing NAS algorithms, with NPENAS-BO\nachieving state-of-the-art performance on NASBench-201 and NPENAS-NP on\nNASBench-101 and DARTS, respectively.\n",
+      "bm25_score": 20.720713085348812,
+      "rank": 89,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_38095",
+      "title": "Enhanced Seismic Imaging with Predictive Neural Networks for Geophysics",
+      "abstract": "  We propose a predictive neural network architecture that can be utilized to\nupdate reference velocity models as inputs to the full waveform inversion. Deep\nlearning models are explored to augment velocity model building workflows\nduring processing the 3D seismic volume in salt-prone environments.\nSpecifically, a neural network architecture, with 3D convolutional,\nde-convolutional layers, and 3D max-pooling, is designed to take standard\namplitude 3D seismic volumes as an input. Enhanced data augmentations through\ngenerative adversarial networks and a weighted loss function enable the network\nto train with few sparsely annotated slices. Batch normalization is also\napplied for faster convergence. A 3D probability cube for salt bodies and\ninclusions is generated through ensembles of predictions from multiple models\nin order to reduce variance. Velocity models inferred from the proposed\nnetworks provide opportunities for FWI forward models to converge faster with\nan initial condition closer to the true model. In addition, in each iteration\nstep, the probability cubes of salt bodies and inclusions inferred from the\nproposed networks can be used as a regularization term within the FWI forward\nmodelling, which may result in an improved velocity model estimation while the\noutput of seismic migration can be utilized as an input of the 3D neural\nnetwork for subsequent iterations.\n",
+      "similarity": 0.032201022508741246,
+      "distance": 30.054914474487305,
+      "rank": 90,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_53286",
+      "title": "Towards Non-I.I.D. and Invisible Data with FedNAS: Federated Deep\n  Learning via Neural Architecture Search",
+      "abstract": "  Federated Learning (FL) has been proved to be an effective learning framework\nwhen data cannot be centralized due to privacy, communication costs, and\nregulatory restrictions. When training deep learning models under an FL\nsetting, people employ the predefined model architecture discovered in the\ncentralized environment. However, this predefined architecture may not be the\noptimal choice because it may not fit data with non-identical and independent\ndistribution (non-IID). Thus, we advocate automating federated learning\n(AutoFL) to improve model accuracy and reduce the manual design effort. We\nspecifically study AutoFL via Neural Architecture Search (NAS), which can\nautomate the design process. We propose a Federated NAS (FedNAS) algorithm to\nhelp scattered workers collaboratively searching for a better architecture with\nhigher accuracy. We also build a system based on FedNAS. Our experiments on\nnon-IID dataset show that the architecture searched by FedNAS can outperform\nthe manually predefined architecture.\n",
+      "bm25_score": 20.703959718013508,
+      "rank": 91,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_21651",
+      "title": "Adaptive Learning Method of Recurrent Temporal Deep Belief Network to\n  Analyze Time Series Data",
+      "abstract": "  Deep Learning has the hierarchical network architecture to represent the\ncomplicated features of input patterns. Such architecture is well known to\nrepresent higher learning capability compared with some conventional models if\nthe best set of parameters in the optimal network structure is found. We have\nbeen developing the adaptive learning method that can discover the optimal\nnetwork structure in Deep Belief Network (DBN). The learning method can\nconstruct the network structure with the optimal number of hidden neurons in\neach Restricted Boltzmann Machine and with the optimal number of layers in the\nDBN during learning phase. The network structure of the learning method can be\nself-organized according to given input patterns of big data set. In this\npaper, we embed the adaptive learning method into the recurrent temporal RBM\nand the self-generated layer into DBN. In order to verify the effectiveness of\nour proposed method, the experimental results are higher classification\ncapability than the conventional methods in this paper.\n",
+      "similarity": 0.0321243662369411,
+      "distance": 30.129018783569336,
+      "rank": 92,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_56607",
+      "title": "Efficient Architecture Search for Continual Learning",
+      "abstract": "  Continual learning with neural networks is an important learning framework in\nAI that aims to learn a sequence of tasks well. However, it is often confronted\nwith three challenges: (1) overcome the catastrophic forgetting problem, (2)\nadapt the current network to new tasks, and meanwhile (3) control its model\ncomplexity. To reach these goals, we propose a novel approach named as\nContinual Learning with Efficient Architecture Search, or CLEAS in short. CLEAS\nworks closely with neural architecture search (NAS) which leverages\nreinforcement learning techniques to search for the best neural architecture\nthat fits a new task. In particular, we design a neuron-level NAS controller\nthat decides which old neurons from previous tasks should be reused (knowledge\ntransfer), and which new neurons should be added (to learn new knowledge). Such\na fine-grained controller allows one to find a very concise architecture that\ncan fit each new task well. Meanwhile, since we do not alter the weights of the\nreused neurons, we perfectly memorize the knowledge learned from previous\ntasks. We evaluate CLEAS on numerous sequential classification tasks, and the\nresults demonstrate that CLEAS outperforms other state-of-the-art alternative\nmethods, achieving higher classification accuracy while using simpler neural\narchitectures.\n",
+      "bm25_score": 20.649404523506995,
+      "rank": 93,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_100835",
+      "title": "COIN++: Neural Compression Across Modalities",
+      "abstract": "  Neural compression algorithms are typically based on autoencoders that\nrequire specialized encoder and decoder architectures for different data\nmodalities. In this paper, we propose COIN++, a neural compression framework\nthat seamlessly handles a wide range of data modalities. Our approach is based\non converting data to implicit neural representations, i.e. neural functions\nthat map coordinates (such as pixel locations) to features (such as RGB\nvalues). Then, instead of storing the weights of the implicit neural\nrepresentation directly, we store modulations applied to a meta-learned base\nnetwork as a compressed code for the data. We further quantize and entropy code\nthese modulations, leading to large compression gains while reducing encoding\ntime by two orders of magnitude compared to baselines. We empirically\ndemonstrate the effectiveness of our method by compressing various data\nmodalities, from images and audio to medical and climate data.\n",
+      "similarity": 0.03211551313409376,
+      "distance": 30.13759994506836,
+      "rank": 94,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_49161",
+      "title": "Federated Neural Architecture Search",
+      "abstract": "  To preserve user privacy while enabling mobile intelligence, techniques have\nbeen proposed to train deep neural networks on decentralized data. However,\ntraining over decentralized data makes the design of neural architecture quite\ndifficult as it already was. Such difficulty is further amplified when\ndesigning and deploying different neural architectures for heterogeneous mobile\nplatforms. In this work, we propose an automatic neural architecture search\ninto the decentralized training, as a new DNN training paradigm called\nFederated Neural Architecture Search, namely federated NAS. To deal with the\nprimary challenge of limited on-client computational and communication\nresources, we present FedNAS, a highly optimized framework for efficient\nfederated NAS. FedNAS fully exploits the key opportunity of insufficient model\ncandidate re-training during the architecture search process, and incorporates\nthree key optimizations: parallel candidates training on partial clients, early\ndropping candidates with inferior performance, and dynamic round numbers.\nTested on large-scale datasets and typical CNN architectures, FedNAS achieves\ncomparable model accuracy as state-of-the-art NAS algorithm that trains models\nwith centralized data, and also reduces the client cost by up to two orders of\nmagnitude compared to a straightforward design of federated NAS.\n",
+      "bm25_score": 20.6101951616859,
+      "rank": 95,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_37488",
+      "title": "Memory- and Communication-Aware Model Compression for Distributed Deep\n  Learning Inference on IoT",
+      "abstract": "  Model compression has emerged as an important area of research for deploying\ndeep learning models on Internet-of-Things (IoT). However, for extremely\nmemory-constrained scenarios, even the compressed models cannot fit within the\nmemory of a single device and, as a result, must be distributed across multiple\ndevices. This leads to a distributed inference paradigm in which memory and\ncommunication costs represent a major bottleneck. Yet, existing model\ncompression techniques are not communication-aware. Therefore, we propose\nNetwork of Neural Networks (NoNN), a new distributed IoT learning paradigm that\ncompresses a large pretrained 'teacher' deep network into several disjoint and\nhighly-compressed 'student' modules, without loss of accuracy. Moreover, we\npropose a network science-based knowledge partitioning algorithm for the\nteacher model, and then train individual students on the resulting disjoint\npartitions. Extensive experimentation on five image classification datasets,\nfor user-defined memory/performance budgets, show that NoNN achieves higher\naccuracy than several baselines and similar accuracy as the teacher model,\nwhile using minimal communication among students. Finally, as a case study, we\ndeploy the proposed model for CIFAR-10 dataset on edge devices and demonstrate\nsignificant improvements in memory footprint (up to 24x), performance (up to\n12x), and energy per node (up to 14x) compared to the large teacher model. We\nfurther show that for distributed inference on multiple edge devices, our\nproposed NoNN model results in up to 33x reduction in total latency w.r.t. a\nstate-of-the-art model compression baseline.\n",
+      "similarity": 0.03210830870956124,
+      "distance": 30.14458656311035,
+      "rank": 96,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_87728",
+      "title": "AutoTinyBERT: Automatic Hyper-parameter Optimization for Efficient\n  Pre-trained Language Models",
+      "abstract": "  Pre-trained language models (PLMs) have achieved great success in natural\nlanguage processing. Most of PLMs follow the default setting of architecture\nhyper-parameters (e.g., the hidden dimension is a quarter of the intermediate\ndimension in feed-forward sub-networks) in BERT (Devlin et al., 2019). Few\nstudies have been conducted to explore the design of architecture\nhyper-parameters in BERT, especially for the more efficient PLMs with tiny\nsizes, which are essential for practical deployment on resource-constrained\ndevices. In this paper, we adopt the one-shot Neural Architecture Search (NAS)\nto automatically search architecture hyper-parameters. Specifically, we\ncarefully design the techniques of one-shot learning and the search space to\nprovide an adaptive and efficient development way of tiny PLMs for various\nlatency constraints. We name our method AutoTinyBERT and evaluate its\neffectiveness on the GLUE and SQuAD benchmarks. The extensive experiments show\nthat our method outperforms both the SOTA search-based baseline (NAS-BERT) and\nthe SOTA distillation-based methods (such as DistilBERT, TinyBERT, MiniLM and\nMobileBERT). In addition, based on the obtained architectures, we propose a\nmore efficient development method that is even faster than the development of a\nsingle PLM.\n",
+      "bm25_score": 20.591378081564223,
+      "rank": 97,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_93985",
+      "title": "Parameter Prediction for Unseen Deep Architectures",
+      "abstract": "  Deep learning has been successful in automating the design of features in\nmachine learning pipelines. However, the algorithms optimizing neural network\nparameters remain largely hand-designed and computationally inefficient. We\nstudy if we can use deep learning to directly predict these parameters by\nexploiting the past knowledge of training other networks. We introduce a\nlarge-scale dataset of diverse computational graphs of neural architectures -\nDeepNets-1M - and use it to explore parameter prediction on CIFAR-10 and\nImageNet. By leveraging advances in graph neural networks, we propose a\nhypernetwork that can predict performant parameters in a single forward pass\ntaking a fraction of a second, even on a CPU. The proposed model achieves\nsurprisingly good performance on unseen and diverse networks. For example, it\nis able to predict all 24 million parameters of a ResNet-50 achieving a 60%\naccuracy on CIFAR-10. On ImageNet, top-5 accuracy of some of our networks\napproaches 50%. Our task along with the model and results can potentially lead\nto a new, more computationally efficient paradigm of training networks. Our\nmodel also learns a strong representation of neural architectures enabling\ntheir analysis.\n",
+      "similarity": 0.032059657888776426,
+      "distance": 30.191848754882812,
+      "rank": 98,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_20850",
+      "title": "Scalable Neural Network Compression and Pruning Using Hard Clustering\n  and L1 Regularization",
+      "abstract": "  We propose a simple and easy to implement neural network compression\nalgorithm that achieves results competitive with more complicated\nstate-of-the-art methods. The key idea is to modify the original optimization\nproblem by adding K independent Gaussian priors (corresponding to the k-means\nobjective) over the network parameters to achieve parameter quantization, as\nwell as an L1 penalty to achieve pruning. Unlike many existing\nquantization-based methods, our method uses hard clustering assignments of\nnetwork parameters, which adds minimal change or overhead to standard network\ntraining. We also demonstrate experimentally that tying neural network\nparameters provides less gain in generalization performance than changing\nnetwork architecture and connectivity patterns entirely.\n",
+      "bm25_score": 20.57500794350965,
+      "rank": 99,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_21543",
+      "title": "Auto Deep Compression by Reinforcement Learning Based Actor-Critic\n  Structure",
+      "abstract": "  Model-based compression is an effective, facilitating, and expanded model of\nneural network models with limited computing and low power. However,\nconventional models of compression techniques utilize crafted features [2,3,12]\nand explore specialized areas for exploration and design of large spaces in\nterms of size, speed, and accuracy, which usually have returns Less and time is\nup. This paper will effectively analyze deep auto compression (ADC) and\nreinforcement learning strength in an effective sample and space design, and\nimprove the compression quality of the model. The results of compression of the\nadvanced model are obtained without any human effort and in a completely\nautomated way. With a 4- fold reduction in FLOP, the accuracy of 2.8% is higher\nthan the manual compression model for VGG-16 in ImageNet.\n",
+      "similarity": 0.032037297327222866,
+      "distance": 30.213619232177734,
+      "rank": 100,
+      "hybrid_score": 0.008771929824561403
+    }
+  ]
+}

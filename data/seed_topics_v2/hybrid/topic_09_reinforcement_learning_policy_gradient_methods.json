@@ -1,0 +1,864 @@
+{
+  "topic": "reinforcement learning policy gradient methods",
+  "method": "hybrid",
+  "papers": [
+    {
+      "id": "arxiv_15834",
+      "title": "Action-depedent Control Variates for Policy Optimization via Stein's\n  Identity",
+      "abstract": "  Policy gradient methods have achieved remarkable successes in solving\nchallenging reinforcement learning problems. However, it still often suffers\nfrom the large variance issue on policy gradient estimation, which leads to\npoor sample efficiency during training. In this work, we propose a control\nvariate method to effectively reduce variance for policy gradient methods.\nMotivated by the Stein's identity, our method extends the previous control\nvariate methods used in REINFORCE and advantage actor-critic by introducing\nmore general action-dependent baseline functions. Empirical studies show that\nour method significantly improves the sample efficiency of the state-of-the-art\npolicy gradient approaches.\n",
+      "similarity": 0.04099903556612847,
+      "distance": 23.390817642211914,
+      "rank": 1,
+      "hybrid_score": 0.028370221327967807
+    },
+    {
+      "id": "arxiv_13065",
+      "title": "Equivalence Between Policy Gradients and Soft Q-Learning",
+      "abstract": "  Two of the leading approaches for model-free reinforcement learning are\npolicy gradient methods and $Q$-learning methods. $Q$-learning methods can be\neffective and sample-efficient when they work, however, it is not\nwell-understood why they work, since empirically, the $Q$-values they estimate\nare very inaccurate. A partial explanation may be that $Q$-learning methods are\nsecretly implementing policy gradient updates: we show that there is a precise\nequivalence between $Q$-learning and policy gradient methods in the setting of\nentropy-regularized reinforcement learning, that \"soft\" (entropy-regularized)\n$Q$-learning is exactly equivalent to a policy gradient method. We also point\nout a connection between $Q$-learning methods and natural policy gradient\nmethods. Experimentally, we explore the entropy-regularized versions of\n$Q$-learning and policy gradients, and we find them to perform as well as (or\nslightly better than) the standard variants on the Atari benchmark. We also\nshow that the equivalence holds in practical settings by constructing a\n$Q$-learning method that closely matches the learning dynamics of A3C without\nusing a target network or $\\epsilon$-greedy exploration schedule.\n",
+      "similarity": 0.039979106378273684,
+      "distance": 24.013065338134766,
+      "rank": 2,
+      "hybrid_score": 0.028177225029148854
+    },
+    {
+      "id": "arxiv_80503",
+      "title": "Semi-On-Policy Training for Sample Efficient Multi-Agent Policy\n  Gradients",
+      "abstract": "  Policy gradient methods are an attractive approach to multi-agent\nreinforcement learning problems due to their convergence properties and\nrobustness in partially observable scenarios. However, there is a significant\nperformance gap between state-of-the-art policy gradient and value-based\nmethods on the popular StarCraft Multi-Agent Challenge (SMAC) benchmark. In\nthis paper, we introduce semi-on-policy (SOP) training as an effective and\ncomputationally efficient way to address the sample inefficiency of on-policy\npolicy gradient methods. We enhance two state-of-the-art policy gradient\nalgorithms with SOP training, demonstrating significant performance\nimprovements. Furthermore, we show that our methods perform as well or better\nthan state-of-the-art value-based methods on a variety of SMAC tasks.\n",
+      "similarity": 0.03997498208785502,
+      "distance": 24.01564598083496,
+      "rank": 3,
+      "hybrid_score": 0.026830135039090264
+    },
+    {
+      "id": "arxiv_100228",
+      "title": "Bag of Tricks for Natural Policy Gradient Reinforcement Learning",
+      "abstract": "  Natural policy gradient methods are popular reinforcement learning methods\nthat improve the stability of policy gradient methods by preconditioning the\ngradient with the inverse of the Fisher-information matrix. However, leveraging\nnatural policy gradient methods in an optimal manner can be very challenging as\nmany implementation details must be set to achieve optimal performance. To the\nbest of the authors' knowledge, there has not been a study that has\ninvestigated strategies for setting these details for natural policy gradient\nmethods to achieve high performance in a comprehensive and systematic manner.\nTo address this, we have implemented and compared strategies that impact\nperformance in natural policy gradient reinforcement learning across five\ndifferent second-order approximations. These include varying batch sizes and\noptimizing the critic network using the natural gradient. Furthermore, insights\nabout the fundamental trade-offs when optimizing for performance (stability,\nsample efficiency, and computation time) were generated. Experimental results\nindicate that the proposed collection of strategies for performance\noptimization can improve results by 86% to 181% across the MuJuCo control\nbenchmark, with TENGraD exhibiting the best approximation performance amongst\nthe tested approximations. Code in this study is available at\nhttps://github.com/gebob19/natural-policy-gradient-reinforcement-learning.\n",
+      "similarity": 0.03867414644581402,
+      "distance": 24.857067108154297,
+      "rank": 4,
+      "hybrid_score": 0.02629443272196072
+    },
+    {
+      "id": "arxiv_15567",
+      "title": "Stochastic Variance Reduction for Policy Gradient Estimation",
+      "abstract": "  Recent advances in policy gradient methods and deep learning have\ndemonstrated their applicability for complex reinforcement learning problems.\nHowever, the variance of the performance gradient estimates obtained from the\nsimulation is often excessive, leading to poor sample efficiency. In this\npaper, we apply the stochastic variance reduced gradient descent (SVRG) to\nmodel-free policy gradient to significantly improve the sample-efficiency. The\nSVRG estimation is incorporated into a trust-region Newton conjugate gradient\nframework for the policy optimization. On several Mujoco tasks, our method\nachieves significantly better performance compared to the state-of-the-art\nmodel-free policy gradient methods in robotic continuous control such as trust\nregion policy optimization (TRPO)\n",
+      "similarity": 0.03860437889559349,
+      "distance": 24.903797149658203,
+      "rank": 5,
+      "hybrid_score": 0.02558175373709354
+    },
+    {
+      "id": "arxiv_13706",
+      "title": "Interpolated Policy Gradient: Merging On-Policy and Off-Policy Gradient\n  Estimation for Deep Reinforcement Learning",
+      "abstract": "  Off-policy model-free deep reinforcement learning methods using previously\ncollected data can improve sample efficiency over on-policy policy gradient\ntechniques. On the other hand, on-policy algorithms are often more stable and\neasier to use. This paper examines, both theoretically and empirically,\napproaches to merging on- and off-policy updates for deep reinforcement\nlearning. Theoretical results show that off-policy updates with a value\nfunction estimator can be interpolated with on-policy policy gradient updates\nwhilst still satisfying performance bounds. Our analysis uses control variate\nmethods to produce a family of policy gradient algorithms, with several\nrecently proposed algorithms being special cases of this family. We then\nprovide an empirical comparison of these techniques with the remaining\nalgorithmic details fixed, and show how different mixing of off-policy gradient\nestimates with on-policy samples contribute to improvements in empirical\nperformance. The final algorithm provides a generalization and unification of\nexisting deep policy gradient techniques, has theoretical guarantees on the\nbias introduced by off-policy updates, and improves on the state-of-the-art\nmodel-free deep RL methods on a number of OpenAI Gym continuous control\nbenchmarks.\n",
+      "similarity": 0.038058420104597354,
+      "distance": 25.275394439697266,
+      "rank": 6,
+      "hybrid_score": 0.024396929824561403
+    },
+    {
+      "id": "arxiv_32838",
+      "title": "Trajectory-Based Off-Policy Deep Reinforcement Learning",
+      "abstract": "  Policy gradient methods are powerful reinforcement learning algorithms and\nhave been demonstrated to solve many complex tasks. However, these methods are\nalso data-inefficient, afflicted with high variance gradient estimates, and\nfrequently get stuck in local optima. This work addresses these weaknesses by\ncombining recent improvements in the reuse of off-policy data and exploration\nin parameter space with deterministic behavioral policies. The resulting\nobjective is amenable to standard neural network optimization strategies like\nstochastic gradient descent or stochastic gradient Hamiltonian Monte Carlo.\nIncorporation of previous rollouts via importance sampling greatly improves\ndata-efficiency, whilst stochastic optimization schemes facilitate the escape\nfrom local optima. We evaluate the proposed approach on a series of continuous\ncontrol benchmark tasks. The results show that the proposed algorithm is able\nto successfully and reliably learn solutions using fewer system interactions\nthan standard policy gradient methods.\n",
+      "similarity": 0.04025673682310334,
+      "distance": 23.84056282043457,
+      "rank": 7,
+      "hybrid_score": 0.02428613482484545
+    },
+    {
+      "id": "arxiv_43992",
+      "title": "Improved Exploration through Latent Trajectory Optimization in Deep\n  Deterministic Policy Gradient",
+      "abstract": "  Model-free reinforcement learning algorithms such as Deep Deterministic\nPolicy Gradient (DDPG) often require additional exploration strategies,\nespecially if the actor is of deterministic nature. This work evaluates the use\nof model-based trajectory optimization methods used for exploration in Deep\nDeterministic Policy Gradient when trained on a latent image embedding. In\naddition, an extension of DDPG is derived using a value function as critic,\nmaking use of a learned deep dynamics model to compute the policy gradient.\nThis approach leads to a symbiotic relationship between the deep reinforcement\nlearning algorithm and the latent trajectory optimizer. The trajectory\noptimizer benefits from the critic learned by the RL algorithm and the latter\nfrom the enhanced exploration generated by the planner. The developed methods\nare evaluated on two continuous control tasks, one in simulation and one in the\nreal world. In particular, a Baxter robot is trained to perform an insertion\ntask, while only receiving sparse rewards and images as observations from the\nenvironment.\n",
+      "similarity": 0.04029364696131837,
+      "distance": 23.817808151245117,
+      "rank": 8,
+      "hybrid_score": 0.023809523809523808
+    },
+    {
+      "id": "arxiv_116572",
+      "title": "Policy Gradient Method For Robust Reinforcement Learning",
+      "abstract": "This paper develops the first policy gradient method with global optimality\nguarantee and complexity analysis for robust reinforcement learning under model\nmismatch. Robust reinforcement learning is to learn a policy robust to model\nmismatch between simulator and real environment. We first develop the robust\npolicy (sub-)gradient, which is applicable for any differentiable parametric\npolicy class. We show that the proposed robust policy gradient method converges\nto the global optimum asymptotically under direct policy parameterization. We\nfurther develop a smoothed robust policy gradient method and show that to\nachieve an $\\epsilon$-global optimum, the complexity is $\\mathcal\nO(\\epsilon^{-3})$. We then extend our methodology to the general model-free\nsetting and design the robust actor-critic method with differentiable\nparametric policy class and value function. We further characterize its\nasymptotic convergence and sample complexity under the tabular setting.\nFinally, we provide simulation results to demonstrate the robustness of our\nmethods.",
+      "similarity": 0.03885231934684518,
+      "distance": 24.738489151000977,
+      "rank": 9,
+      "hybrid_score": 0.022464859437751006
+    },
+    {
+      "id": "arxiv_108857",
+      "title": "Policy Gradient Method For Robust Reinforcement Learning",
+      "abstract": "  This paper develops the first policy gradient method with global optimality\nguarantee and complexity analysis for robust reinforcement learning under model\nmismatch. Robust reinforcement learning is to learn a policy robust to model\nmismatch between simulator and real environment. We first develop the robust\npolicy (sub-)gradient, which is applicable for any differentiable parametric\npolicy class. We show that the proposed robust policy gradient method converges\nto the global optimum asymptotically under direct policy parameterization. We\nfurther develop a smoothed robust policy gradient method and show that to\nachieve an $\\epsilon$-global optimum, the complexity is $\\mathcal\nO(\\epsilon^{-3})$. We then extend our methodology to the general model-free\nsetting and design the robust actor-critic method with differentiable\nparametric policy class and value function. We further characterize its\nasymptotic convergence and sample complexity under the tabular setting.\nFinally, we provide simulation results to demonstrate the robustness of our\nmethods.\n",
+      "similarity": 0.03885231934684518,
+      "distance": 24.738489151000977,
+      "rank": 10,
+      "hybrid_score": 0.022214040255277366
+    },
+    {
+      "id": "arxiv_15321",
+      "title": "Cold-Start Reinforcement Learning with Softmax Policy Gradient",
+      "abstract": "  Policy-gradient approaches to reinforcement learning have two common and\nundesirable overhead procedures, namely warm-start training and sample variance\nreduction. In this paper, we describe a reinforcement learning method based on\na softmax value function that requires neither of these procedures. Our method\ncombines the advantages of policy-gradient methods with the efficiency and\nsimplicity of maximum-likelihood approaches. We apply this new cold-start\nreinforcement learning method in training sequence generation models for\nstructured output prediction problems. Empirical evidence validates this method\non automatic summarization and image captioning tasks.\n",
+      "similarity": 0.04356110143064479,
+      "distance": 21.956260681152344,
+      "rank": 11,
+      "hybrid_score": 0.0221609477124183
+    },
+    {
+      "id": "arxiv_67262",
+      "title": "Sample Efficient Reinforcement Learning with REINFORCE",
+      "abstract": "  Policy gradient methods are among the most effective methods for large-scale\nreinforcement learning, and their empirical success has prompted several works\nthat develop the foundation of their global convergence theory. However, prior\nworks have either required exact gradients or state-action visitation measure\nbased mini-batch stochastic gradients with a diverging batch size, which limit\ntheir applicability in practical scenarios. In this paper, we consider\nclassical policy gradient methods that compute an approximate gradient with a\nsingle trajectory or a fixed size mini-batch of trajectories under soft-max\nparametrization and log-barrier regularization, along with the widely-used\nREINFORCE gradient estimation procedure. By controlling the number of \"bad\"\nepisodes and resorting to the classical doubling trick, we establish an anytime\nsub-linear high probability regret bound as well as almost sure global\nconvergence of the average regret with an asymptotically sub-linear rate. These\nprovide the first set of global convergence and sample efficiency results for\nthe well-known REINFORCE algorithm and contribute to a better understanding of\nits performance in practice.\n",
+      "similarity": 0.040609181091659875,
+      "distance": 23.62497329711914,
+      "rank": 12,
+      "hybrid_score": 0.02176314626601856
+    },
+    {
+      "id": "arxiv_14709",
+      "title": "Reproducibility of Benchmarked Deep Reinforcement Learning Tasks for\n  Continuous Control",
+      "abstract": "  Policy gradient methods in reinforcement learning have become increasingly\nprevalent for state-of-the-art performance in continuous control tasks. Novel\nmethods typically benchmark against a few key algorithms such as deep\ndeterministic policy gradients and trust region policy optimization. As such,\nit is important to present and use consistent baselines experiments. However,\nthis can be difficult due to general variance in the algorithms,\nhyper-parameter tuning, and environment stochasticity. We investigate and\ndiscuss: the significance of hyper-parameters in policy gradients for\ncontinuous control, general variance in the algorithms, and reproducibility of\nreported results. We provide guidelines on reporting novel results as\ncomparisons against baseline methods such that future researchers can make\ninformed decisions when investigating novel methods.\n",
+      "similarity": 0.039331078789988386,
+      "distance": 24.425186157226562,
+      "rank": 13,
+      "hybrid_score": 0.020842379504993486
+    },
+    {
+      "id": "arxiv_56154",
+      "title": "Invariant Policy Optimization: Towards Stronger Generalization in\n  Reinforcement Learning",
+      "abstract": "  A fundamental challenge in reinforcement learning is to learn policies that\ngeneralize beyond the operating domains experienced during training. In this\npaper, we approach this challenge through the following invariance principle:\nan agent must find a representation such that there exists an action-predictor\nbuilt on top of this representation that is simultaneously optimal across all\ntraining domains. Intuitively, the resulting invariant policy enhances\ngeneralization by finding causes of successful actions. We propose a novel\nlearning algorithm, Invariant Policy Optimization (IPO), that implements this\nprinciple and learns an invariant policy during training. We compare our\napproach with standard policy gradient methods and demonstrate significant\nimprovements in generalization performance on unseen domains for linear\nquadratic regulator and grid-world problems, and an example where a robot must\nlearn to open doors with varying physical properties.\n",
+      "similarity": 0.040957520150147156,
+      "distance": 23.41554069519043,
+      "rank": 14,
+      "hybrid_score": 0.020833333333333332
+    },
+    {
+      "id": "arxiv_14415",
+      "title": "Proximal Policy Optimization Algorithms",
+      "abstract": "  We propose a new family of policy gradient methods for reinforcement\nlearning, which alternate between sampling data through interaction with the\nenvironment, and optimizing a \"surrogate\" objective function using stochastic\ngradient ascent. Whereas standard policy gradient methods perform one gradient\nupdate per data sample, we propose a novel objective function that enables\nmultiple epochs of minibatch updates. The new methods, which we call proximal\npolicy optimization (PPO), have some of the benefits of trust region policy\noptimization (TRPO), but they are much simpler to implement, more general, and\nhave better sample complexity (empirically). Our experiments test PPO on a\ncollection of benchmark tasks, including simulated robotic locomotion and Atari\ngame playing, and we show that PPO outperforms other online policy gradient\nmethods, and overall strikes a favorable balance between sample complexity,\nsimplicity, and wall-time.\n",
+      "similarity": 0.038515335375385824,
+      "distance": 24.96368408203125,
+      "rank": 15,
+      "hybrid_score": 0.02039337474120083
+    },
+    {
+      "id": "arxiv_32547",
+      "title": "Smoothing Policies and Safe Policy Gradients",
+      "abstract": "  Policy gradient algorithms are among the best candidates for the much\nanticipated application of reinforcement learning to real-world control tasks,\nsuch as the ones arising in robotics. However, the trial-and-error nature of\nthese methods introduces safety issues whenever the learning phase itself must\nbe performed on a physical system. In this paper, we address a specific safety\nformulation, where danger is encoded in the reward signal and the learning\nagent is constrained to never worsen its performance. By studying actor-only\npolicy gradient from a stochastic optimization perspective, we establish\nimprovement guarantees for a wide class of parametric policies, generalizing\nexisting results on Gaussian policies. This, together with novel upper bounds\non the variance of policy gradient estimators, allows to identify those\nmeta-parameter schedules that guarantee monotonic improvement with high\nprobability. The two key meta-parameters are the step size of the parameter\nupdates and the batch size of the gradient estimators. By a joint, adaptive\nselection of these meta-parameters, we obtain a safe policy gradient algorithm.\n",
+      "similarity": 0.03954683404997739,
+      "distance": 24.286474227905273,
+      "rank": 16,
+      "hybrid_score": 0.019910644910644912
+    },
+    {
+      "id": "arxiv_68462",
+      "title": "A Study of Policy Gradient on a Class of Exactly Solvable Models",
+      "abstract": "  Policy gradient methods are extensively used in reinforcement learning as a\nway to optimize expected return. In this paper, we explore the evolution of the\npolicy parameters, for a special class of exactly solvable POMDPs, as a\ncontinuous-state Markov chain, whose transition probabilities are determined by\nthe gradient of the distribution of the policy's value. Our approach relies\nheavily on random walk theory, specifically on affine Weyl groups. We construct\na class of novel partially observable environments with controllable\nexploration difficulty, in which the value distribution, and hence the policy\nparameter evolution, can be derived analytically. Using these environments, we\nanalyze the probabilistic convergence of policy gradient to different local\nmaxima of the value function. To our knowledge, this is the first approach\ndeveloped to analytically compute the landscape of policy gradient in POMDPs\nfor a class of such environments, leading to interesting insights into the\ndifficulty of this problem.\n",
+      "similarity": 0.03846350234087645,
+      "distance": 24.998672485351562,
+      "rank": 17,
+      "hybrid_score": 0.01819535191464726
+    },
+    {
+      "id": "arxiv_37707",
+      "title": "On the Theory of Policy Gradient Methods: Optimality, Approximation, and\n  Distribution Shift",
+      "abstract": "  Policy gradient methods are among the most effective methods in challenging\nreinforcement learning problems with large state and/or action spaces. However,\nlittle is known about even their most basic theoretical convergence properties,\nincluding: if and how fast they converge to a globally optimal solution or how\nthey cope with approximation error due to using a restricted class of\nparametric policies. This work provides provable characterizations of the\ncomputational, approximation, and sample size properties of policy gradient\nmethods in the context of discounted Markov Decision Processes (MDPs). We focus\non both: \"tabular\" policy parameterizations, where the optimal policy is\ncontained in the class and where we show global convergence to the optimal\npolicy; and parametric policy classes (considering both log-linear and neural\npolicy classes), which may not contain the optimal policy and where we provide\nagnostic learning results. One central contribution of this work is in\nproviding approximation guarantees that are average case -- which avoid\nexplicit worst-case dependencies on the size of state space -- by making a\nformal connection to supervised learning under distribution shift. This\ncharacterization shows an important interplay between estimation error,\napproximation error, and exploration (as characterized through a precisely\ndefined condition number).\n",
+      "similarity": 0.03805836485094906,
+      "distance": 25.275432586669922,
+      "rank": 18,
+      "hybrid_score": 0.017704661182922053
+    },
+    {
+      "id": "arxiv_28165",
+      "title": "Sample Complexity of Estimating the Policy Gradient for Nearly\n  Deterministic Dynamical Systems",
+      "abstract": "  Reinforcement learning is a promising approach to learning robotics\ncontrollers. It has recently been shown that algorithms based on\nfinite-difference estimates of the policy gradient are competitive with\nalgorithms based on the policy gradient theorem. We propose a theoretical\nframework for understanding this phenomenon. Our key insight is that many\ndynamical systems (especially those of interest in robotics control tasks) are\nnearly deterministic -- i.e., they can be modeled as a deterministic system\nwith a small stochastic perturbation. We show that for such systems,\nfinite-difference estimates of the policy gradient can have substantially lower\nvariance than estimates based on the policy gradient theorem. Finally, we\nempirically evaluate our insights in an experiment on the inverted pendulum.\n",
+      "similarity": 0.03879473261581784,
+      "distance": 24.776695251464844,
+      "rank": 19,
+      "hybrid_score": 0.016430124025060736
+    },
+    {
+      "id": "arxiv_112504",
+      "title": "Reinforcement Learning for Adaptive Routing",
+      "abstract": "  Reinforcement learning means learning a policy--a mapping of observations\ninto actions--based on feedback from the environment. The learning can be\nviewed as browsing a set of policies while evaluating them by trial through\ninteraction with the environment. We present an application of gradient ascent\nalgorithm for reinforcement learning to a complex domain of packet routing in\nnetwork communication and compare the performance of this algorithm to other\nrouting methods on a benchmark problem.\n",
+      "similarity": 0.050337943061807534,
+      "distance": 18.86573028564453,
+      "rank": 20,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_18915",
+      "title": "Information Maximizing Exploration with a Latent Dynamics Model",
+      "abstract": "  All reinforcement learning algorithms must handle the trade-off between\nexploration and exploitation. Many state-of-the-art deep reinforcement learning\nmethods use noise in the action selection, such as Gaussian noise in policy\ngradient methods or $\\epsilon$-greedy in Q-learning. While these methods are\nappealing due to their simplicity, they do not explore the state space in a\nmethodical manner. We present an approach that uses a model to derive reward\nbonuses as a means of intrinsic motivation to improve model-free reinforcement\nlearning. A key insight of our approach is that this dynamics model can be\nlearned in the latent feature space of a value function, representing the\ndynamics of the agent and the environment. This method is both theoretically\ngrounded and computationally advantageous, permitting the efficient use of\nBayesian information-theoretic methods in high-dimensional state spaces. We\nevaluate our method on several continuous control tasks, focusing on improving\nexploration.\n",
+      "similarity": 0.04398820287088533,
+      "distance": 21.733367919921875,
+      "rank": 21,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_60691",
+      "title": "PC-PG: Policy Cover Directed Exploration for Provable Policy Gradient\n  Learning",
+      "abstract": "  Direct policy gradient methods for reinforcement learning are a successful\napproach for a variety of reasons: they are model free, they directly optimize\nthe performance metric of interest, and they allow for richly parameterized\npolicies. Their primary drawback is that, by being local in nature, they fail\nto adequately explore the environment. In contrast, while model-based\napproaches and Q-learning directly handle exploration through the use of\noptimism, their ability to handle model misspecification and function\napproximation is far less evident. This work introduces the the Policy\nCover-Policy Gradient (PC-PG) algorithm, which provably balances the\nexploration vs. exploitation tradeoff using an ensemble of learned policies\n(the policy cover). PC-PG enjoys polynomial sample complexity and run time for\nboth tabular MDPs and, more generally, linear MDPs in an infinite dimensional\nRKHS. Furthermore, PC-PG also has strong guarantees under model\nmisspecification that go beyond the standard worst case $\\ell_{\\infty}$\nassumptions; this includes approximation guarantees for state aggregation under\nan average case error assumption, along with guarantees under a more general\nassumption where the approximation error under distribution shift is\ncontrolled. We complement the theory with empirical evaluation across a variety\nof domains in both reward-free and reward-driven settings.\n",
+      "similarity": 0.04392772630230089,
+      "distance": 21.764665603637695,
+      "rank": 22,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_50110",
+      "title": "Policy Evaluation Networks",
+      "abstract": "  Many reinforcement learning algorithms use value functions to guide the\nsearch for better policies. These methods estimate the value of a single policy\nwhile generalizing across many states. The core idea of this paper is to flip\nthis convention and estimate the value of many policies, for a single set of\nstates. This approach opens up the possibility of performing direct gradient\nascent in policy space without seeing any new data. The main challenge for this\napproach is finding a way to represent complex policies that facilitates\nlearning and generalization. To address this problem, we introduce a scalable,\ndifferentiable fingerprinting mechanism that retains essential policy\ninformation in a concise embedding. Our empirical results demonstrate that\ncombining these three elements (learned Policy Evaluation Network, policy\nfingerprints, gradient ascent) can produce policies that outperform those that\ngenerated the training data, in zero-shot manner.\n",
+      "similarity": 0.0378446109318209,
+      "distance": 25.42384147644043,
+      "rank": 23,
+      "hybrid_score": 0.015467583264193435
+    },
+    {
+      "id": "arxiv_31171",
+      "title": "Multi-Preference Actor Critic",
+      "abstract": "  Policy gradient algorithms typically combine discounted future rewards with\nan estimated value function, to compute the direction and magnitude of\nparameter updates. However, for most Reinforcement Learning tasks, humans can\nprovide additional insight to constrain the policy learning. We introduce a\ngeneral method to incorporate multiple different feedback channels into a\nsingle policy gradient loss. In our formulation, the Multi-Preference Actor\nCritic (M-PAC), these different types of feedback are implemented as\nconstraints on the policy. We use a Lagrangian relaxation to satisfy these\nconstraints using gradient descent while learning a policy that maximizes\nrewards. Experiments in Atari and Pendulum verify that constraints are being\nrespected and can accelerate the learning process.\n",
+      "similarity": 0.04347973559934037,
+      "distance": 21.99921989440918,
+      "rank": 24,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_73109",
+      "title": "Independent Policy Gradient Methods for Competitive Reinforcement\n  Learning",
+      "abstract": "  We obtain global, non-asymptotic convergence guarantees for independent\nlearning algorithms in competitive reinforcement learning settings with two\nagents (i.e., zero-sum stochastic games). We consider an episodic setting where\nin each episode, each player independently selects a policy and observes only\ntheir own actions and rewards, along with the state. We show that if both\nplayers run policy gradient methods in tandem, their policies will converge to\na min-max equilibrium of the game, as long as their learning rates follow a\ntwo-timescale rule (which is necessary). To the best of our knowledge, this\nconstitutes the first finite-sample convergence result for independent policy\ngradient methods in competitive RL; prior work has largely focused on\ncentralized, coordinated procedures for equilibrium computation.\n",
+      "bm25_score": 17.918776318120575,
+      "rank": 25,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_106",
+      "title": "Rollout Sampling Approximate Policy Iteration",
+      "abstract": "  Several researchers have recently investigated the connection between\nreinforcement learning and classification. We are motivated by proposals of\napproximate policy iteration schemes without value functions which focus on\npolicy representation using classifiers and address policy learning as a\nsupervised learning problem. This paper proposes variants of an improved policy\niteration scheme which addresses the core sampling problem in evaluating a\npolicy through simulation as a multi-armed bandit machine. The resulting\nalgorithm offers comparable performance to the previous algorithm achieved,\nhowever, with significantly less computational effort. An order of magnitude\nimprovement is demonstrated experimentally in two standard reinforcement\nlearning domains: inverted pendulum and mountain-car.\n",
+      "similarity": 0.043477089089604744,
+      "distance": 22.000619888305664,
+      "rank": 26,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_80923",
+      "title": "On the Linear convergence of Natural Policy Gradient Algorithm",
+      "abstract": "  Markov Decision Processes are classically solved using Value Iteration and\nPolicy Iteration algorithms. Recent interest in Reinforcement Learning has\nmotivated the study of methods inspired by optimization, such as gradient\nascent. Among these, a popular algorithm is the Natural Policy Gradient, which\nis a mirror descent variant for MDPs. This algorithm forms the basis of several\npopular Reinforcement Learning algorithms such as Natural actor-critic, TRPO,\nPPO, etc, and so is being studied with growing interest. It has been shown that\nNatural Policy Gradient with constant step size converges with a sublinear rate\nof O(1/k) to the global optimal. In this paper, we present improved finite time\nconvergence bounds, and show that this algorithm has geometric (also known as\nlinear) asymptotic convergence rate. We further improve this convergence result\nby introducing a variant of Natural Policy Gradient with adaptive step sizes.\nFinally, we compare different variants of policy gradient methods\nexperimentally.\n",
+      "bm25_score": 17.66863540173384,
+      "rank": 27,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_104157",
+      "title": "A Survey on Reinforcement Learning Methods in Character Animation",
+      "abstract": "  Reinforcement Learning is an area of Machine Learning focused on how agents\ncan be trained to make sequential decisions, and achieve a particular goal\nwithin an arbitrary environment. While learning, they repeatedly take actions\nbased on their observation of the environment, and receive appropriate rewards\nwhich define the objective. This experience is then used to progressively\nimprove the policy controlling the agent's behavior, typically represented by a\nneural network. This trained module can then be reused for similar problems,\nwhich makes this approach promising for the animation of autonomous, yet\nreactive characters in simulators, video games or virtual reality environments.\nThis paper surveys the modern Deep Reinforcement Learning methods and discusses\ntheir possible applications in Character Animation, from skeletal control of a\nsingle, physically-based character to navigation controllers for individual\nagents and virtual crowds. It also describes the practical side of training DRL\nsystems, comparing the different frameworks available to build such agents.\n",
+      "similarity": 0.042682895059058916,
+      "distance": 22.4285888671875,
+      "rank": 28,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_18126",
+      "title": "The Mirage of Action-Dependent Baselines in Reinforcement Learning",
+      "abstract": "  Policy gradient methods are a widely used class of model-free reinforcement\nlearning algorithms where a state-dependent baseline is used to reduce gradient\nestimator variance. Several recent papers extend the baseline to depend on both\nthe state and action and suggest that this significantly reduces variance and\nimproves sample efficiency without introducing bias into the gradient\nestimates. To better understand this development, we decompose the variance of\nthe policy gradient estimator and numerically show that learned\nstate-action-dependent baselines do not in fact reduce variance over a\nstate-dependent baseline in commonly tested benchmark domains. We confirm this\nunexpected result by reviewing the open-source code accompanying these prior\npapers, and show that subtle implementation decisions cause deviations from the\nmethods presented in the papers and explain the source of the previously\nobserved empirical gains. Furthermore, the variance decomposition highlights\nareas for improvement, which we demonstrate by illustrating a simple change to\nthe typical value function parameterization that can significantly improve\nperformance.\n",
+      "similarity": 0.03720217357059634,
+      "distance": 25.880149841308594,
+      "rank": 29,
+      "hybrid_score": 0.01475796930342385
+    },
+    {
+      "id": "arxiv_52278",
+      "title": "Average Reward Adjusted Discounted Reinforcement Learning:\n  Near-Blackwell-Optimal Policies for Real-World Applications",
+      "abstract": "  Although in recent years reinforcement learning has become very popular the\nnumber of successful applications to different kinds of operations research\nproblems is rather scarce. Reinforcement learning is based on the well-studied\ndynamic programming technique and thus also aims at finding the best stationary\npolicy for a given Markov Decision Process, but in contrast does not require\nany model knowledge. The policy is assessed solely on consecutive states (or\nstate-action pairs), which are observed while an agent explores the solution\nspace. The contributions of this paper are manifold. First we provide deep\ntheoretical insights to the widely applied standard discounted reinforcement\nlearning framework, which give rise to the understanding of why these\nalgorithms are inappropriate when permanently provided with non-zero rewards,\nsuch as costs or profit. Second, we establish a novel near-Blackwell-optimal\nreinforcement learning algorithm. In contrary to former method it assesses the\naverage reward per step separately and thus prevents the incautious combination\nof different types of state values. Thereby, the Laurent Series expansion of\nthe discounted state values forms the foundation for this development and also\nprovides the connection between the two approaches. Finally, we prove the\nviability of our algorithm on a challenging problem set, which includes a\nwell-studied M/M/1 admission control queuing system. In contrast to standard\ndiscounted reinforcement learning our algorithm infers the optimal policy on\nall tested problems. The insights are that in the operations research domain\nmachine learning techniques have to be adapted and advanced to successfully\napply these methods in our settings.\n",
+      "similarity": 0.04263513443182646,
+      "distance": 22.454833984375,
+      "rank": 30,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_14016",
+      "title": "Policy Gradient Methods for Reinforcement Learning with Function\n  Approximation and Action-Dependent Baselines",
+      "abstract": "  We show how an action-dependent baseline can be used by the policy gradient\ntheorem using function approximation, originally presented with\naction-independent baselines by (Sutton et al. 2000).\n",
+      "bm25_score": 17.4566146823276,
+      "rank": 31,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_55188",
+      "title": "Model-Augmented Actor-Critic: Backpropagating through Paths",
+      "abstract": "  Current model-based reinforcement learning approaches use the model simply as\na learned black-box simulator to augment the data for policy optimization or\nvalue function learning. In this paper, we show how to make more effective use\nof the model by exploiting its differentiability. We construct a policy\noptimization algorithm that uses the pathwise derivative of the learned model\nand policy across future timesteps. Instabilities of learning across many\ntimesteps are prevented by using a terminal value function, learning the policy\nin an actor-critic fashion. Furthermore, we present a derivation on the\nmonotonic improvement of our objective in terms of the gradient error in the\nmodel and value function. We show that our approach (i) is consistently more\nsample efficient than existing state-of-the-art model-based algorithms, (ii)\nmatches the asymptotic performance of model-free algorithms, and (iii) scales\nto long horizons, a regime where typically past model-based approaches have\nstruggled.\n",
+      "similarity": 0.04188912032431854,
+      "distance": 22.872547149658203,
+      "rank": 32,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_12911",
+      "title": "Stein Variational Policy Gradient",
+      "abstract": "  Policy gradient methods have been successfully applied to many complex\nreinforcement learning problems. However, policy gradient methods suffer from\nhigh variance, slow convergence, and inefficient exploration. In this work, we\nintroduce a maximum entropy policy optimization framework which explicitly\nencourages parameter exploration, and show that this framework can be reduced\nto a Bayesian inference problem. We then propose a novel Stein variational\npolicy gradient method (SVPG) which combines existing policy gradient methods\nand a repulsive functional to generate a set of diverse but well-behaved\npolicies. SVPG is robust to initialization and can easily be implemented in a\nparallel manner. On continuous control problems, we find that implementing SVPG\non top of REINFORCE and advantage actor-critic algorithms improves both average\nreturn and data efficiency.\n",
+      "bm25_score": 17.43810277970618,
+      "rank": 33,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_51628",
+      "title": "Reinforcement Learning in Economics and Finance",
+      "abstract": "  Reinforcement learning algorithms describe how an agent can learn an optimal\naction policy in a sequential decision process, through repeated experience. In\na given environment, the agent policy provides him some running and terminal\nrewards. As in online learning, the agent learns sequentially. As in\nmulti-armed bandit problems, when an agent picks an action, he can not infer\nex-post the rewards induced by other action choices. In reinforcement learning,\nhis actions have consequences: they influence not only rewards, but also future\nstates of the world. The goal of reinforcement learning is to find an optimal\npolicy -- a mapping from the states of the world to the set of actions, in\norder to maximize cumulative reward, which is a long term strategy. Exploring\nmight be sub-optimal on a short-term horizon but could lead to optimal\nlong-term ones. Many problems of optimal control, popular in economics for more\nthan forty years, can be expressed in the reinforcement learning framework, and\nrecent advances in computational science, provided in particular by deep\nlearning algorithms, can be used by economists in order to solve complex\nbehavioral problems. In this article, we propose a state-of-the-art of\nreinforcement learning techniques, and present applications in economics, game\ntheory, operation research and finance.\n",
+      "similarity": 0.04154570683083949,
+      "distance": 23.069875717163086,
+      "rank": 34,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_40058",
+      "title": "Sample Efficient Policy Gradient Methods with Recursive Variance\n  Reduction",
+      "abstract": "  Improving the sample efficiency in reinforcement learning has been a\nlong-standing research problem. In this work, we aim to reduce the sample\ncomplexity of existing policy gradient methods. We propose a novel policy\ngradient algorithm called SRVR-PG, which only requires $O(1/\\epsilon^{3/2})$\nepisodes to find an $\\epsilon$-approximate stationary point of the nonconcave\nperformance function $J(\\boldsymbol{\\theta})$ (i.e., $\\boldsymbol{\\theta}$ such\nthat $\\|\\nabla J(\\boldsymbol{\\theta})\\|_2^2\\leq\\epsilon$). This sample\ncomplexity improves the existing result $O(1/\\epsilon^{5/3})$ for stochastic\nvariance reduced policy gradient algorithms by a factor of\n$O(1/\\epsilon^{1/6})$. In addition, we also propose a variant of SRVR-PG with\nparameter exploration, which explores the initial policy parameter from a prior\nprobability distribution. We conduct numerical experiments on classic control\nproblems in reinforcement learning to validate the performance of our proposed\nalgorithms.\n",
+      "bm25_score": 17.287986203158297,
+      "rank": 35,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_96818",
+      "title": "Global Convergence Using Policy Gradient Methods for Model-free\n  Markovian Jump Linear Quadratic Control",
+      "abstract": "  Owing to the growth of interest in Reinforcement Learning in the last few\nyears, gradient based policy control methods have been gaining popularity for\nControl problems as well. And rightly so, since gradient policy methods have\nthe advantage of optimizing a metric of interest in an end-to-end manner, along\nwith being relatively easy to implement without complete knowledge of the\nunderlying system. In this paper, we study the global convergence of\ngradient-based policy optimization methods for quadratic control of\ndiscrete-time and model-free Markovian jump linear systems (MJLS). We surmount\nmyriad challenges that arise because of more than one states coupled with lack\nof knowledge of the system dynamics and show global convergence of the policy\nusing gradient descent and natural policy gradient methods. We also provide\nsimulation studies to corroborate our claims.\n",
+      "bm25_score": 17.204375385148623,
+      "rank": 36,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_39337",
+      "title": "Soft Policy Gradient Method for Maximum Entropy Deep Reinforcement\n  Learning",
+      "abstract": "  Maximum entropy deep reinforcement learning (RL) methods have been\ndemonstrated on a range of challenging continuous tasks. However, existing\nmethods either suffer from severe instability when training on large off-policy\ndata or cannot scale to tasks with very high state and action dimensionality\nsuch as 3D humanoid locomotion. Besides, the optimality of desired Boltzmann\npolicy set for non-optimal soft value function is not persuasive enough. In\nthis paper, we first derive soft policy gradient based on entropy regularized\nexpected reward objective for RL with continuous actions. Then, we present an\noff-policy actor-critic, model-free maximum entropy deep RL algorithm called\ndeep soft policy gradient (DSPG) by combining soft policy gradient with soft\nBellman equation. To ensure stable learning while eliminating the need of two\nseparate critics for soft value functions, we leverage double sampling approach\nto making the soft Bellman equation tractable. The experimental results\ndemonstrate that our method outperforms in performance over off-policy prior\nmethods.\n",
+      "bm25_score": 17.18418818373465,
+      "rank": 37,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_16231",
+      "title": "Hindsight policy gradients",
+      "abstract": "  A reinforcement learning agent that needs to pursue different goals across\nepisodes requires a goal-conditional policy. In addition to their potential to\ngeneralize desirable behavior to unseen goals, such policies may also enable\nhigher-level planning based on subgoals. In sparse-reward environments, the\ncapacity to exploit information about the degree to which an arbitrary goal has\nbeen achieved while another goal was intended appears crucial to enable sample\nefficient learning. However, reinforcement learning agents have only recently\nbeen endowed with such capacity for hindsight. In this paper, we demonstrate\nhow hindsight can be introduced to policy gradient methods, generalizing this\nidea to a broad class of successful algorithms. Our experiments on a diverse\nselection of sparse-reward environments show that hindsight leads to a\nremarkable increase in sample efficiency.\n",
+      "similarity": 0.040603822004507024,
+      "distance": 23.628223419189453,
+      "rank": 38,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_94580",
+      "title": "Convergence and Optimality of Policy Gradient Methods in Weakly Smooth\n  Settings",
+      "abstract": "  Policy gradient methods have been frequently applied to problems in control\nand reinforcement learning with great success, yet existing convergence\nanalysis still relies on non-intuitive, impractical and often opaque\nconditions. In particular, existing rates are achieved in limited settings,\nunder strict regularity conditions. In this work, we establish explicit\nconvergence rates of policy gradient methods, extending the convergence regime\nto weakly smooth policy classes with $L_2$ integrable gradient. We provide\nintuitive examples to illustrate the insight behind these new conditions.\nNotably, our analysis also shows that convergence rates are achievable for both\nthe standard policy gradient and the natural policy gradient algorithms under\nthese assumptions. Lastly we provide performance guarantees for the converged\npolicies.\n",
+      "bm25_score": 17.175176802910304,
+      "rank": 39,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_86603",
+      "title": "Behavior Constraining in Weight Space for Offline Reinforcement Learning",
+      "abstract": "  In offline reinforcement learning, a policy needs to be learned from a single\npre-collected dataset. Typically, policies are thus regularized during training\nto behave similarly to the data generating policy, by adding a penalty based on\na divergence between action distributions of generating and trained policy. We\npropose a new algorithm, which constrains the policy directly in its weight\nspace instead, and demonstrate its effectiveness in experiments.\n",
+      "similarity": 0.040580625051907314,
+      "distance": 23.642301559448242,
+      "rank": 40,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_11671",
+      "title": "Sample-efficient Deep Reinforcement Learning for Dialog Control",
+      "abstract": "  Representing a dialog policy as a recurrent neural network (RNN) is\nattractive because it handles partial observability, infers a latent\nrepresentation of state, and can be optimized with supervised learning (SL) or\nreinforcement learning (RL). For RL, a policy gradient approach is natural, but\nis sample inefficient. In this paper, we present 3 methods for reducing the\nnumber of dialogs required to optimize an RNN-based dialog policy with RL. The\nkey idea is to maintain a second RNN which predicts the value of the current\npolicy, and to apply experience replay to both networks. On two tasks, these\nmethods reduce the number of dialogs/episodes required by about a third, vs.\nstandard policy gradient methods.\n",
+      "bm25_score": 17.114843771729713,
+      "rank": 41,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_33965",
+      "title": "MQLV: Optimal Policy of Money Management in Retail Banking with\n  Q-Learning",
+      "abstract": "  Reinforcement learning has become one of the best approach to train a\ncomputer game emulator capable of human level performance. In a reinforcement\nlearning approach, an optimal value function is learned across a set of\nactions, or decisions, that leads to a set of states giving different rewards,\nwith the objective to maximize the overall reward. A policy assigns to each\nstate-action pairs an expected return. We call an optimal policy a policy for\nwhich the value function is optimal. QLBS, Q-Learner in the\nBlack-Scholes(-Merton) Worlds, applies the reinforcement learning concepts, and\nnoticeably, the popular Q-learning algorithm, to the financial stochastic model\nof Black, Scholes and Merton. It is, however, specifically optimized for the\ngeometric Brownian motion and the vanilla options. Its range of application is,\ntherefore, limited to vanilla option pricing within financial markets. We\npropose MQLV, Modified Q-Learner for the Vasicek model, a new reinforcement\nlearning approach that determines the optimal policy of money management based\non the aggregated financial transactions of the clients. It unlocks new\nfrontiers to establish personalized credit card limits or to fulfill bank loan\napplications, targeting the retail banking industry. MQLV extends the\nsimulation to mean reverting stochastic diffusion processes and it uses a\ndigital function, a Heaviside step function expressed in its discrete form, to\nestimate the probability of a future event such as a payment default. In our\nexperiments, we first show the similarities between a set of historical\nfinancial transactions and Vasicek generated transactions and, then, we\nunderline the potential of MQLV on generated Monte Carlo simulations. Finally,\nMQLV is the first Q-learning Vasicek-based methodology addressing transparent\ndecision making processes in retail banking.\n",
+      "similarity": 0.04050135068104931,
+      "distance": 23.690534591674805,
+      "rank": 42,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_96476",
+      "title": "Distributed Policy Gradient with Variance Reduction in Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  This paper studies a distributed policy gradient in collaborative multi-agent\nreinforcement learning (MARL), where agents over a communication network aim to\nfind the optimal policy to maximize the average of all agents' local returns.\nDue to the non-concave performance function of policy gradient, the existing\ndistributed stochastic optimization methods for convex problems cannot be\ndirectly used for policy gradient in MARL. This paper proposes a distributed\npolicy gradient with variance reduction and gradient tracking to address the\nhigh variances of policy gradient, and utilizes importance weight to solve the\nnon-stationary problem in the sampling process. We then provide an upper bound\non the mean-squared stationary gap, which depends on the number of iterations,\nthe mini-batch size, the epoch size, the problem parameters, and the network\ntopology. We further establish the sample and communication complexity to\nobtain an $\\epsilon$-approximate stationary point. Numerical experiments on the\ncontrol problem in MARL are performed to validate the effectiveness of the\nproposed algorithm.\n",
+      "bm25_score": 17.034989761831973,
+      "rank": 43,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_86070",
+      "title": "Low-Dimensional State and Action Representation Learning with MDP\n  Homomorphism Metrics",
+      "abstract": "  Deep Reinforcement Learning has shown its ability in solving complicated\nproblems directly from high-dimensional observations. However, in end-to-end\nsettings, Reinforcement Learning algorithms are not sample-efficient and\nrequires long training times and quantities of data. In this work, we proposed\na framework for sample-efficient Reinforcement Learning that take advantage of\nstate and action representations to transform a high-dimensional problem into a\nlow-dimensional one. Moreover, we seek to find the optimal policy mapping\nlatent states to latent actions. Because now the policy is learned on abstract\nrepresentations, we enforce, using auxiliary loss functions, the lifting of\nsuch policy to the original problem domain. Results show that the novel\nframework can efficiently learn low-dimensional and interpretable state and\naction representations and the optimal latent policy.\n",
+      "similarity": 0.040392709638569814,
+      "distance": 23.756942749023438,
+      "rank": 44,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_41378",
+      "title": "Linear-Quadratic Mean-Field Reinforcement Learning: Convergence of\n  Policy Gradient Methods",
+      "abstract": "  We investigate reinforcement learning for mean field control problems in\ndiscrete time, which can be viewed as Markov decision processes for a large\nnumber of exchangeable agents interacting in a mean field manner. Such problems\narise, for instance when a large number of robots communicate through a central\nunit dispatching the optimal policy computed by minimizing the overall social\ncost. An approximate solution is obtained by learning the optimal policy of a\ngeneric agent interacting with the statistical distribution of the states of\nthe other agents. We prove rigorously the convergence of exact and model-free\npolicy gradient methods in a mean-field linear-quadratic setting. We also\nprovide graphical evidence of the convergence based on implementations of our\nalgorithms.\n",
+      "bm25_score": 16.84116877303901,
+      "rank": 45,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_50343",
+      "title": "A Hybrid Stochastic Policy Gradient Algorithm for Reinforcement Learning",
+      "abstract": "  We propose a novel hybrid stochastic policy gradient estimator by combining\nan unbiased policy gradient estimator, the REINFORCE estimator, with another\nbiased one, an adapted SARAH estimator for policy optimization. The hybrid\npolicy gradient estimator is shown to be biased, but has variance reduced\nproperty. Using this estimator, we develop a new Proximal Hybrid Stochastic\nPolicy Gradient Algorithm (ProxHSPGA) to solve a composite policy optimization\nproblem that allows us to handle constraints or regularizers on the policy\nparameters. We first propose a single-looped algorithm then introduce a more\npractical restarting variant. We prove that both algorithms can achieve the\nbest-known trajectory complexity $\\mathcal{O}\\left(\\varepsilon^{-3}\\right)$ to\nattain a first-order stationary point for the composite problem which is better\nthan existing REINFORCE/GPOMDP $\\mathcal{O}\\left(\\varepsilon^{-4}\\right)$ and\nSVRPG $\\mathcal{O}\\left(\\varepsilon^{-10/3}\\right)$ in the non-composite\nsetting. We evaluate the performance of our algorithm on several well-known\nexamples in reinforcement learning. Numerical results show that our algorithm\noutperforms two existing methods on these examples. Moreover, the composite\nsettings indeed have some advantages compared to the non-composite ones on\ncertain problems.\n",
+      "bm25_score": 16.698064518679093,
+      "rank": 46,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_102371",
+      "title": "Policy Learning and Evaluation with Randomized Quasi-Monte Carlo",
+      "abstract": "  Reinforcement learning constantly deals with hard integrals, for example when\ncomputing expectations in policy evaluation and policy iteration. These\nintegrals are rarely analytically solvable and typically estimated with the\nMonte Carlo method, which induces high variance in policy values and gradients.\nIn this work, we propose to replace Monte Carlo samples with low-discrepancy\npoint sets. We combine policy gradient methods with Randomized Quasi-Monte\nCarlo, yielding variance-reduced formulations of policy gradient and\nactor-critic algorithms. These formulations are effective for policy evaluation\nand policy improvement, as they outperform state-of-the-art algorithms on\nstandardized continuous control benchmarks. Our empirical analyses validate the\nintuition that replacing Monte Carlo with Quasi-Monte Carlo yields\nsignificantly more accurate gradient estimates.\n",
+      "bm25_score": 16.64747629155676,
+      "rank": 47,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_15841",
+      "title": "Learning Robust Rewards with Adversarial Inverse Reinforcement Learning",
+      "abstract": "  Reinforcement learning provides a powerful and general framework for decision\nmaking and control, but its application in practice is often hindered by the\nneed for extensive feature and reward engineering. Deep reinforcement learning\nmethods can remove the need for explicit engineering of policy or value\nfeatures, but still require a manually specified reward function. Inverse\nreinforcement learning holds the promise of automatic reward acquisition, but\nhas proven exceptionally difficult to apply to large, high-dimensional problems\nwith unknown dynamics. In this work, we propose adverserial inverse\nreinforcement learning (AIRL), a practical and scalable inverse reinforcement\nlearning algorithm based on an adversarial reward learning formulation. We\ndemonstrate that AIRL is able to recover reward functions that are robust to\nchanges in dynamics, enabling us to learn policies even under significant\nvariation in the environment seen during training. Our experiments show that\nAIRL greatly outperforms prior methods in these transfer settings.\n",
+      "similarity": 0.04024292144352813,
+      "distance": 23.849090576171875,
+      "rank": 48,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_97175",
+      "title": "Episodic Policy Gradient Training",
+      "abstract": "  We introduce a novel training procedure for policy gradient methods wherein\nepisodic memory is used to optimize the hyperparameters of reinforcement\nlearning algorithms on-the-fly. Unlike other hyperparameter searches, we\nformulate hyperparameter scheduling as a standard Markov Decision Process and\nuse episodic memory to store the outcome of used hyperparameters and their\ntraining contexts. At any policy update step, the policy learner refers to the\nstored experiences, and adaptively reconfigures its learning algorithm with the\nnew hyperparameters determined by the memory. This mechanism, dubbed as\nEpisodic Policy Gradient Training (EPGT), enables an episodic learning process,\nand jointly learns the policy and the learning algorithm's hyperparameters\nwithin a single run. Experimental results on both continuous and discrete\nenvironments demonstrate the advantage of using the proposed method in boosting\nthe performance of various policy gradient algorithms.\n",
+      "bm25_score": 16.64101326212283,
+      "rank": 49,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_10648",
+      "title": "Deep Reinforcement Learning for Robotic Manipulation with Asynchronous\n  Off-Policy Updates",
+      "abstract": "  Reinforcement learning holds the promise of enabling autonomous robots to\nlearn large repertoires of behavioral skills with minimal human intervention.\nHowever, robotic applications of reinforcement learning often compromise the\nautonomy of the learning process in favor of achieving training times that are\npractical for real physical systems. This typically involves introducing\nhand-engineered policy representations and human-supplied demonstrations. Deep\nreinforcement learning alleviates this limitation by training general-purpose\nneural network policies, but applications of direct deep reinforcement learning\nalgorithms have so far been restricted to simulated settings and relatively\nsimple tasks, due to their apparent high sample complexity. In this paper, we\ndemonstrate that a recent deep reinforcement learning algorithm based on\noff-policy training of deep Q-functions can scale to complex 3D manipulation\ntasks and can learn deep neural network policies efficiently enough to train on\nreal physical robots. We demonstrate that the training times can be further\nreduced by parallelizing the algorithm across multiple robots which pool their\npolicy updates asynchronously. Our experimental evaluation shows that our\nmethod can learn a variety of 3D manipulation skills in simulation and a\ncomplex door opening skill on real robots without any prior demonstrations or\nmanually designed representations.\n",
+      "similarity": 0.04012026713684645,
+      "distance": 23.925058364868164,
+      "rank": 50,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_90394",
+      "title": "Theoretical Guarantees of Fictitious Discount Algorithms for Episodic\n  Reinforcement Learning and Global Convergence of Policy Gradient Methods",
+      "abstract": "  When designing algorithms for finite-time-horizon episodic reinforcement\nlearning problems, a common approach is to introduce a fictitious discount\nfactor and use stationary policies for approximations. Empirically, it has been\nshown that the fictitious discount factor helps reduce variance, and stationary\npolicies serve to save the per-iteration computational cost. Theoretically,\nhowever, there is no existing work on convergence analysis for algorithms with\nthis fictitious discount recipe. This paper takes the first step towards\nanalyzing these algorithms. It focuses on two vanilla policy gradient (VPG)\nvariants: the first being a widely used variant with discounted advantage\nestimations (DAE), the second with an additional fictitious discount factor in\nthe score functions of the policy gradient estimators. Non-asymptotic\nconvergence guarantees are established for both algorithms, and the additional\ndiscount factor is shown to reduce the bias introduced in DAE and thus improve\nthe algorithm convergence asymptotically. A key ingredient of our analysis is\nto connect three settings of Markov decision processes (MDPs): the\nfinite-time-horizon, the average reward and the discounted settings. To our\nbest knowledge, this is the first theoretical guarantee on fictitious discount\nalgorithms for the episodic reinforcement learning of finite-time-horizon MDPs,\nwhich also leads to the (first) global convergence of policy gradient methods\nfor finite-time-horizon episodic reinforcement learning.\n",
+      "bm25_score": 16.6109814724828,
+      "rank": 51,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_80095",
+      "title": "Outcome-Driven Reinforcement Learning via Variational Inference",
+      "abstract": "  While reinforcement learning algorithms provide automated acquisition of\noptimal policies, practical application of such methods requires a number of\ndesign decisions, such as manually designing reward functions that not only\ndefine the task, but also provide sufficient shaping to accomplish it. In this\npaper, we discuss a new perspective on reinforcement learning, recasting it as\nthe problem of inferring actions that achieve desired outcomes, rather than a\nproblem of maximizing rewards. To solve the resulting outcome-directed\ninference problem, we establish a novel variational inference formulation that\nallows us to derive a well-shaped reward function which can be learned directly\nfrom environment interactions. From the corresponding variational objective, we\nalso derive a new probabilistic Bellman backup operator reminiscent of the\nstandard Bellman backup operator and use it to develop an off-policy algorithm\nto solve goal-directed tasks. We empirically demonstrate that this method\neliminates the need to design reward functions and leads to effective\ngoal-directed behaviors.\n",
+      "similarity": 0.040086836666371785,
+      "distance": 23.945844650268555,
+      "rank": 52,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_15655",
+      "title": "Accelerated Reinforcement Learning",
+      "abstract": "  Policy gradient methods are widely used in reinforcement learning algorithms\nto search for better policies in the parameterized policy space. They do\ngradient search in the policy space and are known to converge very slowly.\nNesterov developed an accelerated gradient search algorithm for convex\noptimization problems. This has been recently extended for non-convex and also\nstochastic optimization. We use Nesterov's acceleration for policy gradient\nsearch in the well-known actor-critic algorithm and show the convergence using\nODE method. We tested this algorithm on a scheduling problem. Here an incoming\njob is scheduled into one of the four queues based on the queue lengths. We see\nfrom experimental results that algorithm using Nesterov's acceleration has\nsignificantly better performance compared to algorithm which do not use\nacceleration. To the best of our knowledge this is the first time Nesterov's\nacceleration has been used with actor-critic algorithm.\n",
+      "bm25_score": 16.608203617086662,
+      "rank": 53,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_9635",
+      "title": "Generative Adversarial Imitation Learning",
+      "abstract": "  Consider learning a policy from example expert behavior, without interaction\nwith the expert or access to reinforcement signal. One approach is to recover\nthe expert's cost function with inverse reinforcement learning, then extract a\npolicy from that cost function with reinforcement learning. This approach is\nindirect and can be slow. We propose a new general framework for directly\nextracting a policy from data, as if it were obtained by reinforcement learning\nfollowing inverse reinforcement learning. We show that a certain instantiation\nof our framework draws an analogy between imitation learning and generative\nadversarial networks, from which we derive a model-free imitation learning\nalgorithm that obtains significant performance gains over existing model-free\nmethods in imitating complex behaviors in large, high-dimensional environments.\n",
+      "similarity": 0.0397902445262496,
+      "distance": 24.13178825378418,
+      "rank": 54,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_26736",
+      "title": "Communication-Efficient Policy Gradient Methods for Distributed\n  Reinforcement Learning",
+      "abstract": "  This paper deals with distributed policy optimization in reinforcement\nlearning, which involves a central controller and a group of learners. In\nparticular, two typical settings encountered in several applications are\nconsidered: multi-agent reinforcement learning (RL) and parallel RL, where\nfrequent information exchanges between the learners and the controller are\nrequired. For many practical distributed systems, however, the overhead caused\nby these frequent communication exchanges is considerable, and becomes the\nbottleneck of the overall performance. To address this challenge, a novel\npolicy gradient approach is developed for solving distributed RL. The novel\napproach adaptively skips the policy gradient communication during iterations,\nand can reduce the communication overhead without degrading learning\nperformance. It is established analytically that: i) the novel algorithm has\nconvergence rate identical to that of the plain-vanilla policy gradient; while\nii) if the distributed learners are heterogeneous in terms of their reward\nfunctions, the number of communication rounds needed to achieve a desirable\nlearning accuracy is markedly reduced. Numerical experiments corroborate the\ncommunication reduction attained by the novel algorithm compared to\nalternatives.\n",
+      "bm25_score": 16.514206831499244,
+      "rank": 55,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_911",
+      "title": "Evolutionary Algorithms for Reinforcement Learning",
+      "abstract": "  There are two distinct approaches to solving reinforcement learning problems,\nnamely, searching in value function space and searching in policy space.\nTemporal difference methods and evolutionary algorithms are well-known examples\nof these approaches. Kaelbling, Littman and Moore recently provided an\ninformative survey of temporal difference methods. This article focuses on the\napplication of evolutionary algorithms to the reinforcement learning problem,\nemphasizing alternative policy representations, credit assignment methods, and\nproblem-specific genetic operators. Strengths and weaknesses of the\nevolutionary approach to reinforcement learning are presented, along with a\nsurvey of representative applications.\n",
+      "similarity": 0.03974517024103424,
+      "distance": 24.160289764404297,
+      "rank": 56,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_6624",
+      "title": "High-Dimensional Continuous Control Using Generalized Advantage\n  Estimation",
+      "abstract": "  Policy gradient methods are an appealing approach in reinforcement learning\nbecause they directly optimize the cumulative reward and can straightforwardly\nbe used with nonlinear function approximators such as neural networks. The two\nmain challenges are the large number of samples typically required, and the\ndifficulty of obtaining stable and steady improvement despite the\nnonstationarity of the incoming data. We address the first challenge by using\nvalue functions to substantially reduce the variance of policy gradient\nestimates at the cost of some bias, with an exponentially-weighted estimator of\nthe advantage function that is analogous to TD(lambda). We address the second\nchallenge by using trust region optimization procedure for both the policy and\nthe value function, which are represented by neural networks.\n  Our approach yields strong empirical results on highly challenging 3D\nlocomotion tasks, learning running gaits for bipedal and quadrupedal simulated\nrobots, and learning a policy for getting the biped to stand up from starting\nout lying on the ground. In contrast to a body of prior work that uses\nhand-crafted policy representations, our neural network policies map directly\nfrom raw kinematics to joint torques. Our algorithm is fully model-free, and\nthe amount of simulated experience required for the learning tasks on 3D bipeds\ncorresponds to 1-2 weeks of real time.\n",
+      "similarity": 0.039596647220841594,
+      "distance": 24.254663467407227,
+      "rank": 57,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_52814",
+      "title": "Policy Gradient using Weak Derivatives for Reinforcement Learning",
+      "abstract": "  This paper considers policy search in continuous state-action reinforcement\nlearning problems. Typically, one computes search directions using a classic\nexpression for the policy gradient called the Policy Gradient Theorem, which\ndecomposes the gradient of the value function into two factors: the score\nfunction and the Q-function. This paper presents four results:(i) an\nalternative policy gradient theorem using weak (measure-valued) derivatives\ninstead of score-function is established; (ii) the stochastic gradient\nestimates thus derived are shown to be unbiased and to yield algorithms that\nconverge almost surely to stationary points of the non-convex value function of\nthe reinforcement learning problem; (iii) the sample complexity of the\nalgorithm is derived and is shown to be $O(1/\\sqrt(k))$; (iv) finally, the\nexpected variance of the gradient estimates obtained using weak derivatives is\nshown to be lower than those obtained using the popular score-function\napproach. Experiments on OpenAI gym pendulum environment show superior\nperformance of the proposed algorithm.\n",
+      "bm25_score": 16.388315685660892,
+      "rank": 58,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_77425",
+      "title": "Policy Search with Rare Significant Events: Choosing the Right Partner\n  to Cooperate with",
+      "abstract": "  This paper focuses on a class of reinforcement learning problems where\nsignificant events are rare and limited to a single positive reward per\nepisode. A typical example is that of an agent who has to choose a partner to\ncooperate with, while a large number of partners are simply not interested in\ncooperating, regardless of what the agent has to offer. We address this problem\nin a continuous state and action space with two different kinds of search\nmethods: a gradient policy search method and a direct policy search method\nusing an evolution strategy. We show that when significant events are rare,\ngradient information is also scarce, making it difficult for policy gradient\nsearch methods to find an optimal policy, with or without a deep neural\narchitecture. On the other hand, we show that direct policy search methods are\ninvariant to the rarity of significant events, which is yet another\nconfirmation of the unique role evolutionary algorithms has to play as a\nreinforcement learning method.\n",
+      "bm25_score": 16.36726556921874,
+      "rank": 59,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_75070",
+      "title": "Derivative-Free Reinforcement Learning: A Review",
+      "abstract": "  Reinforcement learning is about learning agent models that make the best\nsequential decisions in unknown environments. In an unknown environment, the\nagent needs to explore the environment while exploiting the collected\ninformation, which usually forms a sophisticated problem to solve.\nDerivative-free optimization, meanwhile, is capable of solving sophisticated\nproblems. It commonly uses a sampling-and-updating framework to iteratively\nimprove the solution, where exploration and exploitation are also needed to be\nwell balanced. Therefore, derivative-free optimization deals with a similar\ncore issue as reinforcement learning, and has been introduced in reinforcement\nlearning approaches, under the names of learning classifier systems and\nneuroevolution/evolutionary reinforcement learning. Although such methods have\nbeen developed for decades, recently, derivative-free reinforcement learning\nexhibits attracting increasing attention. However, recent survey on this topic\nis still lacking. In this article, we summarize methods of derivative-free\nreinforcement learning to date, and organize the methods in aspects including\nparameter updating, model selection, exploration, and parallel/distributed\nmethods. Moreover, we discuss some current limitations and possible future\ndirections, hoping that this article could bring more attentions to this topic\nand serve as a catalyst for developing novel and efficient approaches.\n",
+      "similarity": 0.039533859267098015,
+      "distance": 24.29477310180664,
+      "rank": 60,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_87176",
+      "title": "An Empirical Analysis of Measure-Valued Derivatives for Policy Gradients",
+      "abstract": "  Reinforcement learning methods for robotics are increasingly successful due\nto the constant development of better policy gradient techniques. A precise\n(low variance) and accurate (low bias) gradient estimator is crucial to face\nincreasingly complex tasks. Traditional policy gradient algorithms use the\nlikelihood-ratio trick, which is known to produce unbiased but high variance\nestimates. More modern approaches exploit the reparametrization trick, which\ngives lower variance gradient estimates but requires differentiable value\nfunction approximators. In this work, we study a different type of stochastic\ngradient estimator: the Measure-Valued Derivative. This estimator is unbiased,\nhas low variance, and can be used with differentiable and non-differentiable\nfunction approximators. We empirically evaluate this estimator in the\nactor-critic policy gradient setting and show that it can reach comparable\nperformance with methods based on the likelihood-ratio or reparametrization\ntricks, both in low and high-dimensional action spaces.\n",
+      "bm25_score": 16.274713842992497,
+      "rank": 61,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_112256",
+      "title": "Bounds on sample size for policy evaluation in Markov environments",
+      "abstract": "  Reinforcement learning means finding the optimal course of action in\nMarkovian environments without knowledge of the environment's dynamics.\nStochastic optimization algorithms used in the field rely on estimates of the\nvalue of a policy. Typically, the value of a policy is estimated from results\nof simulating that very policy in the environment. This approach requires a\nlarge amount of simulation as different points in the policy space are\nconsidered. In this paper, we develop value estimators that utilize data\ngathered when using one policy to estimate the value of using another policy,\nresulting in much more data-efficient algorithms. We consider the question of\naccumulating a sufficient experience and give PAC-style bounds.\n",
+      "similarity": 0.039510090790132485,
+      "distance": 24.30998992919922,
+      "rank": 62,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_70273",
+      "title": "Reinforcement Learning in Linear Quadratic Deep Structured Teams: Global\n  Convergence of Policy Gradient Methods",
+      "abstract": "  In this paper, we study the global convergence of model-based and model-free\npolicy gradient descent and natural policy gradient descent algorithms for\nlinear quadratic deep structured teams. In such systems, agents are partitioned\ninto a few sub-populations wherein the agents in each sub-population are\ncoupled in the dynamics and cost function through a set of linear regressions\nof the states and actions of all agents. Every agent observes its local state\nand the linear regressions of states, called deep states. For a sufficiently\nsmall risk factor and/or sufficiently large population, we prove that\nmodel-based policy gradient methods globally converge to the optimal solution.\nGiven an arbitrary number of agents, we develop model-free policy gradient and\nnatural policy gradient algorithms for the special case of risk-neutral cost\nfunction. The proposed algorithms are scalable with respect to the number of\nagents due to the fact that the dimension of their policy space is independent\nof the number of agents in each sub-population. Simulations are provided to\nverify the theoretical results.\n",
+      "bm25_score": 16.22693215902005,
+      "rank": 63,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_56416",
+      "title": "A Novel Update Mechanism for Q-Networks Based On Extreme Learning\n  Machines",
+      "abstract": "  Reinforcement learning is a popular machine learning paradigm which can find\nnear optimal solutions to complex problems. Most often, these procedures\ninvolve function approximation using neural networks with gradient based\nupdates to optimise weights for the problem being considered. While this common\napproach generally works well, there are other update mechanisms which are\nlargely unexplored in reinforcement learning. One such mechanism is Extreme\nLearning Machines. These were initially proposed to drastically improve the\ntraining speed of neural networks and have since seen many applications. Here\nwe attempt to apply extreme learning machines to a reinforcement learning\nproblem in the same manner as gradient based updates. This new algorithm is\ncalled Extreme Q-Learning Machine (EQLM). We compare its performance to a\ntypical Q-Network on the cart-pole task - a benchmark reinforcement learning\nproblem - and show EQLM has similar long-term learning performance to a\nQ-Network.\n",
+      "similarity": 0.039465434736805895,
+      "distance": 24.3386287689209,
+      "rank": 64,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_24579",
+      "title": "Actor-Critic Policy Optimization in Partially Observable Multiagent\n  Environments",
+      "abstract": "  Optimization of parameterized policies for reinforcement learning (RL) is an\nimportant and challenging problem in artificial intelligence. Among the most\ncommon approaches are algorithms based on gradient ascent of a score function\nrepresenting discounted return. In this paper, we examine the role of these\npolicy gradient and actor-critic algorithms in partially-observable multiagent\nenvironments. We show several candidate policy update rules and relate them to\na foundation of regret minimization and multiagent learning techniques for the\none-shot and tabular cases, leading to previously unknown convergence\nguarantees. We apply our method to model-free multiagent reinforcement learning\nin adversarial sequential decision problems (zero-sum imperfect information\ngames), using RL-style function approximation. We evaluate on commonly used\nbenchmark Poker domains, showing performance against fixed policies and\nempirical convergence to approximate Nash equilibria in self-play with rates\nsimilar to or better than a baseline model-free algorithm for zero sum games,\nwithout any domain-specific state space reductions.\n",
+      "similarity": 0.039432359583215316,
+      "distance": 24.359882354736328,
+      "rank": 65,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_72029",
+      "title": "Difference Rewards Policy Gradients",
+      "abstract": "  Policy gradient methods have become one of the most popular classes of\nalgorithms for multi-agent reinforcement learning. A key challenge, however,\nthat is not addressed by many of these methods is multi-agent credit\nassignment: assessing an agent's contribution to the overall performance, which\nis crucial for learning good policies. We propose a novel algorithm called\nDr.Reinforce that explicitly tackles this by combining difference rewards with\npolicy gradients to allow for learning decentralized policies when the reward\nfunction is known. By differencing the reward function directly, Dr.Reinforce\navoids difficulties associated with learning the Q-function as done by\nCounterfactual Multiagent Policy Gradients (COMA), a state-of-the-art\ndifference rewards method. For applications where the reward function is\nunknown, we show the effectiveness of a version of Dr.Reinforce that learns an\nadditional reward network that is used to estimate the difference rewards.\n",
+      "similarity": 0.03935751865546294,
+      "distance": 24.408105850219727,
+      "rank": 66,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_104036",
+      "title": "An Analysis of Measure-Valued Derivatives for Policy Gradients",
+      "abstract": "  Reinforcement learning methods for robotics are increasingly successful due\nto the constant development of better policy gradient techniques. A precise\n(low variance) and accurate (low bias) gradient estimator is crucial to face\nincreasingly complex tasks. Traditional policy gradient algorithms use the\nlikelihood-ratio trick, which is known to produce unbiased but high variance\nestimates. More modern approaches exploit the reparametrization trick, which\ngives lower variance gradient estimates but requires differentiable value\nfunction approximators. In this work, we study a different type of stochastic\ngradient estimator - the Measure-Valued Derivative. This estimator is unbiased,\nhas low variance, and can be used with differentiable and non-differentiable\nfunction approximators. We empirically evaluate this estimator in the\nactor-critic policy gradient setting and show that it can reach comparable\nperformance with methods based on the likelihood-ratio or reparametrization\ntricks, both in low and high-dimensional action spaces. With this work, we want\nto show that the Measure-Valued Derivative estimator can be a useful\nalternative to other policy gradient estimators.\n",
+      "bm25_score": 16.21471829261284,
+      "rank": 67,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_35861",
+      "title": "Policy Optimization with Stochastic Mirror Descent",
+      "abstract": "  Improving sample efficiency has been a longstanding goal in reinforcement\nlearning. This paper proposes $\\mathtt{VRMPO}$ algorithm: a sample efficient\npolicy gradient method with stochastic mirror descent. In $\\mathtt{VRMPO}$, a\nnovel variance-reduced policy gradient estimator is presented to improve sample\nefficiency. We prove that the proposed $\\mathtt{VRMPO}$ needs only\n$\\mathcal{O}(\\epsilon^{-3})$ sample trajectories to achieve an\n$\\epsilon$-approximate first-order stationary point, which matches the best\nsample complexity for policy optimization. The extensive experimental results\ndemonstrate that $\\mathtt{VRMPO}$ outperforms the state-of-the-art policy\ngradient methods in various settings.\n",
+      "bm25_score": 16.17557421920675,
+      "rank": 68,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_13516",
+      "title": "Safe Model-based Reinforcement Learning with Stability Guarantees",
+      "abstract": "  Reinforcement learning is a powerful paradigm for learning optimal policies\nfrom experimental data. However, to find optimal policies, most reinforcement\nlearning algorithms explore all possible actions, which may be harmful for\nreal-world systems. As a consequence, learning algorithms are rarely applied on\nsafety-critical systems in the real world. In this paper, we present a learning\nalgorithm that explicitly considers safety, defined in terms of stability\nguarantees. Specifically, we extend control-theoretic results on Lyapunov\nstability verification and show how to use statistical models of the dynamics\nto obtain high-performance control policies with provable stability\ncertificates. Moreover, under additional regularity assumptions in terms of a\nGaussian process prior, we prove that one can effectively and safely collect\ndata in order to learn about the dynamics and thus both improve control\nperformance and expand the safe region of the state space. In our experiments,\nwe show how the resulting algorithm can safely optimize a neural network policy\non a simulated inverted pendulum, without the pendulum ever falling down.\n",
+      "similarity": 0.03895188718894891,
+      "distance": 24.672697067260742,
+      "rank": 69,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_85174",
+      "title": "Bregman Gradient Policy Optimization",
+      "abstract": "  In the paper, we design a novel Bregman gradient policy optimization\nframework for reinforcement learning based on Bregman divergences and momentum\ntechniques. Specifically, we propose a Bregman gradient policy optimization\n(BGPO) algorithm based on the basic momentum technique and mirror descent\niteration. Meanwhile, we further propose an accelerated Bregman gradient policy\noptimization (VR-BGPO) algorithm based on the variance reduced technique.\nMoreover, we provide a convergence analysis framework for our Bregman gradient\npolicy optimization under the nonconvex setting. We prove that our BGPO\nachieves a sample complexity of $O(\\epsilon^{-4})$ for finding\n$\\epsilon$-stationary policy only requiring one trajectory at each iteration,\nand our VR-BGPO reaches the best known sample complexity of $O(\\epsilon^{-3})$,\nwhich also only requires one trajectory at each iteration. In particular, by\nusing different Bregman divergences, our BGPO framework unifies many existing\npolicy optimization algorithms such as the existing (variance reduced) policy\ngradient algorithms such as natural policy gradient algorithm. Extensive\nexperimental results on multiple reinforcement learning tasks demonstrate the\nefficiency of our new algorithms.\n",
+      "bm25_score": 16.159069447673158,
+      "rank": 70,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_97318",
+      "title": "MDPGT: Momentum-based Decentralized Policy Gradient Tracking",
+      "abstract": "  We propose a novel policy gradient method for multi-agent reinforcement\nlearning, which leverages two different variance-reduction techniques and does\nnot require large batches over iterations. Specifically, we propose a\nmomentum-based decentralized policy gradient tracking (MDPGT) where a new\nmomentum-based variance reduction technique is used to approximate the local\npolicy gradient surrogate with importance sampling, and an intermediate\nparameter is adopted to track two consecutive policy gradient surrogates.\nMoreover, MDPGT provably achieves the best available sample complexity of\n$\\mathcal{O}(N^{-1}\\epsilon^{-3})$ for converging to an $\\epsilon$-stationary\npoint of the global average of $N$ local performance functions (possibly\nnonconcave). This outperforms the state-of-the-art sample complexity in\ndecentralized model-free reinforcement learning, and when initialized with a\nsingle trajectory, the sample complexity matches those obtained by the existing\ndecentralized policy gradient methods. We further validate the theoretical\nclaim for the Gaussian policy function. When the required error tolerance\n$\\epsilon$ is small enough, MDPGT leads to a linear speed up, which has been\npreviously established in decentralized stochastic optimization, but not for\nreinforcement learning. Lastly, we provide empirical results on a multi-agent\nreinforcement learning benchmark environment to support our theoretical\nfindings.\n",
+      "bm25_score": 16.155800834121116,
+      "rank": 71,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_94437",
+      "title": "Bayesian Sequential Optimal Experimental Design for Nonlinear Models\n  Using Policy Gradient Reinforcement Learning",
+      "abstract": "  We present a mathematical framework and computational methods to optimally\ndesign a finite number of sequential experiments. We formulate this sequential\noptimal experimental design (sOED) problem as a finite-horizon partially\nobservable Markov decision process (POMDP) in a Bayesian setting and with\ninformation-theoretic utilities. It is built to accommodate continuous random\nvariables, general non-Gaussian posteriors, and expensive nonlinear forward\nmodels. sOED then seeks an optimal design policy that incorporates elements of\nboth feedback and lookahead, generalizing the suboptimal batch and greedy\ndesigns. We solve for the sOED policy numerically via policy gradient (PG)\nmethods from reinforcement learning, and derive and prove the PG expression for\nsOED. Adopting an actor-critic approach, we parameterize the policy and value\nfunctions using deep neural networks and improve them using gradient estimates\nproduced from simulated episodes of designs and observations. The overall\nPG-sOED method is validated on a linear-Gaussian benchmark, and its advantages\nover batch and greedy designs are demonstrated through a contaminant source\ninversion problem in a convection-diffusion field.\n",
+      "bm25_score": 16.14544278692017,
+      "rank": 72,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_11297",
+      "title": "A Deep Learning Approach for Joint Video Frame and Reward Prediction in\n  Atari Games",
+      "abstract": "  Reinforcement learning is concerned with identifying reward-maximizing\nbehaviour policies in environments that are initially unknown. State-of-the-art\nreinforcement learning approaches, such as deep Q-networks, are model-free and\nlearn to act effectively across a wide range of environments such as Atari\ngames, but require huge amounts of data. Model-based techniques are more\ndata-efficient, but need to acquire explicit knowledge about the environment.\n  In this paper, we take a step towards using model-based techniques in\nenvironments with a high-dimensional visual state space by demonstrating that\nit is possible to learn system dynamics and the reward structure jointly. Our\ncontribution is to extend a recently developed deep neural network for video\nframe prediction in Atari games to enable reward prediction as well. To this\nend, we phrase a joint optimization problem for minimizing both video frame and\nreward reconstruction loss, and adapt network parameters accordingly. Empirical\nevaluations on five Atari games demonstrate accurate cumulative reward\nprediction of up to 200 frames. We consider these results as opening up\nimportant directions for model-based reinforcement learning in complex,\ninitially unknown environments.\n",
+      "similarity": 0.03884572721673367,
+      "distance": 24.742856979370117,
+      "rank": 73,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_31495",
+      "title": "Similarities between policy gradient methods (PGM) in Reinforcement\n  learning (RL) and supervised learning (SL)",
+      "abstract": "  Reinforcement learning (RL) is about sequential decision making and is\ntraditionally opposed to supervised learning (SL) and unsupervised learning\n(USL). In RL, given the current state, the agent makes a decision that may\ninfluence the next state as opposed to SL (and USL) where, the next state\nremains the same, regardless of the decisions taken, either in batch or online\nlearning. Although this difference is fundamental between SL and RL, there are\nconnections that have been overlooked. In particular, we prove in this paper\nthat gradient policy method can be cast as a supervised learning problem where\ntrue label are replaced with discounted rewards. We provide a new proof of\npolicy gradient methods (PGM) that emphasizes the tight link with the cross\nentropy and supervised learning. We provide a simple experiment where we\ninterchange label and pseudo rewards. We conclude that other relationships with\nSL could be made if we modify the reward functions wisely.\n",
+      "bm25_score": 16.137479382429703,
+      "rank": 74,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_20515",
+      "title": "Internal Model from Observations for Reward Shaping",
+      "abstract": "  Reinforcement learning methods require careful design involving a reward\nfunction to obtain the desired action policy for a given task. In the absence\nof hand-crafted reward functions, prior work on the topic has proposed several\nmethods for reward estimation by using expert state trajectories and action\npairs. However, there are cases where complete or good action information\ncannot be obtained from expert demonstrations. We propose a novel reinforcement\nlearning method in which the agent learns an internal model of observation on\nthe basis of expert-demonstrated state trajectories to estimate rewards without\ncompletely learning the dynamics of the external environment from state-action\npairs. The internal model is obtained in the form of a predictive model for the\ngiven expert state distribution. During reinforcement learning, the agent\npredicts the reward as a function of the difference between the actual state\nand the state predicted by the internal model. We conducted multiple\nexperiments in environments of varying complexity, including the Super Mario\nBros and Flappy Bird games. We show our method successfully trains good\npolicies directly from expert game-play videos.\n",
+      "similarity": 0.0387861542318675,
+      "distance": 24.78239631652832,
+      "rank": 75,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_15940",
+      "title": "Policy Optimization by Genetic Distillation",
+      "abstract": "  Genetic algorithms have been widely used in many practical optimization\nproblems. Inspired by natural selection, operators, including mutation,\ncrossover and selection, provide effective heuristics for search and black-box\noptimization. However, they have not been shown useful for deep reinforcement\nlearning, possibly due to the catastrophic consequence of parameter crossovers\nof neural networks. Here, we present Genetic Policy Optimization (GPO), a new\ngenetic algorithm for sample-efficient deep policy optimization. GPO uses\nimitation learning for policy crossover in the state space and applies policy\ngradient methods for mutation. Our experiments on MuJoCo tasks show that GPO as\na genetic algorithm is able to provide superior performance over the\nstate-of-the-art policy gradient methods and achieves comparable or higher\nsample efficiency.\n",
+      "bm25_score": 16.129473036453117,
+      "rank": 76,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_105702",
+      "title": "Multi-Agent Asynchronous Cooperation with Hierarchical Reinforcement\n  Learning",
+      "abstract": "  Hierarchical multi-agent reinforcement learning (MARL) has shown a\nsignificant learning efficiency by searching policy over higher-level,\ntemporally extended actions (options). However, standard policy gradient-based\nMARL methods have a difficulty generalizing to option-based scenarios due to\nthe asynchronous executions of multi-agent options. In this work, we propose a\nmathematical framework to enable policy gradient optimization over asynchronous\nmulti-agent options by adjusting option-based policy distribution as well as\ntrajectory probability. We study our method under a set of multi-agent\ncooperative setups with varying inter-dependency levels, and evaluate the\neffectiveness of our method on typical option-based multi-agent cooperation\ntasks.\n",
+      "bm25_score": 16.018937201611266,
+      "rank": 77,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_23796",
+      "title": "Reinforcement Learning in R",
+      "abstract": "  Reinforcement learning refers to a group of methods from artificial\nintelligence where an agent performs learning through trial and error. It\ndiffers from supervised learning, since reinforcement learning requires no\nexplicit labels; instead, the agent interacts continuously with its\nenvironment. That is, the agent starts in a specific state and then performs an\naction, based on which it transitions to a new state and, depending on the\noutcome, receives a reward. Different strategies (e.g. Q-learning) have been\nproposed to maximize the overall reward, resulting in a so-called policy, which\ndefines the best possible action in each state. Mathematically, this process\ncan be formalized by a Markov decision process and it has been implemented by\npackages in R; however, there is currently no package available for\nreinforcement learning. As a remedy, this paper demonstrates how to perform\nreinforcement learning in R and, for this purpose, introduces the\nReinforcementLearning package. The package provides a remarkably flexible\nframework and is easily applied to a wide range of different problems. We\ndemonstrate its use by drawing upon common examples from the literature (e.g.\nfinding optimal game strategies).\n",
+      "similarity": 0.03861275477047458,
+      "distance": 24.898178100585938,
+      "rank": 78,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_86457",
+      "title": "Policy gradient methods for distortion risk measures",
+      "abstract": "  We propose policy-gradient algorithms for solving the problem of control in a\nrisk-sensitive reinforcement learning context. The objective of our algorithms\nis to maximize the distortion risk measure (DRM) of the cumulative reward in an\nepisodic Markov decision process. We derive a variant of the policy gradient\ntheorem that caters to the DRM objective. Using this theorem in conjunction\nwith a likelihood ratio-based gradient estimation scheme, we propose policy\ngradient algorithms for optimizing DRM in both on-policy and off-policy RL\nsettings. We derive non-asymptotic bounds that establish the convergence of our\nalgorithms to an approximate stationary point of the DRM objective.\n",
+      "bm25_score": 15.97447290081875,
+      "rank": 79,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_60412",
+      "title": "Momentum-Based Policy Gradient Methods",
+      "abstract": "  In the paper, we propose a class of efficient momentum-based policy gradient\nmethods for the model-free reinforcement learning, which use adaptive learning\nrates and do not require any large batches. Specifically, we propose a fast\nimportant-sampling momentum-based policy gradient (IS-MBPG) method based on a\nnew momentum-based variance reduced technique and the importance sampling\ntechnique. We also propose a fast Hessian-aided momentum-based policy gradient\n(HA-MBPG) method based on the momentum-based variance reduced technique and the\nHessian-aided technique. Moreover, we prove that both the IS-MBPG and HA-MBPG\nmethods reach the best known sample complexity of $O(\\epsilon^{-3})$ for\nfinding an $\\epsilon$-stationary point of the non-concave performance function,\nwhich only require one trajectory at each iteration. In particular, we present\na non-adaptive version of IS-MBPG method, i.e., IS-MBPG*, which also reaches\nthe best known sample complexity of $O(\\epsilon^{-3})$ without any large\nbatches. In the experiments, we apply four benchmark tasks to demonstrate the\neffectiveness of our algorithms.\n",
+      "bm25_score": 15.949332755485973,
+      "rank": 80,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_89447",
+      "title": "Investigating Vulnerabilities of Deep Neural Policies",
+      "abstract": "  Reinforcement learning policies based on deep neural networks are vulnerable\nto imperceptible adversarial perturbations to their inputs, in much the same\nway as neural network image classifiers. Recent work has proposed several\nmethods to improve the robustness of deep reinforcement learning agents to\nadversarial perturbations based on training in the presence of these\nimperceptible perturbations (i.e. adversarial training). In this paper, we\nstudy the effects of adversarial training on the neural policy learned by the\nagent. In particular, we follow two distinct parallel approaches to investigate\nthe outcomes of adversarial training on deep neural policies based on\nworst-case distributional shift and feature sensitivity. For the first\napproach, we compare the Fourier spectrum of minimal perturbations computed for\nboth adversarially trained and vanilla trained neural policies. Via experiments\nin the OpenAI Atari environments we show that minimal perturbations computed\nfor adversarially trained policies are more focused on lower frequencies in the\nFourier domain, indicating a higher sensitivity of these policies to low\nfrequency perturbations. For the second approach, we propose a novel method to\nmeasure the feature sensitivities of deep neural policies and we compare these\nfeature sensitivity differences in state-of-the-art adversarially trained deep\nneural policies and vanilla trained deep neural policies. We believe our\nresults can be an initial step towards understanding the relationship between\nadversarial training and different notions of robustness for neural policies.\n",
+      "similarity": 0.03859497813588246,
+      "distance": 24.910106658935547,
+      "rank": 81,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_16544",
+      "title": "Comparing Deep Reinforcement Learning and Evolutionary Methods in\n  Continuous Control",
+      "abstract": "  Reinforcement Learning and the Evolutionary Strategy are two major approaches\nin addressing complicated control problems. Both are strong contenders and have\ntheir own devotee communities. Both groups have been very active in developing\nnew advances in their own domain and devising, in recent years, leading-edge\ntechniques to address complex continuous control tasks. Here, in the context of\nDeep Reinforcement Learning, we formulate a parallelized version of the\nProximal Policy Optimization method and a Deep Deterministic Policy Gradient\nmethod. Moreover, we conduct a thorough comparison between the state-of-the-art\ntechniques in both camps fro continuous control; evolutionary methods and Deep\nReinforcement Learning methods. The results show there is no consistent winner.\n",
+      "bm25_score": 15.920761361301553,
+      "rank": 82,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_75647",
+      "title": "On the Convergence and Sample Efficiency of Variance-Reduced Policy\n  Gradient Method",
+      "abstract": "  Policy gradient (PG) gives rise to a rich class of reinforcement learning\n(RL) methods. Recently, there has been an emerging trend to accelerate the\nexisting PG methods such as REINFORCE by the \\emph{variance reduction}\ntechniques. However, all existing variance-reduced PG methods heavily rely on\nan uncheckable importance weight assumption made for every single iteration of\nthe algorithms. In this paper, a simple gradient truncation mechanism is\nproposed to address this issue. Moreover, we design a Truncated Stochastic\nIncremental Variance-Reduced Policy Gradient (TSIVR-PG) method, which is able\nto maximize not only a cumulative sum of rewards but also a general utility\nfunction over a policy's long-term visiting distribution. We show an\n$\\tilde{\\mathcal{O}}(\\epsilon^{-3})$ sample complexity for TSIVR-PG to find an\n$\\epsilon$-stationary policy. By assuming the overparameterizaiton of policy\nand exploiting the hidden convexity of the problem, we further show that\nTSIVR-PG converges to global $\\epsilon$-optimal policy with\n$\\tilde{\\mathcal{O}}(\\epsilon^{-2})$ samples.\n",
+      "bm25_score": 15.899701684801409,
+      "rank": 83,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_11705",
+      "title": "Loss is its own Reward: Self-Supervision for Reinforcement Learning",
+      "abstract": "  Reinforcement learning optimizes policies for expected cumulative reward.\nNeed the supervision be so narrow? Reward is delayed and sparse for many tasks,\nmaking it a difficult and impoverished signal for end-to-end optimization. To\naugment reward, we consider a range of self-supervised tasks that incorporate\nstates, actions, and successors to provide auxiliary losses. These losses offer\nubiquitous and instantaneous supervision for representation learning even in\nthe absence of reward. While current results show that learning from reward\nalone is feasible, pure reinforcement learning methods are constrained by\ncomputational and data efficiency issues that can be remedied by auxiliary\nlosses. Self-supervised pre-training and joint optimization improve the data\nefficiency and policy returns of end-to-end reinforcement learning.\n",
+      "similarity": 0.03848809601938969,
+      "distance": 24.982059478759766,
+      "rank": 84,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_18584",
+      "title": "Variance Reduction for Policy Gradient with Action-Dependent Factorized\n  Baselines",
+      "abstract": "  Policy gradient methods have enjoyed great success in deep reinforcement\nlearning but suffer from high variance of gradient estimates. The high variance\nproblem is particularly exasperated in problems with long horizons or\nhigh-dimensional action spaces. To mitigate this issue, we derive a bias-free\naction-dependent baseline for variance reduction which fully exploits the\nstructural form of the stochastic policy itself and does not make any\nadditional assumptions about the MDP. We demonstrate and quantify the benefit\nof the action-dependent baseline through both theoretical analysis as well as\nnumerical results, including an analysis of the suboptimality of the optimal\nstate-dependent baseline. The result is a computationally efficient policy\ngradient algorithm, which scales to high-dimensional control problems, as\ndemonstrated by a synthetic 2000-dimensional target matching task. Our\nexperimental results indicate that action-dependent baselines allow for faster\nlearning on standard reinforcement learning benchmarks and high-dimensional\nhand manipulation and synthetic tasks. Finally, we show that the general idea\nof including additional information in baselines for improved variance\nreduction can be extended to partially observed and multi-agent tasks.\n",
+      "bm25_score": 15.893825058005561,
+      "rank": 85,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_60387",
+      "title": "Fast Global Convergence of Natural Policy Gradient Methods with Entropy\n  Regularization",
+      "abstract": "  Natural policy gradient (NPG) methods are among the most widely used policy\noptimization algorithms in contemporary reinforcement learning. This class of\nmethods is often applied in conjunction with entropy regularization -- an\nalgorithmic scheme that encourages exploration -- and is closely related to\nsoft policy iteration and trust region policy optimization. Despite the\nempirical success, the theoretical underpinnings for NPG methods remain limited\neven for the tabular setting. This paper develops $\\textit{non-asymptotic}$\nconvergence guarantees for entropy-regularized NPG methods under softmax\nparameterization, focusing on discounted Markov decision processes (MDPs).\nAssuming access to exact policy evaluation, we demonstrate that the algorithm\nconverges linearly -- or even quadratically once it enters a local region\naround the optimal policy -- when computing optimal value functions of the\nregularized MDP. Moreover, the algorithm is provably stable vis-\\`a-vis\ninexactness of policy evaluation. Our convergence results accommodate a wide\nrange of learning rates, and shed light upon the role of entropy regularization\nin enabling fast convergence.\n",
+      "bm25_score": 15.878378564405873,
+      "rank": 86,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_26811",
+      "title": "KF-LAX: Kronecker-factored curvature estimation for control variate\n  optimization in reinforcement learning",
+      "abstract": "  A key challenge for gradient based optimization methods in model-free\nreinforcement learning is to develop an approach that is sample efficient and\nhas low variance. In this work, we apply Kronecker-factored curvature\nestimation technique (KFAC) to a recently proposed gradient estimator for\ncontrol variate optimization, RELAX, to increase the sample efficiency of using\nthis gradient estimation method in reinforcement learning. The performance of\nthe proposed method is demonstrated on a synthetic problem and a set of three\ndiscrete control task Atari games.\n",
+      "similarity": 0.038409928816560295,
+      "distance": 25.034934997558594,
+      "rank": 87,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_18474",
+      "title": "Learning to Explore with Meta-Policy Gradient",
+      "abstract": "  The performance of off-policy learning, including deep Q-learning and deep\ndeterministic policy gradient (DDPG), critically depends on the choice of the\nexploration policy. Existing exploration methods are mostly based on adding\nnoise to the on-going actor policy and can only explore \\emph{local} regions\nclose to what the actor policy dictates. In this work, we develop a simple\nmeta-policy gradient algorithm that allows us to adaptively learn the\nexploration policy in DDPG. Our algorithm allows us to train flexible\nexploration behaviors that are independent of the actor policy, yielding a\n\\emph{global exploration} that significantly speeds up the learning process.\nWith an extensive study, we show that our method significantly improves the\nsample-efficiency of DDPG on a variety of reinforcement learning tasks.\n",
+      "bm25_score": 15.86334990971724,
+      "rank": 88,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_37316",
+      "title": "Memory Based Trajectory-conditioned Policies for Learning from Sparse\n  Rewards",
+      "abstract": "  Reinforcement learning with sparse rewards is challenging because an agent\ncan rarely obtain non-zero rewards and hence, gradient-based optimization of\nparameterized policies can be incremental and slow. Recent work demonstrated\nthat using a memory buffer of previous successful trajectories can result in\nmore effective policies. However, existing methods may overly exploit past\nsuccessful experiences, which can encourage the agent to adopt sub-optimal and\nmyopic behaviors. In this work, instead of focusing on good experiences with\nlimited diversity, we propose to learn a trajectory-conditioned policy to\nfollow and expand diverse past trajectories from a memory buffer. Our method\nallows the agent to reach diverse regions in the state space and improve upon\nthe past trajectories to reach new states. We empirically show that our\napproach significantly outperforms count-based exploration methods (parametric\napproach) and self-imitation learning (parametric approach with non-parametric\nmemory) on various complex tasks with local optima. In particular, without\nusing expert demonstrations or resetting to arbitrary states, we achieve the\nstate-of-the-art scores under five billion number of frames, on challenging\nAtari games such as Montezuma's Revenge and Pitfall.\n",
+      "similarity": 0.038321966708171507,
+      "distance": 25.094694137573242,
+      "rank": 89,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_67925",
+      "title": "Batch Reinforcement Learning with a Nonparametric Off-Policy Policy\n  Gradient",
+      "abstract": "  Off-policy Reinforcement Learning (RL) holds the promise of better data\nefficiency as it allows sample reuse and potentially enables safe interaction\nwith the environment. Current off-policy policy gradient methods either suffer\nfrom high bias or high variance, delivering often unreliable estimates. The\nprice of inefficiency becomes evident in real-world scenarios such as\ninteraction-driven robot learning, where the success of RL has been rather\nlimited, and a very high sample cost hinders straightforward application. In\nthis paper, we propose a nonparametric Bellman equation, which can be solved in\nclosed form. The solution is differentiable w.r.t the policy parameters and\ngives access to an estimation of the policy gradient. In this way, we avoid the\nhigh variance of importance sampling approaches, and the high bias of\nsemi-gradient methods. We empirically analyze the quality of our gradient\nestimate against state-of-the-art methods, and show that it outperforms the\nbaselines in terms of sample efficiency on classical control tasks.\n",
+      "bm25_score": 15.809568236446028,
+      "rank": 90,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_47189",
+      "title": "Statistical Inference of the Value Function for Reinforcement Learning\n  in Infinite Horizon Settings",
+      "abstract": "  Reinforcement learning is a general technique that allows an agent to learn\nan optimal policy and interact with an environment in sequential decision\nmaking problems. The goodness of a policy is measured by its value function\nstarting from some initial state. The focus of this paper is to construct\nconfidence intervals (CIs) for a policy's value in infinite horizon settings\nwhere the number of decision points diverges to infinity. We propose to model\nthe action-value state function (Q-function) associated with a policy based on\nseries/sieve method to derive its confidence interval. When the target policy\ndepends on the observed data as well, we propose a SequentiAl Value Evaluation\n(SAVE) method to recursively update the estimated policy and its value\nestimator. As long as either the number of trajectories or the number of\ndecision points diverges to infinity, we show that the proposed CI achieves\nnominal coverage even in cases where the optimal policy is not unique.\nSimulation studies are conducted to back up our theoretical findings. We apply\nthe proposed method to a dataset from mobile health studies and find that\nreinforcement learning algorithms could help improve patient's health status. A\nPython implementation of the proposed procedure is available at\nhttps://github.com/shengzhang37/SAVE.\n",
+      "similarity": 0.03829481267615798,
+      "distance": 25.113197326660156,
+      "rank": 91,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_68237",
+      "title": "A Policy Gradient Algorithm for Learning to Learn in Multiagent\n  Reinforcement Learning",
+      "abstract": "  A fundamental challenge in multiagent reinforcement learning is to learn\nbeneficial behaviors in a shared environment with other simultaneously learning\nagents. In particular, each agent perceives the environment as effectively\nnon-stationary due to the changing policies of other agents. Moreover, each\nagent is itself constantly learning, leading to natural non-stationarity in the\ndistribution of experiences encountered. In this paper, we propose a novel\nmeta-multiagent policy gradient theorem that directly accounts for the\nnon-stationary policy dynamics inherent to multiagent learning settings. This\nis achieved by modeling our gradient updates to consider both an agent's own\nnon-stationary policy dynamics and the non-stationary policy dynamics of other\nagents in the environment. We show that our theoretically grounded approach\nprovides a general solution to the multiagent learning problem, which\ninherently comprises all key aspects of previous state of the art approaches on\nthis topic. We test our method on a diverse suite of multiagent benchmarks and\ndemonstrate a more efficient ability to adapt to new agents as they learn than\nbaseline methods across the full spectrum of mixed incentive, competitive, and\ncooperative domains.\n",
+      "bm25_score": 15.801200556928823,
+      "rank": 92,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_16334",
+      "title": "Transferring Agent Behaviors from Videos via Motion GANs",
+      "abstract": "  A major bottleneck for developing general reinforcement learning agents is\ndetermining rewards that will yield desirable behaviors under various\ncircumstances. We introduce a general mechanism for automatically specifying\nmeaningful behaviors from raw pixels. In particular, we train a generative\nadversarial network to produce short sub-goals represented through motion\ntemplates. We demonstrate that this approach generates visually meaningful\nbehaviors in unknown environments with novel agents and describe how these\nmotions can be used to train reinforcement learning agents.\n",
+      "similarity": 0.03824333118928468,
+      "distance": 25.14834976196289,
+      "rank": 93,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_27940",
+      "title": "On-Policy Trust Region Policy Optimisation with Replay Buffers",
+      "abstract": "  Building upon the recent success of deep reinforcement learning methods, we\ninvestigate the possibility of on-policy reinforcement learning improvement by\nreusing the data from several consecutive policies. On-policy methods bring\nmany benefits, such as ability to evaluate each resulting policy. However, they\nusually discard all the information about the policies which existed before. In\nthis work, we propose adaptation of the replay buffer concept, borrowed from\nthe off-policy learning setting, to create the method, combining advantages of\non- and off-policy learning. To achieve this, the proposed algorithm\ngeneralises the $Q$-, value and advantage functions for data from multiple\npolicies. The method uses trust region optimisation, while avoiding some of the\ncommon problems of the algorithms such as TRPO or ACKTR: it uses\nhyperparameters to replace the trust region selection heuristics, as well as\nthe trainable covariance matrix instead of the fixed one. In many cases, the\nmethod not only improves the results comparing to the state-of-the-art trust\nregion on-policy learning algorithms such as PPO, ACKTR and TRPO, but also with\nrespect to their off-policy counterpart DDPG.\n",
+      "similarity": 0.03819537963018479,
+      "distance": 25.181177139282227,
+      "rank": 94,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_69942",
+      "title": "Policy Optimization for Markovian Jump Linear Quadratic Control:\n  Gradient-Based Methods and Global Convergence",
+      "abstract": "  Recently, policy optimization for control purposes has received renewed\nattention due to the increasing interest in reinforcement learning. In this\npaper, we investigate the global convergence of gradient-based policy\noptimization methods for quadratic optimal control of discrete-time Markovian\njump linear systems (MJLS). First, we study the optimization landscape of\ndirect policy optimization for MJLS, with static state feedback controllers and\nquadratic performance costs. Despite the non-convexity of the resultant\nproblem, we are still able to identify several useful properties such as\ncoercivity, gradient dominance, and almost smoothness. Based on these\nproperties, we show global convergence of three types of policy optimization\nmethods: the gradient descent method; the Gauss-Newton method; and the natural\npolicy gradient method. We prove that all three methods converge to the optimal\nstate feedback controller for MJLS at a linear rate if initialized at a\ncontroller which is mean-square stabilizing. Some numerical examples are\npresented to support the theory. This work brings new insights for\nunderstanding the performance of policy gradient methods on the Markovian jump\nlinear quadratic control problem.\n",
+      "bm25_score": 15.678668545659585,
+      "rank": 95,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_8432",
+      "title": "PAC Reinforcement Learning with Rich Observations",
+      "abstract": "  We propose and study a new model for reinforcement learning with rich\nobservations, generalizing contextual bandits to sequential decision making.\nThese models require an agent to take actions based on observations (features)\nwith the goal of achieving long-term performance competitive with a large set\nof policies. To avoid barriers to sample-efficient learning associated with\nlarge observation spaces and general POMDPs, we focus on problems that can be\nsummarized by a small number of hidden states and have long-term rewards that\nare predictable by a reactive function class. In this setting, we design and\nanalyze a new reinforcement learning algorithm, Least Squares Value Elimination\nby Exploration. We prove that the algorithm learns near optimal behavior after\na number of episodes that is polynomial in all relevant parameters, logarithmic\nin the number of policies, and independent of the size of the observation\nspace. Our result provides theoretical justification for reinforcement learning\nwith function approximation.\n",
+      "similarity": 0.03809163445550384,
+      "distance": 25.252483367919922,
+      "rank": 96,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_24650",
+      "title": "Hierarchical Approaches for Reinforcement Learning in Parameterized\n  Action Space",
+      "abstract": "  We explore Deep Reinforcement Learning in a parameterized action space.\nSpecifically, we investigate how to achieve sample-efficient end-to-end\ntraining in these tasks. We propose a new compact architecture for the tasks\nwhere the parameter policy is conditioned on the output of the discrete action\npolicy. We also propose two new methods based on the state-of-the-art\nalgorithms Trust Region Policy Optimization (TRPO) and Stochastic Value\nGradient (SVG) to train such an architecture. We demonstrate that these methods\noutperform the state of the art method, Parameterized Action DDPG, on test\ndomains.\n",
+      "bm25_score": 15.648195471714917,
+      "rank": 97,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_34183",
+      "title": "Learning robust control for LQR systems with multiplicative noise via\n  policy gradient",
+      "abstract": "  The linear quadratic regulator (LQR) problem has reemerged as an important\ntheoretical benchmark for reinforcement learning-based control of complex\ndynamical systems with continuous state and action spaces. In contrast with\nnearly all recent work in this area, we consider multiplicative noise models,\nwhich are increasingly relevant because they explicitly incorporate inherent\nuncertainty and variation in the system dynamics and thereby improve robustness\nproperties of the controller. Robustness is a critical and poorly understood\nissue in reinforcement learning; existing methods which do not account for\nuncertainty can converge to fragile policies or fail to converge at all.\nAdditionally, intentional injection of multiplicative noise into learning\nalgorithms can enhance robustness of policies, as observed in ad hoc work on\ndomain randomization. Although policy gradient algorithms require optimization\nof a non-convex cost function, we show that the multiplicative noise LQR cost\nhas a special property called gradient domination, which is exploited to prove\nglobal convergence of policy gradient algorithms to the globally optimum\ncontrol policy with polynomial dependence on problem parameters. Results are\nprovided both in the model-known and model-unknown settings where samples of\nsystem trajectories are used to estimate policy gradients.\n",
+      "bm25_score": 15.644699724542537,
+      "rank": 98,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_2693",
+      "title": "Efficient Sample Reuse in Policy Gradients with Parameter-based\n  Exploration",
+      "abstract": "  The policy gradient approach is a flexible and powerful reinforcement\nlearning method particularly for problems with continuous actions such as robot\ncontrol. A common challenge in this scenario is how to reduce the variance of\npolicy gradient estimates for reliable policy updates. In this paper, we\ncombine the following three ideas and give a highly effective policy gradient\nmethod: (a) the policy gradients with parameter based exploration, which is a\nrecently proposed policy search method with low variance of gradient estimates,\n(b) an importance sampling technique, which allows us to reuse previously\ngathered data in a consistent way, and (c) an optimal baseline, which minimizes\nthe variance of gradient estimates with their unbiasedness being maintained.\nFor the proposed method, we give theoretical analysis of the variance of\ngradient estimates and show its usefulness through extensive experiments.\n",
+      "similarity": 0.03799889457866647,
+      "distance": 25.31655502319336,
+      "rank": 99,
+      "hybrid_score": 0.008620689655172414
+    },
+    {
+      "id": "arxiv_37781",
+      "title": "Health-Informed Policy Gradients for Multi-Agent Reinforcement Learning",
+      "abstract": "  This paper proposes a definition of system health in the context of multiple\nagents optimizing a joint reward function. We use this definition as a credit\nassignment term in a policy gradient algorithm to distinguish the contributions\nof individual agents to the global reward. The health-informed credit\nassignment is then extended to a multi-agent variant of the proximal policy\noptimization algorithm and demonstrated on particle and multiwalker robot\nenvironments that have characteristics such as system health, risk-taking,\nsemi-expendable agents, continuous action spaces, and partial observability. We\nshow significant improvement in learning performance compared to policy\ngradient methods that do not perform multi-agent credit assignment.\n",
+      "bm25_score": 15.644647435914237,
+      "rank": 100,
+      "hybrid_score": 0.008620689655172414
+    }
+  ]
+}

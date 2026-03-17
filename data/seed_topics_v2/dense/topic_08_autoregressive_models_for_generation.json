@@ -1,0 +1,806 @@
+{
+  "topic": "autoregressive models for generation",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_13052",
+      "title": "Fast Generation for Convolutional Autoregressive Models",
+      "abstract": "  Convolutional autoregressive models have recently demonstrated\nstate-of-the-art performance on a number of generation tasks. While fast,\nparallel training methods have been crucial for their success, generation is\ntypically implemented in a na\\\"{i}ve fashion where redundant computations are\nunnecessarily repeated. This results in slow generation, making such models\ninfeasible for production environments. In this work, we describe a method to\nspeed up generation in convolutional autoregressive models. The key idea is to\ncache hidden states to avoid redundant computation. We apply our fast\ngeneration method to the Wavenet and PixelCNN++ models and achieve up to\n$21\\times$ and $183\\times$ speedups respectively.\n",
+      "similarity": 0.04552566193465655,
+      "distance": 20.965633392333984,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_42506",
+      "title": "Fast Structured Decoding for Sequence Models",
+      "abstract": "  Autoregressive sequence models achieve state-of-the-art performance in\ndomains like machine translation. However, due to the autoregressive\nfactorization nature, these models suffer from heavy latency during inference.\nRecently, non-autoregressive sequence models were proposed to reduce the\ninference time. However, these models assume that the decoding process of each\ntoken is conditionally independent of others. Such a generation process\nsometimes makes the output sentence inconsistent, and thus the learned\nnon-autoregressive models could only achieve inferior accuracy compared to\ntheir autoregressive counterparts. To improve then decoding consistency and\nreduce the inference cost at the same time, we propose to incorporate a\nstructured inference module into the non-autoregressive models. Specifically,\nwe design an efficient approximation for Conditional Random Fields (CRF) for\nnon-autoregressive sequence models, and further propose a dynamic transition\ntechnique to model positional contexts in the CRF. Experiments in machine\ntranslation show that while increasing little latency (8~14ms), our model could\nachieve significantly better translation performance than previous\nnon-autoregressive models on different translation datasets. In particular, for\nthe WMT14 En-De dataset, our model obtains a BLEU score of 26.80, which largely\noutperforms the previous non-autoregressive baselines and is only 0.61 lower in\nBLEU than purely autoregressive models.\n",
+      "similarity": 0.03989661495004438,
+      "distance": 24.064783096313477,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_33638",
+      "title": "Levenshtein Transformer",
+      "abstract": "  Modern neural sequence generation models are built to either generate tokens\nstep-by-step from scratch or (iteratively) modify a sequence of tokens bounded\nby a fixed length. In this work, we develop Levenshtein Transformer, a new\npartially autoregressive model devised for more flexible and amenable sequence\ngeneration. Unlike previous approaches, the atomic operations of our model are\ninsertion and deletion. The combination of them facilitates not only generation\nbut also sequence refinement allowing dynamic length changes. We also propose a\nset of new training techniques dedicated at them, effectively exploiting one as\nthe other's learning signal thanks to their complementary nature. Experiments\napplying the proposed model achieve comparable performance but much-improved\nefficiency on both generation (e.g. machine translation, text summarization)\nand refinement tasks (e.g. automatic post-editing). We further confirm the\nflexibility of our model by showing a Levenshtein Transformer trained by\nmachine translation can straightforwardly be used for automatic post-editing.\n",
+      "similarity": 0.03888895647037147,
+      "distance": 24.71424102783203,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_25393",
+      "title": "Blockwise Parallel Decoding for Deep Autoregressive Models",
+      "abstract": "  Deep autoregressive sequence-to-sequence models have demonstrated impressive\nperformance across a wide variety of tasks in recent years. While common\narchitecture classes such as recurrent, convolutional, and self-attention\nnetworks make different trade-offs between the amount of computation needed per\nlayer and the length of the critical path at training time, generation still\nremains an inherently sequential process. To overcome this limitation, we\npropose a novel blockwise parallel decoding scheme in which we make predictions\nfor multiple time steps in parallel then back off to the longest prefix\nvalidated by a scoring model. This allows for substantial theoretical\nimprovements in generation speed when applied to architectures that can process\noutput sequences in parallel. We verify our approach empirically through a\nseries of experiments using state-of-the-art self-attention models for machine\ntranslation and image super-resolution, achieving iteration reductions of up to\n2x over a baseline greedy decoder with no loss in quality, or up to 7x in\nexchange for a slight decrease in performance. In terms of wall-clock time, our\nfastest models exhibit real-time speedups of up to 4x over standard greedy\ndecoding.\n",
+      "similarity": 0.03813294278720298,
+      "distance": 25.224044799804688,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_17884",
+      "title": "Deterministic Non-Autoregressive Neural Sequence Modeling by Iterative\n  Refinement",
+      "abstract": "  We propose a conditional non-autoregressive neural sequence model based on\niterative refinement. The proposed model is designed based on the principles of\nlatent variable models and denoising autoencoders, and is generally applicable\nto any sequence generation task. We extensively evaluate the proposed model on\nmachine translation (En-De and En-Ro) and image caption generation, and observe\nthat it significantly speeds up decoding while maintaining the generation\nquality comparable to the autoregressive counterpart.\n",
+      "similarity": 0.0377824787761454,
+      "distance": 25.467294692993164,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_59200",
+      "title": "An EM Approach to Non-autoregressive Conditional Sequence Generation",
+      "abstract": "  Autoregressive (AR) models have been the dominating approach to conditional\nsequence generation, but are suffering from the issue of high inference\nlatency. Non-autoregressive (NAR) models have been recently proposed to reduce\nthe latency by generating all output tokens in parallel but could only achieve\ninferior accuracy compared to their autoregressive counterparts, primarily due\nto a difficulty in dealing with the multi-modality in sequence generation. This\npaper proposes a new approach that jointly optimizes both AR and NAR models in\na unified Expectation-Maximization (EM) framework. In the E-step, an AR model\nlearns to approximate the regularized posterior of the NAR model. In the\nM-step, the NAR model is updated on the new posterior and selects the training\nexamples for the next AR model. This iterative process can effectively guide\nthe system to remove the multi-modality in the output sequences. To our\nknowledge, this is the first EM approach to NAR sequence generation. We\nevaluate our method on the task of machine translation. Experimental results on\nbenchmark data sets show that the proposed approach achieves competitive, if\nnot better, performance with existing NAR models and significantly reduces the\ninference latency.\n",
+      "similarity": 0.03734024536585411,
+      "distance": 25.7807559967041,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_64326",
+      "title": "Autoregressive Knowledge Distillation through Imitation Learning",
+      "abstract": "  The performance of autoregressive models on natural language generation tasks\nhas dramatically improved due to the adoption of deep, self-attentive\narchitectures. However, these gains have come at the cost of hindering\ninference speed, making state-of-the-art models cumbersome to deploy in\nreal-world, time-sensitive settings. We develop a compression technique for\nautoregressive models that is driven by an imitation learning perspective on\nknowledge distillation. The algorithm is designed to address the exposure bias\nproblem. On prototypical language generation tasks such as translation and\nsummarization, our method consistently outperforms other distillation\nalgorithms, such as sequence-level knowledge distillation. Student models\ntrained with our method attain 1.4 to 4.8 BLEU/ROUGE points higher than those\ntrained from scratch, while increasing inference speed by up to 14 times in\ncomparison to the teacher model.\n",
+      "similarity": 0.037196245583421175,
+      "distance": 25.88443374633789,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_77815",
+      "title": "GLM: General Language Model Pretraining with Autoregressive Blank\n  Infilling",
+      "abstract": "  There have been various types of pretraining architectures including\nautoencoding models (e.g., BERT), autoregressive models (e.g., GPT), and\nencoder-decoder models (e.g., T5). However, none of the pretraining frameworks\nperforms the best for all tasks of three main categories including natural\nlanguage understanding (NLU), unconditional generation, and conditional\ngeneration. We propose a General Language Model (GLM) based on autoregressive\nblank infilling to address this challenge. GLM improves blank filling\npretraining by adding 2D positional encodings and allowing an arbitrary order\nto predict spans, which results in performance gains over BERT and T5 on NLU\ntasks. Meanwhile, GLM can be pretrained for different types of tasks by varying\nthe number and lengths of blanks. On a wide range of tasks across NLU,\nconditional and unconditional generation, GLM outperforms BERT, T5, and GPT\ngiven the same model sizes and data, and achieves the best performance from a\nsingle pretrained model with 1.25x parameters of BERT Large , demonstrating its\ngeneralizability to different downstream tasks.\n",
+      "similarity": 0.036842830915293,
+      "distance": 26.142322540283203,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_109789",
+      "title": "Learning to Model Editing Processes",
+      "abstract": "  Most existing sequence generation models produce outputs in one pass, usually\nleft-to-right. However, this is in contrast with a more natural approach that\nhumans use in generating content; iterative refinement and editing. Recent work\nhas introduced edit-based models for various tasks (such as neural machine\ntranslation and text style transfer), but these generally model a single edit\nstep. In this work, we propose modeling editing processes, modeling the whole\nprocess of iteratively generating sequences. We form a conceptual framework to\ndescribe the likelihood of multi-step edits, and describe neural models that\ncan learn a generative model of sequences based on these multistep edits. We\nintroduce baseline results and metrics on this task, finding that modeling\nediting processes improves performance on a variety of axes on both our\nproposed task and related downstream tasks compared to previous single-step\nmodels of edits.\n",
+      "similarity": 0.03611633653067472,
+      "distance": 26.68830108642578,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_115696",
+      "title": "Learning to Model Editing Processes",
+      "abstract": "Most existing sequence generation models produce outputs in one pass, usually\nleft-to-right. However, this is in contrast with a more natural approach that\nhumans use in generating content; iterative refinement and editing. Recent work\nhas introduced edit-based models for various tasks (such as neural machine\ntranslation and text style transfer), but these generally model a single edit\nstep. In this work, we propose modeling editing processes, modeling the whole\nprocess of iteratively generating sequences. We form a conceptual framework to\ndescribe the likelihood of multi-step edits, and describe neural models that\ncan learn a generative model of sequences based on these multistep edits. We\nintroduce baseline results and metrics on this task, finding that modeling\nediting processes improves performance on a variety of axes on both our\nproposed task and related downstream tasks compared to previous single-step\nmodels of edits.",
+      "similarity": 0.03611633653067472,
+      "distance": 26.68830108642578,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_56236",
+      "title": "Surprisal-Triggered Conditional Computation with Neural Networks",
+      "abstract": "  Autoregressive neural network models have been used successfully for sequence\ngeneration, feature extraction, and hypothesis scoring. This paper presents yet\nanother use for these models: allocating more computation to more difficult\ninputs. In our model, an autoregressive model is used both to extract features\nand to predict observations in a stream of input observations. The surprisal of\nthe input, measured as the negative log-likelihood of the current observation\naccording to the autoregressive model, is used as a measure of input\ndifficulty. This in turn determines whether a small, fast network, or a big,\nslow network, is used. Experiments on two speech recognition tasks show that\nour model can match the performance of a baseline in which the big network is\nalways used with 15% fewer FLOPs.\n",
+      "similarity": 0.03609796011218371,
+      "distance": 26.702396392822266,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_38396",
+      "title": "Autoregressive-Model-Based Methods for Online Time Series Prediction\n  with Missing Values: an Experimental Evaluation",
+      "abstract": "  Time series prediction with missing values is an important problem of time\nseries analysis since complete data is usually hard to obtain in many\nreal-world applications. To model the generation of time series, autoregressive\n(AR) model is a basic and widely used one, which assumes that each observation\nin the time series is a noisy linear combination of some previous observations\nalong with a constant shift. To tackle the problem of prediction with missing\nvalues, a number of methods were proposed based on various data models. For\nreal application scenarios, how do these methods perform over different types\nof time series with different levels of data missing remains to be\ninvestigated. In this paper, we focus on online methods for AR-model-based time\nseries prediction with missing values. We adapted five mainstream methods to\nfit in such a scenario. We make detailed discussion on each of them by\nintroducing their core ideas about how to estimate the AR coefficients and\ntheir different strategies to deal with missing values. We also present\nalgorithmic implementations for better understanding. In order to\ncomprehensively evaluate these methods and do the comparison, we conduct\nexperiments with various configurations of relative parameters over both\nsynthetic and real data. From the experimental results, we derived several\nnoteworthy conclusions and shows that imputation is a simple but reliable\nstrategy to handle missing values in online prediction tasks.\n",
+      "similarity": 0.03547417396667855,
+      "distance": 27.18952178955078,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_56158",
+      "title": "Cascaded Text Generation with Markov Transformers",
+      "abstract": "  The two dominant approaches to neural text generation are fully\nautoregressive models, using serial beam search decoding, and\nnon-autoregressive models, using parallel decoding with no output dependencies.\nThis work proposes an autoregressive model with sub-linear parallel time\ngeneration. Noting that conditional random fields with bounded context can be\ndecoded in parallel, we propose an efficient cascaded decoding approach for\ngenerating high-quality output. To parameterize this cascade, we introduce a\nMarkov transformer, a variant of the popular fully autoregressive model that\nallows us to simultaneously decode with specific autoregressive context\ncutoffs. This approach requires only a small modification from standard\nautoregressive training, while showing competitive accuracy/speed tradeoff\ncompared to existing methods on five machine translation datasets.\n",
+      "similarity": 0.03547137070792003,
+      "distance": 27.191749572753906,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_13387",
+      "title": "Masked Autoregressive Flow for Density Estimation",
+      "abstract": "  Autoregressive models are among the best performing neural density\nestimators. We describe an approach for increasing the flexibility of an\nautoregressive model, based on modelling the random numbers that the model uses\ninternally when generating data. By constructing a stack of autoregressive\nmodels, each modelling the random numbers of the next model in the stack, we\nobtain a type of normalizing flow suitable for density estimation, which we\ncall Masked Autoregressive Flow. This type of flow is closely related to\nInverse Autoregressive Flow and is a generalization of Real NVP. Masked\nAutoregressive Flow achieves state-of-the-art performance in a range of\ngeneral-purpose density estimation tasks.\n",
+      "similarity": 0.03515218838946861,
+      "distance": 27.447731018066406,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_32759",
+      "title": "Capturing Evolution Genes for Time Series Data",
+      "abstract": "  The modeling of time series is becoming increasingly critical in a wide\nvariety of applications. Overall, data evolves by following different patterns,\nwhich are generally caused by different user behaviors. Given a time series, we\ndefine the evolution gene to capture the latent user behaviors and to describe\nhow the behaviors lead to the generation of time series. In particular, we\npropose a uniform framework that recognizes different evolution genes of\nsegments by learning a classifier, and adopt an adversarial generator to\nimplement the evolution gene by estimating the segments' distribution.\nExperimental results based on a synthetic dataset and five real-world datasets\nshow that our approach can not only achieve a good prediction results (e.g.,\naveragely +10.56% in terms of F1), but is also able to provide explanations of\nthe results.\n",
+      "similarity": 0.03494633618305021,
+      "distance": 27.61530303955078,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_28937",
+      "title": "Insertion Transformer: Flexible Sequence Generation via Insertion\n  Operations",
+      "abstract": "  We present the Insertion Transformer, an iterative, partially autoregressive\nmodel for sequence generation based on insertion operations. Unlike typical\nautoregressive models which rely on a fixed, often left-to-right ordering of\nthe output, our approach accommodates arbitrary orderings by allowing for\ntokens to be inserted anywhere in the sequence during decoding. This\nflexibility confers a number of advantages: for instance, not only can our\nmodel be trained to follow specific orderings such as left-to-right generation\nor a binary tree traversal, but it can also be trained to maximize entropy over\nall valid insertions for robustness. In addition, our model seamlessly\naccommodates both fully autoregressive generation (one insertion at a time) and\npartially autoregressive generation (simultaneous insertions at multiple\nlocations). We validate our approach by analyzing its performance on the WMT\n2014 English-German machine translation task under various settings for\ntraining and decoding. We find that the Insertion Transformer outperforms many\nprior non-autoregressive approaches to translation at comparable or better\nlevels of parallelism, and successfully recovers the performance of the\noriginal Transformer while requiring only logarithmically many iterations\nduring decoding.\n",
+      "similarity": 0.03474991814394206,
+      "distance": 27.77704620361328,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_40479",
+      "title": "Low-Resource Response Generation with Template Prior",
+      "abstract": "  We study open domain response generation with limited message-response pairs.\nThe problem exists in real-world applications but is less explored by the\nexisting work. Since the paired data now is no longer enough to train a neural\ngeneration model, we consider leveraging the large scale of unpaired data that\nare much easier to obtain, and propose response generation with both paired and\nunpaired data. The generation model is defined by an encoder-decoder\narchitecture with templates as prior, where the templates are estimated from\nthe unpaired data as a neural hidden semi-markov model. By this means, response\ngeneration learned from the small paired data can be aided by the semantic and\nsyntactic knowledge in the large unpaired data. To balance the effect of the\nprior and the input message to response generation, we propose learning the\nwhole generation model with an adversarial approach. Empirical studies on\nquestion response generation and sentiment response generation indicate that\nwhen only a few pairs are available, our model can significantly outperform\nseveral state-of-the-art response generation models in terms of both automatic\nand human evaluation.\n",
+      "similarity": 0.03469268053046938,
+      "distance": 27.82452392578125,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_16392",
+      "title": "An Improved Training Procedure for Neural Autoregressive Data Completion",
+      "abstract": "  Neural autoregressive models are explicit density estimators that achieve\nstate-of-the-art likelihoods for generative modeling. The D-dimensional data\ndistribution is factorized into an autoregressive product of one-dimensional\nconditional distributions according to the chain rule. Data completion is a\nmore involved task than data generation: the model must infer missing variables\nfor any partially observed input vector. Previous work introduced an\norder-agnostic training procedure for data completion with autoregressive\nmodels. Missing variables in any partially observed input vector can be imputed\nefficiently by choosing an ordering where observed dimensions precede\nunobserved ones and by computing the autoregressive product in this order. In\nthis paper, we provide evidence that the order-agnostic (OA) training procedure\nis suboptimal for data completion. We propose an alternative procedure (OA++)\nthat reaches better performance in fewer computations. It can handle all data\ncompletion queries while training fewer one-dimensional conditional\ndistributions than the OA procedure. In addition, these one-dimensional\nconditional distributions are trained proportionally to their expected usage at\ninference time, reducing overfitting. Finally, our OA++ procedure can exploit\nprior knowledge about the distribution of inference completion queries, as\nopposed to OA. We support these claims with quantitative experiments on\nstandard datasets used to evaluate autoregressive generative models.\n",
+      "similarity": 0.03463021148559081,
+      "distance": 27.87652015686035,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_7884",
+      "title": "Sequence Level Training with Recurrent Neural Networks",
+      "abstract": "  Many natural language processing applications use language models to generate\ntext. These models are typically trained to predict the next word in a\nsequence, given the previous words and some context such as an image. However,\nat test time the model is expected to generate the entire sequence from\nscratch. This discrepancy makes generation brittle, as errors may accumulate\nalong the way. We address this issue by proposing a novel sequence level\ntraining algorithm that directly optimizes the metric used at test time, such\nas BLEU or ROUGE. On three different tasks, our approach outperforms several\nstrong baselines for greedy generation. The method is also competitive when\nthese baselines employ beam search, while being several times faster.\n",
+      "similarity": 0.03443484447284124,
+      "distance": 28.04035186767578,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_93608",
+      "title": "Controllable and Compositional Generation with Latent-Space Energy-Based\n  Models",
+      "abstract": "  Controllable generation is one of the key requirements for successful\nadoption of deep generative models in real-world applications, but it still\nremains as a great challenge. In particular, the compositional ability to\ngenerate novel concept combinations is out of reach for most current models. In\nthis work, we use energy-based models (EBMs) to handle compositional generation\nover a set of attributes. To make them scalable to high-resolution image\ngeneration, we introduce an EBM in the latent space of a pre-trained generative\nmodel such as StyleGAN. We propose a novel EBM formulation representing the\njoint distribution of data and attributes together, and we show how sampling\nfrom it is formulated as solving an ordinary differential equation (ODE). Given\na pre-trained generator, all we need for controllable generation is to train an\nattribute classifier. Sampling with ODEs is done efficiently in the latent\nspace and is robust to hyperparameters. Thus, our method is simple, fast to\ntrain, and efficient to sample. Experimental results show that our method\noutperforms the state-of-the-art in both conditional sampling and sequential\nediting. In compositional generation, our method excels at zero-shot generation\nof unseen attribute combinations. Also, by composing energy functions with\nlogical operators, this work is the first to achieve such compositionality in\ngenerating photo-realistic images of resolution 1024x1024. Code is available at\nhttps://github.com/NVlabs/LACE.\n",
+      "similarity": 0.03439549372636896,
+      "distance": 28.073575973510742,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_98313",
+      "title": "Generation of data on discontinuous manifolds via continuous stochastic\n  non-invertible networks",
+      "abstract": "  The generation of discontinuous distributions is a difficult task for most\nknown frameworks such as generative autoencoders and generative adversarial\nnetworks. Generative non-invertible models are unable to accurately generate\nsuch distributions, require long training and often are subject to mode\ncollapse. Variational autoencoders (VAEs), which are based on the idea of\nkeeping the latent space to be Gaussian for the sake of a simple sampling,\nallow an accurate reconstruction, while they experience significant limitations\nat generation task. In this work, instead of trying to keep the latent space to\nbe Gaussian, we use a pre-trained contrastive encoder to obtain a clustered\nlatent space. Then, for each cluster, representing a unimodal submanifold, we\ntrain a dedicated low complexity network to generate this submanifold from the\nGaussian distribution. The proposed framework is based on the\ninformation-theoretic formulation of mutual information maximization between\nthe input data and latent space representation. We derive a link between the\ncost functions and the information-theoretic formulation. We apply our approach\nto synthetic 2D distributions to demonstrate both reconstruction and generation\nof discontinuous distributions using continuous stochastic networks.\n",
+      "similarity": 0.03422697620103335,
+      "distance": 28.216720581054688,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_65899",
+      "title": "Improving Sequential Latent Variable Models with Autoregressive Flows",
+      "abstract": "  We propose an approach for improving sequence modeling based on\nautoregressive normalizing flows. Each autoregressive transform, acting across\ntime, serves as a moving frame of reference, removing temporal correlations,\nand simplifying the modeling of higher-level dynamics. This technique provides\na simple, general-purpose method for improving sequence modeling, with\nconnections to existing and classical techniques. We demonstrate the proposed\napproach both with standalone flow-based models and as a component within\nsequential latent variable models. Results are presented on three benchmark\nvideo datasets, where autoregressive flow-based dynamics improve log-likelihood\nperformance over baseline models. Finally, we illustrate the decorrelation and\nimproved generalization properties of using flow-based dynamics.\n",
+      "similarity": 0.03422063829119251,
+      "distance": 28.222131729125977,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_96214",
+      "title": "Generation Drawing/Grinding Trajectoy Based on Hierarchical CVAE",
+      "abstract": "  In this study, we propose a method to model the local and global features of\nthe drawing/grinding trajectory with hierarchical Variational Autoencoders\n(VAEs). By combining two separately trained VAE models in a hierarchical\nstructure, it is possible to generate trajectories with high reproducibility\nfor both local and global features. The hierarchical generation network enables\nthe generation of higher-order trajectories with a relatively small amount of\ntraining data. The simulation and experimental results demonstrate the\ngeneralization performance of the proposed method. In addition, we confirmed\nthat it is possible to generate new trajectories, which have never been learned\nin the past, by changing the combination of the learned models.\n",
+      "similarity": 0.03409866413816109,
+      "distance": 28.326662063598633,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_28710",
+      "title": "Insertion-based Decoding with automatically Inferred Generation Order",
+      "abstract": "  Conventional neural autoregressive decoding commonly assumes a fixed\nleft-to-right generation order, which may be sub-optimal. In this work, we\npropose a novel decoding algorithm -- InDIGO -- which supports flexible\nsequence generation in arbitrary orders through insertion operations. We extend\nTransformer, a state-of-the-art sequence generation model, to efficiently\nimplement the proposed approach, enabling it to be trained with either a\npre-defined generation order or adaptive orders obtained from beam-search.\nExperiments on four real-world tasks, including word order recovery, machine\ntranslation, image caption and code generation, demonstrate that our algorithm\ncan generate sequences following arbitrary orders, while achieving competitive\nor even better performance compared to the conventional left-to-right\ngeneration. The generated sequences show that InDIGO adopts adaptive generation\norders based on input information.\n",
+      "similarity": 0.03403066087978574,
+      "distance": 28.385265350341797,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_76091",
+      "title": "Anytime Sampling for Autoregressive Models via Ordered Autoencoding",
+      "abstract": "  Autoregressive models are widely used for tasks such as image and audio\ngeneration. The sampling process of these models, however, does not allow\ninterruptions and cannot adapt to real-time computational resources. This\nchallenge impedes the deployment of powerful autoregressive models, which\ninvolve a slow sampling process that is sequential in nature and typically\nscales linearly with respect to the data dimension. To address this difficulty,\nwe propose a new family of autoregressive models that enables anytime sampling.\nInspired by Principal Component Analysis, we learn a structured representation\nspace where dimensions are ordered based on their importance with respect to\nreconstruction. Using an autoregressive model in this latent space, we trade\noff sample quality for computational efficiency by truncating the generation\nprocess before decoding into the original data space. Experimentally, we\ndemonstrate in several image and audio generation tasks that sample quality\ndegrades gracefully as we reduce the computational budget for sampling. The\napproach suffers almost no loss in sample quality (measured by FID) using only\n60\\% to 80\\% of all latent dimensions for image data. Code is available at\nhttps://github.com/Newbeeer/Anytime-Auto-Regressive-Model .\n",
+      "similarity": 0.033897851403754245,
+      "distance": 28.500394821166992,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_70485",
+      "title": "Refining Deep Generative Models via Discriminator Gradient Flow",
+      "abstract": "  Deep generative modeling has seen impressive advances in recent years, to the\npoint where it is now commonplace to see simulated samples (e.g., images) that\nclosely resemble real-world data. However, generation quality is generally\ninconsistent for any given model and can vary dramatically between samples. We\nintroduce Discriminator Gradient flow (DGflow), a new technique that improves\ngenerated samples via the gradient flow of entropy-regularized f-divergences\nbetween the real and the generated data distributions. The gradient flow takes\nthe form of a non-linear Fokker-Plank equation, which can be easily simulated\nby sampling from the equivalent McKean-Vlasov process. By refining inferior\nsamples, our technique avoids wasteful sample rejection used by previous\nmethods (DRS & MH-GAN). Compared to existing works that focus on specific GAN\nvariants, we show our refinement approach can be applied to GANs with\nvector-valued critics and even other deep generative models such as VAEs and\nNormalizing Flows. Empirical results on multiple synthetic, image, and text\ndatasets demonstrate that DGflow leads to significant improvement in the\nquality of generated samples for a variety of generative models, outperforming\nthe state-of-the-art Discriminator Optimal Transport (DOT) and Discriminator\nDriven Latent Sampling (DDLS) methods.\n",
+      "similarity": 0.03389664822167506,
+      "distance": 28.501441955566406,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_117441",
+      "title": "Predicting Issue Types with seBERT",
+      "abstract": "Pre-trained transformer models are the current state-of-the-art for natural\nlanguage models processing. seBERT is such a model, that was developed based on\nthe BERT architecture, but trained from scratch with software engineering data.\nWe fine-tuned this model for the NLBSE challenge for the task of issue type\nprediction. Our model dominates the baseline fastText for all three issue types\nin both recall and precisio} to achieve an overall F1-score of 85.7%, which is\nan increase of 4.1% over the baseline.",
+      "similarity": 0.03370942415681754,
+      "distance": 28.665294647216797,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_108021",
+      "title": "Predicting Issue Types with seBERT",
+      "abstract": "  Pre-trained transformer models are the current state-of-the-art for natural\nlanguage models processing. seBERT is such a model, that was developed based on\nthe BERT architecture, but trained from scratch with software engineering data.\nWe fine-tuned this model for the NLBSE challenge for the task of issue type\nprediction. Our model dominates the baseline fastText for all three issue types\nin both recall and precisio} to achieve an overall F1-score of 85.7%, which is\nan increase of 4.1% over the baseline.\n",
+      "similarity": 0.03370942415681754,
+      "distance": 28.665294647216797,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_65685",
+      "title": "Self-Supervised Variational Auto-Encoders",
+      "abstract": "  Density estimation, compression and data generation are crucial tasks in\nartificial intelligence. Variational Auto-Encoders (VAEs) constitute a single\nframework to achieve these goals. Here, we present a novel class of generative\nmodels, called self-supervised Variational Auto-Encoder (selfVAE), that\nutilizes deterministic and discrete variational posteriors. This class of\nmodels allows to perform both conditional and unconditional sampling, while\nsimplifying the objective function. First, we use a single self-supervised\ntransformation as a latent variable, where a transformation is either\ndownscaling or edge detection. Next, we consider a hierarchical architecture,\ni.e., multiple transformations, and we show its benefits compared to the VAE.\nThe flexibility of selfVAE in data reconstruction finds a particularly\ninteresting use case in data compression tasks, where we can trade-off memory\nfor better data quality, and vice-versa. We present performance of our approach\non three benchmark image data (Cifar10, Imagenette64, and CelebA).\n",
+      "similarity": 0.033681122599586916,
+      "distance": 28.690221786499023,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_44648",
+      "title": "Improving VAE generations of multimodal data through data-dependent\n  conditional priors",
+      "abstract": "  One of the major shortcomings of variational autoencoders is the inability to\nproduce generations from the individual modalities of data originating from\nmixture distributions. This is primarily due to the use of a simple isotropic\nGaussian as the prior for the latent code in the ancestral sampling procedure\nfor the data generations. We propose a novel formulation of variational\nautoencoders, conditional prior VAE (CP-VAE), which learns to differentiate\nbetween the individual mixture components and therefore allows for generations\nfrom the distributional data clusters. We assume a two-level generative process\nwith a continuous (Gaussian) latent variable sampled conditionally on a\ndiscrete (categorical) latent component. The new variational objective\nnaturally couples the learning of the posterior and prior conditionals, and the\nlearning of the latent categories encoding the multimodality of the original\ndata in an unsupervised manner. The data-dependent conditional priors are then\nused to sample the continuous latent code when generating new samples from the\nindividual mixture components corresponding to the multimodal structure of the\noriginal data. Our experimental results illustrate the generative performance\nof our new model comparing to multiple baselines.\n",
+      "similarity": 0.033528802047254246,
+      "distance": 28.825103759765625,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_41758",
+      "title": "Neural Approximation of an Auto-Regressive Process through Confidence\n  Guided Sampling",
+      "abstract": "  We propose a generic confidence-based approximation that can be plugged in\nand simplify the auto-regressive generation process with a proved convergence.\nWe first assume that the priors of future samples can be generated in an\nindependently and identically distributed (i.i.d.) manner using an efficient\npredictor. Given the past samples and future priors, the mother AR model can\npost-process the priors while the accompanied confidence predictor decides\nwhether the current sample needs a resampling or not. Thanks to the i.i.d.\nassumption, the post-processing can update each sample in a parallel way, which\nremarkably accelerates the mother model. Our experiments on different data\ndomains including sequences and images show that the proposed method can\nsuccessfully capture the complex structures of the data and generate the\nmeaningful future samples with lower computational cost while preserving the\nsequential relationship of the data.\n",
+      "similarity": 0.03348433455466987,
+      "distance": 28.86471176147461,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_28802",
+      "title": "BIVA: A Very Deep Hierarchy of Latent Variables for Generative Modeling",
+      "abstract": "  With the introduction of the variational autoencoder (VAE), probabilistic\nlatent variable models have received renewed attention as powerful generative\nmodels. However, their performance in terms of test likelihood and quality of\ngenerated samples has been surpassed by autoregressive models without\nstochastic units. Furthermore, flow-based models have recently been shown to be\nan attractive alternative that scales well to high-dimensional data. In this\npaper we close the performance gap by constructing VAE models that can\neffectively utilize a deep hierarchy of stochastic variables and model complex\ncovariance structures. We introduce the Bidirectional-Inference Variational\nAutoencoder (BIVA), characterized by a skip-connected generative model and an\ninference network formed by a bidirectional stochastic inference path. We show\nthat BIVA reaches state-of-the-art test likelihoods, generates sharp and\ncoherent natural images, and uses the hierarchy of latent variables to capture\ndifferent aspects of the data distribution. We observe that BIVA, in contrast\nto recent results, can be used for anomaly detection. We attribute this to the\nhierarchy of latent variables which is able to extract high-level semantic\nfeatures. Finally, we extend BIVA to semi-supervised classification tasks and\nshow that it performs comparably to state-of-the-art results by generative\nadversarial networks.\n",
+      "similarity": 0.03343553417055242,
+      "distance": 28.908300399780273,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_81006",
+      "title": "Non-Autoregressive vs Autoregressive Neural Networks for System\n  Identification",
+      "abstract": "  The application of neural networks to non-linear dynamic system\nidentification tasks has a long history, which consists mostly of\nautoregressive approaches. Autoregression, the usage of the model outputs of\nprevious time steps, is a method of transferring a system state between time\nsteps, which is not necessary for modeling dynamic systems with modern neural\nnetwork structures, such as gated recurrent units (GRUs) and Temporal\nConvolutional Networks (TCNs). We compare the accuracy and execution\nperformance of autoregressive and non-autoregressive implementations of a GRU\nand TCN on the simulation task of three publicly available system\nidentification benchmarks. Our results show, that the non-autoregressive neural\nnetworks are significantly faster and at least as accurate as their\nautoregressive counterparts. Comparisons with other state-of-the-art black-box\nsystem identification methods show, that our implementation of the\nnon-autoregressive GRU is the best performing neural network-based system\nidentification method, and in the benchmarks without extrapolation, the best\nperforming black-box method.\n",
+      "similarity": 0.03341167380767525,
+      "distance": 28.929658889770508,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_99621",
+      "title": "Generative time series models using Neural ODE in Variational\n  Autoencoders",
+      "abstract": "  In this paper, we implement Neural Ordinary Differential Equations in a\nVariational Autoencoder setting for generative time series modeling. An\nobject-oriented approach to the code was taken to allow for easier development\nand research and all code used in the paper can be found here:\nhttps://github.com/simonmoesorensen/neural-ode-project\n  The results were initially recreated and the reconstructions compared to a\nbaseline Long-Short Term Memory AutoEncoder. The model was then extended with a\nLSTM encoder and challenged by more complex data consisting of time series in\nthe form of spring oscillations. The model showed promise, and was able to\nreconstruct true trajectories for all complexities of data with a smaller RMSE\nthan the baseline model. However, it was able to capture the dynamic behavior\nof the time series for known data in the decoder but was not able to produce\nextrapolations following the true trajectory very well for any of the\ncomplexities of spring data. A final experiment was carried out where the model\nwas also presented with 68 days of solar power production data, and was able to\nreconstruct just as well as the baseline, even when very little data is\navailable.\n  Finally, the models training time was compared to the baseline. It was found\nthat for small amounts of data the NODE method was significantly slower at\ntraining than the baseline, while for larger amounts of data the NODE method\nwould be equal or faster at training.\n  The paper is ended with a future work section which describes the many\nnatural extensions to the work presented in this paper, with examples being\ninvestigating further the importance of input data, including extrapolation in\nthe baseline model or testing more specific model setups.\n",
+      "similarity": 0.03329026178821626,
+      "distance": 29.038814544677734,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_39257",
+      "title": "FlowSeq: Non-Autoregressive Conditional Sequence Generation with\n  Generative Flow",
+      "abstract": "  Most sequence-to-sequence (seq2seq) models are autoregressive; they generate\neach token by conditioning on previously generated tokens. In contrast,\nnon-autoregressive seq2seq models generate all tokens in one pass, which leads\nto increased efficiency through parallel processing on hardware such as GPUs.\nHowever, directly modeling the joint distribution of all tokens simultaneously\nis challenging, and even with increasingly complex model structures accuracy\nlags significantly behind autoregressive models. In this paper, we propose a\nsimple, efficient, and effective model for non-autoregressive sequence\ngeneration using latent variable models. Specifically, we turn to generative\nflow, an elegant technique to model complex distributions using neural\nnetworks, and design several layers of flow tailored for modeling the\nconditional density of sequential latent variables. We evaluate this model on\nthree neural machine translation (NMT) benchmark datasets, achieving comparable\nperformance with state-of-the-art non-autoregressive NMT models and almost\nconstant decoding time w.r.t the sequence length.\n",
+      "similarity": 0.03327333461022598,
+      "distance": 29.054096221923828,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_28809",
+      "title": "Non-Monotonic Sequential Text Generation",
+      "abstract": "  Standard sequential generation methods assume a pre-specified generation\norder, such as text generation methods which generate words from left to right.\nIn this work, we propose a framework for training models of text generation\nthat operate in non-monotonic orders; the model directly learns good orders,\nwithout any additional annotation. Our framework operates by generating a word\nat an arbitrary position, and then recursively generating words to its left and\nthen words to its right, yielding a binary tree. Learning is framed as\nimitation learning, including a coaching method which moves from imitating an\noracle to reinforcing the policy's own preferences. Experimental results\ndemonstrate that using the proposed method, it is possible to learn policies\nwhich generate text without pre-specifying a generation order, while achieving\ncompetitive performance with conventional left-to-right generation.\n",
+      "similarity": 0.033169823386734826,
+      "distance": 29.147884368896484,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_44627",
+      "title": "Non-autoregressive Transformer by Position Learning",
+      "abstract": "  Non-autoregressive models are promising on various text generation tasks.\nPrevious work hardly considers to explicitly model the positions of generated\nwords. However, position modeling is an essential problem in non-autoregressive\ntext generation. In this study, we propose PNAT, which incorporates positions\nas a latent variable into the text generative process. Experimental results\nshow that PNAT achieves top results on machine translation and paraphrase\ngeneration tasks, outperforming several strong baselines.\n",
+      "similarity": 0.0331473758601413,
+      "distance": 29.16830062866211,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_38221",
+      "title": "Sequential Computer Experimental Design for Estimating an Extreme\n  Probability or Quantile",
+      "abstract": "  A computer code can simulate a system's propagation of variation from random\ninputs to output measures of quality. Our aim here is to estimate a critical\noutput tail probability or quantile without a large Monte Carlo experiment.\nInstead, we build a statistical surrogate for the input-output relationship\nwith a modest number of evaluations and then sequentially add further runs,\nguided by a criterion to improve the estimate. We compare two criteria in the\nliterature. Moreover, we investigate two practical questions: how to design the\ninitial code runs and how to model the input distribution. Hence, we close the\ngap between the theory of sequential design and its application.\n",
+      "similarity": 0.033139569134022946,
+      "distance": 29.17540740966797,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_64692",
+      "title": "Haar Wavelet based Block Autoregressive Flows for Trajectories",
+      "abstract": "  Prediction of trajectories such as that of pedestrians is crucial to the\nperformance of autonomous agents. While previous works have leveraged\nconditional generative models like GANs and VAEs for learning the likely future\ntrajectories, accurately modeling the dependency structure of these multimodal\ndistributions, particularly over long time horizons remains challenging.\nNormalizing flow based generative models can model complex distributions\nadmitting exact inference. These include variants with split coupling\ninvertible transformations that are easier to parallelize compared to their\nautoregressive counterparts. To this end, we introduce a novel Haar wavelet\nbased block autoregressive model leveraging split couplings, conditioned on\ncoarse trajectories obtained from Haar wavelet based transformations at\ndifferent levels of granularity. This yields an exact inference method that\nmodels trajectories at different spatio-temporal resolutions in a hierarchical\nmanner. We illustrate the advantages of our approach for generating diverse and\naccurate trajectories on two real-world datasets - Stanford Drone and\nIntersection Drone.\n",
+      "similarity": 0.03310871140257155,
+      "distance": 29.20353126525879,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_34600",
+      "title": "Cubic-Spline Flows",
+      "abstract": "  A normalizing flow models a complex probability density as an invertible\ntransformation of a simple density. The invertibility means that we can\nevaluate densities and generate samples from a flow. In practice,\nautoregressive flow-based models are slow to invert, making either density\nestimation or sample generation slow. Flows based on coupling transforms are\nfast for both tasks, but have previously performed less well at density\nestimation than autoregressive flows. We stack a new coupling transform, based\non monotonic cubic splines, with LU-decomposed linear layers. The resulting\ncubic-spline flow retains an exact one-pass inverse, can be used to generate\nhigh-quality images, and closes the gap with autoregressive flows on a suite of\ndensity-estimation tasks.\n",
+      "similarity": 0.03310298775350836,
+      "distance": 29.20875358581543,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_54765",
+      "title": "Non-Autoregressive Image Captioning with Counterfactuals-Critical\n  Multi-Agent Learning",
+      "abstract": "  Most image captioning models are autoregressive, i.e. they generate each word\nby conditioning on previously generated words, which leads to heavy latency\nduring inference. Recently, non-autoregressive decoding has been proposed in\nmachine translation to speed up the inference time by generating all words in\nparallel. Typically, these models use the word-level cross-entropy loss to\noptimize each word independently. However, such a learning process fails to\nconsider the sentence-level consistency, thus resulting in inferior generation\nquality of these non-autoregressive models. In this paper, we propose a\nNon-Autoregressive Image Captioning (NAIC) model with a novel training\nparadigm: Counterfactuals-critical Multi-Agent Learning (CMAL). CMAL formulates\nNAIC as a multi-agent reinforcement learning system where positions in the\ntarget sequence are viewed as agents that learn to cooperatively maximize a\nsentence-level reward. Besides, we propose to utilize massive unlabeled images\nto boost captioning performance. Extensive experiments on MSCOCO image\ncaptioning benchmark show that our NAIC model achieves a performance comparable\nto state-of-the-art autoregressive models, while brings 13.9x decoding speedup.\n",
+      "similarity": 0.033093468053278736,
+      "distance": 29.217443466186523,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_83676",
+      "title": "FastSeq: Make Sequence Generation Faster",
+      "abstract": "  Transformer-based models have made tremendous impacts in natural language\ngeneration. However the inference speed is a bottleneck due to large model size\nand intensive computing involved in auto-regressive decoding process. We\ndevelop FastSeq framework to accelerate sequence generation without accuracy\nloss. The proposed optimization techniques include an attention cache\noptimization, an efficient algorithm for detecting repeated n-grams, and an\nasynchronous generation pipeline with parallel I/O. These optimizations are\ngeneral enough to be applicable to Transformer-based models (e.g., T5, GPT2,\nand UniLM). Our benchmark results on a set of widely used and diverse models\ndemonstrate 4-9x inference speed gain. Additionally, FastSeq is easy to use\nwith a simple one-line code change. The source code is available at\nhttps://github.com/microsoft/fastseq.\n",
+      "similarity": 0.03304507469000704,
+      "distance": 29.261695861816406,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_18889",
+      "title": "Neural Autoregressive Flows",
+      "abstract": "  Normalizing flows and autoregressive models have been successfully combined\nto produce state-of-the-art results in density estimation, via Masked\nAutoregressive Flows (MAF), and to accelerate state-of-the-art WaveNet-based\nspeech synthesis to 20x faster than real-time, via Inverse Autoregressive Flows\n(IAF). We unify and generalize these approaches, replacing the (conditionally)\naffine univariate transformations of MAF/IAF with a more general class of\ninvertible univariate transformations expressed as monotonic neural networks.\nWe demonstrate that the proposed neural autoregressive flows (NAF) are\nuniversal approximators for continuous probability distributions, and their\ngreater expressivity allows them to better capture multimodal target\ndistributions. Experimentally, NAF yields state-of-the-art performance on a\nsuite of density estimation tasks and outperforms IAF in variational\nautoencoders trained on binarized MNIST.\n",
+      "similarity": 0.0330186819607815,
+      "distance": 29.285884857177734,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_16969",
+      "title": "PixelSNAIL: An Improved Autoregressive Generative Model",
+      "abstract": "  Autoregressive generative models consistently achieve the best results in\ndensity estimation tasks involving high dimensional data, such as images or\naudio. They pose density estimation as a sequence modeling task, where a\nrecurrent neural network (RNN) models the conditional distribution over the\nnext element conditioned on all previous elements. In this paradigm, the\nbottleneck is the extent to which the RNN can model long-range dependencies,\nand the most successful approaches rely on causal convolutions, which offer\nbetter access to earlier parts of the sequence than conventional RNNs. Taking\ninspiration from recent work in meta reinforcement learning, where dealing with\nlong-range dependencies is also essential, we introduce a new generative model\narchitecture that combines causal convolutions with self attention. In this\nnote, we describe the resulting model and present state-of-the-art\nlog-likelihood results on CIFAR-10 (2.85 bits per dim) and $32 \\times 32$\nImageNet (3.80 bits per dim). Our implementation is available at\nhttps://github.com/neocxi/pixelsnail-public\n",
+      "similarity": 0.032986807680370336,
+      "distance": 29.315149307250977,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_56439",
+      "title": "MLE-guided parameter search for task loss minimization in neural\n  sequence modeling",
+      "abstract": "  Neural autoregressive sequence models are used to generate sequences in a\nvariety of natural language processing (NLP) tasks, where they are evaluated\naccording to sequence-level task losses. These models are typically trained\nwith maximum likelihood estimation, which ignores the task loss, yet\nempirically performs well as a surrogate objective. Typical approaches to\ndirectly optimizing the task loss such as policy gradient and minimum risk\ntraining are based around sampling in the sequence space to obtain candidate\nupdate directions that are scored based on the loss of a single sequence. In\nthis paper, we develop an alternative method based on random search in the\nparameter space that leverages access to the maximum likelihood gradient. We\npropose maximum likelihood guided parameter search (MGS), which samples from a\ndistribution over update directions that is a mixture of random search around\nthe current parameters and around the maximum likelihood gradient, with each\ndirection weighted by its improvement in the task loss. MGS shifts sampling to\nthe parameter space, and scores candidates using losses that are pooled from\nmultiple sequences. Our experiments show that MGS is capable of optimizing\nsequence-level losses, with substantial reductions in repetition and\nnon-termination in sequence completion, and similar improvements to those of\nminimum risk training in machine translation.\n",
+      "similarity": 0.032959807539991004,
+      "distance": 29.339982986450195,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_63182",
+      "title": "Prediction of Hilbertian autoregressive processes : a Recurrent Neural\n  Network approach",
+      "abstract": "  The autoregressive Hilbertian model (ARH) was introduced in the early 90's by\nDenis Bosq. It was the subject of a vast literature and gave birth to numerous\nextensions. The model generalizes the classical multidimensional autoregressive\nmodel, widely used in Time Series Analysis. It was successfully applied in\nnumerous fields such as finance, industry, biology. We propose here to compare\nthe classical prediction methodology based on the estimation of the\nautocorrelation operator with a neural network learning approach. The latter is\nbased on a popular version of Recurrent Neural Networks : the Long Short Term\nMemory networks. The comparison is carried out through simulations and real\ndatasets.\n",
+      "similarity": 0.03289291908344917,
+      "distance": 29.40167999267578,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_97185",
+      "title": "Hybrid Digital Twin for process industry using Apros simulation\n  environment",
+      "abstract": "  Making an updated and as-built model plays an important role in the\nlife-cycle of a process plant. In particular, Digital Twin models must be\nprecise to guarantee the efficiency and reliability of the systems. Data-driven\nmodels can simulate the latest behavior of the sub-systems by considering\nuncertainties and life-cycle related changes. This paper presents a\nstep-by-step concept for hybrid Digital Twin models of process plants using an\nearly implemented prototype as an example. It will detail the steps for\nupdating the first-principles model and Digital Twin of a brownfield process\nsystem using data-driven models of the process equipment. The challenges for\ngeneration of an as-built hybrid Digital Twin will also be discussed. With the\nhelp of process history data to teach Machine Learning models, the implemented\nDigital Twin can be continually improved over time and this work in progress\ncan be further optimized.\n",
+      "similarity": 0.0328840478047028,
+      "distance": 29.409881591796875,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_42352",
+      "title": "XL-Editor: Post-editing Sentences with XLNet",
+      "abstract": "  While neural sequence generation models achieve initial success for many NLP\napplications, the canonical decoding procedure with left-to-right generation\norder (i.e., autoregressive) in one-pass can not reflect the true nature of\nhuman revising a sentence to obtain a refined result. In this work, we propose\nXL-Editor, a novel training framework that enables state-of-the-art generalized\nautoregressive pretraining methods, XLNet specifically, to revise a given\nsentence by the variable-length insertion probability. Concretely, XL-Editor\ncan (1) estimate the probability of inserting a variable-length sequence into a\nspecific position of a given sentence; (2) execute post-editing operations such\nas insertion, deletion, and replacement based on the estimated variable-length\ninsertion probability; (3) complement existing sequence-to-sequence models to\nrefine the generated sequences. Empirically, we first demonstrate better\npost-editing capabilities of XL-Editor over XLNet on the text insertion and\ndeletion tasks, which validates the effectiveness of our proposed framework.\nFurthermore, we extend XL-Editor to the unpaired text style transfer task,\nwhere transferring the target style onto a given sentence can be naturally\nviewed as post-editing the sentence into the target style. XL-Editor achieves\nsignificant improvement in style transfer accuracy and also maintains coherent\nsemantic of the original sentence, showing the broad applicability of our\nmethod.\n",
+      "similarity": 0.03287523490686182,
+      "distance": 29.418033599853516,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_92419",
+      "title": "Flow Plugin Network for conditional generation",
+      "abstract": "  Generative models have gained many researchers' attention in the last years\nresulting in models such as StyleGAN for human face generation or PointFlow for\nthe 3D point cloud generation. However, by default, we cannot control its\nsampling process, i.e., we cannot generate a sample with a specific set of\nattributes. The current approach is model retraining with additional inputs and\ndifferent architecture, which requires time and computational resources. We\npropose a novel approach that enables to a generation of objects with a given\nset of attributes without retraining the base model. For this purpose, we\nutilize the normalizing flow models - Conditional Masked Autoregressive Flow\nand Conditional Real NVP, as a Flow Plugin Network (FPN).\n",
+      "similarity": 0.03276560606290703,
+      "distance": 29.519807815551758,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_51446",
+      "title": "Adaptive Batching for Gaussian Process Surrogates with Application in\n  Noisy Level Set Estimation",
+      "abstract": "  We develop adaptive replicated designs for Gaussian process metamodels of\nstochastic experiments. Adaptive batching is a natural extension of sequential\ndesign heuristics with the benefit of replication growing as response features\nare learned, inputs concentrate, and the metamodeling overhead rises. Motivated\nby the problem of learning the level set of the mean simulator response we\ndevelop four novel schemes: Multi-Level Batching (MLB), Ratchet Batching (RB),\nAdaptive Batched Stepwise Uncertainty Reduction (ABSUR), Adaptive Design with\nStepwise Allocation (ADSA) and Deterministic Design with Stepwise Allocation\n(DDSA). Our algorithms simultaneously (MLB, RB and ABSUR) or sequentially (ADSA\nand DDSA) determine the sequential design inputs and the respective number of\nreplicates. Illustrations using synthetic examples and an application in\nquantitative finance (Bermudan option pricing via Regression Monte Carlo) show\nthat adaptive batching brings significant computational speed-ups with minimal\nloss of modeling fidelity.\n",
+      "similarity": 0.03274721166069764,
+      "distance": 29.536951065063477,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_81811",
+      "title": "Parallel and Flexible Sampling from Autoregressive Models via Langevin\n  Dynamics",
+      "abstract": "  This paper introduces an alternative approach to sampling from autoregressive\nmodels. Autoregressive models are typically sampled sequentially, according to\nthe transition dynamics defined by the model. Instead, we propose a sampling\nprocedure that initializes a sequence with white noise and follows a Markov\nchain defined by Langevin dynamics on the global log-likelihood of the\nsequence. This approach parallelizes the sampling process and generalizes to\nconditional sampling. Using an autoregressive model as a Bayesian prior, we can\nsteer the output of a generative model using a conditional likelihood or\nconstraints. We apply these techniques to autoregressive models in the visual\nand audio domains, with competitive results for audio source separation,\nsuper-resolution, and inpainting.\n",
+      "similarity": 0.03270209097951148,
+      "distance": 29.579084396362305,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_27906",
+      "title": "Genetic Algorithms and the Traveling Salesman Problem a historical\n  Review",
+      "abstract": "  In this paper a highly abstracted view on the historical development of\nGenetic Algorithms for the Traveling Salesman Problem is given. In a meta-data\nanalysis three phases in the development can be distinguished. First\nexponential growth in interest till 1996 can be observed, growth stays linear\ntill 2011 and after that publications deteriorate. These three phases are\nexamined and the major milestones are presented. Lastly an outlook to future\nwork in this field is infered.\n",
+      "similarity": 0.0326419429367426,
+      "distance": 29.63543128967285,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_28952",
+      "title": "Image Decomposition and Classification through a Generative Model",
+      "abstract": "  We demonstrate in this paper that a generative model can be designed to\nperform classification tasks under challenging settings, including adversarial\nattacks and input distribution shifts. Specifically, we propose a conditional\nvariational autoencoder that learns both the decomposition of inputs and the\ndistributions of the resulting components. During test, we jointly optimize the\nlatent variables of the generator and the relaxed component labels to find the\nbest match between the given input and the output of the generator. The model\ndemonstrates promising performance at recognizing overlapping components from\nthe multiMNIST dataset, and novel component combinations from a traffic sign\ndataset. Experiments also show that the proposed model achieves high robustness\non MNIST and NORB datasets, in particular for high-strength gradient attacks\nand non-gradient attacks.\n",
+      "similarity": 0.03260404039411557,
+      "distance": 29.671045303344727,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_12934",
+      "title": "A Dual-Stage Attention-Based Recurrent Neural Network for Time Series\n  Prediction",
+      "abstract": "  The Nonlinear autoregressive exogenous (NARX) model, which predicts the\ncurrent value of a time series based upon its previous values as well as the\ncurrent and past values of multiple driving (exogenous) series, has been\nstudied for decades. Despite the fact that various NARX models have been\ndeveloped, few of them can capture the long-term temporal dependencies\nappropriately and select the relevant driving series to make predictions. In\nthis paper, we propose a dual-stage attention-based recurrent neural network\n(DA-RNN) to address these two issues. In the first stage, we introduce an input\nattention mechanism to adaptively extract relevant driving series (a.k.a.,\ninput features) at each time step by referring to the previous encoder hidden\nstate. In the second stage, we use a temporal attention mechanism to select\nrelevant encoder hidden states across all time steps. With this dual-stage\nattention scheme, our model can not only make predictions effectively, but can\nalso be easily interpreted. Thorough empirical studies based upon the SML 2010\ndataset and the NASDAQ 100 Stock dataset demonstrate that the DA-RNN can\noutperform state-of-the-art methods for time series prediction.\n",
+      "similarity": 0.03260363286038846,
+      "distance": 29.671428680419922,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_53485",
+      "title": "Residual Energy-Based Models for Text",
+      "abstract": "  Current large-scale auto-regressive language models display impressive\nfluency and can generate convincing text. In this work we start by asking the\nquestion: Can the generations of these models be reliably distinguished from\nreal text by statistical discriminators? We find experimentally that the answer\nis affirmative when we have access to the training data for the model, and\nguardedly affirmative even if we do not.\n  This suggests that the auto-regressive models can be improved by\nincorporating the (globally normalized) discriminators into the generative\nprocess. We give a formalism for this using the Energy-Based Model framework,\nand show that it indeed improves the results of the generative models, measured\nboth in terms of perplexity and in terms of human evaluation.\n",
+      "similarity": 0.03259740960617847,
+      "distance": 29.677284240722656,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_38976",
+      "title": "Autoregressive Text Generation Beyond Feedback Loops",
+      "abstract": "  Autoregressive state transitions, where predictions are conditioned on past\npredictions, are the predominant choice for both deterministic and stochastic\nsequential models. However, autoregressive feedback exposes the evolution of\nthe hidden state trajectory to potential biases from well-known train-test\ndiscrepancies. In this paper, we combine a latent state space model with a CRF\nobservation model. We argue that such autoregressive observation models form an\ninteresting middle ground that expresses local correlations on the word level\nbut keeps the state evolution non-autoregressive. On unconditional sentence\ngeneration we show performance improvements compared to RNN and GAN baselines\nwhile avoiding some prototypical failure modes of autoregressive models.\n",
+      "similarity": 0.03258434445206054,
+      "distance": 29.689584732055664,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_46080",
+      "title": "Distributional Reinforcement Learning for Energy-Based Sequential Models",
+      "abstract": "  Global Autoregressive Models (GAMs) are a recent proposal [Parshakova et al.,\nCoNLL 2019] for exploiting global properties of sequences for data-efficient\nlearning of seq2seq models. In the first phase of training, an Energy-Based\nmodel (EBM) over sequences is derived. This EBM has high representational\npower, but is unnormalized and cannot be directly exploited for sampling. To\naddress this issue [Parshakova et al., CoNLL 2019] proposes a distillation\ntechnique, which can only be applied under limited conditions. By relating this\nproblem to Policy Gradient techniques in RL, but in a \\emph{distributional}\nrather than \\emph{optimization} perspective, we propose a general approach\napplicable to any sequential EBM. Its effectiveness is illustrated on GAM-based\nexperiments.\n",
+      "similarity": 0.03248454996839763,
+      "distance": 29.783864974975586,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_9842",
+      "title": "Alternating Back-Propagation for Generator Network",
+      "abstract": "  This paper proposes an alternating back-propagation algorithm for learning\nthe generator network model. The model is a non-linear generalization of factor\nanalysis. In this model, the mapping from the continuous latent factors to the\nobserved signal is parametrized by a convolutional neural network. The\nalternating back-propagation algorithm iterates the following two steps: (1)\nInferential back-propagation, which infers the latent factors by Langevin\ndynamics or gradient descent. (2) Learning back-propagation, which updates the\nparameters given the inferred latent factors by gradient descent. The gradient\ncomputations in both steps are powered by back-propagation, and they share most\nof their code in common. We show that the alternating back-propagation\nalgorithm can learn realistic generator models of natural images, video\nsequences, and sounds. Moreover, it can also be used to learn from incomplete\nor indirect training data.\n",
+      "similarity": 0.032477468743669906,
+      "distance": 29.790576934814453,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_20790",
+      "title": "Deep State Space Models for Unconditional Word Generation",
+      "abstract": "  Autoregressive feedback is considered a necessity for successful\nunconditional text generation using stochastic sequence models. However, such\nfeedback is known to introduce systematic biases into the training process and\nit obscures a principle of generation: committing to global information and\nforgetting local nuances. We show that a non-autoregressive deep state space\nmodel with a clear separation of global and local uncertainty can be built from\nonly two ingredients: An independent noise source and a deterministic\ntransition function. Recent advances on flow-based variational inference can be\nused to train an evidence lower-bound without resorting to annealing, auxiliary\nlosses or similar measures. The result is a highly interpretable generative\nmodel on par with comparable auto-regressive models on the task of word\ngeneration.\n",
+      "similarity": 0.03247707643871384,
+      "distance": 29.79094886779785,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_31877",
+      "title": "Non-Stationary Markov Decision Processes, a Worst-Case Approach using\n  Model-Based Reinforcement Learning, Extended version",
+      "abstract": "  This work tackles the problem of robust zero-shot planning in non-stationary\nstochastic environments. We study Markov Decision Processes (MDPs) evolving\nover time and consider Model-Based Reinforcement Learning algorithms in this\nsetting. We make two hypotheses: 1) the environment evolves continuously with a\nbounded evolution rate; 2) a current model is known at each decision epoch but\nnot its evolution. Our contribution can be presented in four points. 1) we\ndefine a specific class of MDPs that we call Non-Stationary MDPs (NSMDPs). We\nintroduce the notion of regular evolution by making an hypothesis of\nLipschitz-Continuity on the transition and reward functions w.r.t. time; 2) we\nconsider a planning agent using the current model of the environment but\nunaware of its future evolution. This leads us to consider a worst-case method\nwhere the environment is seen as an adversarial agent; 3) following this\napproach, we propose the Risk-Averse Tree-Search (RATS) algorithm, a zero-shot\nModel-Based method similar to Minimax search; 4) we illustrate the benefits\nbrought by RATS empirically and compare its performance with reference\nModel-Based algorithms.\n",
+      "similarity": 0.032464216097864235,
+      "distance": 29.803146362304688,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_41912",
+      "title": "Autoregressive Models: What Are They Good For?",
+      "abstract": "  Autoregressive (AR) models have become a popular tool for unsupervised\nlearning, achieving state-of-the-art log likelihood estimates. We investigate\nthe use of AR models as density estimators in two settings -- as a learning\nsignal for image translation, and as an outlier detector -- and find that these\ndensity estimates are much less reliable than previously thought. We examine\nthe underlying optimization issues from both an empirical and theoretical\nperspective, and provide a toy example that illustrates the problem.\nOverwhelmingly, we find that density estimates do not correlate with perceptual\nquality and are unhelpful for downstream tasks.\n",
+      "similarity": 0.032448879466828506,
+      "distance": 29.817705154418945,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_58029",
+      "title": "Markovian RNN: An Adaptive Time Series Prediction Network with HMM-based\n  Switching for Nonstationary Environments",
+      "abstract": "  We investigate nonlinear regression for nonstationary sequential data. In\nmost real-life applications such as business domains including finance, retail,\nenergy and economy, timeseries data exhibits nonstationarity due to the\ntemporally varying dynamics of the underlying system. We introduce a novel\nrecurrent neural network (RNN) architecture, which adaptively switches between\ninternal regimes in a Markovian way to model the nonstationary nature of the\ngiven data. Our model, Markovian RNN employs a hidden Markov model (HMM) for\nregime transitions, where each regime controls hidden state transitions of the\nrecurrent cell independently. We jointly optimize the whole network in an\nend-to-end fashion. We demonstrate the significant performance gains compared\nto vanilla RNN and conventional methods such as Markov Switching ARIMA through\nan extensive set of experiments with synthetic and real-life datasets. We also\ninterpret the inferred parameters and regime belief values to analyze the\nunderlying dynamics of the given sequences.\n",
+      "similarity": 0.03241001517735849,
+      "distance": 29.854660034179688,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_54274",
+      "title": "ENGINE: Energy-Based Inference Networks for Non-Autoregressive Machine\n  Translation",
+      "abstract": "  We propose to train a non-autoregressive machine translation model to\nminimize the energy defined by a pretrained autoregressive model. In\nparticular, we view our non-autoregressive translation system as an inference\nnetwork (Tu and Gimpel, 2018) trained to minimize the autoregressive teacher\nenergy. This contrasts with the popular approach of training a\nnon-autoregressive model on a distilled corpus consisting of the beam-searched\noutputs of such a teacher model. Our approach, which we call ENGINE\n(ENerGy-based Inference NEtworks), achieves state-of-the-art non-autoregressive\nresults on the IWSLT 2014 DE-EN and WMT 2016 RO-EN datasets, approaching the\nperformance of autoregressive models.\n",
+      "similarity": 0.03240085577791304,
+      "distance": 29.86338233947754,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_32548",
+      "title": "Generative Model with Dynamic Linear Flow",
+      "abstract": "  Flow-based generative models are a family of exact log-likelihood models with\ntractable sampling and latent-variable inference, hence conceptually attractive\nfor modeling complex distributions. However, flow-based models are limited by\ndensity estimation performance issues as compared to state-of-the-art\nautoregressive models. Autoregressive models, which also belong to the family\nof likelihood-based methods, however suffer from limited parallelizability. In\nthis paper, we propose Dynamic Linear Flow (DLF), a new family of invertible\ntransformations with partially autoregressive structure. Our method benefits\nfrom the efficient computation of flow-based methods and high density\nestimation performance of autoregressive methods. We demonstrate that the\nproposed DLF yields state-of-theart performance on ImageNet 32x32 and 64x64 out\nof all flow-based methods, and is competitive with the best autoregressive\nmodel. Additionally, our model converges 10 times faster than Glow (Kingma and\nDhariwal, 2018). The code is available at https://github.com/naturomics/DLF.\n",
+      "similarity": 0.03229463930595797,
+      "distance": 29.96489143371582,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_5909",
+      "title": "MADE: Masked Autoencoder for Distribution Estimation",
+      "abstract": "  There has been a lot of recent interest in designing neural network models to\nestimate a distribution from a set of examples. We introduce a simple\nmodification for autoencoder neural networks that yields powerful generative\nmodels. Our method masks the autoencoder's parameters to respect autoregressive\nconstraints: each input is reconstructed only from previous inputs in a given\nordering. Constrained this way, the autoencoder outputs can be interpreted as a\nset of conditional probabilities, and their product, the full joint\nprobability. We can also train a single network that can decompose the joint\nprobability in multiple different orderings. Our simple framework can be\napplied to multiple architectures, including deep ones. Vectorized\nimplementations, such as on GPUs, are simple and fast. Experiments demonstrate\nthat this approach is competitive with state-of-the-art tractable distribution\nestimators. At test time, the method is significantly faster and scales better\nthan other autoregressive estimators.\n",
+      "similarity": 0.032274025862902116,
+      "distance": 29.984668731689453,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_84995",
+      "title": "Conditional Neural Relational Inference for Interacting Systems",
+      "abstract": "  In this work, we want to learn to model the dynamics of similar yet distinct\ngroups of interacting objects. These groups follow some common physical laws\nthat exhibit specificities that are captured through some vectorial\ndescription. We develop a model that allows us to do conditional generation\nfrom any such group given its vectorial description. Unlike previous work on\nlearning dynamical systems that can only do trajectory completion and require a\npart of the trajectory dynamics to be provided as input in generation time, we\ndo generation using only the conditioning vector with no access to generation\ntime's trajectories. We evaluate our model in the setting of modeling human\ngait and, in particular pathological human gait.\n",
+      "similarity": 0.03223233089289104,
+      "distance": 30.024749755859375,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_5948",
+      "title": "On Sex, Evolution, and the Multiplicative Weights Update Algorithm",
+      "abstract": "  We consider a recent innovative theory by Chastain et al. on the role of sex\nin evolution [PNAS'14]. In short, the theory suggests that the evolutionary\nprocess of gene recombination implements the celebrated multiplicative weights\nupdates algorithm (MWUA). They prove that the population dynamics induced by\nsexual reproduction can be precisely modeled by genes that use MWUA as their\nlearning strategy in a particular coordination game. The result holds in the\nenvironments of \\emph{weak selection}, under the assumption that the population\nfrequencies remain a product distribution.\n  We revisit the theory, eliminating both the requirement of weak selection and\nany assumption on the distribution of the population. Removing the assumption\nof product distributions is crucial, since as we show, this assumption is\ninconsistent with the population dynamics. We show that the marginal allele\ndistributions induced by the population dynamics precisely match the marginals\ninduced by a multiplicative weights update algorithm in this general setting,\nthereby affirming and substantially generalizing these earlier results.\n  We further revise the implications for convergence and utility or fitness\nguarantees in coordination games. In contrast to the claim of Chastain et\nal.[PNAS'14], we conclude that the sexual evolutionary dynamics does not entail\nany property of the population distribution, beyond those already implied by\nconvergence.\n",
+      "similarity": 0.032218242013758114,
+      "distance": 30.03831672668457,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_39865",
+      "title": "Global Autoregressive Models for Data-Efficient Sequence Learning",
+      "abstract": "  Standard autoregressive seq2seq models are easily trained by max-likelihood,\nbut tend to show poor results under small-data conditions. We introduce a class\nof seq2seq models, GAMs (Global Autoregressive Models), which combine an\nautoregressive component with a log-linear component, allowing the use of\nglobal \\textit{a priori} features to compensate for lack of data. We train\nthese models in two steps. In the first step, we obtain an \\emph{unnormalized}\nGAM that maximizes the likelihood of the data, but is improper for fast\ninference or evaluation. In the second step, we use this GAM to train (by\ndistillation) a second autoregressive model that approximates the\n\\emph{normalized} distribution associated with the GAM, and can be used for\nfast inference and evaluation. Our experiments focus on language modelling\nunder synthetic conditions and show a strong perplexity reduction of using the\nsecond autoregressive model over the standard one.\n",
+      "similarity": 0.032206286137686835,
+      "distance": 30.04983901977539,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_86268",
+      "title": "Scaling up Continuous-Time Markov Chains Helps Resolve\n  Underspecification",
+      "abstract": "  Modeling the time evolution of discrete sets of items (e.g., genetic\nmutations) is a fundamental problem in many biomedical applications. We\napproach this problem through the lens of continuous-time Markov chains, and\nshow that the resulting learning task is generally underspecified in the usual\nsetting of cross-sectional data. We explore a perhaps surprising remedy:\nincluding a number of additional independent items can help determine time\norder, and hence resolve underspecification. This is in sharp contrast to the\ncommon practice of limiting the analysis to a small subset of relevant items,\nwhich is followed largely due to poor scaling of existing methods. To put our\ntheoretical insight into practice, we develop an approximate likelihood\nmaximization method for learning continuous-time Markov chains, which can scale\nto hundreds of items and is orders of magnitude faster than previous methods.\nWe demonstrate the effectiveness of our approach on synthetic and real cancer\ndata.\n",
+      "similarity": 0.032160857285889084,
+      "distance": 30.093698501586914,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_53166",
+      "title": "OptiGAN: Generative Adversarial Networks for Goal Optimized Sequence\n  Generation",
+      "abstract": "  One of the challenging problems in sequence generation tasks is the optimized\ngeneration of sequences with specific desired goals. Current sequential\ngenerative models mainly generate sequences to closely mimic the training data,\nwithout direct optimization of desired goals or properties specific to the\ntask. We introduce OptiGAN, a generative model that incorporates both\nGenerative Adversarial Networks (GAN) and Reinforcement Learning (RL) to\noptimize desired goal scores using policy gradients. We apply our model to text\nand real-valued sequence generation, where our model is able to achieve higher\ndesired scores out-performing GAN and RL baselines, while not sacrificing\noutput sample diversity.\n",
+      "similarity": 0.031977775212015426,
+      "distance": 30.271718978881836,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_34324",
+      "title": "Generating Diverse High-Fidelity Images with VQ-VAE-2",
+      "abstract": "  We explore the use of Vector Quantized Variational AutoEncoder (VQ-VAE)\nmodels for large scale image generation. To this end, we scale and enhance the\nautoregressive priors used in VQ-VAE to generate synthetic samples of much\nhigher coherence and fidelity than possible before. We use simple feed-forward\nencoder and decoder networks, making our model an attractive candidate for\napplications where the encoding and/or decoding speed is critical.\nAdditionally, VQ-VAE requires sampling an autoregressive model only in the\ncompressed latent space, which is an order of magnitude faster than sampling in\nthe pixel space, especially for large images. We demonstrate that a multi-scale\nhierarchical organization of VQ-VAE, augmented with powerful priors over the\nlatent codes, is able to generate samples with quality that rivals that of\nstate of the art Generative Adversarial Networks on multifaceted datasets such\nas ImageNet, while not suffering from GAN's known shortcomings such as mode\ncollapse and lack of diversity.\n",
+      "similarity": 0.03197696581112653,
+      "distance": 30.272510528564453,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_60740",
+      "title": "Sequential Segment-based Level Generation and Blending using Variational\n  Autoencoders",
+      "abstract": "  Existing methods of level generation using latent variable models such as\nVAEs and GANs do so in segments and produce the final level by stitching these\nseparately generated segments together. In this paper, we build on these\nmethods by training VAEs to learn a sequential model of segment generation such\nthat generated segments logically follow from prior segments. By further\ncombining the VAE with a classifier that determines whether to place the\ngenerated segment to the top, bottom, left or right of the previous segment, we\nobtain a pipeline that enables the generation of arbitrarily long levels that\nprogress in any of these four directions and are composed of segments that\nlogically follow one another. In addition to generating more coherent levels of\nnon-fixed length, this method also enables implicit blending of levels from\nseparate games that do not have similar orientation. We demonstrate our\napproach using levels from Super Mario Bros., Kid Icarus and Mega Man, showing\nthat our method produces levels that are more coherent than previous latent\nvariable-based approaches and are capable of blending levels across games.\n",
+      "similarity": 0.03196708272383826,
+      "distance": 30.28217887878418,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_81161",
+      "title": "Adapting by Pruning: A Case Study on BERT",
+      "abstract": "  Adapting pre-trained neural models to downstream tasks has become the\nstandard practice for obtaining high-quality models. In this work, we propose a\nnovel model adaptation paradigm, adapting by pruning, which prunes neural\nconnections in the pre-trained model to optimise the performance on the target\ntask; all remaining connections have their weights intact. We formulate\nadapting-by-pruning as an optimisation problem with a differentiable loss and\npropose an efficient algorithm to prune the model. We prove that the algorithm\nis near-optimal under standard assumptions and apply the algorithm to adapt\nBERT to some GLUE tasks. Results suggest that our method can prune up to 50%\nweights in BERT while yielding similar performance compared to the fine-tuned\nfull model. We also compare our method with other state-of-the-art pruning\nmethods and study the topological differences of their obtained sub-networks.\n",
+      "similarity": 0.031965209739985144,
+      "distance": 30.284011840820312,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_108072",
+      "title": "Growing Isotropic Neural Cellular Automata",
+      "abstract": "  Modeling the ability of multicellular organisms to build and maintain their\nbodies through local interactions between individual cells (morphogenesis) is a\nlong-standing challenge of developmental biology. Recently, the Neural Cellular\nAutomata (NCA) model was proposed as a way to find local system rules that\nproduce a desired global behaviour, such as growing and persisting a predefined\ntarget pattern, by repeatedly applying the same rule over a grid starting from\na single cell. In this work, we argue that the original Growing NCA model has\nan important limitation: anisotropy of the learned update rule. This implies\nthe presence of an external factor that orients the cells in a particular\ndirection. In other words, \"physical\" rules of the underlying system are not\ninvariant to rotation, thus prohibiting the existence of differently oriented\ninstances of the target pattern on the same grid. We propose a modified\nIsotropic NCA (IsoNCA) model that does not have this limitation. We demonstrate\nthat such cell systems can be trained to grow accurate asymmetrical patterns\nthrough either of two methods: (1) by breaking symmetries using structured\nseeds or (2) by introducing a rotation-reflection invariant training objective\nand relying on symmetry-breaking caused by asynchronous cell updates.\n",
+      "similarity": 0.0319624016499634,
+      "distance": 30.286760330200195,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_117427",
+      "title": "Growing Isotropic Neural Cellular Automata",
+      "abstract": "Modeling the ability of multicellular organisms to build and maintain their\nbodies through local interactions between individual cells (morphogenesis) is a\nlong-standing challenge of developmental biology. Recently, the Neural Cellular\nAutomata (NCA) model was proposed as a way to find local system rules that\nproduce a desired global behaviour, such as growing and persisting a predefined\ntarget pattern, by repeatedly applying the same rule over a grid starting from\na single cell. In this work, we argue that the original Growing NCA model has\nan important limitation: anisotropy of the learned update rule. This implies\nthe presence of an external factor that orients the cells in a particular\ndirection. In other words, \"physical\" rules of the underlying system are not\ninvariant to rotation, thus prohibiting the existence of differently oriented\ninstances of the target pattern on the same grid. We propose a modified\nIsotropic NCA (IsoNCA) model that does not have this limitation. We demonstrate\nthat such cell systems can be trained to grow accurate asymmetrical patterns\nthrough either of two methods: (1) by breaking symmetries using structured\nseeds or (2) by introducing a rotation-reflection invariant training objective\nand relying on symmetry-breaking caused by asynchronous cell updates.",
+      "similarity": 0.0319624016499634,
+      "distance": 30.286760330200195,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_34996",
+      "title": "Parallel Scheduled Sampling",
+      "abstract": "  Auto-regressive models are widely used in sequence generation problems. The\noutput sequence is typically generated in a predetermined order, one discrete\nunit (pixel or word or character) at a time. The models are trained by\nteacher-forcing where ground-truth history is fed to the model as input, which\nat test time is replaced by the model prediction. Scheduled Sampling aims to\nmitigate this discrepancy between train and test time by randomly replacing\nsome discrete units in the history with the model's prediction. While\nteacher-forced training works well with ML accelerators as the computation can\nbe parallelized across time, Scheduled Sampling involves undesirable sequential\nprocessing. In this paper, we introduce a simple technique to parallelize\nScheduled Sampling across time. Experimentally, we find the proposed technique\nleads to equivalent or better performance on image generation, summarization,\ndialog generation, and translation compared to teacher-forced training. In\ndialog response generation task, Parallel Scheduled Sampling achieves 1.6 BLEU\nscore (11.5%) improvement over teacher-forcing while in image generation it\nachieves 20% and 13.8% improvement in Frechet Inception Distance (FID) and\nInception Score (IS) respectively. Further, we discuss the effects of different\nhyper-parameters associated with Scheduled Sampling on the model performance.\n",
+      "similarity": 0.03193008472963406,
+      "distance": 30.31842613220215,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_103616",
+      "title": "TAE: A Semi-supervised Controllable Behavior-aware Trajectory Generator\n  and Predictor",
+      "abstract": "  Trajectory generation and prediction are two interwoven tasks that play\nimportant roles in planner evaluation and decision making for intelligent\nvehicles. Most existing methods focus on one of the two and are optimized to\ndirectly output the final generated/predicted trajectories, which only contain\nlimited information for critical scenario augmentation and safe planning. In\nthis work, we propose a novel behavior-aware Trajectory Autoencoder (TAE) that\nexplicitly models drivers' behavior such as aggressiveness and intention in the\nlatent space, using semi-supervised adversarial autoencoder and domain\nknowledge in transportation. Our model addresses trajectory generation and\nprediction in a unified architecture and benefits both tasks: the model can\ngenerate diverse, controllable and realistic trajectories to enhance planner\noptimization in safety-critical and long-tailed scenarios, and it can provide\nprediction of critical behavior in addition to the final trajectories for\ndecision making. Experimental results demonstrate that our method achieves\npromising performance on both trajectory generation and prediction.\n",
+      "similarity": 0.031923783525611094,
+      "distance": 30.324607849121094,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_26054",
+      "title": "Planning in Dynamic Environments with Conditional Autoregressive Models",
+      "abstract": "  We demonstrate the use of conditional autoregressive generative models (van\nden Oord et al., 2016a) over a discrete latent space (van den Oord et al.,\n2017b) for forward planning with MCTS. In order to test this method, we\nintroduce a new environment featuring varying difficulty levels, along with\nmoving goals and obstacles. The combination of high-quality frame generation\nand classical planning approaches nearly matches true environment performance\nfor our task, demonstrating the usefulness of this method for model-based\nplanning in dynamic environments.\n",
+      "similarity": 0.031880711964947565,
+      "distance": 30.366928100585938,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_33477",
+      "title": "Neural Jump Stochastic Differential Equations",
+      "abstract": "  Many time series are effectively generated by a combination of deterministic\ncontinuous flows along with discrete jumps sparked by stochastic events.\nHowever, we usually do not have the equation of motion describing the flows, or\nhow they are affected by jumps. To this end, we introduce Neural Jump\nStochastic Differential Equations that provide a data-driven approach to learn\ncontinuous and discrete dynamic behavior, i.e., hybrid systems that both flow\nand jump. Our approach extends the framework of Neural Ordinary Differential\nEquations with a stochastic process term that models discrete events. We then\nmodel temporal point processes with a piecewise-continuous latent trajectory,\nwhere the discontinuities are caused by stochastic events whose conditional\nintensity depends on the latent state. We demonstrate the predictive\ncapabilities of our model on a range of synthetic and real-world marked point\nprocess datasets, including classical point processes (such as Hawkes\nprocesses), awards on Stack Overflow, medical records, and earthquake\nmonitoring.\n",
+      "similarity": 0.031873802387264435,
+      "distance": 30.373727798461914,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_60895",
+      "title": "Incorporating Reinforced Adversarial Learning in Autoregressive Image\n  Generation",
+      "abstract": "  Autoregressive models recently achieved comparable results versus\nstate-of-the-art Generative Adversarial Networks (GANs) with the help of Vector\nQuantized Variational AutoEncoders (VQ-VAE). However, autoregressive models\nhave several limitations such as exposure bias and their training objective\ndoes not guarantee visual fidelity. To address these limitations, we propose to\nuse Reinforced Adversarial Learning (RAL) based on policy gradient optimization\nfor autoregressive models. By applying RAL, we enable a similar process for\ntraining and testing to address the exposure bias issue. In addition, visual\nfidelity has been further optimized with adversarial loss inspired by their\nstrong counterparts: GANs. Due to the slow sampling speed of autoregressive\nmodels, we propose to use partial generation for faster training. RAL also\nempowers the collaboration between different modules of the VQ-VAE framework.\nTo our best knowledge, the proposed method is first to enable adversarial\nlearning in autoregressive models for image generation. Experiments on\nsynthetic and real-world datasets show improvements over the MLE trained\nmodels. The proposed method improves both negative log-likelihood (NLL) and\nFr\\'echet Inception Distance (FID), which indicates improvements in terms of\nvisual quality and diversity. The proposed method achieves state-of-the-art\nresults on Celeba for 64 $\\times$ 64 image resolution, showing promise for\nlarge scale image generation.\n",
+      "similarity": 0.03183824368868129,
+      "distance": 30.408767700195312,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_22683",
+      "title": "The Importance of Generation Order in Language Modeling",
+      "abstract": "  Neural language models are a critical component of state-of-the-art systems\nfor machine translation, summarization, audio transcription, and other tasks.\nThese language models are almost universally autoregressive in nature,\ngenerating sentences one token at a time from left to right. This paper studies\nthe influence of token generation order on model quality via a novel two-pass\nlanguage model that produces partially-filled sentence \"templates\" and then\nfills in missing tokens. We compare various strategies for structuring these\ntwo passes and observe a surprisingly large variation in model quality. We find\nthe most effective strategy generates function words in the first pass followed\nby content words in the second. We believe these experimental results justify a\nmore extensive investigation of generation order for neural language models.\n",
+      "similarity": 0.03180380600119951,
+      "distance": 30.442777633666992,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_79469",
+      "title": "Consequence-aware Sequential Counterfactual Generation",
+      "abstract": "  Counterfactuals have become a popular technique nowadays for interacting with\nblack-box machine learning models and understanding how to change a particular\ninstance to obtain a desired outcome from the model. However, most existing\napproaches assume instant materialization of these changes, ignoring that they\nmay require effort and a specific order of application. Recently, methods have\nbeen proposed that also consider the order in which actions are applied,\nleading to the so-called sequential counterfactual generation problem.\n  In this work, we propose a model-agnostic method for sequential\ncounterfactual generation. We formulate the task as a multi-objective\noptimization problem and present a genetic algorithm approach to find optimal\nsequences of actions leading to the counterfactuals. Our cost model considers\nnot only the direct effect of an action, but also its consequences.\nExperimental results show that compared to state-of-the-art, our approach\ngenerates less costly solutions, is more efficient and provides the user with a\ndiverse set of solutions to choose from.\n",
+      "similarity": 0.03179391781711778,
+      "distance": 30.452556610107422,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_49892",
+      "title": "Modeling Continuous Stochastic Processes with Dynamic Normalizing Flows",
+      "abstract": "  Normalizing flows transform a simple base distribution into a complex target\ndistribution and have proved to be powerful models for data generation and\ndensity estimation. In this work, we propose a novel type of normalizing flow\ndriven by a differential deformation of the Wiener process. As a result, we\nobtain a rich time series model whose observable process inherits many of the\nappealing properties of its base process, such as efficient computation of\nlikelihoods and marginals. Furthermore, our continuous treatment provides a\nnatural framework for irregular time series with an independent arrival\nprocess, including straightforward interpolation. We illustrate the desirable\nproperties of the proposed model on popular stochastic processes and\ndemonstrate its superior flexibility to variational RNN and latent ODE\nbaselines in a series of experiments on synthetic and real-world data.\n",
+      "similarity": 0.03178832745673372,
+      "distance": 30.458087921142578,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_53677",
+      "title": "Residual Energy-Based Models for Text Generation",
+      "abstract": "  Text generation is ubiquitous in many NLP tasks, from summarization, to\ndialogue and machine translation. The dominant parametric approach is based on\nlocally normalized models which predict one word at a time. While these work\nremarkably well, they are plagued by exposure bias due to the greedy nature of\nthe generation process. In this work, we investigate un-normalized energy-based\nmodels (EBMs) which operate not at the token but at the sequence level. In\norder to make training tractable, we first work in the residual of a pretrained\nlocally normalized language model and second we train using noise contrastive\nestimation. Furthermore, since the EBM works at the sequence level, we can\nleverage pretrained bi-directional contextual representations, such as BERT and\nRoBERTa. Our experiments on two large language modeling datasets show that\nresidual EBMs yield lower perplexity compared to locally normalized baselines.\nMoreover, generation via importance sampling is very efficient and of higher\nquality than the baseline models according to human evaluation.\n",
+      "similarity": 0.03174188023756039,
+      "distance": 30.504119873046875,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_21711",
+      "title": "Inferring Multidimensional Rates of Aging from Cross-Sectional Data",
+      "abstract": "  Modeling how individuals evolve over time is a fundamental problem in the\nnatural and social sciences. However, existing datasets are often\ncross-sectional with each individual observed only once, making it impossible\nto apply traditional time-series methods. Motivated by the study of human\naging, we present an interpretable latent-variable model that learns temporal\ndynamics from cross-sectional data. Our model represents each individual's\nfeatures over time as a nonlinear function of a low-dimensional,\nlinearly-evolving latent state. We prove that when this nonlinear function is\nconstrained to be order-isomorphic, the model family is identifiable solely\nfrom cross-sectional data provided the distribution of time-independent\nvariation is known. On the UK Biobank human health dataset, our model\nreconstructs the observed data while learning interpretable rates of aging\nassociated with diseases, mortality, and aging risk factors.\n",
+      "similarity": 0.03169400505930838,
+      "distance": 30.551708221435547,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_12901",
+      "title": "Recurrent Environment Simulators",
+      "abstract": "  Models that can simulate how environments change in response to actions can\nbe used by agents to plan and act efficiently. We improve on previous\nenvironment simulators from high-dimensional pixel observations by introducing\nrecurrent neural networks that are able to make temporally and spatially\ncoherent predictions for hundreds of time-steps into the future. We present an\nin-depth analysis of the factors affecting performance, providing the most\nextensive attempt to advance the understanding of the properties of these\nmodels. We address the issue of computationally inefficiency with a model that\ndoes not need to generate a high-dimensional image at each time-step. We show\nthat our approach can be used to improve exploration and is adaptable to many\ndiverse environments, namely 10 Atari games, a 3D car racing environment, and\ncomplex 3D mazes.\n",
+      "similarity": 0.03168713786432506,
+      "distance": 30.55854606628418,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_93265",
+      "title": "PixelPyramids: Exact Inference Models from Lossless Image Pyramids",
+      "abstract": "  Autoregressive models are a class of exact inference approaches with highly\nflexible functional forms, yielding state-of-the-art density estimates for\nnatural images. Yet, the sequential ordering on the dimensions makes these\nmodels computationally expensive and limits their applicability to\nlow-resolution imagery. In this work, we propose Pixel-Pyramids, a\nblock-autoregressive approach employing a lossless pyramid decomposition with\nscale-specific representations to encode the joint distribution of image\npixels. Crucially, it affords a sparser dependency structure compared to fully\nautoregressive approaches. Our PixelPyramids yield state-of-the-art results for\ndensity estimation on various image datasets, especially for high-resolution\ndata. For CelebA-HQ 1024 x 1024, we observe that the density estimates (in\nterms of bits/dim) are improved to ~44% of the baseline despite sampling speeds\nsuperior even to easily parallelizable flow-based models.\n",
+      "similarity": 0.03166109258451616,
+      "distance": 30.58450698852539,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_65943",
+      "title": "Learning Deep-Latent Hierarchies by Stacking Wasserstein Autoencoders",
+      "abstract": "  Probabilistic models with hierarchical-latent-variable structures provide\nstate-of-the-art results amongst non-autoregressive, unsupervised density-based\nmodels. However, the most common approach to training such models based on\nVariational Autoencoders (VAEs) often fails to leverage deep-latent\nhierarchies; successful approaches require complex inference and optimisation\nschemes. Optimal Transport is an alternative, non-likelihood-based framework\nfor training generative models with appealing theoretical properties, in\nprinciple allowing easier training convergence between distributions. In this\nwork we propose a novel approach to training models with deep-latent\nhierarchies based on Optimal Transport, without the need for highly bespoke\nmodels and inference networks. We show that our method enables the generative\nmodel to fully leverage its deep-latent hierarchy, avoiding the well known\n\"latent variable collapse\" issue of VAEs; therefore, providing qualitatively\nbetter sample generations as well as more interpretable latent representation\nthan the original Wasserstein Autoencoder with Maximum Mean Discrepancy\ndivergence.\n",
+      "similarity": 0.03165236874169204,
+      "distance": 30.593212127685547,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_45716",
+      "title": "Recurrent Transform Learning",
+      "abstract": "  The objective of this work is to improve the accuracy of building demand\nforecasting. This is a more challenging task than grid level forecasting. For\nthe said purpose, we develop a new technique called recurrent transform\nlearning (RTL). Two versions are proposed. The first one (RTL) is unsupervised;\nthis is used as a feature extraction tool that is further fed into a regression\nmodel. The second formulation embeds regression into the RTL framework leading\nto regressing recurrent transform learning (R2TL). Forecasting experiments have\nbeen carried out on three popular publicly available datasets. Both of our\nproposed techniques yield results superior to the state-of-the-art like long\nshort term memory network, echo state network and sparse coding regression.\n",
+      "similarity": 0.03165231714693501,
+      "distance": 30.593263626098633,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_13880",
+      "title": "Tackling Over-pruning in Variational Autoencoders",
+      "abstract": "  Variational autoencoders (VAE) are directed generative models that learn\nfactorial latent variables. As noted by Burda et al. (2015), these models\nexhibit the problem of factor over-pruning where a significant number of\nstochastic factors fail to learn anything and become inactive. This can limit\ntheir modeling power and their ability to learn diverse and meaningful latent\nrepresentations. In this paper, we evaluate several methods to address this\nproblem and propose a more effective model-based approach called the epitomic\nvariational autoencoder (eVAE). The so-called epitomes of this model are groups\nof mutually exclusive latent factors that compete to explain the data. This\napproach helps prevent inactive units since each group is pressured to explain\nthe data. We compare the approaches with qualitative and quantitative results\non MNIST and TFD datasets. Our results show that eVAE makes efficient use of\nmodel capacity and generalizes better than VAE.\n",
+      "similarity": 0.03164312831983576,
+      "distance": 30.60243797302246,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_74962",
+      "title": "Last Query Transformer RNN for knowledge tracing",
+      "abstract": "  This paper presents an efficient model to predict a student's answer\ncorrectness given his past learning activities. Basically, I use both\ntransformer encoder and RNN to deal with time series input. The novel point of\nthe model is that it only uses the last input as query in transformer encoder,\ninstead of all sequence, which makes QK matrix multiplication in transformer\nEncoder to have O(L) time complexity, instead of O(L^2). It allows the model to\ninput longer sequence. Using this model I achieved the 1st place in the 'Riiid!\nAnswer Correctness Prediction' competition hosted on kaggle.\n",
+      "similarity": 0.03164307102580517,
+      "distance": 30.602495193481445,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_106201",
+      "title": "Normalizing Flow-based Day-Ahead Wind Power Scenario Generation for\n  Profitable and Reliable Delivery Commitments by Wind Farm Operators",
+      "abstract": "  We present a specialized scenario generation method that utilizes forecast\ninformation to generate scenarios for the particular usage in day-ahead\nscheduling problems. In particular, we use normalizing flows to generate wind\npower generation scenarios by sampling from a conditional distribution that\nuses day-ahead wind speed forecasts to tailor the scenarios to the specific\nday. We apply the generated scenarios in a simple stochastic day-ahead bidding\nproblem of a wind electricity producer and run a statistical analysis focusing\non whether the scenarios yield profitable and reliable decisions. Compared to\nconditional scenarios generated from Gaussian copulas and\nWasserstein-generative adversarial networks, the normalizing flow scenarios\nidentify the daily trends more accurately and with a lower spread while\nmaintaining a diverse variety. In the stochastic day-ahead bidding problem, the\nconditional scenarios from all methods lead to significantly more profitable\nand reliable results compared to an unconditional selection of historical\nscenarios. The obtained profits using the normalizing flow scenarios are\nconsistently closest to the perfect foresight solution, in particular, for\nsmall sets of only five scenarios.\n",
+      "similarity": 0.03161279725934953,
+      "distance": 30.63275909423828,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_33567",
+      "title": "Precision-Recall Curves Using Information Divergence Frontiers",
+      "abstract": "  Despite the tremendous progress in the estimation of generative models, the\ndevelopment of tools for diagnosing their failures and assessing their\nperformance has advanced at a much slower pace. Recent developments have\ninvestigated metrics that quantify which parts of the true distribution is\nmodeled well, and, on the contrary, what the model fails to capture, akin to\nprecision and recall in information retrieval. In this paper, we present a\ngeneral evaluation framework for generative models that measures the trade-off\nbetween precision and recall using R\\'enyi divergences. Our framework provides\na novel perspective on existing techniques and extends them to more general\ndomains. As a key advantage, this formulation encompasses both continuous and\ndiscrete models and allows for the design of efficient algorithms that do not\nhave to quantize the data. We further analyze the biases of the approximations\nused in practice.\n",
+      "similarity": 0.03158991721721828,
+      "distance": 30.655670166015625,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_11876",
+      "title": "On the Sample Complexity of Graphical Model Selection for Non-Stationary\n  Processes",
+      "abstract": "  We characterize the sample size required for accurate graphical model\nselection from non-stationary samples. The observed data is modeled as a\nvector-valued zero-mean Gaussian random process whose samples are uncorrelated\nbut have different covariance matrices. This model contains as special cases\nthe standard setting of i.i.d. samples as well as the case of samples forming a\nstationary or underspread (non-stationary) processes. More generally, our model\napplies to any process model for which an efficient decorrelation can be\nobtained. By analyzing a particular model selection method, we derive a\nsufficient condition on the required sample size for accurate graphical model\nselection based on non-stationary data.\n",
+      "similarity": 0.03156803772307291,
+      "distance": 30.677610397338867,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_50852",
+      "title": "Adversarial Attacks on Probabilistic Autoregressive Forecasting Models",
+      "abstract": "  We develop an effective generation of adversarial attacks on neural models\nthat output a sequence of probability distributions rather than a sequence of\nsingle values. This setting includes the recently proposed deep probabilistic\nautoregressive forecasting models that estimate the probability distribution of\na time series given its past and achieve state-of-the-art results in a diverse\nset of application domains. The key technical challenge we address is\neffectively differentiating through the Monte-Carlo estimation of statistics of\nthe joint distribution of the output sequence. Additionally, we extend prior\nwork on probabilistic forecasting to the Bayesian setting which allows\nconditioning on future observations, instead of only on past observations. We\ndemonstrate that our approach can successfully generate attacks with small\ninput perturbations in two challenging tasks where robust decision making is\ncrucial: stock market trading and prediction of electricity consumption.\n",
+      "similarity": 0.031556384719594974,
+      "distance": 30.689308166503906,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_111436",
+      "title": "Draft-and-Revise: Effective Image Generation with Contextual\n  RQ-Transformer",
+      "abstract": "  Although autoregressive models have achieved promising results on image\ngeneration, their unidirectional generation process prevents the resultant\nimages from fully reflecting global contexts. To address the issue, we propose\nan effective image generation framework of Draft-and-Revise with Contextual\nRQ-transformer to consider global contexts during the generation process. As a\ngeneralized VQ-VAE, RQ-VAE first represents a high-resolution image as a\nsequence of discrete code stacks. After code stacks in the sequence are\nrandomly masked, Contextual RQ-Transformer is trained to infill the masked code\nstacks based on the unmasked contexts of the image. Then, Contextual\nRQ-Transformer uses our two-phase decoding, Draft-and-Revise, and generates an\nimage, while exploiting the global contexts of the image during the generation\nprocess. Specifically. in the draft phase, our model first focuses on\ngenerating diverse images despite rather low quality. Then, in the revise\nphase, the model iteratively improves the quality of images, while preserving\nthe global contexts of generated images. In experiments, our method achieves\nstate-of-the-art results on conditional image generation. We also validate that\nthe Draft-and-Revise decoding can achieve high performance by effectively\ncontrolling the quality-diversity trade-off in image generation.\n",
+      "similarity": 0.03154554886209298,
+      "distance": 30.700193405151367,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_114009",
+      "title": "Draft-and-Revise: Effective Image Generation with Contextual RQ-Transformer",
+      "abstract": "Although autoregressive models have achieved promising results on image\ngeneration, their unidirectional generation process prevents the resultant\nimages from fully reflecting global contexts. To address the issue, we propose\nan effective image generation framework of Draft-and-Revise with Contextual\nRQ-transformer to consider global contexts during the generation process. As a\ngeneralized VQ-VAE, RQ-VAE first represents a high-resolution image as a\nsequence of discrete code stacks. After code stacks in the sequence are\nrandomly masked, Contextual RQ-Transformer is trained to infill the masked code\nstacks based on the unmasked contexts of the image. Then, Contextual\nRQ-Transformer uses our two-phase decoding, Draft-and-Revise, and generates an\nimage, while exploiting the global contexts of the image during the generation\nprocess. Specifically. in the draft phase, our model first focuses on\ngenerating diverse images despite rather low quality. Then, in the revise\nphase, the model iteratively improves the quality of images, while preserving\nthe global contexts of generated images. In experiments, our method achieves\nstate-of-the-art results on conditional image generation. We also validate that\nthe Draft-and-Revise decoding can achieve high performance by effectively\ncontrolling the quality-diversity trade-off in image generation.",
+      "similarity": 0.03154554886209298,
+      "distance": 30.700193405151367,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_111768",
+      "title": "Seeing the forest and the tree: Building representations of both\n  individual and collective dynamics with transformers",
+      "abstract": "  Complex time-varying systems are often studied by abstracting away from the\ndynamics of individual components to build a model of the population-level\ndynamics from the start. However, when building a population-level description,\nit can be easy to lose sight of each individual and how each contributes to the\nlarger picture. In this paper, we present a novel transformer architecture for\nlearning from time-varying data that builds descriptions of both the individual\nas well as the collective population dynamics. Rather than combining all of our\ndata into our model at the onset, we develop a separable architecture that\noperates on individual time-series first before passing them forward; this\ninduces a permutation-invariance property and can be used to transfer across\nsystems of different size and order. After demonstrating that our model can be\napplied to successfully recover complex interactions and dynamics in many-body\nsystems, we apply our approach to populations of neurons in the nervous system.\nOn neural activity datasets, we show that our multi-scale transformer not only\nyields robust decoding performance, but also provides impressive performance in\ntransfer. Our results show that it is possible to learn from neurons in one\nanimal's brain and transfer the model on neurons in a different animal's brain,\nwith interpretable neuron correspondence across sets and animals. This finding\nopens up a new path to decode from and represent large collections of neurons.\n",
+      "similarity": 0.0315384252142337,
+      "distance": 30.707353591918945,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_113906",
+      "title": "Seeing the forest and the tree: Building representations of both individual and collective dynamics with transformers",
+      "abstract": "Complex time-varying systems are often studied by abstracting away from the\ndynamics of individual components to build a model of the population-level\ndynamics from the start. However, when building a population-level description,\nit can be easy to lose sight of each individual and how each contributes to the\nlarger picture. In this paper, we present a novel transformer architecture for\nlearning from time-varying data that builds descriptions of both the individual\nas well as the collective population dynamics. Rather than combining all of our\ndata into our model at the onset, we develop a separable architecture that\noperates on individual time-series first before passing them forward; this\ninduces a permutation-invariance property and can be used to transfer across\nsystems of different size and order. After demonstrating that our model can be\napplied to successfully recover complex interactions and dynamics in many-body\nsystems, we apply our approach to populations of neurons in the nervous system.\nOn neural activity datasets, we show that our multi-scale transformer not only\nyields robust decoding performance, but also provides impressive performance in\ntransfer. Our results show that it is possible to learn from neurons in one\nanimal's brain and transfer the model on neurons in a different animal's brain,\nwith interpretable neuron correspondence across sets and animals. This finding\nopens up a new path to decode from and represent large collections of neurons.",
+      "similarity": 0.0315384252142337,
+      "distance": 30.707353591918945,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_67404",
+      "title": "Limitations of Autoregressive Models and Their Alternatives",
+      "abstract": "  Standard autoregressive language models perform only polynomial-time\ncomputation to compute the probability of the next symbol. While this is\nattractive, it means they cannot model distributions whose next-symbol\nprobability is hard to compute. Indeed, they cannot even model them well enough\nto solve associated easy decision problems for which an engineer might want to\nconsult a language model. These limitations apply no matter how much\ncomputation and data are used to train the model, unless the model is given\naccess to oracle parameters that grow superpolynomially in sequence length.\n  Thus, simply training larger autoregressive language models is not a panacea\nfor NLP. Alternatives include energy-based models (which give up efficient\nsampling) and latent-variable autoregressive models (which give up efficient\nscoring of a given string). Both are powerful enough to escape the above\nlimitations.\n",
+      "similarity": 0.03150464786816274,
+      "distance": 30.741348266601562,
+      "rank": 100
+    }
+  ]
+}

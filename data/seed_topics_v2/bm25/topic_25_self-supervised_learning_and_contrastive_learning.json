@@ -1,0 +1,706 @@
+{
+  "topic": "self-supervised learning and contrastive learning",
+  "method": "bm25",
+  "papers": [
+    {
+      "id": "arxiv_94663",
+      "title": "Towards the Generalization of Contrastive Self-Supervised Learning",
+      "abstract": "  Recently, self-supervised learning has attracted great attention, since it\nonly requires unlabeled data for training. Contrastive learning is one popular\nmethod for self-supervised learning and has achieved promising empirical\nperformance. However, the theoretical understanding of its generalization\nability is still limited. To this end, we define a kind of\n$(\\sigma,\\delta)$-measure to mathematically quantify the data augmentation, and\nthen provide an upper bound of the downstream classification error based on the\nmeasure. We show that the generalization ability of contrastive self-supervised\nlearning depends on three key factors: alignment of positive samples,\ndivergence of class centers, and concentration of augmented data. The first two\nfactors can be optimized by contrastive algorithms, while the third one is\npriorly determined by pre-defined data augmentation. With the above theoretical\nfindings, we further study two canonical contrastive losses, InfoNCE and\ncross-correlation loss, and prove that both of them are indeed able to satisfy\nthe first two factors. Moreover, we empirically verify the third factor by\nconducting various experiments on the real-world dataset, and show that our\ntheoretical inferences on the relationship between the data augmentation and\nthe generalization of contrastive self-supervised learning agree with the\nempirical observations.\n",
+      "bm25_score": 18.825935656864697,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_97762",
+      "title": "Learning Representations with Contrastive Self-Supervised Learning for\n  Histopathology Applications",
+      "abstract": "  Unsupervised learning has made substantial progress over the last few years,\nespecially by means of contrastive self-supervised learning. The dominating\ndataset for benchmarking self-supervised learning has been ImageNet, for which\nrecent methods are approaching the performance achieved by fully supervised\ntraining. The ImageNet dataset is however largely object-centric, and it is not\nclear yet what potential those methods have on widely different datasets and\ntasks that are not object-centric, such as in digital pathology. While\nself-supervised learning has started to be explored within this area with\nencouraging results, there is reason to look closer at how this setting differs\nfrom natural images and ImageNet. In this paper we make an in-depth analysis of\ncontrastive learning for histopathology, pin-pointing how the contrastive\nobjective will behave differently due to the characteristics of histopathology\ndata. We bring forward a number of considerations, such as view generation for\nthe contrastive objective and hyper-parameter tuning. In a large battery of\nexperiments, we analyze how the downstream performance in tissue classification\nwill be affected by these considerations. The results point to how contrastive\nlearning can reduce the annotation effort within digital pathology, but that\nthe specific dataset characteristics need to be considered. To take full\nadvantage of the contrastive learning objective, different calibrations of view\ngeneration and hyper-parameters are required. Our results pave the way for\nrealizing the full potential of self-supervised learning for histopathology\napplications.\n",
+      "bm25_score": 18.64961867381179,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_83277",
+      "title": "Conditional Contrastive Learning: Removing Undesirable Information in\n  Self-Supervised Representations",
+      "abstract": "  Self-supervised learning is a form of unsupervised learning that leverages\nrich information in data to learn representations. However, data sometimes\ncontains certain information that may be undesirable for downstream tasks. For\ninstance, gender information may lead to biased decisions on many\ngender-irrelevant tasks. In this paper, we develop conditional contrastive\nlearning to remove undesirable information in self-supervised representations.\nTo remove the effect of the undesirable variable, our proposed approach\nconditions on the undesirable variable (i.e., by fixing the variations of it)\nduring the contrastive learning process. In particular, inspired by the\ncontrastive objective InfoNCE, we introduce Conditional InfoNCE (C-InfoNCE),\nand its computationally efficient variant, Weak-Conditional InfoNCE\n(WeaC-InfoNCE), for conditional contrastive learning. We demonstrate\nempirically that our methods can successfully learn self-supervised\nrepresentations for downstream tasks while removing a great level of\ninformation related to the undesirable variables. We study three scenarios,\neach with a different type of undesirable variables: task-irrelevant\nmeta-information for self-supervised speech representation learning, sensitive\nattributes for fair representation learning, and domain specification for\nmulti-domain visual representation learning.\n",
+      "bm25_score": 18.582425105303102,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_94077",
+      "title": "Contrastive Neural Processes for Self-Supervised Learning",
+      "abstract": "  Recent contrastive methods show significant improvement in self-supervised\nlearning in several domains. In particular, contrastive methods are most\neffective where data augmentation can be easily constructed e.g. in computer\nvision. However, they are less successful in domains without established data\ntransformations such as time series data. In this paper, we propose a novel\nself-supervised learning framework that combines contrastive learning with\nneural processes. It relies on recent advances in neural processes to perform\ntime series forecasting. This allows to generate augmented versions of data by\nemploying a set of various sampling functions and, hence, avoid manually\ndesigned augmentations. We extend conventional neural processes and propose a\nnew contrastive loss to learn times series representations in a self-supervised\nsetup. Therefore, unlike previous self-supervised methods, our augmentation\npipeline is task-agnostic, enabling our method to perform well across various\napplications. In particular, a ResNet with a linear classifier trained using\nour approach is able to outperform state-of-the-art techniques across\nindustrial, medical and audio datasets improving accuracy over 10% in ECG\nperiodic data. We further demonstrate that our self-supervised representations\nare more efficient in the latent space, improving multiple clustering indexes\nand that fine-tuning our method on 10% of labels achieves results competitive\nto fully-supervised learning.\n",
+      "bm25_score": 18.40687457511411,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_49066",
+      "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+      "abstract": "  This paper presents SimCLR: a simple framework for contrastive learning of\nvisual representations. We simplify recently proposed contrastive\nself-supervised learning algorithms without requiring specialized architectures\nor a memory bank. In order to understand what enables the contrastive\nprediction tasks to learn useful representations, we systematically study the\nmajor components of our framework. We show that (1) composition of data\naugmentations plays a critical role in defining effective predictive tasks, (2)\nintroducing a learnable nonlinear transformation between the representation and\nthe contrastive loss substantially improves the quality of the learned\nrepresentations, and (3) contrastive learning benefits from larger batch sizes\nand more training steps compared to supervised learning. By combining these\nfindings, we are able to considerably outperform previous methods for\nself-supervised and semi-supervised learning on ImageNet. A linear classifier\ntrained on self-supervised representations learned by SimCLR achieves 76.5%\ntop-1 accuracy, which is a 7% relative improvement over previous\nstate-of-the-art, matching the performance of a supervised ResNet-50. When\nfine-tuned on only 1% of the labels, we achieve 85.8% top-5 accuracy,\noutperforming AlexNet with 100X fewer labels.\n",
+      "bm25_score": 17.88490123533193,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_105175",
+      "title": "Text Transformations in Contrastive Self-Supervised Learning: A Review",
+      "abstract": "  Contrastive self-supervised learning has become a prominent technique in\nrepresentation learning. The main step in these methods is to contrast\nsemantically similar and dissimilar pairs of samples. However, in the domain of\nNatural Language Processing (NLP), the augmentation methods used in creating\nsimilar pairs with regard to contrastive learning (CL) assumptions are\nchallenging. This is because, even simply modifying a word in the input might\nchange the semantic meaning of the sentence, and hence, would violate the\ndistributional hypothesis. In this review paper, we formalize the contrastive\nlearning framework, emphasize the considerations that need to be addressed in\nthe data transformation step, and review the state-of-the-art methods and\nevaluations for contrastive representation learning in NLP. Finally, we\ndescribe some challenges and potential directions for learning better text\nrepresentations using contrastive methods.\n",
+      "bm25_score": 17.85573135714616,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_83996",
+      "title": "A comprehensive solution to retrieval-based chatbot construction",
+      "abstract": "  In this paper we present the results of our experiments in training and\ndeploying a self-supervised retrieval-based chatbot trained with contrastive\nlearning for assisting customer support agents. In contrast to most existing\nresearch papers in this area where the focus is on solving just one component\nof a deployable chatbot, we present an end-to-end set of solutions to take the\nreader from an unlabelled chatlogs to a deployed chatbot. This set of solutions\nincludes creating a self-supervised dataset and a weakly labelled dataset from\nchatlogs, as well as a systematic approach to selecting a fixed list of canned\nresponses. We present a hierarchical-based RNN architecture for the response\nselection model, chosen for its ability to cache intermediate utterance\nembeddings, which helped to meet deployment inference speed requirements. We\ncompare the performance of this architecture across 3 different learning\nobjectives: self-supervised contrastive learning, binary classification, and\nmulti-class classification. We find that using a self-supervised contrastive\nlearning model outperforms training the binary and multi-class classification\nmodels on a weakly labelled dataset. Our results validate that the\nself-supervised contrastive learning approach can be effectively used for a\nreal-world chatbot scenario.\n",
+      "bm25_score": 17.834738258301602,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_73157",
+      "title": "Explicit homography estimation improves contrastive self-supervised\n  learning",
+      "abstract": "  The typical contrastive self-supervised algorithm uses a similarity measure\nin latent space as the supervision signal by contrasting positive and negative\nimages directly or indirectly. Although the utility of self-supervised\nalgorithms has improved recently, there are still bottlenecks hindering their\nwidespread use, such as the compute needed. In this paper, we propose a module\nthat serves as an additional objective in the self-supervised contrastive\nlearning paradigm. We show how the inclusion of this module to regress the\nparameters of an affine transformation or homography, in addition to the\noriginal contrastive objective, improves both performance and learning speed.\nImportantly, we ensure that this module does not enforce invariance to the\nvarious components of the affine transform, as this is not always ideal. We\ndemonstrate the effectiveness of the additional objective on two recent,\npopular self-supervised algorithms. We perform an extensive experimental\nanalysis of the proposed method and show an improvement in performance for all\nconsidered datasets. Further, we find that although both the general homography\nand affine transformation are sufficient to improve performance and\nconvergence, the affine transformation performs better in all cases.\n",
+      "bm25_score": 17.75549245518146,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_81501",
+      "title": "When Does Contrastive Visual Representation Learning Work?",
+      "abstract": "  Recent self-supervised representation learning techniques have largely closed\nthe gap between supervised and unsupervised learning on ImageNet\nclassification. While the particulars of pretraining on ImageNet are now\nrelatively well understood, the field still lacks widely accepted best\npractices for replicating this success on other datasets. As a first step in\nthis direction, we study contrastive self-supervised learning on four diverse\nlarge-scale datasets. By looking through the lenses of data quantity, data\ndomain, data quality, and task granularity, we provide new insights into the\nnecessary conditions for successful self-supervised learning. Our key findings\ninclude observations such as: (i) the benefit of additional pretraining data\nbeyond 500k images is modest, (ii) adding pretraining images from another\ndomain does not lead to more general representations, (iii) corrupted\npretraining images have a disparate impact on supervised and self-supervised\npretraining, and (iv) contrastive learning lags far behind supervised learning\non fine-grained visual classification tasks.\n",
+      "bm25_score": 17.719209365902962,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_97747",
+      "title": "Concept Representation Learning with Contrastive Self-Supervised\n  Learning",
+      "abstract": "  Concept-oriented deep learning (CODL) is a general approach to meet the\nfuture challenges for deep learning: (1) learning with little or no external\nsupervision, (2) coping with test examples that come from a different\ndistribution than the training examples, and (3) integrating deep learning with\nsymbolic AI. In CODL, as in human learning, concept representations are learned\nbased on concept exemplars. Contrastive self-supervised learning (CSSL)\nprovides a promising approach to do so, since it: (1) uses data-driven\nassociations, to get away from semantic labels, (2) supports incremental and\ncontinual learning, to get away from (large) fixed datasets, and (3)\naccommodates emergent objectives, to get away from fixed objectives (tasks). We\ndiscuss major aspects of concept representation learning using CSSL. These\ninclude dual-level concept representations, CSSL for feature representations,\nexemplar similarity measures and self-supervised relational reasoning,\nincremental and continual CSSL, and contrastive self-supervised concept (class)\nincremental learning. The discussion leverages recent findings from cognitive\nneural science and CSSL.\n",
+      "bm25_score": 17.612211706989847,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_71459",
+      "title": "Self-supervised Text-independent Speaker Verification using Prototypical\n  Momentum Contrastive Learning",
+      "abstract": "  In this study, we investigate self-supervised representation learning for\nspeaker verification (SV). First, we examine a simple contrastive learning\napproach (SimCLR) with a momentum contrastive (MoCo) learning framework, where\nthe MoCo speaker embedding system utilizes a queue to maintain a large set of\nnegative examples. We show that better speaker embeddings can be learned by\nmomentum contrastive learning. Next, alternative augmentation strategies are\nexplored to normalize extrinsic speaker variabilities of two random segments\nfrom the same speech utterance. Specifically, augmentation in the waveform\nlargely improves the speaker representations for SV tasks. The proposed MoCo\nspeaker embedding is further improved when a prototypical memory bank is\nintroduced, which encourages the speaker embeddings to be closer to their\nassigned prototypes with an intermediate clustering step. In addition, we\ngeneralize the self-supervised framework to a semi-supervised scenario where\nonly a small portion of the data is labeled. Comprehensive experiments on the\nVoxceleb dataset demonstrate that our proposed self-supervised approach\nachieves competitive performance compared with existing techniques, and can\napproach fully supervised results with partially labeled data.\n",
+      "bm25_score": 17.604366735347316,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_63071",
+      "title": "Contrastive learning, multi-view redundancy, and linear models",
+      "abstract": "  Self-supervised learning is an empirically successful approach to\nunsupervised learning based on creating artificial supervised learning\nproblems. A popular self-supervised approach to representation learning is\ncontrastive learning, which leverages naturally occurring pairs of similar and\ndissimilar data points, or multiple views of the same data. This work provides\na theoretical analysis of contrastive learning in the multi-view setting, where\ntwo views of each datum are available. The main result is that linear functions\nof the learned representations are nearly optimal on downstream prediction\ntasks whenever the two views provide redundant information about the label.\n",
+      "bm25_score": 17.56827872296524,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_68694",
+      "title": "Self-Supervised Learning from Contrastive Mixtures for Personalized\n  Speech Enhancement",
+      "abstract": "  This work explores how self-supervised learning can be universally used to\ndiscover speaker-specific features towards enabling personalized speech\nenhancement models. We specifically address the few-shot learning scenario\nwhere access to cleaning recordings of a test-time speaker is limited to a few\nseconds, but noisy recordings of the speaker are abundant. We develop a simple\ncontrastive learning procedure which treats the abundant noisy data as\nmakeshift training targets through pairwise noise injection: the model is\npretrained to maximize agreement between pairs of differently deformed\nidentical utterances and to minimize agreement between pairs of similarly\ndeformed nonidentical utterances. Our experiments compare the proposed\npretraining approach with two baseline alternatives: speaker-agnostic\nfully-supervised pretraining, and speaker-specific self-supervised pretraining\nwithout contrastive loss terms. Of all three approaches, the proposed method\nusing contrastive mixtures is found to be most robust to model compression\n(using 85% fewer parameters) and reduced clean speech (requiring only 3\nseconds).\n",
+      "bm25_score": 17.51112754741125,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_98481",
+      "title": "Augmented Contrastive Self-Supervised Learning for Audio Invariant\n  Representations",
+      "abstract": "  Improving generalization is a major challenge in audio classification due to\nlabeled data scarcity. Self-supervised learning (SSL) methods tackle this by\nleveraging unlabeled data to learn useful features for downstream\nclassification tasks. In this work, we propose an augmented contrastive SSL\nframework to learn invariant representations from unlabeled data. Our method\napplies various perturbations to the unlabeled input data and utilizes\ncontrastive learning to learn representations robust to such perturbations.\nExperimental results on the Audioset and DESED datasets show that our framework\nsignificantly outperforms state-of-the-art SSL and supervised learning methods\non sound/event classification tasks.\n",
+      "bm25_score": 17.44582524932535,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_67180",
+      "title": "Contrastive Learning of General-Purpose Audio Representations",
+      "abstract": "  We introduce COLA, a self-supervised pre-training approach for learning a\ngeneral-purpose representation of audio. Our approach is based on contrastive\nlearning: it learns a representation which assigns high similarity to audio\nsegments extracted from the same recording while assigning lower similarity to\nsegments from different recordings. We build on top of recent advances in\ncontrastive learning for computer vision and reinforcement learning to design a\nlightweight, easy-to-implement self-supervised model of audio. We pre-train\nembeddings on the large-scale Audioset database and transfer these\nrepresentations to 9 diverse classification tasks, including speech, music,\nanimal sounds, and acoustic scenes. We show that despite its simplicity, our\nmethod significantly outperforms previous self-supervised systems. We\nfurthermore conduct ablation studies to identify key design choices and release\na library to pre-train and fine-tune COLA models.\n",
+      "bm25_score": 17.437680479081937,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_87851",
+      "title": "Object-aware Contrastive Learning for Debiased Scene Representation",
+      "abstract": "  Contrastive self-supervised learning has shown impressive results in learning\nvisual representations from unlabeled images by enforcing invariance against\ndifferent data augmentations. However, the learned representations are often\ncontextually biased to the spurious scene correlations of different objects or\nobject and background, which may harm their generalization on the downstream\ntasks. To tackle the issue, we develop a novel object-aware contrastive\nlearning framework that first (a) localizes objects in a self-supervised manner\nand then (b) debias scene correlations via appropriate data augmentations\nconsidering the inferred object locations. For (a), we propose the contrastive\nclass activation map (ContraCAM), which finds the most discriminative regions\n(e.g., objects) in the image compared to the other images using the\ncontrastively trained models. We further improve the ContraCAM to detect\nmultiple objects and entire shapes via an iterative refinement procedure. For\n(b), we introduce two data augmentations based on ContraCAM, object-aware\nrandom crop and background mixup, which reduce contextual and background biases\nduring contrastive self-supervised learning, respectively. Our experiments\ndemonstrate the effectiveness of our representation learning framework,\nparticularly when trained under multi-object images or evaluated under the\nbackground (and distribution) shifted images.\n",
+      "bm25_score": 17.36140791900631,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_103243",
+      "title": "Refining Self-Supervised Learning in Imaging: Beyond Linear Metric",
+      "abstract": "  We introduce in this paper a new statistical perspective, exploiting the\nJaccard similarity metric, as a measure-based metric to effectively invoke\nnon-linear features in the loss of self-supervised contrastive learning.\nSpecifically, our proposed metric may be interpreted as a dependence measure\nbetween two adapted projections learned from the so-called latent\nrepresentations. This is in contrast to the cosine similarity measure in the\nconventional contrastive learning model, which accounts for correlation\ninformation. To the best of our knowledge, this effectively non-linearly fused\ninformation embedded in the Jaccard similarity, is novel to self-supervision\nlearning with promising results. The proposed approach is compared to two\nstate-of-the-art self-supervised contrastive learning methods on three image\ndatasets. We not only demonstrate its amenable applicability in current ML\nproblems, but also its improved performance and training efficiency.\n",
+      "bm25_score": 17.340979683047845,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_76585",
+      "title": "A Brief Summary of Interactions Between Meta-Learning and\n  Self-Supervised Learning",
+      "abstract": "  This paper briefly reviews the connections between meta-learning and\nself-supervised learning. Meta-learning can be applied to improve model\ngeneralization capability and to construct general AI algorithms.\nSelf-supervised learning utilizes self-supervision from original data and\nextracts higher-level generalizable features through unsupervised pre-training\nor optimization of contrastive loss objectives. In self-supervised learning,\ndata augmentation techniques are widely applied and data labels are not\nrequired since pseudo labels can be estimated from trained models on similar\ntasks. Meta-learning aims to adapt trained deep models to solve diverse tasks\nand to develop general AI algorithms. We review the associations of\nmeta-learning with both generative and contrastive self-supervised learning\nmodels. Unlabeled data from multiple sources can be jointly considered even\nwhen data sources are vastly different. We show that an integration of\nmeta-learning and self-supervised learning models can best contribute to the\nimprovement of model generalization capability. Self-supervised learning guided\nby meta-learner and general meta-learning algorithms under self-supervision are\nboth examples of possible combinations.\n",
+      "bm25_score": 17.291736640852424,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_83376",
+      "title": "Understand and Improve Contrastive Learning Methods for Visual\n  Representation: A Review",
+      "abstract": "  Traditional supervised learning methods are hitting a bottleneck because of\ntheir dependency on expensive manually labeled data and their weaknesses such\nas limited generalization ability and vulnerability to adversarial attacks. A\npromising alternative, self-supervised learning, as a type of unsupervised\nlearning, has gained popularity because of its potential to learn effective\ndata representations without manual labeling. Among self-supervised learning\nalgorithms, contrastive learning has achieved state-of-the-art performance in\nseveral fields of research. This literature review aims to provide an\nup-to-date analysis of the efforts of researchers to understand the key\ncomponents and the limitations of self-supervised learning.\n",
+      "bm25_score": 17.24034163673236,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_72205",
+      "title": "Motif-Driven Contrastive Learning of Graph Representations",
+      "abstract": "  Pre-training Graph Neural Networks (GNN) via self-supervised contrastive\nlearning has recently drawn lots of attention. However, most existing works\nfocus on node-level contrastive learning, which cannot capture global graph\nstructure. The key challenge to conducting subgraph-level contrastive learning\nis to sample informative subgraphs that are semantically meaningful. To solve\nit, we propose to learn graph motifs, which are frequently-occurring subgraph\npatterns (e.g. functional groups of molecules), for better subgraph sampling.\nOur framework MotIf-driven Contrastive leaRning Of Graph representations\n(MICRO-Graph) can: 1) use GNNs to extract motifs from large graph datasets; 2)\nleverage learned motifs to sample informative subgraphs for contrastive\nlearning of GNN. We formulate motif learning as a differentiable clustering\nproblem, and adopt EM-clustering to group similar and significant subgraphs\ninto several motifs. Guided by these learned motifs, a sampler is trained to\ngenerate more informative subgraphs, and these subgraphs are used to train GNNs\nthrough graph-to-subgraph contrastive learning. By pre-training on the\nogbg-molhiv dataset with MICRO-Graph, the pre-trained GNN achieves 2.04%\nROC-AUC average performance enhancement on various downstream benchmark\ndatasets, which is significantly higher than other state-of-the-art\nself-supervised learning baselines.\n",
+      "bm25_score": 17.230739220910223,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_83769",
+      "title": "Pretrained Encoders are All You Need",
+      "abstract": "  Data-efficiency and generalization are key challenges in deep learning and\ndeep reinforcement learning as many models are trained on large-scale,\ndomain-specific, and expensive-to-label datasets. Self-supervised models\ntrained on large-scale uncurated datasets have shown successful transfer to\ndiverse settings. We investigate using pretrained image representations and\nspatio-temporal attention for state representation learning in Atari. We also\nexplore fine-tuning pretrained representations with self-supervised techniques,\ni.e., contrastive predictive coding, spatio-temporal contrastive learning, and\naugmentations. Our results show that pretrained representations are at par with\nstate-of-the-art self-supervised methods trained on domain-specific data.\nPretrained representations, thus, yield data and compute-efficient state\nrepresentations. https://github.com/PAL-ML/PEARL_v1\n",
+      "bm25_score": 17.188573784990833,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_70491",
+      "title": "Towards Good Practices in Self-supervised Representation Learning",
+      "abstract": "  Self-supervised representation learning has seen remarkable progress in the\nlast few years. More recently, contrastive instance learning has shown\nimpressive results compared to its supervised learning counterparts. However,\neven with the ever increased interest in contrastive instance learning, it is\nstill largely unclear why these methods work so well. In this paper, we aim to\nunravel some of the mysteries behind their success, which are the good\npractices. Through an extensive empirical analysis, we hope to not only provide\ninsights but also lay out a set of best practices that led to the success of\nrecent work in self-supervised representation learning.\n",
+      "bm25_score": 17.16568374435746,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_115028",
+      "title": "Analysis of Augmentations for Contrastive ECG Representation Learning",
+      "abstract": "This paper systematically investigates the effectiveness of various\naugmentations for contrastive self-supervised learning of electrocardiogram\n(ECG) signals and identifies the best parameters. The baseline of our proposed\nself-supervised framework consists of two main parts: the contrastive learning\nand the downstream task. In the first stage, we train an encoder using a number\nof augmentations to extract generalizable ECG signal representations. We then\nfreeze the encoder and finetune a few linear layers with different amounts of\nlabelled data for downstream arrhythmia detection. We then experiment with\nvarious augmentations techniques and explore a range of parameters. Our\nexperiments are done on PTB-XL, a large and publicly available 12-lead ECG\ndataset. The results show that applying augmentations in a specific range of\ncomplexities works better for self-supervised contrastive learning. For\ninstance, when adding Gaussian noise, a sigma in the range of 0.1 to 0.2\nachieves better results, while poor training occurs when the added noise is too\nsmall or too large (outside of the specified range). A similar trend is\nobserved with other augmentations, demonstrating the importance of selecting\nthe optimum level of difficulty for the added augmentations, as augmentations\nthat are too simple will not result in effective training, while augmentations\nthat are too difficult will also prevent the model from effective learning of\ngeneralized representations. Our work can influence future research on\nself-supervised contrastive learning on bio-signals and aid in selecting\noptimum parameters for different augmentations.",
+      "bm25_score": 17.122631925460556,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_112047",
+      "title": "Analysis of Augmentations for Contrastive ECG Representation Learning",
+      "abstract": "  This paper systematically investigates the effectiveness of various\naugmentations for contrastive self-supervised learning of electrocardiogram\n(ECG) signals and identifies the best parameters. The baseline of our proposed\nself-supervised framework consists of two main parts: the contrastive learning\nand the downstream task. In the first stage, we train an encoder using a number\nof augmentations to extract generalizable ECG signal representations. We then\nfreeze the encoder and finetune a few linear layers with different amounts of\nlabelled data for downstream arrhythmia detection. We then experiment with\nvarious augmentations techniques and explore a range of parameters. Our\nexperiments are done on PTB-XL, a large and publicly available 12-lead ECG\ndataset. The results show that applying augmentations in a specific range of\ncomplexities works better for self-supervised contrastive learning. For\ninstance, when adding Gaussian noise, a sigma in the range of 0.1 to 0.2\nachieves better results, while poor training occurs when the added noise is too\nsmall or too large (outside of the specified range). A similar trend is\nobserved with other augmentations, demonstrating the importance of selecting\nthe optimum level of difficulty for the added augmentations, as augmentations\nthat are too simple will not result in effective training, while augmentations\nthat are too difficult will also prevent the model from effective learning of\ngeneralized representations. Our work can influence future research on\nself-supervised contrastive learning on bio-signals and aid in selecting\noptimum parameters for different augmentations.\n",
+      "bm25_score": 17.122631925460556,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_81893",
+      "title": "Masked Contrastive Learning for Anomaly Detection",
+      "abstract": "  Detecting anomalies is one fundamental aspect of a safety-critical software\nsystem, however, it remains a long-standing problem. Numerous branches of works\nhave been proposed to alleviate the complication and have demonstrated their\nefficiencies. In particular, self-supervised learning based methods are\nspurring interest due to their capability of learning diverse representations\nwithout additional labels. Among self-supervised learning tactics, contrastive\nlearning is one specific framework validating their superiority in various\nfields, including anomaly detection. However, the primary objective of\ncontrastive learning is to learn task-agnostic features without any labels,\nwhich is not entirely suited to discern anomalies. In this paper, we propose a\ntask-specific variant of contrastive learning named masked contrastive\nlearning, which is more befitted for anomaly detection. Moreover, we propose a\nnew inference method dubbed self-ensemble inference that further boosts\nperformance by leveraging the ability learned through auxiliary\nself-supervision tasks. By combining our models, we can outperform previous\nstate-of-the-art methods by a significant margin on various benchmark datasets.\n",
+      "bm25_score": 17.102301170909072,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_76982",
+      "title": "Extending Contrastive Learning to Unsupervised Coreset Selection",
+      "abstract": "  Self-supervised contrastive learning offers a means of learning informative\nfeatures from a pool of unlabeled data. In this paper, we delve into another\nuseful approach -- providing a way of selecting a core-set that is entirely\nunlabeled. In this regard, contrastive learning, one of a large number of\nself-supervised methods, was recently proposed and has consistently delivered\nthe highest performance. This prompted us to choose two leading methods for\ncontrastive learning: the simple framework for contrastive learning of visual\nrepresentations (SimCLR) and the momentum contrastive (MoCo) learning\nframework. We calculated the cosine similarities for each example of an epoch\nfor the entire duration of the contrastive learning process and subsequently\naccumulated the cosine-similarity values to obtain the coreset score. Our\nassumption was that an sample with low similarity would likely behave as a\ncoreset. Compared with existing coreset selection methods with labels, our\napproach reduced the cost associated with human annotation. The unsupervised\nmethod implemented in this study for coreset selection obtained improved\nresults over a randomly chosen subset, and were comparable to existing\nsupervised coreset selection on various classification datasets (e.g., CIFAR,\nSVHN, and QMNIST).\n",
+      "bm25_score": 17.07243252504026,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_73395",
+      "title": "SelfMatch: Combining Contrastive Self-Supervision and Consistency for\n  Semi-Supervised Learning",
+      "abstract": "  This paper introduces SelfMatch, a semi-supervised learning method that\ncombines the power of contrastive self-supervised learning and consistency\nregularization. SelfMatch consists of two stages: (1) self-supervised\npre-training based on contrastive learning and (2) semi-supervised fine-tuning\nbased on augmentation consistency regularization. We empirically demonstrate\nthat SelfMatch achieves the state-of-the-art results on standard benchmark\ndatasets such as CIFAR-10 and SVHN. For example, for CIFAR-10 with 40 labeled\nexamples, SelfMatch achieves 93.19% accuracy that outperforms the strong\nprevious methods such as MixMatch (52.46%), UDA (70.95%), ReMixMatch (80.9%),\nand FixMatch (86.19%). We note that SelfMatch can close the gap between\nsupervised learning (95.87%) and semi-supervised learning (93.19%) by using\nonly a few labels for each class.\n",
+      "bm25_score": 17.069092930208537,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_97141",
+      "title": "Probabilistic Contrastive Loss for Self-Supervised Learning",
+      "abstract": "  This paper proposes a probabilistic contrastive loss function for\nself-supervised learning. The well-known contrastive loss is deterministic and\ninvolves a temperature hyperparameter that scales the inner product between two\nnormed feature embeddings. By reinterpreting the temperature hyperparameter as\na quantity related to the radius of the hypersphere, we derive a new loss\nfunction that involves a confidence measure which quantifies uncertainty in a\nmathematically grounding manner. Some intriguing properties of the proposed\nloss function are empirically demonstrated, which agree with human-like\npredictions. We believe the present work brings up a new prospective to the\narea of contrastive learning.\n",
+      "bm25_score": 17.06853349324188,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_69668",
+      "title": "Heterogeneous Contrastive Learning: Encoding Spatial Information for\n  Compact Visual Representations",
+      "abstract": "  Contrastive learning has achieved great success in self-supervised visual\nrepresentation learning, but existing approaches mostly ignored spatial\ninformation which is often crucial for visual representation. This paper\npresents heterogeneous contrastive learning (HCL), an effective approach that\nadds spatial information to the encoding stage to alleviate the learning\ninconsistency between the contrastive objective and strong data augmentation\noperations. We demonstrate the effectiveness of HCL by showing that (i) it\nachieves higher accuracy in instance discrimination and (ii) it surpasses\nexisting pre-training methods in a series of downstream tasks while shrinking\nthe pre-training costs by half. More importantly, we show that our approach\nachieves higher efficiency in visual representations, and thus delivers a key\nmessage to inspire the future research of self-supervised visual representation\nlearning.\n",
+      "bm25_score": 17.003968258906333,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_116676",
+      "title": "Embodied-Symbolic Contrastive Graph Self-Supervised Learning for Molecular Graphs",
+      "abstract": "Dual embodied-symbolic concept representations are the foundation for deep\nlearning and symbolic AI integration. We discuss the use of dual\nembodied-symbolic concept representations for molecular graph representation\nlearning, specifically with exemplar-based contrastive self-supervised learning\n(SSL). The embodied representations are learned from molecular graphs, and the\nsymbolic representations are learned from the corresponding Chemical knowledge\ngraph (KG). We use the Chemical KG to enhance molecular graphs with symbolic\n(semantic) knowledge and generate their augmented molecular graphs. We treat a\nmolecular graph and its semantically augmented molecular graph as exemplars of\nthe same semantic class, and use the pairs as positive pairs in exemplar-based\ncontrastive SSL.",
+      "bm25_score": 17.00058682704982,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_108757",
+      "title": "Embodied-Symbolic Contrastive Graph Self-Supervised Learning for\n  Molecular Graphs",
+      "abstract": "  Dual embodied-symbolic concept representations are the foundation for deep\nlearning and symbolic AI integration. We discuss the use of dual\nembodied-symbolic concept representations for molecular graph representation\nlearning, specifically with exemplar-based contrastive self-supervised learning\n(SSL). The embodied representations are learned from molecular graphs, and the\nsymbolic representations are learned from the corresponding Chemical knowledge\ngraph (KG). We use the Chemical KG to enhance molecular graphs with symbolic\n(semantic) knowledge and generate their augmented molecular graphs. We treat a\nmolecular graph and its semantically augmented molecular graph as exemplars of\nthe same semantic class, and use the pairs as positive pairs in exemplar-based\ncontrastive SSL.\n",
+      "bm25_score": 17.00058682704982,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_90539",
+      "title": "Deep Bregman Divergence for Contrastive Learning of Visual\n  Representations",
+      "abstract": "  Deep Bregman divergence measures divergence of data points using neural\nnetworks which is beyond Euclidean distance and capable of capturing divergence\nover distributions. In this paper, we propose deep Bregman divergences for\ncontrastive learning of visual representation where we aim to enhance\ncontrastive loss used in self-supervised learning by training additional\nnetworks based on functional Bregman divergence. In contrast to the\nconventional contrastive learning methods which are solely based on divergences\nbetween single points, our framework can capture the divergence between\ndistributions which improves the quality of learned representation. We show the\ncombination of conventional contrastive loss and our proposed divergence loss\noutperforms baseline and most of the previous methods for self-supervised and\nsemi-supervised learning on multiple classifications and object detection tasks\nand datasets. Moreover, the learned representations generalize well when\ntransferred to the other datasets and tasks. The source code and our models are\navailable in supplementary and will be released with paper.\n",
+      "bm25_score": 16.999486184126123,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_89958",
+      "title": "Self-supervised Contrastive Cross-Modality Representation Learning for\n  Spoken Question Answering",
+      "abstract": "  Spoken question answering (SQA) requires fine-grained understanding of both\nspoken documents and questions for the optimal answer prediction. In this\npaper, we propose novel training schemes for spoken question answering with a\nself-supervised training stage and a contrastive representation learning stage.\nIn the self-supervised stage, we propose three auxiliary self-supervised tasks,\nincluding utterance restoration, utterance insertion, and question\ndiscrimination, and jointly train the model to capture consistency and\ncoherence among speech documents without any additional data or annotations. We\nthen propose to learn noise-invariant utterance representations in a\ncontrastive objective by adopting multiple augmentation strategies, including\nspan deletion and span substitution. Besides, we design a Temporal-Alignment\nattention to semantically align the speech-text clues in the learned common\nspace and benefit the SQA tasks. By this means, the training schemes can more\neffectively guide the generation model to predict more proper answers.\nExperimental results show that our model achieves state-of-the-art results on\nthree SQA benchmarks.\n",
+      "bm25_score": 16.92952198575437,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_78431",
+      "title": "Self-supervised Graph Neural Networks without explicit negative sampling",
+      "abstract": "  Real world data is mostly unlabeled or only few instances are labeled.\nManually labeling data is a very expensive and daunting task. This calls for\nunsupervised learning techniques that are powerful enough to achieve comparable\nresults as semi-supervised/supervised techniques. Contrastive self-supervised\nlearning has emerged as a powerful direction, in some cases outperforming\nsupervised techniques. In this study, we propose, SelfGNN, a novel contrastive\nself-supervised graph neural network (GNN) without relying on explicit\ncontrastive terms. We leverage Batch Normalization, which introduces implicit\ncontrastive terms, without sacrificing performance. Furthermore, as data\naugmentation is key in contrastive learning, we introduce four feature\naugmentation (FA) techniques for graphs. Though graph topological augmentation\n(TA) is commonly used, our empirical findings show that FA perform as good as\nTA. Moreover, FA incurs no computational overhead, unlike TA, which often has\nO(N^3) time complexity, N-number of nodes. Our empirical evaluation on seven\npublicly available real-world data shows that, SelfGNN is powerful and leads to\na performance comparable with SOTA supervised GNNs and always better than SOTA\nsemi-supervised and unsupervised GNNs. The source code is available at\nhttps://github.com/zekarias-tilahun/SelfGNN.\n",
+      "bm25_score": 16.882686665025652,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_66957",
+      "title": "CLAR: Contrastive Learning of Auditory Representations",
+      "abstract": "  Learning rich visual representations using contrastive self-supervised\nlearning has been extremely successful. However, it is still a major question\nwhether we could use a similar approach to learn superior auditory\nrepresentations. In this paper, we expand on prior work (SimCLR) to learn\nbetter auditory representations. We (1) introduce various data augmentations\nsuitable for auditory data and evaluate their impact on predictive performance,\n(2) show that training with time-frequency audio features substantially\nimproves the quality of the learned representations compared to raw signals,\nand (3) demonstrate that training with both supervised and contrastive losses\nsimultaneously improves the learned representations compared to self-supervised\npre-training followed by supervised fine-tuning. We illustrate that by\ncombining all these methods and with substantially less labeled data, our\nframework (CLAR) achieves significant improvement on prediction performance\ncompared to supervised approach. Moreover, compared to self-supervised\napproach, our framework converges faster with significantly better\nrepresentations.\n",
+      "bm25_score": 16.84434946586292,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_93352",
+      "title": "Understanding Dimensional Collapse in Contrastive Self-supervised\n  Learning",
+      "abstract": "  Self-supervised visual representation learning aims to learn useful\nrepresentations without relying on human annotations. Joint embedding approach\nbases on maximizing the agreement between embedding vectors from different\nviews of the same image. Various methods have been proposed to solve the\ncollapsing problem where all embedding vectors collapse to a trivial constant\nsolution. Among these methods, contrastive learning prevents collapse via\nnegative sample pairs. It has been shown that non-contrastive methods suffer\nfrom a lesser collapse problem of a different nature: dimensional collapse,\nwhereby the embedding vectors end up spanning a lower-dimensional subspace\ninstead of the entire available embedding space. Here, we show that dimensional\ncollapse also happens in contrastive learning. In this paper, we shed light on\nthe dynamics at play in contrastive learning that leads to dimensional\ncollapse. Inspired by our theory, we propose a novel contrastive learning\nmethod, called DirectCLR, which directly optimizes the representation space\nwithout relying on an explicit trainable projector. Experiments show that\nDirectCLR outperforms SimCLR with a trainable linear projector on ImageNet.\n",
+      "bm25_score": 16.688710825110835,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_95179",
+      "title": "Towards noise robust trigger-word detection with contrastive learning\n  pre-task for fast on-boarding of new trigger-words",
+      "abstract": "  Trigger-word detection plays an important role as the entry point of user's\ncommunication with voice assistants. But supporting a particular word as a\ntrigger-word involves huge amount of data collection, augmentation and\nlabelling for that word. This makes supporting new trigger-words a tedious and\ntime consuming process. To combat this, we explore the use of contrastive\nlearning as a pre-training task that helps the detection model to generalize to\ndifferent words and noise conditions. We explore supervised contrastive\ntechniques and also propose a novel self-supervised training technique using\nchunked words from long sentence audios. We show that both supervised and the\nnew self-supervised contrastive pre-training techniques have comparable results\nto a traditional classification pre-training on new trigger words with less\ndata availability.\n",
+      "bm25_score": 16.645917117875623,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_77325",
+      "title": "Spatially Consistent Representation Learning",
+      "abstract": "  Self-supervised learning has been widely used to obtain transferrable\nrepresentations from unlabeled images. Especially, recent contrastive learning\nmethods have shown impressive performances on downstream image classification\ntasks. While these contrastive methods mainly focus on generating invariant\nglobal representations at the image-level under semantic-preserving\ntransformations, they are prone to overlook spatial consistency of local\nrepresentations and therefore have a limitation in pretraining for localization\ntasks such as object detection and instance segmentation. Moreover,\naggressively cropped views used in existing contrastive methods can minimize\nrepresentation distances between the semantically different regions of a single\nimage.\n  In this paper, we propose a spatially consistent representation learning\nalgorithm (SCRL) for multi-object and location-specific tasks. In particular,\nwe devise a novel self-supervised objective that tries to produce coherent\nspatial representations of a randomly cropped local region according to\ngeometric translations and zooming operations. On various downstream\nlocalization tasks with benchmark datasets, the proposed SCRL shows significant\nperformance improvements over the image-level supervised pretraining as well as\nthe state-of-the-art self-supervised learning methods.\n  Code is available at https://github.com/kakaobrain/scrl\n",
+      "bm25_score": 16.586255937016126,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_104537",
+      "title": "SCD: Self-Contrastive Decorrelation for Sentence Embeddings",
+      "abstract": "  In this paper, we propose Self-Contrastive Decorrelation (SCD), a\nself-supervised approach. Given an input sentence, it optimizes a joint\nself-contrastive and decorrelation objective. Learning a representation is\nfacilitated by leveraging the contrast arising from the instantiation of\nstandard dropout at different rates. The proposed method is conceptually simple\nyet empirically powerful. It achieves comparable results with state-of-the-art\nmethods on multiple benchmarks without using contrastive pairs. This study\nopens up avenues for efficient self-supervised learning methods that are more\nrobust than current contrastive methods.\n",
+      "bm25_score": 16.5676967858423,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_88861",
+      "title": "Self-Supervised Video Representation Learning with Meta-Contrastive\n  Network",
+      "abstract": "  Self-supervised learning has been successfully applied to pre-train video\nrepresentations, which aims at efficient adaptation from pre-training domain to\ndownstream tasks. Existing approaches merely leverage contrastive loss to learn\ninstance-level discrimination. However, lack of category information will lead\nto hard-positive problem that constrains the generalization ability of this\nkind of methods. We find that the multi-task process of meta learning can\nprovide a solution to this problem. In this paper, we propose a\nMeta-Contrastive Network (MCN), which combines the contrastive learning and\nmeta learning, to enhance the learning ability of existing self-supervised\napproaches. Our method contains two training stages based on model-agnostic\nmeta learning (MAML), each of which consists of a contrastive branch and a meta\nbranch. Extensive evaluations demonstrate the effectiveness of our method. For\ntwo downstream tasks, i.e., video action recognition and video retrieval, MCN\noutperforms state-of-the-art approaches on UCF101 and HMDB51 datasets. To be\nmore specific, with R(2+1)D backbone, MCN achieves Top-1 accuracies of 84.8%\nand 54.5% for video action recognition, as well as 52.5% and 23.7% for video\nretrieval.\n",
+      "bm25_score": 16.566916515605435,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_111606",
+      "title": "Is Self-Supervised Learning More Robust Than Supervised Learning?",
+      "abstract": "  Self-supervised contrastive learning is a powerful tool to learn visual\nrepresentation without labels. Prior work has primarily focused on evaluating\nthe recognition accuracy of various pre-training algorithms, but has overlooked\nother behavioral aspects. In addition to accuracy, distributional robustness\nplays a critical role in the reliability of machine learning models. We design\nand conduct a series of robustness tests to quantify the behavioral differences\nbetween contrastive learning and supervised learning to downstream or\npre-training data distribution changes. These tests leverage data corruptions\nat multiple levels, ranging from pixel-level gamma distortion to patch-level\nshuffling and to dataset-level distribution shift. Our tests unveil intriguing\nrobustness behaviors of contrastive and supervised learning. On the one hand,\nunder downstream corruptions, we generally observe that contrastive learning is\nsurprisingly more robust than supervised learning. On the other hand, under\npre-training corruptions, we find contrastive learning vulnerable to patch\nshuffling and pixel intensity change, yet less sensitive to dataset-level\ndistribution change. We attempt to explain these results through the role of\ndata augmentation and feature space properties. Our insight has implications in\nimproving the downstream robustness of supervised learning.\n",
+      "bm25_score": 16.55840645030766,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_113849",
+      "title": "Is Self-Supervised Learning More Robust Than Supervised Learning?",
+      "abstract": "Self-supervised contrastive learning is a powerful tool to learn visual\nrepresentation without labels. Prior work has primarily focused on evaluating\nthe recognition accuracy of various pre-training algorithms, but has overlooked\nother behavioral aspects. In addition to accuracy, distributional robustness\nplays a critical role in the reliability of machine learning models. We design\nand conduct a series of robustness tests to quantify the behavioral differences\nbetween contrastive learning and supervised learning to downstream or\npre-training data distribution changes. These tests leverage data corruptions\nat multiple levels, ranging from pixel-level gamma distortion to patch-level\nshuffling and to dataset-level distribution shift. Our tests unveil intriguing\nrobustness behaviors of contrastive and supervised learning. On the one hand,\nunder downstream corruptions, we generally observe that contrastive learning is\nsurprisingly more robust than supervised learning. On the other hand, under\npre-training corruptions, we find contrastive learning vulnerable to patch\nshuffling and pixel intensity change, yet less sensitive to dataset-level\ndistribution change. We attempt to explain these results through the role of\ndata augmentation and feature space properties. Our insight has implications in\nimproving the downstream robustness of supervised learning.",
+      "bm25_score": 16.55840645030766,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_53629",
+      "title": "Supervised Contrastive Learning",
+      "abstract": "  Contrastive learning applied to self-supervised representation learning has\nseen a resurgence in recent years, leading to state of the art performance in\nthe unsupervised training of deep image models. Modern batch contrastive\napproaches subsume or significantly outperform traditional contrastive losses\nsuch as triplet, max-margin and the N-pairs loss. In this work, we extend the\nself-supervised batch contrastive approach to the fully-supervised setting,\nallowing us to effectively leverage label information. Clusters of points\nbelonging to the same class are pulled together in embedding space, while\nsimultaneously pushing apart clusters of samples from different classes. We\nanalyze two possible versions of the supervised contrastive (SupCon) loss,\nidentifying the best-performing formulation of the loss. On ResNet-200, we\nachieve top-1 accuracy of 81.4% on the ImageNet dataset, which is 0.8% above\nthe best number reported for this architecture. We show consistent\noutperformance over cross-entropy on other datasets and two ResNet variants.\nThe loss shows benefits for robustness to natural corruptions and is more\nstable to hyperparameter settings such as optimizers and data augmentations.\nOur loss function is simple to implement, and reference TensorFlow code is\nreleased at https://t.ly/supcon.\n",
+      "bm25_score": 16.528923674293562,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_107879",
+      "title": "Heterogeneous Graph Neural Networks using Self-supervised Reciprocally\n  Contrastive Learning",
+      "abstract": "  Heterogeneous graph neural network (HGNN) is a very popular technique for the\nmodeling and analysis of heterogeneous graphs. Most existing HGNN-based\napproaches are supervised or semi-supervised learning methods requiring graphs\nto be annotated, which is costly and time-consuming. Self-supervised\ncontrastive learning has been proposed to address the problem of requiring\nannotated data by mining intrinsic information hidden within the given data.\nHowever, the existing contrastive learning methods are inadequate for\nheterogeneous graphs because they construct contrastive views only based on\ndata perturbation or pre-defined structural properties (e.g., meta-path) in\ngraph data while ignore the noises that may exist in both node attributes and\ngraph topologies. We develop for the first time a novel and robust\nheterogeneous graph contrastive learning approach, namely HGCL, which\nintroduces two views on respective guidance of node attributes and graph\ntopologies and integrates and enhances them by reciprocally contrastive\nmechanism to better model heterogeneous graphs. In this new approach, we adopt\ndistinct but most suitable attribute and topology fusion mechanisms in the two\nviews, which are conducive to mining relevant information in attributes and\ntopologies separately. We further use both attribute similarity and topological\ncorrelation to construct high-quality contrastive samples. Extensive\nexperiments on three large real-world heterogeneous graphs demonstrate the\nsuperiority and robustness of HGCL over state-of-the-art methods.\n",
+      "bm25_score": 16.473712529172044,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_66738",
+      "title": "Local plasticity rules can learn deep representations using\n  self-supervised contrastive predictions",
+      "abstract": "  Learning in the brain is poorly understood and learning rules that respect\nbiological constraints, yet yield deep hierarchical representations, are still\nunknown. Here, we propose a learning rule that takes inspiration from\nneuroscience and recent advances in self-supervised deep learning. Learning\nminimizes a simple layer-specific loss function and does not need to\nback-propagate error signals within or between layers. Instead, weight updates\nfollow a local, Hebbian, learning rule that only depends on pre- and\npost-synaptic neuronal activity, predictive dendritic input and widely\nbroadcasted modulation factors which are identical for large groups of neurons.\nThe learning rule applies contrastive predictive learning to a causal,\nbiological setting using saccades (i.e. rapid shifts in gaze direction). We\nfind that networks trained with this self-supervised and local rule build deep\nhierarchical representations of images, speech and video.\n",
+      "bm25_score": 16.452057345632277,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_75248",
+      "title": "Unleashing the Power of Contrastive Self-Supervised Visual Models via\n  Contrast-Regularized Fine-Tuning",
+      "abstract": "  Contrastive self-supervised learning (CSL) has attracted increasing attention\nfor model pre-training via unlabeled data. The resulted CSL models provide\ninstance-discriminative visual features that are uniformly scattered in the\nfeature space. During deployment, the common practice is to directly fine-tune\nCSL models with cross-entropy, which however may not be the best strategy in\npractice. Although cross-entropy tends to separate inter-class features, the\nresulting models still have limited capability for reducing intra-class feature\nscattering that exists in CSL models. In this paper, we investigate whether\napplying contrastive learning to fine-tuning would bring further benefits, and\nanalytically find that optimizing the contrastive loss benefits both\ndiscriminative representation learning and model optimization during\nfine-tuning. Inspired by these findings, we propose Contrast-regularized tuning\n(Core-tuning), a new approach for fine-tuning CSL models. Instead of simply\nadding the contrastive loss to the objective of fine-tuning, Core-tuning\nfurther applies a novel hard pair mining strategy for more effective\ncontrastive fine-tuning, as well as smoothing the decision boundary to better\nexploit the learned discriminative feature space. Extensive experiments on\nimage classification and semantic segmentation verify the effectiveness of\nCore-tuning.\n",
+      "bm25_score": 16.44136548033436,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_64408",
+      "title": "AAG: Self-Supervised Representation Learning by Auxiliary Augmentation\n  with GNT-Xent Loss",
+      "abstract": "  Self-supervised representation learning is an emerging research topic for its\npowerful capacity in learning with unlabeled data. As a mainstream\nself-supervised learning method, augmentation-based contrastive learning has\nachieved great success in various computer vision tasks that lack manual\nannotations. Despite current progress, the existing methods are often limited\nby extra cost on memory or storage, and their performance still has large room\nfor improvement. Here we present a self-supervised representation learning\nmethod, namely AAG, which is featured by an auxiliary augmentation strategy and\nGNT-Xent loss. The auxiliary augmentation is able to promote the performance of\ncontrastive learning by increasing the diversity of images. The proposed\nGNT-Xent loss enables a steady and fast training process and yields competitive\naccuracy. Experiment results demonstrate the superiority of AAG to previous\nstate-of-the-art methods on CIFAR10, CIFAR100, and SVHN. Especially, AAG\nachieves 94.5% top-1 accuracy on CIFAR10 with batch size 64, which is 0.5%\nhigher than the best result of SimCLR with batch size 1024.\n",
+      "bm25_score": 16.43155599029921,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_96706",
+      "title": "Similarity Contrastive Estimation for Self-Supervised Soft Contrastive\n  Learning",
+      "abstract": "  Contrastive representation learning has proven to be an effective\nself-supervised learning method. Most successful approaches are based on the\nNoise Contrastive Estimation (NCE) paradigm and consider different views of an\ninstance as positives and other instances as noise that positives should be\ncontrasted with. However, all instances in a dataset are drawn from the same\ndistribution and share underlying semantic information that should not be\nconsidered as noise. We argue that a good data representation contains the\nrelations, or semantic similarity, between the instances. Contrastive learning\nimplicitly learns relations but considers the negatives as noise which is\nharmful to the quality of the learned relations and therefore the quality of\nthe representation. To circumvent this issue we propose a novel formulation of\ncontrastive learning using semantic similarity between instances called\nSimilarity Contrastive Estimation (SCE). Our training objective can be\nconsidered as soft contrastive learning. Instead of hard classifying positives\nand negatives, we propose a continuous distribution to push or pull instances\nbased on their semantic similarities. The target similarity distribution is\ncomputed from weak augmented instances and sharpened to eliminate irrelevant\nrelations. Each weak augmented instance is paired with a strong augmented\ninstance that contrasts its positive while maintaining the target similarity\ndistribution. Experimental results show that our proposed SCE outperforms its\nbaselines MoCov2 and ReSSL on various datasets and is competitive with\nstate-of-the-art algorithms on the ImageNet linear evaluation protocol.\n",
+      "bm25_score": 16.398623064609335,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_92096",
+      "title": "The Power of Contrast for Feature Learning: A Theoretical Analysis",
+      "abstract": "  Contrastive learning has achieved state-of-the-art performance in various\nself-supervised learning tasks and even outperforms its supervised counterpart.\nDespite its empirical success, theoretical understanding of why contrastive\nlearning works is still limited. In this paper, (i) we provably show that\ncontrastive learning outperforms autoencoder, a classical unsupervised learning\nmethod, for both feature recovery and downstream tasks; (ii) we also illustrate\nthe role of labeled data in supervised contrastive learning. This provides\ntheoretical support for recent findings that contrastive learning with labels\nimproves the performance of learned representations in the in-domain downstream\ntask, but it can harm the performance in transfer learning. We verify our\ntheory with numerical experiments.\n",
+      "bm25_score": 16.392590244774404,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_68830",
+      "title": "Towards Domain-Agnostic Contrastive Learning",
+      "abstract": "  Despite recent success, most contrastive self-supervised learning methods are\ndomain-specific, relying heavily on data augmentation techniques that require\nknowledge about a particular domain, such as image cropping and rotation. To\novercome such limitation, we propose a novel domain-agnostic approach to\ncontrastive learning, named DACL, that is applicable to domains where\ninvariances, and thus, data augmentation techniques, are not readily available.\nKey to our approach is the use of Mixup noise to create similar and dissimilar\nexamples by mixing data samples differently either at the input or hidden-state\nlevels. To demonstrate the effectiveness of DACL, we conduct experiments across\nvarious domains such as tabular data, images, and graphs. Our results show that\nDACL not only outperforms other domain-agnostic noising methods, such as\nGaussian-noise, but also combines well with domain-specific methods, such as\nSimCLR, to improve self-supervised visual representation learning. Finally, we\ntheoretically analyze our method and show advantages over the Gaussian-noise\nbased contrastive learning approach.\n",
+      "bm25_score": 16.3777425527991,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_99495",
+      "title": "Cross-view Self-Supervised Learning on Heterogeneous Graph Neural\n  Network via Bootstrapping",
+      "abstract": "  Heterogeneous graph neural networks can represent information of\nheterogeneous graphs with excellent ability. Recently, self-supervised learning\nmanner is researched which learns the unique expression of a graph through a\ncontrastive learning method. In the absence of labels, this learning methods\nshow great potential. However, contrastive learning relies heavily on positive\nand negative pairs, and generating high-quality pairs from heterogeneous graphs\nis difficult. In this paper, in line with recent innovations in self-supervised\nlearning called BYOL or bootstrapping, we introduce a that can generate good\nrepresentations without generating large number of pairs. In addition, paying\nattention to the fact that heterogeneous graphs can be viewed from two\nperspectives, network schema and meta-path views, high-level expressions in the\ngraphs are captured and expressed. The proposed model showed state-of-the-art\nperformance than other methods in various real world datasets.\n",
+      "bm25_score": 16.359925056839895,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_77370",
+      "title": "Improving Context-Based Meta-Reinforcement Learning with Self-Supervised\n  Trajectory Contrastive Learning",
+      "abstract": "  Meta-reinforcement learning typically requires orders of magnitude more\nsamples than single task reinforcement learning methods. This is because\nmeta-training needs to deal with more diverse distributions and train extra\ncomponents such as context encoders. To address this, we propose a novel\nself-supervised learning task, which we named Trajectory Contrastive Learning\n(TCL), to improve meta-training. TCL adopts contrastive learning and trains a\ncontext encoder to predict whether two transition windows are sampled from the\nsame trajectory. TCL leverages the natural hierarchical structure of\ncontext-based meta-RL and makes minimal assumptions, allowing it to be\ngenerally applicable to context-based meta-RL algorithms. It accelerates the\ntraining of context encoders and improves meta-training overall. Experiments\nshow that TCL performs better or comparably than a strong meta-RL baseline in\nmost of the environments on both meta-RL MuJoCo (5 of 6) and Meta-World\nbenchmarks (44 out of 50).\n",
+      "bm25_score": 16.35776388078178,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_97582",
+      "title": "Revisiting Contrastive Learning through the Lens of Neighborhood\n  Component Analysis: an Integrated Framework",
+      "abstract": "  As a seminal tool in self-supervised representation learning, contrastive\nlearning has gained unprecedented attention in recent years. In essence,\ncontrastive learning aims to leverage pairs of positive and negative samples\nfor representation learning, which relates to exploiting neighborhood\ninformation in a feature space. By investigating the connection between\ncontrastive learning and neighborhood component analysis (NCA), we provide a\nnovel stochastic nearest neighbor viewpoint of contrastive learning and\nsubsequently propose a series of contrastive losses that outperform the\nexisting ones. Under our proposed framework, we show a new methodology to\ndesign integrated contrastive losses that could simultaneously achieve good\naccuracy and robustness on downstream tasks. With the integrated framework, we\nachieve up to 6\\% improvement on the standard accuracy and 17\\% improvement on\nthe robust accuracy.\n",
+      "bm25_score": 16.331153143415676,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_107278",
+      "title": "Adversarial Contrastive Learning by Permuting Cluster Assignments",
+      "abstract": "  Contrastive learning has gained popularity as an effective self-supervised\nrepresentation learning technique. Several research directions improve\ntraditional contrastive approaches, e.g., prototypical contrastive methods\nbetter capture the semantic similarity among instances and reduce the\ncomputational burden by considering cluster prototypes or cluster assignments,\nwhile adversarial instance-wise contrastive methods improve robustness against\na variety of attacks. To the best of our knowledge, no prior work jointly\nconsiders robustness, cluster-wise semantic similarity and computational\nefficiency. In this work, we propose SwARo, an adversarial contrastive\nframework that incorporates cluster assignment permutations to generate\nrepresentative adversarial samples. We evaluate SwARo on multiple benchmark\ndatasets and against various white-box and black-box attacks, obtaining\nconsistent improvements over state-of-the-art baselines.\n",
+      "bm25_score": 16.30502168251853,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_80537",
+      "title": "A Note on Connecting Barlow Twins with Negative-Sample-Free Contrastive\n  Learning",
+      "abstract": "  In this report, we relate the algorithmic design of Barlow Twins' method to\nthe Hilbert-Schmidt Independence Criterion (HSIC), thus establishing it as a\ncontrastive learning approach that is free of negative samples. Through this\nperspective, we argue that Barlow Twins (and thus the class of\nnegative-sample-free contrastive learning methods) suggests a possibility to\nbridge the two major families of self-supervised learning philosophies:\nnon-contrastive and contrastive approaches. In particular, Barlow twins\nexemplified how we could combine the best practices of both worlds: avoiding\nthe need of large training batch size and negative sample pairing (like\nnon-contrastive methods) and avoiding symmetry-breaking network designs (like\ncontrastive methods).\n",
+      "bm25_score": 16.303199012379313,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_114592",
+      "title": "On the duality between contrastive and non-contrastive self-supervised learning",
+      "abstract": "Recent approaches in self-supervised learning of image representations can be\ncategorized into different families of methods and, in particular, can be\ndivided into contrastive and non-contrastive approaches. While differences\nbetween the two families have been thoroughly discussed to motivate new\napproaches, we focus more on the theoretical similarities between them. By\ndesigning contrastive and non-contrastive criteria that can be related\nalgebraically and shown to be equivalent under limited assumptions, we show how\nclose those families can be. We further study popular methods and introduce\nvariations of them, allowing us to relate this theoretical result to current\npractices and show how design choices in the criterion can influence the\noptimization process and downstream performance. We also challenge the popular\nassumptions that contrastive and non-contrastive methods, respectively, need\nlarge batch sizes and output dimensions. Our theoretical and quantitative\nresults suggest that the numerical gaps between contrastive and noncontrastive\nmethods in certain regimes can be significantly reduced given better network\ndesign choice and hyperparameter tuning.",
+      "bm25_score": 16.26384805446253,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_111069",
+      "title": "On the duality between contrastive and non-contrastive self-supervised\n  learning",
+      "abstract": "  Recent approaches in self-supervised learning of image representations can be\ncategorized into different families of methods and, in particular, can be\ndivided into contrastive and non-contrastive approaches. While differences\nbetween the two families have been thoroughly discussed to motivate new\napproaches, we focus more on the theoretical similarities between them. By\ndesigning contrastive and non-contrastive criteria that can be related\nalgebraically and shown to be equivalent under limited assumptions, we show how\nclose those families can be. We further study popular methods and introduce\nvariations of them, allowing us to relate this theoretical result to current\npractices and show how design choices in the criterion can influence the\noptimization process and downstream performance. We also challenge the popular\nassumptions that contrastive and non-contrastive methods, respectively, need\nlarge batch sizes and output dimensions. Our theoretical and quantitative\nresults suggest that the numerical gaps between contrastive and noncontrastive\nmethods in certain regimes can be significantly reduced given better network\ndesign choice and hyperparameter tuning.\n",
+      "bm25_score": 16.26384805446253,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_107961",
+      "title": "FastGCL: Fast Self-Supervised Learning on Graphs via Contrastive\n  Neighborhood Aggregation",
+      "abstract": "  Graph contrastive learning (GCL), as a popular approach to graph\nself-supervised learning, has recently achieved a non-negligible effect. To\nachieve superior performance, the majority of existing GCL methods elaborate on\ngraph data augmentation to construct appropriate contrastive pairs. However,\nexisting methods place more emphasis on the complex graph data augmentation\nwhich requires extra time overhead, and pay less attention to developing\ncontrastive schemes specific to encoder characteristics. We argue that a better\ncontrastive scheme should be tailored to the characteristics of graph neural\nnetworks (e.g., neighborhood aggregation) and propose a simple yet effective\nmethod named FastGCL. Specifically, by constructing weighted-aggregated and\nnon-aggregated neighborhood information as positive and negative samples\nrespectively, FastGCL identifies the potential semantic information of data\nwithout disturbing the graph topology and node attributes, resulting in faster\ntraining and convergence speeds. Extensive experiments have been conducted on\nnode classification and graph classification tasks, showing that FastGCL has\ncompetitive classification performance and significant training speedup\ncompared to existing state-of-the-art methods.\n",
+      "bm25_score": 16.26124999442386,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_117490",
+      "title": "FastGCL: Fast Self-Supervised Learning on Graphs via Contrastive Neighborhood Aggregation",
+      "abstract": "Graph contrastive learning (GCL), as a popular approach to graph\nself-supervised learning, has recently achieved a non-negligible effect. To\nachieve superior performance, the majority of existing GCL methods elaborate on\ngraph data augmentation to construct appropriate contrastive pairs. However,\nexisting methods place more emphasis on the complex graph data augmentation\nwhich requires extra time overhead, and pay less attention to developing\ncontrastive schemes specific to encoder characteristics. We argue that a better\ncontrastive scheme should be tailored to the characteristics of graph neural\nnetworks (e.g., neighborhood aggregation) and propose a simple yet effective\nmethod named FastGCL. Specifically, by constructing weighted-aggregated and\nnon-aggregated neighborhood information as positive and negative samples\nrespectively, FastGCL identifies the potential semantic information of data\nwithout disturbing the graph topology and node attributes, resulting in faster\ntraining and convergence speeds. Extensive experiments have been conducted on\nnode classification and graph classification tasks, showing that FastGCL has\ncompetitive classification performance and significant training speedup\ncompared to existing state-of-the-art methods.",
+      "bm25_score": 16.26124999442386,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_103976",
+      "title": "One Objective for All Models -- Self-supervised Learning for Topic\n  Models",
+      "abstract": "  Self-supervised learning has significantly improved the performance of many\nNLP tasks. In this paper, we highlight a key advantage of self-supervised\nlearning -- when applied to data generated by topic models, self-supervised\nlearning can be oblivious to the specific model, and hence is less susceptible\nto model misspecification. In particular, we prove that commonly used\nself-supervised objectives based on reconstruction or contrastive samples can\nboth recover useful posterior information for general topic models.\nEmpirically, we show that the same objectives can perform competitively against\nposterior inference using the correct model, while outperforming posterior\ninference using misspecified model.\n",
+      "bm25_score": 16.228709235858368,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_92444",
+      "title": "SCaLa: Supervised Contrastive Learning for End-to-End Speech Recognition",
+      "abstract": "  End-to-end Automatic Speech Recognition (ASR) models are usually trained to\noptimize the loss of the whole token sequence, while neglecting explicit\nphonemic-granularity supervision. This could result in recognition errors due\nto similar-phoneme confusion or phoneme reduction. To alleviate this problem,\nwe propose a novel framework based on Supervised Contrastive Learning (SCaLa)\nto enhance phonemic representation learning for end-to-end ASR systems.\nSpecifically, we extend the self-supervised Masked Contrastive Predictive\nCoding (MCPC) to a fully-supervised setting, where the supervision is applied\nin the following way. First, SCaLa masks variable-length encoder features\naccording to phoneme boundaries given phoneme forced-alignment extracted from a\npre-trained acoustic model; it then predicts the masked features via\ncontrastive learning. The forced-alignment can provide phoneme labels to\nmitigate the noise introduced by positive-negative pairs in self-supervised\nMCPC. Experiments on reading and spontaneous speech datasets show that our\nproposed approach achieves 2.84 and 1.38 points Character Error Rate (CER)\nabsolute reductions compared to the baseline, respectively.\n",
+      "bm25_score": 16.222475612736087,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_83557",
+      "title": "Provable Guarantees for Self-Supervised Deep Learning with Spectral\n  Contrastive Loss",
+      "abstract": "  Recent works in self-supervised learning have advanced the state-of-the-art\nby relying on the contrastive learning paradigm, which learns representations\nby pushing positive pairs, or similar examples from the same class, closer\ntogether while keeping negative pairs far apart. Despite the empirical\nsuccesses, theoretical foundations are limited -- prior analyses assume\nconditional independence of the positive pairs given the same class label, but\nrecent empirical applications use heavily correlated positive pairs (i.e., data\naugmentations of the same image). Our work analyzes contrastive learning\nwithout assuming conditional independence of positive pairs using a novel\nconcept of the augmentation graph on data. Edges in this graph connect\naugmentations of the same data, and ground-truth classes naturally form\nconnected sub-graphs. We propose a loss that performs spectral decomposition on\nthe population augmentation graph and can be succinctly written as a\ncontrastive learning objective on neural net representations. Minimizing this\nobjective leads to features with provable accuracy guarantees under linear\nprobe evaluation. By standard generalization bounds, these accuracy guarantees\nalso hold when minimizing the training contrastive loss. Empirically, the\nfeatures learned by our objective can match or outperform several strong\nbaselines on benchmark vision datasets. In all, this work provides the first\nprovable analysis for contrastive learning where guarantees for linear probe\nevaluation can apply to realistic empirical settings.\n",
+      "bm25_score": 16.20815967614794,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_93154",
+      "title": "Self-supervised Contrastive Attributed Graph Clustering",
+      "abstract": "  Attributed graph clustering, which learns node representation from node\nattribute and topological graph for clustering, is a fundamental but\nchallenging task for graph analysis. Recently, methods based on graph\ncontrastive learning (GCL) have obtained impressive clustering performance on\nthis task. Yet, we observe that existing GCL-based methods 1) fail to benefit\nfrom imprecise clustering labels; 2) require a post-processing operation to get\nclustering labels; 3) cannot solve out-of-sample (OOS) problem. To address\nthese issues, we propose a novel attributed graph clustering network, namely\nSelf-supervised Contrastive Attributed Graph Clustering (SCAGC). In SCAGC, by\nleveraging inaccurate clustering labels, a self-supervised contrastive loss,\nwhich aims to maximize the similarities of intra-cluster nodes while minimizing\nthe similarities of inter-cluster nodes, are designed for node representation\nlearning. Meanwhile, a clustering module is built to directly output clustering\nlabels by contrasting the representation of different clusters. Thus, for the\nOOS nodes, SCAGC can directly calculate their clustering labels. Extensive\nexperimental results on four benchmark datasets have shown that SCAGC\nconsistently outperforms 11 competitive clustering methods.\n",
+      "bm25_score": 16.205079278579767,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_57455",
+      "title": "Adversarial Self-Supervised Contrastive Learning",
+      "abstract": "  Existing adversarial learning approaches mostly use class labels to generate\nadversarial samples that lead to incorrect predictions, which are then used to\naugment the training of the model for improved robustness. While some recent\nworks propose semi-supervised adversarial learning methods that utilize\nunlabeled data, they still require class labels. However, do we really need\nclass labels at all, for adversarially robust training of deep neural networks?\nIn this paper, we propose a novel adversarial attack for unlabeled data, which\nmakes the model confuse the instance-level identities of the perturbed data\nsamples. Further, we present a self-supervised contrastive learning framework\nto adversarially train a robust neural network without labeled data, which aims\nto maximize the similarity between a random augmentation of a data sample and\nits instance-wise adversarial perturbation. We validate our method, Robust\nContrastive Learning (RoCL), on multiple benchmark datasets, on which it\nobtains comparable robust accuracy over state-of-the-art supervised adversarial\nlearning methods, and significantly improved robustness against the black box\nand unseen types of attacks. Moreover, with further joint fine-tuning with\nsupervised adversarial loss, RoCL obtains even higher robust accuracy over\nusing self-supervised learning alone. Notably, RoCL also demonstrate impressive\nresults in robust transfer learning.\n",
+      "bm25_score": 16.200346689961655,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_60103",
+      "title": "Subject-Aware Contrastive Learning for Biosignals",
+      "abstract": "  Datasets for biosignals, such as electroencephalogram (EEG) and\nelectrocardiogram (ECG), often have noisy labels and have limited number of\nsubjects (<100). To handle these challenges, we propose a self-supervised\napproach based on contrastive learning to model biosignals with a reduced\nreliance on labeled data and with fewer subjects. In this regime of limited\nlabels and subjects, intersubject variability negatively impacts model\nperformance. Thus, we introduce subject-aware learning through (1) a\nsubject-specific contrastive loss, and (2) an adversarial training to promote\nsubject-invariance during the self-supervised learning. We also develop a\nnumber of time-series data augmentation techniques to be used with the\ncontrastive loss for biosignals. Our method is evaluated on publicly available\ndatasets of two different biosignals with different tasks: EEG decoding and ECG\nanomaly detection. The embeddings learned using self-supervision yield\ncompetitive classification results compared to entirely supervised methods. We\nshow that subject-invariance improves representation quality for these tasks,\nand observe that subject-specific loss increases performance when fine-tuning\nwith supervised labels.\n",
+      "bm25_score": 16.18890165354244,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_79890",
+      "title": "Solving Inefficiency of Self-supervised Representation Learning",
+      "abstract": "  Self-supervised learning (especially contrastive learning) has attracted\ngreat interest due to its huge potential in learning discriminative\nrepresentations in an unsupervised manner. Despite the acknowledged successes,\nexisting contrastive learning methods suffer from very low learning efficiency,\ne.g., taking about ten times more training epochs than supervised learning for\ncomparable recognition accuracy. In this paper, we reveal two contradictory\nphenomena in contrastive learning that we call under-clustering and\nover-clustering problems, which are major obstacles to learning efficiency.\nUnder-clustering means that the model cannot efficiently learn to discover the\ndissimilarity between inter-class samples when the negative sample pairs for\ncontrastive learning are insufficient to differentiate all the actual object\nclasses. Over-clustering implies that the model cannot efficiently learn\nfeatures from excessive negative sample pairs, forcing the model to\nover-cluster samples of the same actual classes into different clusters. To\nsimultaneously overcome these two problems, we propose a novel self-supervised\nlearning framework using a truncated triplet loss. Precisely, we employ a\ntriplet loss tending to maximize the relative distance between the positive\npair and negative pairs to address the under-clustering problem; and we\nconstruct the negative pair by selecting a negative sample deputy from all\nnegative samples to avoid the over-clustering problem, guaranteed by the\nBernoulli Distribution model. We extensively evaluate our framework in several\nlarge-scale benchmarks (e.g., ImageNet, SYSU-30k, and COCO). The results\ndemonstrate our model's superiority (e.g., the learning efficiency) over the\nlatest state-of-the-art methods by a clear margin. Codes available at:\nhttps://github.com/wanggrun/triplet .\n",
+      "bm25_score": 16.176016456589135,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_76340",
+      "title": "Towards Robust Graph Contrastive Learning",
+      "abstract": "  We study the problem of adversarially robust self-supervised learning on\ngraphs. In the contrastive learning framework, we introduce a new method that\nincreases the adversarial robustness of the learned representations through i)\nadversarial transformations and ii) transformations that not only remove but\nalso insert edges. We evaluate the learned representations in a preliminary set\nof experiments, obtaining promising results. We believe this work takes an\nimportant step towards incorporating robustness as a viable auxiliary task in\ngraph contrastive learning.\n",
+      "bm25_score": 16.160349858964395,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_55786",
+      "title": "CERT: Contrastive Self-supervised Learning for Language Understanding",
+      "abstract": "  Pretrained language models such as BERT, GPT have shown great effectiveness\nin language understanding. The auxiliary predictive tasks in existing\npretraining approaches are mostly defined on tokens, thus may not be able to\ncapture sentence-level semantics very well. To address this issue, we propose\nCERT: Contrastive self-supervised Encoder Representations from Transformers,\nwhich pretrains language representation models using contrastive\nself-supervised learning at the sentence level. CERT creates augmentations of\noriginal sentences using back-translation. Then it finetunes a pretrained\nlanguage encoder (e.g., BERT) by predicting whether two augmented sentences\noriginate from the same sentence. CERT is simple to use and can be flexibly\nplugged into any pretraining-finetuning NLP pipeline. We evaluate CERT on 11\nnatural language understanding tasks in the GLUE benchmark where CERT\noutperforms BERT on 7 tasks, achieves the same performance as BERT on 2 tasks,\nand performs worse than BERT on 2 tasks. On the averaged score of the 11 tasks,\nCERT outperforms BERT. The data and code are available at\nhttps://github.com/UCSD-AI4H/CERT\n",
+      "bm25_score": 16.136131248324478,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_74051",
+      "title": "Unified Framework for Feature Extraction based on Contrastive Learning",
+      "abstract": "  Feature extraction is an efficient approach for alleviating the issue of\ndimensionality in high-dimensional data. As a popular self-supervised learning\nmethod, contrastive learning has recently garnered considerable attention. In\nthis study, we proposed a unified framework based on a new perspective of\ncontrastive learning (CL) that is suitable for both unsupervised and supervised\nfeature extraction. The proposed framework first constructed two CL graph for\nuniquely defining the positive and negative pairs. Subsequently, the projection\nmatrix was determined by minimizing the contrastive loss function. In addition,\nthe proposed framework considered both similar and dissimilar samples to unify\nunsupervised and supervised feature extraction. Moreover, we propose the three\nspecific methods: unsupervised contrastive learning method, supervised\ncontrastive learning method 1 ,and supervised contrastive learning method 2.\nFinally, the numerical experiments on five real datasets demonstrated the\nsuperior performance of the proposed framework in comparison to the existing\nmethods.\n",
+      "bm25_score": 16.12290278797222,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_79307",
+      "title": "Towards Fine-grained Visual Representations by Combining Contrastive\n  Learning with Image Reconstruction and Attention-weighted Pooling",
+      "abstract": "  This paper presents Contrastive Reconstruction, ConRec - a self-supervised\nlearning algorithm that obtains image representations by jointly optimizing a\ncontrastive and a self-reconstruction loss. We showcase that state-of-the-art\ncontrastive learning methods (e.g. SimCLR) have shortcomings to capture\nfine-grained visual features in their representations. ConRec extends the\nSimCLR framework by adding (1) a self-reconstruction task and (2) an attention\nmechanism within the contrastive learning task. This is accomplished by\napplying a simple encoder-decoder architecture with two heads. We show that\nboth extensions contribute towards an improved vector representation for images\nwith fine-grained visual features. Combining those concepts, ConRec outperforms\nSimCLR and SimCLR with Attention-Pooling on fine-grained classification\ndatasets.\n",
+      "bm25_score": 16.117232303377996,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_81480",
+      "title": "Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph\n  Representation Learning",
+      "abstract": "  Graph representation learning plays a vital role in processing\ngraph-structured data. However, prior arts on graph representation learning\nheavily rely on labeling information. To overcome this problem, inspired by the\nrecent success of graph contrastive learning and Siamese networks in visual\nrepresentation learning, we propose a novel self-supervised approach in this\npaper to learn node representations by enhancing Siamese self-distillation with\nmulti-scale contrastive learning. Specifically, we first generate two augmented\nviews from the input graph based on local and global perspectives. Then, we\nemploy two objectives called cross-view and cross-network contrastiveness to\nmaximize the agreement between node representations across different views and\nnetworks. To demonstrate the effectiveness of our approach, we perform\nempirical experiments on five real-world datasets. Our method not only achieves\nnew state-of-the-art results but also surpasses some semi-supervised\ncounterparts by large margins. Code is made available at\nhttps://github.com/GRAND-Lab/MERIT\n",
+      "bm25_score": 16.09810204614233,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_88288",
+      "title": "Contrastive Representation Learning for Rapid Intraoperative Diagnosis\n  of Skull Base Tumors Imaged Using Stimulated Raman Histology",
+      "abstract": "  Background: Accurate diagnosis of skull base tumors is essential for\nproviding personalized surgical treatment strategies. Intraoperative diagnosis\ncan be challenging due to tumor diversity and lack of intraoperative pathology\nresources.\n  Objective: To develop an independent and parallel intraoperative pathology\nworkflow that can provide rapid and accurate skull base tumor diagnoses using\nlabel-free optical imaging and artificial intelligence (AI).\n  Method: We used a fiber laser-based, label-free, non-consumptive,\nhigh-resolution microscopy method ($<$ 60 sec per 1 $\\times$ 1 mm$^\\text{2}$),\ncalled stimulated Raman histology (SRH), to image a consecutive, multicenter\ncohort of skull base tumor patients. SRH images were then used to train a\nconvolutional neural network (CNN) model using three representation learning\nstrategies: cross-entropy, self-supervised contrastive learning, and supervised\ncontrastive learning. Our trained CNN models were tested on a held-out,\nmulticenter SRH dataset.\n  Results: SRH was able to image the diagnostic features of both benign and\nmalignant skull base tumors. Of the three representation learning strategies,\nsupervised contrastive learning most effectively learned the distinctive and\ndiagnostic SRH image features for each of the skull base tumor types. In our\nmulticenter testing set, cross-entropy achieved an overall diagnostic accuracy\nof 91.5%, self-supervised contrastive learning 83.9%, and supervised\ncontrastive learning 96.6%. Our trained model was able to identify tumor-normal\nmargins and detect regions of microscopic tumor infiltration in whole-slide SRH\nimages.\n  Conclusion: SRH with AI models trained using contrastive representation\nlearning can provide rapid and accurate intraoperative diagnosis of skull base\ntumors.\n",
+      "bm25_score": 16.09345868436037,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_98165",
+      "title": "Self-Supervised Dynamic Graph Representation Learning via Temporal\n  Subgraph Contrast",
+      "abstract": "  Self-supervised learning on graphs has recently drawn a lot of attention due\nto its independence from labels and its robustness in representation. Current\nstudies on this topic mainly use static information such as graph structures\nbut cannot well capture dynamic information such as timestamps of edges.\nRealistic graphs are often dynamic, which means the interaction between nodes\noccurs at a specific time. This paper proposes a self-supervised dynamic graph\nrepresentation learning framework (DySubC), which defines a temporal subgraph\ncontrastive learning task to simultaneously learn the structural and\nevolutional features of a dynamic graph. Specifically, a novel temporal\nsubgraph sampling strategy is firstly proposed, which takes each node of the\ndynamic graph as the central node and uses both neighborhood structures and\nedge timestamps to sample the corresponding temporal subgraph. The subgraph\nrepresentation function is then designed according to the influence of\nneighborhood nodes on the central node after encoding the nodes in each\nsubgraph. Finally, the structural and temporal contrastive loss are defined to\nmaximize the mutual information between node representation and temporal\nsubgraph representation. Experiments on five real-world datasets demonstrate\nthat (1) DySubC performs better than the related baselines including two graph\ncontrastive learning models and four dynamic graph representation learning\nmodels in the downstream link prediction task, and (2) the use of temporal\ninformation can not only sample more effective subgraphs, but also learn better\nrepresentation by temporal contrastive loss.\n",
+      "bm25_score": 16.055000175714635,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_85557",
+      "title": "Co$^2$L: Contrastive Continual Learning",
+      "abstract": "  Recent breakthroughs in self-supervised learning show that such algorithms\nlearn visual representations that can be transferred better to unseen tasks\nthan joint-training methods relying on task-specific supervision. In this\npaper, we found that the similar holds in the continual learning con-text:\ncontrastively learned representations are more robust against the catastrophic\nforgetting than jointly trained representations. Based on this novel\nobservation, we propose a rehearsal-based continual learning algorithm that\nfocuses on continually learning and maintaining transferable representations.\nMore specifically, the proposed scheme (1) learns representations using the\ncontrastive learning objective, and (2) preserves learned representations using\na self-supervised distillation step. We conduct extensive experimental\nvalidations under popular benchmark image classification datasets, where our\nmethod sets the new state-of-the-art performance.\n",
+      "bm25_score": 16.053848360703196,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_103275",
+      "title": "Adversarial Contrastive Self-Supervised Learning",
+      "abstract": "  Recently, learning from vast unlabeled data, especially self-supervised\nlearning, has been emerging and attracted widespread attention. Self-supervised\nlearning followed by the supervised fine-tuning on a few labeled examples can\nsignificantly improve label efficiency and outperform standard supervised\ntraining using fully annotated data. In this work, we present a novel\nself-supervised deep learning paradigm based on online hard negative pair\nmining. Specifically, we design a student-teacher network to generate\nmulti-view of the data for self-supervised learning and integrate hard negative\npair mining into the training. Then we derive a new triplet-like loss\nconsidering both positive sample pairs and mined hard negative sample pairs.\nExtensive experiments demonstrate the effectiveness of the proposed method and\nits components on ILSVRC-2012.\n",
+      "bm25_score": 16.01785150431398,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_82747",
+      "title": "Toward Understanding the Feature Learning Process of Self-supervised\n  Contrastive Learning",
+      "abstract": "  How can neural networks trained by contrastive learning extract features from\nthe unlabeled data? Why does contrastive learning usually need much stronger\ndata augmentations than supervised learning to ensure good representations?\nThese questions involve both the optimization and statistical aspects of deep\nlearning, but can hardly be answered by analyzing supervised learning, where\nthe target functions are the highest pursuit. Indeed, in self-supervised\nlearning, it is inevitable to relate to the optimization/generalization of\nneural networks to how they can encode the latent structures in the data, which\nwe refer to as the feature learning process.\n  In this work, we formally study how contrastive learning learns the feature\nrepresentations for neural networks by analyzing its feature learning process.\nWe consider the case where our data are comprised of two types of features: the\nmore semantically aligned sparse features which we want to learn from, and the\nother dense features we want to avoid. Theoretically, we prove that contrastive\nlearning using $\\mathbf{ReLU}$ networks provably learns the desired sparse\nfeatures if proper augmentations are adopted. We present an underlying\nprinciple called $\\textbf{feature decoupling}$ to explain the effects of\naugmentations, where we theoretically characterize how augmentations can reduce\nthe correlations of dense features between positive samples while keeping the\ncorrelations of sparse features intact, thereby forcing the neural networks to\nlearn from the self-supervision of sparse features. Empirically, we verified\nthat the feature decoupling principle matches the underlying mechanism of\ncontrastive learning in practice.\n",
+      "bm25_score": 15.991342465556555,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_76581",
+      "title": "Contrastive Separative Coding for Self-supervised Representation\n  Learning",
+      "abstract": "  To extract robust deep representations from long sequential modeling of\nspeech data, we propose a self-supervised learning approach, namely Contrastive\nSeparative Coding (CSC). Our key finding is to learn such representations by\nseparating the target signal from contrastive interfering signals. First, a\nmulti-task separative encoder is built to extract shared separable and\ndiscriminative embedding; secondly, we propose a powerful cross-attention\nmechanism performed over speaker representations across various interfering\nconditions, allowing the model to focus on and globally aggregate the most\ncritical information to answer the \"query\" (current bottom-up embedding) while\npaying less attention to interfering, noisy, or irrelevant parts; lastly, we\nform a new probabilistic contrastive loss which estimates and maximizes the\nmutual information between the representations and the global speaker vector.\nWhile most prior unsupervised methods have focused on predicting the future,\nneighboring, or missing samples, we take a different perspective of predicting\nthe interfered samples. Moreover, our contrastive separative loss is free from\nnegative sampling. The experiment demonstrates that our approach can learn\nuseful representations achieving a strong speaker verification performance in\nadverse conditions.\n",
+      "bm25_score": 15.988351890511808,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_72701",
+      "title": "Temporal Contrastive Graph Learning for Video Action Recognition and\n  Retrieval",
+      "abstract": "  Attempt to fully discover the temporal diversity and chronological\ncharacteristics for self-supervised video representation learning, this work\ntakes advantage of the temporal dependencies within videos and further proposes\na novel self-supervised method named Temporal Contrastive Graph Learning\n(TCGL). In contrast to the existing methods that ignore modeling elaborate\ntemporal dependencies, our TCGL roots in a hybrid graph contrastive learning\nstrategy to jointly regard the inter-snippet and intra-snippet temporal\ndependencies as self-supervision signals for temporal representation learning.\nTo model multi-scale temporal dependencies, our TCGL integrates the prior\nknowledge about the frame and snippet orders into graph structures, i.e., the\nintra-/inter- snippet temporal contrastive graphs. By randomly removing edges\nand masking nodes of the intra-snippet graphs or inter-snippet graphs, our TCGL\ncan generate different correlated graph views. Then, specific contrastive\nlearning modules are designed to maximize the agreement between nodes in\ndifferent views. To adaptively learn the global context representation and\nrecalibrate the channel-wise features, we introduce an adaptive video snippet\norder prediction module, which leverages the relational knowledge among video\nsnippets to predict the actual snippet orders. Experimental results demonstrate\nthe superiority of our TCGL over the state-of-the-art methods on large-scale\naction recognition and video retrieval benchmarks.\n",
+      "bm25_score": 15.970677506714058,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_65493",
+      "title": "Hard Negative Mixing for Contrastive Learning",
+      "abstract": "  Contrastive learning has become a key component of self-supervised learning\napproaches for computer vision. By learning to embed two augmented versions of\nthe same image close to each other and to push the embeddings of different\nimages apart, one can train highly transferable visual representations. As\nrevealed by recent studies, heavy data augmentation and large sets of negatives\nare both crucial in learning such representations. At the same time, data\nmixing strategies either at the image or the feature level improve both\nsupervised and semi-supervised learning by synthesizing novel examples, forcing\nnetworks to learn more robust features. In this paper, we argue that an\nimportant aspect of contrastive learning, i.e., the effect of hard negatives,\nhas so far been neglected. To get more meaningful negative samples, current top\ncontrastive self-supervised learning approaches either substantially increase\nthe batch sizes, or keep very large memory banks; increasing the memory size,\nhowever, leads to diminishing returns in terms of performance. We therefore\nstart by delving deeper into a top-performing framework and show evidence that\nharder negatives are needed to facilitate better and faster learning. Based on\nthese observations, and motivated by the success of data mixing, we propose\nhard negative mixing strategies at the feature level, that can be computed\non-the-fly with a minimal computational overhead. We exhaustively ablate our\napproach on linear classification, object detection and instance segmentation\nand show that employing our hard negative mixing procedure improves the quality\nof visual representations learned by a state-of-the-art self-supervised\nlearning method.\n",
+      "bm25_score": 15.965678430381187,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_97579",
+      "title": "Self-Supervised Speaker Verification with Simple Siamese Network and\n  Self-Supervised Regularization",
+      "abstract": "  Training speaker-discriminative and robust speaker verification systems\nwithout speaker labels is still challenging and worthwhile to explore. In this\nstudy, we propose an effective self-supervised learning framework and a novel\nregularization strategy to facilitate self-supervised speaker representation\nlearning. Different from contrastive learning-based self-supervised learning\nmethods, the proposed self-supervised regularization (SSReg) focuses\nexclusively on the similarity between the latent representations of positive\ndata pairs. We also explore the effectiveness of alternative online data\naugmentation strategies on both the time domain and frequency domain. With our\nstrong online data augmentation strategy, the proposed SSReg shows the\npotential of self-supervised learning without using negative pairs and it can\nsignificantly improve the performance of self-supervised speaker representation\nlearning with a simple Siamese network architecture. Comprehensive experiments\non the VoxCeleb datasets demonstrate that our proposed self-supervised approach\nobtains a 23.4% relative improvement by adding the effective self-supervised\nregularization and outperforms other previous works.\n",
+      "bm25_score": 15.957876587474018,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_66236",
+      "title": "Contrastive Representation Learning: A Framework and Review",
+      "abstract": "  Contrastive Learning has recently received interest due to its success in\nself-supervised representation learning in the computer vision domain. However,\nthe origins of Contrastive Learning date as far back as the 1990s and its\ndevelopment has spanned across many fields and domains including Metric\nLearning and natural language processing. In this paper we provide a\ncomprehensive literature review and we propose a general Contrastive\nRepresentation Learning framework that simplifies and unifies many different\ncontrastive learning methods. We also provide a taxonomy for each of the\ncomponents of contrastive learning in order to summarise it and distinguish it\nfrom other forms of machine learning. We then discuss the inductive biases\nwhich are present in any contrastive learning system and we analyse our\nframework under different views from various sub-fields of Machine Learning.\nExamples of how contrastive learning has been applied in computer vision,\nnatural language processing, audio processing, and others, as well as in\nReinforcement Learning are also presented. Finally, we discuss the challenges\nand some of the most promising future research directions ahead.\n",
+      "bm25_score": 15.953215397437448,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_77940",
+      "title": "Self-supervised Representation Learning with Relative Predictive Coding",
+      "abstract": "  This paper introduces Relative Predictive Coding (RPC), a new contrastive\nrepresentation learning objective that maintains a good balance among training\nstability, minibatch size sensitivity, and downstream task performance. The key\nto the success of RPC is two-fold. First, RPC introduces the relative\nparameters to regularize the objective for boundedness and low variance.\nSecond, RPC contains no logarithm and exponential score functions, which are\nthe main cause of training instability in prior contrastive objectives. We\nempirically verify the effectiveness of RPC on benchmark vision and speech\nself-supervised learning tasks. Lastly, we relate RPC with mutual information\n(MI) estimation, showing RPC can be used to estimate MI with low variance.\n",
+      "bm25_score": 15.947388929559729,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_88664",
+      "title": "Self-supervised Contrastive Learning of Multi-view Facial Expressions",
+      "abstract": "  Facial expression recognition (FER) has emerged as an important component of\nhuman-computer interaction systems. Despite recent advancements in FER,\nperformance often drops significantly for non-frontal facial images. We propose\nContrastive Learning of Multi-view facial Expressions (CL-MEx) to exploit\nfacial images captured simultaneously from different angles towards FER. CL-MEx\nis a two-step training framework. In the first step, an encoder network is\npre-trained with the proposed self-supervised contrastive loss, where it learns\nto generate view-invariant embeddings for different views of a subject. The\nmodel is then fine-tuned with labeled data in a supervised setting. We\ndemonstrate the performance of the proposed method on two multi-view FER\ndatasets, KDEF and DDCF, where state-of-the-art performances are achieved.\nFurther experiments show the robustness of our method in dealing with\nchallenging angles and reduced amounts of labeled data.\n",
+      "bm25_score": 15.931663897585505,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_72327",
+      "title": "On self-supervised multi-modal representation learning: An application\n  to Alzheimer's disease",
+      "abstract": "  Introspection of deep supervised predictive models trained on functional and\nstructural brain imaging may uncover novel markers of Alzheimer's disease (AD).\nHowever, supervised training is prone to learning from spurious features\n(shortcut learning) impairing its value in the discovery process. Deep\nunsupervised and, recently, contrastive self-supervised approaches, not biased\nto classification, are better candidates for the task. Their multimodal options\nspecifically offer additional regularization via modality interactions. In this\npaper, we introduce a way to exhaustively consider multimodal architectures for\ncontrastive self-supervised fusion of fMRI and MRI of AD patients and controls.\nWe show that this multimodal fusion results in representations that improve the\nresults of the downstream classification for both modalities. We investigate\nthe fused self-supervised features projected into the brain space and introduce\na numerically stable way to do so.\n",
+      "bm25_score": 15.924833514794853,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_78498",
+      "title": "Contrastive Domain Adaptation",
+      "abstract": "  Recently, contrastive self-supervised learning has become a key component for\nlearning visual representations across many computer vision tasks and\nbenchmarks. However, contrastive learning in the context of domain adaptation\nremains largely underexplored. In this paper, we propose to extend contrastive\nlearning to a new domain adaptation setting, a particular situation occurring\nwhere the similarity is learned and deployed on samples following different\nprobability distributions without access to labels. Contrastive learning learns\nby comparing and contrasting positive and negative pairs of samples in an\nunsupervised setting without access to source and target labels. We have\ndeveloped a variation of a recently proposed contrastive learning framework\nthat helps tackle the domain adaptation problem, further identifying and\nremoving possible negatives similar to the anchor to mitigate the effects of\nfalse negatives. Extensive experiments demonstrate that the proposed method\nadapts well, and improves the performance on the downstream domain adaptation\ntask.\n",
+      "bm25_score": 15.908199886301276,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_78299",
+      "title": "Contrasting Contrastive Self-Supervised Representation Learning\n  Pipelines",
+      "abstract": "  In the past few years, we have witnessed remarkable breakthroughs in\nself-supervised representation learning. Despite the success and adoption of\nrepresentations learned through this paradigm, much is yet to be understood\nabout how different training methods and datasets influence performance on\ndownstream tasks. In this paper, we analyze contrastive approaches as one of\nthe most successful and popular variants of self-supervised representation\nlearning. We perform this analysis from the perspective of the training\nalgorithms, pre-training datasets and end tasks. We examine over 700 training\nexperiments including 30 encoders, 4 pre-training datasets and 20 diverse\ndownstream tasks. Our experiments address various questions regarding the\nperformance of self-supervised models compared to their supervised\ncounterparts, current benchmarks used for evaluation, and the effect of the\npre-training data on end task performance. Our Visual Representation Benchmark\n(ViRB) is available at: https://github.com/allenai/virb.\n",
+      "bm25_score": 15.902416763812974,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_78182",
+      "title": "Knowledge-aware Contrastive Molecular Graph Learning",
+      "abstract": "  Leveraging domain knowledge including fingerprints and functional groups in\nmolecular representation learning is crucial for chemical property prediction\nand drug discovery. When modeling the relation between graph structure and\nmolecular properties implicitly, existing works can hardly capture structural\nor property changes and complex structure, with much smaller atom vocabulary\nand highly frequent atoms. In this paper, we propose the Contrastive\nKnowledge-aware GNN (CKGNN) for self-supervised molecular representation\nlearning to fuse domain knowledge into molecular graph representation. We\nexplicitly encode domain knowledge via knowledge-aware molecular encoder under\nthe contrastive learning framework, ensuring that the generated molecular\nembeddings equipped with chemical domain knowledge to distinguish molecules\nwith similar chemical formula but dissimilar functions. Extensive experiments\non 8 public datasets demonstrate the effectiveness of our model with a 6\\%\nabsolute improvement on average against strong competitors. Ablation study and\nfurther investigation also verify the best of both worlds: incorporation of\nchemical domain knowledge into self-supervised learning.\n",
+      "bm25_score": 15.897516717043601,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_97716",
+      "title": "A Self-supervised Mixed-curvature Graph Neural Network",
+      "abstract": "  Graph representation learning received increasing attentions in recent years.\nMost of existing methods ignore the complexity of the graph structures and\nrestrict graphs in a single constant-curvature representation space, which is\nonly suitable to particular kinds of graph structure indeed. Additionally,\nthese methods follow the supervised or semi-supervised learning paradigm, and\nthereby notably limit their deployment on the unlabeled graphs in real\napplications. To address these aforementioned limitations, we take the first\nattempt to study the self-supervised graph representation learning in the\nmixed-curvature spaces. In this paper, we present a novel Self-supervised\nMixed-curvature Graph Neural Network (SelfMGNN). Instead of working on one\nsingle constant-curvature space, we construct a mixed-curvature space via the\nCartesian product of multiple Riemannian component spaces and design\nhierarchical attention mechanisms for learning and fusing the representations\nacross these component spaces. To enable the self-supervisd learning, we\npropose a novel dual contrastive approach. The mixed-curvature Riemannian space\nactually provides multiple Riemannian views for the contrastive learning. We\nintroduce a Riemannian projector to reveal these views, and utilize a\nwell-designed Riemannian discriminator for the single-view and cross-view\ncontrastive learning within and across the Riemannian views. Finally, extensive\nexperiments show that SelfMGNN captures the complicated graph structures in\nreality and outperforms state-of-the-art baselines.\n",
+      "bm25_score": 15.838036280999287,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_88192",
+      "title": "Self-Supervised Learning from Unlabeled Fundus Photographs Improves\n  Segmentation of the Retina",
+      "abstract": "  Fundus photography is the primary method for retinal imaging and essential\nfor diabetic retinopathy prevention. Automated segmentation of fundus\nphotographs would improve the quality, capacity, and cost-effectiveness of eye\ncare screening programs. However, current segmentation methods are not robust\ntowards the diversity in imaging conditions and pathologies typical for\nreal-world clinical applications. To overcome these limitations, we utilized\ncontrastive self-supervised learning to exploit the large variety of unlabeled\nfundus images in the publicly available EyePACS dataset. We pre-trained an\nencoder of a U-Net, which we later fine-tuned on several retinal vessel and\nlesion segmentation datasets. We demonstrate for the first time that by using\ncontrastive self-supervised learning, the pre-trained network can recognize\nblood vessels, optic disc, fovea, and various lesions without being provided\nany labels. Furthermore, when fine-tuned on a downstream blood vessel\nsegmentation task, such pre-trained networks achieve state-of-the-art\nperformance on images from different datasets. Additionally, the pre-training\nalso leads to shorter training times and an improved few-shot performance on\nboth blood vessel and lesion segmentation tasks. Altogether, our results\nshowcase the benefits of contrastive self-supervised pre-training which can\nplay a crucial role in real-world clinical applications requiring robust models\nable to adapt to new devices with only a few annotated samples.\n",
+      "bm25_score": 15.828605569051774,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_60623",
+      "title": "GraphCL: Contrastive Self-Supervised Learning of Graph Representations",
+      "abstract": "  We propose Graph Contrastive Learning (GraphCL), a general framework for\nlearning node representations in a self supervised manner. GraphCL learns node\nembeddings by maximizing the similarity between the representations of two\nrandomly perturbed versions of the intrinsic features and link structure of the\nsame node's local subgraph. We use graph neural networks to produce two\nrepresentations of the same node and leverage a contrastive learning loss to\nmaximize agreement between them. In both transductive and inductive learning\nsetups, we demonstrate that our approach significantly outperforms the\nstate-of-the-art in unsupervised learning on a number of node classification\nbenchmarks.\n",
+      "bm25_score": 15.807001625319616,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_70513",
+      "title": "About contrastive unsupervised representation learning for\n  classification and its convergence",
+      "abstract": "  Contrastive representation learning has been recently proved to be very\nefficient for self-supervised training. These methods have been successfully\nused to train encoders which perform comparably to supervised training on\ndownstream classification tasks. A few works have started to build a\ntheoretical framework around contrastive learning in which guarantees for its\nperformance can be proven. We provide extensions of these results to training\nwith multiple negative samples and for multiway classification. Furthermore, we\nprovide convergence guarantees for the minimization of the contrastive training\nerror with gradient descent of an overparametrized deep neural encoder, and\nprovide some numerical experiments that complement our theoretical findings\n",
+      "bm25_score": 15.789376142189742,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_103412",
+      "title": "Understanding Contrastive Learning Requires Incorporating Inductive\n  Biases",
+      "abstract": "  Contrastive learning is a popular form of self-supervised learning that\nencourages augmentations (views) of the same input to have more similar\nrepresentations compared to augmentations of different inputs. Recent attempts\nto theoretically explain the success of contrastive learning on downstream\nclassification tasks prove guarantees depending on properties of {\\em\naugmentations} and the value of {\\em contrastive loss} of representations. We\ndemonstrate that such analyses, that ignore {\\em inductive biases} of the\nfunction class and training algorithm, cannot adequately explain the success of\ncontrastive learning, even {\\em provably} leading to vacuous guarantees in some\nsettings. Extensive experiments on image and text domains highlight the\nubiquity of this problem -- different function classes and algorithms behave\nvery differently on downstream tasks, despite having the same augmentations and\ncontrastive losses. Theoretical analysis is presented for the class of linear\nrepresentations, where incorporating inductive biases of the function class\nallows contrastive learning to work with less stringent conditions compared to\nprior analyses.\n",
+      "bm25_score": 15.748791350599998,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_112899",
+      "title": "Few-Max: Few-Shot Domain Adaptation for Unsupervised Contrastive Representation Learning",
+      "abstract": "Contrastive self-supervised learning methods learn to map data points such as\nimages into non-parametric representation space without requiring labels. While\nhighly successful, current methods require a large amount of data in the\ntraining phase. In situations where the target training set is limited in size,\ngeneralization is known to be poor. Pretraining on a large source data set and\nfine-tuning on the target samples is prone to overfitting in the few-shot\nregime, where only a small number of target samples are available. Motivated by\nthis, we propose a domain adaption method for self-supervised contrastive\nlearning, termed Few-Max, to address the issue of adaptation to a target\ndistribution under few-shot learning. To quantify the representation quality,\nwe evaluate Few-Max on a range of source and target datasets, including\nImageNet, VisDA, and fastMRI, on which Few-Max consistently outperforms other\napproaches.",
+      "bm25_score": 15.746129263580686,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_98598",
+      "title": "Simple and Effective Balance of Contrastive Losses",
+      "abstract": "  Contrastive losses have long been a key ingredient of deep metric learning\nand are now becoming more popular due to the success of self-supervised\nlearning. Recent research has shown the benefit of decomposing such losses into\ntwo sub-losses which act in a complementary way when learning the\nrepresentation network: a positive term and an entropy term. Although the\noverall loss is thus defined as a combination of two terms, the balance of\nthese two terms is often hidden behind implementation details and is largely\nignored and sub-optimal in practice. In this work, we approach the balance of\ncontrastive losses as a hyper-parameter optimization problem, and propose a\ncoordinate descent-based search method that efficiently find the\nhyper-parameters that optimize evaluation performance. In the process, we\nextend existing balance analyses to the contrastive margin loss, include batch\nsize in the balance, and explain how to aggregate loss elements from the batch\nto maintain near-optimal performance over a larger range of batch sizes.\nExtensive experiments with benchmarks from deep metric learning and\nself-supervised learning show that optimal hyper-parameters are found faster\nwith our method than with other common search methods.\n",
+      "bm25_score": 15.732530992615391,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_86951",
+      "title": "Contrastive Predictive Coding for Anomaly Detection",
+      "abstract": "  Reliable detection of anomalies is crucial when deploying machine learning\nmodels in practice, but remains challenging due to the lack of labeled data. To\ntackle this challenge, contrastive learning approaches are becoming\nincreasingly popular, given the impressive results they have achieved in\nself-supervised representation learning settings. However, while most existing\ncontrastive anomaly detection and segmentation approaches have been applied to\nimages, none of them can use the contrastive losses directly for both anomaly\ndetection and segmentation. In this paper, we close this gap by making use of\nthe Contrastive Predictive Coding model (arXiv:1807.03748). We show that its\npatch-wise contrastive loss can directly be interpreted as an anomaly score,\nand how this allows for the creation of anomaly segmentation masks. The\nresulting model achieves promising results for both anomaly detection and\nsegmentation on the challenging MVTec-AD dataset.\n",
+      "bm25_score": 15.730671876425403,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_105641",
+      "title": "Improving Contrastive Learning with Model Augmentation",
+      "abstract": "  The sequential recommendation aims at predicting the next items in user\nbehaviors, which can be solved by characterizing item relationships in\nsequences. Due to the data sparsity and noise issues in sequences, a new\nself-supervised learning (SSL) paradigm is proposed to improve the performance,\nwhich employs contrastive learning between positive and negative views of\nsequences.\n  However, existing methods all construct views by adopting augmentation from\ndata perspectives, while we argue that 1) optimal data augmentation methods are\nhard to devise, 2) data augmentation methods destroy sequential correlations,\nand 3) data augmentation fails to incorporate comprehensive self-supervised\nsignals.\n  Therefore, we investigate the possibility of model augmentation to construct\nview pairs. We propose three levels of model augmentation methods: neuron\nmasking, layer dropping, and encoder complementing.\n  This work opens up a novel direction in constructing views for contrastive\nSSL. Experiments verify the efficacy of model augmentation for the SSL in the\nsequential recommendation. Code is\navailable\\footnote{\\url{https://github.com/salesforce/SRMA}}.\n",
+      "bm25_score": 15.674899076941163,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_85642",
+      "title": "SCARF: Self-Supervised Contrastive Learning using Random Feature\n  Corruption",
+      "abstract": "  Self-supervised contrastive representation learning has proved incredibly\nsuccessful in the vision and natural language domains, enabling\nstate-of-the-art performance with orders of magnitude less labeled data.\nHowever, such methods are domain-specific and little has been done to leverage\nthis technique on real-world tabular datasets. We propose SCARF, a simple,\nwidely-applicable technique for contrastive learning, where views are formed by\ncorrupting a random subset of features. When applied to pre-train deep neural\nnetworks on the 69 real-world, tabular classification datasets from the\nOpenML-CC18 benchmark, SCARF not only improves classification accuracy in the\nfully-supervised setting but does so also in the presence of label noise and in\nthe semi-supervised setting where only a fraction of the available training\ndata is labeled. We show that SCARF complements existing strategies and\noutperforms alternatives like autoencoders. We conduct comprehensive ablations,\ndetailing the importance of a range of factors.\n",
+      "bm25_score": 15.669083628249382,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_69926",
+      "title": "Boosting Contrastive Self-Supervised Learning with False Negative\n  Cancellation",
+      "abstract": "  Self-supervised representation learning has made significant leaps fueled by\nprogress in contrastive learning, which seeks to learn transformations that\nembed positive input pairs nearby, while pushing negative pairs far apart.\nWhile positive pairs can be generated reliably (e.g., as different views of the\nsame image), it is difficult to accurately establish negative pairs, defined as\nsamples from different images regardless of their semantic content or visual\nfeatures. A fundamental problem in contrastive learning is mitigating the\neffects of false negatives. Contrasting false negatives induces two critical\nissues in representation learning: discarding semantic information and slow\nconvergence. In this paper, we propose novel approaches to identify false\nnegatives, as well as two strategies to mitigate their effect, i.e. false\nnegative elimination and attraction, while systematically performing rigorous\nevaluations to study this problem in detail. Our method exhibits consistent\nimprovements over existing contrastive learning-based methods. Without labels,\nwe identify false negatives with 40% accuracy among 1000 semantic classes on\nImageNet, and achieve 5.8% absolute improvement in top-1 accuracy over the\nprevious state-of-the-art when finetuning with 1% labels. Our code is available\nat https://github.com/google-research/fnc.\n",
+      "bm25_score": 15.653782769100168,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_101080",
+      "title": "ColloSSL: Collaborative Self-Supervised Learning for Human Activity\n  Recognition",
+      "abstract": "  A major bottleneck in training robust Human-Activity Recognition models (HAR)\nis the need for large-scale labeled sensor datasets. Because labeling large\namounts of sensor data is an expensive task, unsupervised and semi-supervised\nlearning techniques have emerged that can learn good features from the data\nwithout requiring any labels. In this paper, we extend this line of research\nand present a novel technique called Collaborative Self-Supervised Learning\n(ColloSSL) which leverages unlabeled data collected from multiple devices worn\nby a user to learn high-quality features of the data. A key insight that\nunderpins the design of ColloSSL is that unlabeled sensor datasets\nsimultaneously captured by multiple devices can be viewed as natural\ntransformations of each other, and leveraged to generate a supervisory signal\nfor representation learning. We present three technical innovations to extend\nconventional self-supervised learning algorithms to a multi-device setting: a\nDevice Selection approach which selects positive and negative devices to enable\ncontrastive learning, a Contrastive Sampling algorithm which samples positive\nand negative examples in a multi-device setting, and a loss function called\nMulti-view Contrastive Loss which extends standard contrastive loss to a\nmulti-device setting. Our experimental results on three multi-device datasets\nshow that ColloSSL outperforms both fully-supervised and semi-supervised\nlearning techniques in majority of the experiment settings, resulting in an\nabsolute increase of upto 7.9% in F_1 score compared to the best performing\nbaselines. We also show that ColloSSL outperforms the fully-supervised methods\nin a low-data regime, by just using one-tenth of the available labeled data in\nthe best case.\n",
+      "bm25_score": 15.64869052864498,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_88181",
+      "title": "Video Contrastive Learning with Global Context",
+      "abstract": "  Contrastive learning has revolutionized self-supervised image representation\nlearning field, and recently been adapted to video domain. One of the greatest\nadvantages of contrastive learning is that it allows us to flexibly define\npowerful loss objectives as long as we can find a reasonable way to formulate\npositive and negative samples to contrast. However, existing approaches rely\nheavily on the short-range spatiotemporal salience to form clip-level\ncontrastive signals, thus limit themselves from using global context. In this\npaper, we propose a new video-level contrastive learning method based on\nsegments to formulate positive pairs. Our formulation is able to capture global\ncontext in a video, thus robust to temporal content change. We also incorporate\na temporal order regularization term to enforce the inherent sequential\nstructure of videos. Extensive experiments show that our video-level\ncontrastive learning framework (VCLR) is able to outperform previous\nstate-of-the-arts on five video datasets for downstream action classification,\naction localization and video retrieval. Code is available at\nhttps://github.com/amazon-research/video-contrastive-learning.\n",
+      "bm25_score": 15.57588415190415,
+      "rank": 100
+    }
+  ]
+}

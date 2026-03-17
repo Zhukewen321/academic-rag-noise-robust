@@ -1,0 +1,871 @@
+{
+  "topic": "multi-agent reinforcement learning",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_99661",
+      "title": "Distributed Cooperative Multi-Agent Reinforcement Learning with Directed\n  Coordination Graph",
+      "abstract": "  Existing distributed cooperative multi-agent reinforcement learning (MARL)\nframeworks usually assume undirected coordination graphs and communication\ngraphs while estimating a global reward via consensus algorithms for policy\nevaluation. Such a framework may induce expensive communication costs and\nexhibit poor scalability due to requirement of global consensus. In this work,\nwe study MARLs with directed coordination graphs, and propose a distributed RL\nalgorithm where the local policy evaluations are based on local value\nfunctions. The local value function of each agent is obtained by local\ncommunication with its neighbors through a directed learning-induced\ncommunication graph, without using any consensus algorithm. A zeroth-order\noptimization (ZOO) approach based on parameter perturbation is employed to\nachieve gradient estimation. By comparing with existing ZOO-based RL\nalgorithms, we show that our proposed distributed RL algorithm guarantees high\nscalability. A distributed resource allocation example is shown to illustrate\nthe effectiveness of our algorithm.\n",
+      "similarity": 0.044000115814513824,
+      "distance": 21.72721290588379,
+      "rank": 1,
+      "hybrid_score": 0.0304147465437788
+    },
+    {
+      "id": "arxiv_103269",
+      "title": "A Scalable Graph-Theoretic Distributed Framework for Cooperative\n  Multi-Agent Reinforcement Learning",
+      "abstract": "  The main challenge of large-scale cooperative multi-agent reinforcement\nlearning (MARL) is two-fold: (i) the RL algorithm is desired to be distributed\ndue to limited resource for each individual agent; (ii) issues on convergence\nor computational complexity emerge due to the curse of dimensionality.\nUnfortunately, most of existing distributed RL references only focus on\nensuring that the individual policy-seeking process of each agent is based on\nlocal information, but fail to solve the scalability issue induced by high\ndimensions of the state and action spaces when facing large-scale networks. In\nthis paper, we propose a general distributed framework for cooperative MARL by\nutilizing the structures of graphs involved in this problem. We introduce three\ngraphs in MARL, namely, the coordination graph, the observation graph and the\nreward graph. Based on these three graphs, and a given communication graph, we\npropose two distributed RL approaches. The first approach utilizes the inherent\ndecomposability property of the problem itself, whose efficiency depends on the\nstructures of the aforementioned four graphs, and is able to produce a high\nperformance under specific graphical conditions. The second approach provides\nan approximate solution and is applicable for any graphs. Here the\napproximation error depends on an artificially designed index. The choice of\nthis index is a trade-off between minimizing the approximation error and\nreducing the computational complexity. Simulations show that our RL algorithms\nhave a significantly improved scalability to large-scale MASs compared with\ncentralized and consensus-based distributed RL algorithms.\n",
+      "similarity": 0.04384675746936113,
+      "distance": 21.806703567504883,
+      "rank": 2,
+      "hybrid_score": 0.02668564312399929
+    },
+    {
+      "id": "arxiv_51576",
+      "title": "Distributed Reinforcement Learning for Cooperative Multi-Robot Object\n  Manipulation",
+      "abstract": "  We consider solving a cooperative multi-robot object manipulation task using\nreinforcement learning (RL). We propose two distributed multi-agent RL\napproaches: distributed approximate RL (DA-RL), where each agent applies\nQ-learning with individual reward functions; and game-theoretic RL (GT-RL),\nwhere the agents update their Q-values based on the Nash equilibrium of a\nbimatrix Q-value game. We validate the proposed approaches in the setting of\ncooperative object manipulation with two simulated robot arms. Although we\nfocus on a small system of two agents in this paper, both DA-RL and GT-RL apply\nto general multi-agent systems, and are expected to scale well to large\nsystems.\n",
+      "similarity": 0.04099429108395593,
+      "distance": 23.393640518188477,
+      "rank": 3,
+      "hybrid_score": 0.025827404887101765
+    },
+    {
+      "id": "arxiv_105702",
+      "title": "Multi-Agent Asynchronous Cooperation with Hierarchical Reinforcement\n  Learning",
+      "abstract": "  Hierarchical multi-agent reinforcement learning (MARL) has shown a\nsignificant learning efficiency by searching policy over higher-level,\ntemporally extended actions (options). However, standard policy gradient-based\nMARL methods have a difficulty generalizing to option-based scenarios due to\nthe asynchronous executions of multi-agent options. In this work, we propose a\nmathematical framework to enable policy gradient optimization over asynchronous\nmulti-agent options by adjusting option-based policy distribution as well as\ntrajectory probability. We study our method under a set of multi-agent\ncooperative setups with varying inter-dependency levels, and evaluate the\neffectiveness of our method on typical option-based multi-agent cooperation\ntasks.\n",
+      "similarity": 0.04380568579567083,
+      "distance": 21.828086853027344,
+      "rank": 4,
+      "hybrid_score": 0.025561706284597852
+    },
+    {
+      "id": "arxiv_58188",
+      "title": "Cooperative Multi-Agent Reinforcement Learning with Partial Observations",
+      "abstract": "  In this paper, we propose a distributed zeroth-order policy optimization\nmethod for Multi-Agent Reinforcement Learning (MARL). Existing MARL algorithms\noften assume that every agent can observe the states and actions of all the\nother agents in the network. This can be impractical in large-scale problems,\nwhere sharing the state and action information with multi-hop neighbors may\nincur significant communication overhead. The advantage of the proposed\nzeroth-order policy optimization method is that it allows the agents to compute\nthe local policy gradients needed to update their local policy functions using\nlocal estimates of the global accumulated rewards that depend on partial state\nand action information only and can be obtained using consensus. Specifically,\nto calculate the local policy gradients, we develop a new distributed\nzeroth-order policy gradient estimator that relies on one-point\nresidual-feedback which, compared to existing zeroth-order estimators that also\nrely on one-point feedback, significantly reduces the variance of the policy\ngradient estimates improving, in this way, the learning performance. We show\nthat the proposed distributed zeroth-order policy optimization method with\nconstant stepsize converges to a neighborhood of the global optimal policy that\ndepends on the number of consensus steps used to calculate the local estimates\nof the global accumulated rewards. Moreover, we provide numerical experiments\nthat demonstrate that our new zeroth-order policy gradient estimator is more\nsample-efficient compared to other existing one-point estimators.\n",
+      "similarity": 0.0413376289287711,
+      "distance": 23.1910343170166,
+      "rank": 5,
+      "hybrid_score": 0.02528560548362529
+    },
+    {
+      "id": "arxiv_108201",
+      "title": "LDSA: Learning Dynamic Subtask Assignment in Cooperative Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  Cooperative multi-agent reinforcement learning (MARL) has made prominent\nprogress in recent years. For training efficiency and scalability, most of the\nMARL algorithms make all agents share the same policy or value network.\nHowever, in many complex multi-agent tasks, different agents are expected to\npossess specific abilities to handle different subtasks. In those scenarios,\nsharing parameters indiscriminately may lead to similar behavior across all\nagents, which will limit the exploration efficiency and degrade the final\nperformance. To balance the training complexity and the diversity of agent\nbehavior, we propose a novel framework to learn dynamic subtask assignment\n(LDSA) in cooperative MARL. Specifically, we first introduce a subtask encoder\nto construct a vector representation for each subtask according to its\nidentity. To reasonably assign agents to different subtasks, we propose an\nability-based subtask selection strategy, which can dynamically group agents\nwith similar abilities into the same subtask. In this way, agents dealing with\nthe same subtask share their learning of specific abilities and different\nsubtasks correspond to different specific abilities. We further introduce two\nregularizers to increase the representation difference between subtasks and\nstabilize the training by discouraging agents from frequently changing\nsubtasks, respectively. Empirical results show that LDSA learns reasonable and\neffective subtask assignment for better collaboration and significantly\nimproves the learning performance on the challenging StarCraft II\nmicromanagement benchmark.\n",
+      "similarity": 0.043779451394093886,
+      "distance": 21.841766357421875,
+      "rank": 6,
+      "hybrid_score": 0.02523809523809524
+    },
+    {
+      "id": "arxiv_117266",
+      "title": "LDSA: Learning Dynamic Subtask Assignment in Cooperative Multi-Agent Reinforcement Learning",
+      "abstract": "Cooperative multi-agent reinforcement learning (MARL) has made prominent\nprogress in recent years. For training efficiency and scalability, most of the\nMARL algorithms make all agents share the same policy or value network.\nHowever, in many complex multi-agent tasks, different agents are expected to\npossess specific abilities to handle different subtasks. In those scenarios,\nsharing parameters indiscriminately may lead to similar behavior across all\nagents, which will limit the exploration efficiency and degrade the final\nperformance. To balance the training complexity and the diversity of agent\nbehavior, we propose a novel framework to learn dynamic subtask assignment\n(LDSA) in cooperative MARL. Specifically, we first introduce a subtask encoder\nto construct a vector representation for each subtask according to its\nidentity. To reasonably assign agents to different subtasks, we propose an\nability-based subtask selection strategy, which can dynamically group agents\nwith similar abilities into the same subtask. In this way, agents dealing with\nthe same subtask share their learning of specific abilities and different\nsubtasks correspond to different specific abilities. We further introduce two\nregularizers to increase the representation difference between subtasks and\nstabilize the training by discouraging agents from frequently changing\nsubtasks, respectively. Empirical results show that LDSA learns reasonable and\neffective subtask assignment for better collaboration and significantly\nimproves the learning performance on the challenging StarCraft II\nmicromanagement benchmark.",
+      "similarity": 0.043779451394093886,
+      "distance": 21.841766357421875,
+      "rank": 7,
+      "hybrid_score": 0.024922600619195046
+    },
+    {
+      "id": "arxiv_51697",
+      "title": "Multi-Agent Reinforcement Learning for Problems with Combined Individual\n  and Team Reward",
+      "abstract": "  Many cooperative multi-agent problems require agents to learn individual\ntasks while contributing to the collective success of the group. This is a\nchallenging task for current state-of-the-art multi-agent reinforcement\nalgorithms that are designed to either maximize the global reward of the team\nor the individual local rewards. The problem is exacerbated when either of the\nrewards is sparse leading to unstable learning. To address this problem, we\npresent Decomposed Multi-Agent Deep Deterministic Policy Gradient (DE-MADDPG):\na novel cooperative multi-agent reinforcement learning framework that\nsimultaneously learns to maximize the global and local rewards. We evaluate our\nsolution on the challenging defensive escort team problem and show that our\nsolution achieves a significantly better and more stable performance than the\ndirect adaptation of the MADDPG algorithm.\n",
+      "similarity": 0.04371025979061781,
+      "distance": 21.8779239654541,
+      "rank": 8,
+      "hybrid_score": 0.02402186421173763
+    },
+    {
+      "id": "arxiv_73463",
+      "title": "Cooperative and Competitive Biases for Multi-Agent Reinforcement\n  Learning",
+      "abstract": "  Training a multi-agent reinforcement learning (MARL) algorithm is more\nchallenging than training a single-agent reinforcement learning algorithm,\nbecause the result of a multi-agent task strongly depends on the complex\ninteractions among agents and their interactions with a stochastic and dynamic\nenvironment. We propose an algorithm that boosts MARL training using the biased\naction information of other agents based on a friend-or-foe concept. For a\ncooperative and competitive environment, there are generally two groups of\nagents: cooperative-agents and competitive-agents. In the proposed algorithm,\neach agent updates its value function using its own action and the biased\naction information of other agents in the two groups. The biased joint action\nof cooperative agents is computed as the sum of their actual joint action and\nthe imaginary cooperative joint action, by assuming all the cooperative agents\njointly maximize the target agent's value function. The biased joint action of\ncompetitive agents can be computed similarly. Each agent then updates its own\nvalue function using the biased action information, resulting in a biased value\nfunction and corresponding biased policy. Subsequently, the biased policy of\neach agent is inevitably subjected to recommend an action to cooperate and\ncompete with other agents, thereby introducing more active interactions among\nagents and enhancing the MARL policy learning. We empirically demonstrate that\nour algorithm outperforms existing algorithms in various mixed\ncooperative-competitive environments. Furthermore, the introduced biases\ngradually decrease as the training proceeds and the correction based on the\nimaginary assumption vanishes.\n",
+      "similarity": 0.04144258268687986,
+      "distance": 23.129770278930664,
+      "rank": 9,
+      "hybrid_score": 0.02390271176963936
+    },
+    {
+      "id": "arxiv_77180",
+      "title": "Provably Efficient Cooperative Multi-Agent Reinforcement Learning with\n  Function Approximation",
+      "abstract": "  Reinforcement learning in cooperative multi-agent settings has recently\nadvanced significantly in its scope, with applications in cooperative\nestimation for advertising, dynamic treatment regimes, distributed control, and\nfederated learning. In this paper, we discuss the problem of cooperative\nmulti-agent RL with function approximation, where a group of agents\ncommunicates with each other to jointly solve an episodic MDP. We demonstrate\nthat via careful message-passing and cooperative value iteration, it is\npossible to achieve near-optimal no-regret learning even with a fixed constant\ncommunication budget. Next, we demonstrate that even in heterogeneous\ncooperative settings, it is possible to achieve Pareto-optimal no-regret\nlearning with limited communication. Our work generalizes several ideas from\nthe multi-agent contextual and multi-armed bandit literature to MDPs and\nreinforcement learning.\n",
+      "similarity": 0.03943920277276805,
+      "distance": 24.35548210144043,
+      "rank": 10,
+      "hybrid_score": 0.022408963585434174
+    },
+    {
+      "id": "arxiv_70903",
+      "title": "Multi-agent Policy Optimization with Approximatively Synchronous\n  Advantage Estimation",
+      "abstract": "  Cooperative multi-agent tasks require agents to deduce their own\ncontributions with shared global rewards, known as the challenge of credit\nassignment. General methods for policy based multi-agent reinforcement learning\nto solve the challenge introduce differentiate value functions or advantage\nfunctions for individual agents. In multi-agent system, polices of different\nagents need to be evaluated jointly. In order to update polices synchronously,\nsuch value functions or advantage functions also need synchronous evaluation.\nHowever, in current methods, value functions or advantage functions use\ncounter-factual joint actions which are evaluated asynchronously, thus suffer\nfrom natural estimation bias. In this work, we propose the approximatively\nsynchronous advantage estimation. We first derive the marginal advantage\nfunction, an expansion from single-agent advantage function to multi-agent\nsystem. Further more, we introduce a policy approximation for synchronous\nadvantage estimation, and break down the multi-agent policy optimization\nproblem into multiple sub-problems of single-agent policy optimization. Our\nmethod is compared with baseline algorithms on StarCraft multi-agent\nchallenges, and shows the best performance on most of the tasks.\n",
+      "similarity": 0.040010378668783105,
+      "distance": 23.993515014648438,
+      "rank": 11,
+      "hybrid_score": 0.02224469160768453
+    },
+    {
+      "id": "arxiv_89648",
+      "title": "MACRPO: Multi-Agent Cooperative Recurrent Policy Optimization",
+      "abstract": "  This work considers the problem of learning cooperative policies in\nmulti-agent settings with partially observable and non-stationary environments\nwithout a communication channel. We focus on improving information sharing\nbetween agents and propose a new multi-agent actor-critic method called\n\\textit{Multi-Agent Cooperative Recurrent Proximal Policy Optimization}\n(MACRPO). We propose two novel ways of integrating information across agents\nand time in MACRPO: First, we use a recurrent layer in critic's network\narchitecture and propose a new framework to use a meta-trajectory to train the\nrecurrent layer. This allows the network to learn the cooperation and dynamics\nof interactions between agents, and also handle partial observability. Second,\nwe propose a new advantage function that incorporates other agents' rewards and\nvalue functions. We evaluate our algorithm on three challenging multi-agent\nenvironments with continuous and discrete action spaces, Deepdrive-Zero,\nMulti-Walker, and Particle environment. We compare the results with several\nablations and state-of-the-art multi-agent algorithms such as QMIX and MADDPG\nand also single-agent methods with shared parameters between agents such as\nIMPALA and APEX. The results show superior performance against other\nalgorithms. The code is available online at\nhttps://github.com/kargarisaac/macrpo.\n",
+      "similarity": 0.03958861929887804,
+      "distance": 24.259784698486328,
+      "rank": 12,
+      "hybrid_score": 0.02177468820282151
+    },
+    {
+      "id": "arxiv_83117",
+      "title": "Celebrating Diversity in Shared Multi-Agent Reinforcement Learning",
+      "abstract": "  Recently, deep multi-agent reinforcement learning (MARL) has shown the\npromise to solve complex cooperative tasks. Its success is partly because of\nparameter sharing among agents. However, such sharing may lead agents to behave\nsimilarly and limit their coordination capacity. In this paper, we aim to\nintroduce diversity in both optimization and representation of shared\nmulti-agent reinforcement learning. Specifically, we propose an\ninformation-theoretical regularization to maximize the mutual information\nbetween agents' identities and their trajectories, encouraging extensive\nexploration and diverse individualized behaviors. In representation, we\nincorporate agent-specific modules in the shared neural network architecture,\nwhich are regularized by L1-norm to promote learning sharing among agents while\nkeeping necessary diversity. Empirical results show that our method achieves\nstate-of-the-art performance on Google Research Football and super hard\nStarCraft II micromanagement tasks.\n",
+      "similarity": 0.04398002591718446,
+      "distance": 21.737594604492188,
+      "rank": 13,
+      "hybrid_score": 0.0216602646180111
+    },
+    {
+      "id": "arxiv_102640",
+      "title": "Communication-Efficient Actor-Critic Methods for Homogeneous Markov\n  Games",
+      "abstract": "  Recent success in cooperative multi-agent reinforcement learning (MARL)\nrelies on centralized training and policy sharing. Centralized training\neliminates the issue of non-stationarity MARL yet induces large communication\ncosts, and policy sharing is empirically crucial to efficient learning in\ncertain tasks yet lacks theoretical justification. In this paper, we formally\ncharacterize a subclass of cooperative Markov games where agents exhibit a\ncertain form of homogeneity such that policy sharing provably incurs no\nsuboptimality. This enables us to develop the first consensus-based\ndecentralized actor-critic method where the consensus update is applied to both\nthe actors and the critics while ensuring convergence. We also develop\npractical algorithms based on our decentralized actor-critic method to reduce\nthe communication cost during training, while still yielding policies\ncomparable with centralized training.\n",
+      "similarity": 0.04362039058240586,
+      "distance": 21.925058364868164,
+      "rank": 14,
+      "hybrid_score": 0.020903361344537817
+    },
+    {
+      "id": "arxiv_13802",
+      "title": "Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments",
+      "abstract": "  We explore deep reinforcement learning methods for multi-agent domains. We\nbegin by analyzing the difficulty of traditional algorithms in the multi-agent\ncase: Q-learning is challenged by an inherent non-stationarity of the\nenvironment, while policy gradient suffers from a variance that increases as\nthe number of agents grows. We then present an adaptation of actor-critic\nmethods that considers action policies of other agents and is able to\nsuccessfully learn policies that require complex multi-agent coordination.\nAdditionally, we introduce a training regimen utilizing an ensemble of policies\nfor each agent that leads to more robust multi-agent policies. We show the\nstrength of our approach compared to existing methods in cooperative as well as\ncompetitive scenarios, where agent populations are able to discover various\nphysical and informational coordination strategies.\n",
+      "similarity": 0.04178501575601328,
+      "distance": 22.932024002075195,
+      "rank": 15,
+      "hybrid_score": 0.02065367827105291
+    },
+    {
+      "id": "arxiv_45151",
+      "title": "Multi-Agent Deep Reinforcement Learning with Adaptive Policies",
+      "abstract": "  We propose a novel approach to address one aspect of the non-stationarity\nproblem in multi-agent reinforcement learning (RL), where the other agents may\nalter their policies due to environment changes during execution. This violates\nthe Markov assumption that governs most single-agent RL methods and is one of\nthe key challenges in multi-agent RL. To tackle this, we propose to train\nmultiple policies for each agent and postpone the selection of the best policy\nat execution time. Specifically, we model the environment non-stationarity with\na finite set of scenarios and train policies fitting each scenario. In addition\nto multiple policies, each agent also learns a policy predictor to determine\nwhich policy is the best with its local information. By doing so, each agent is\nable to adapt its policy when the environment changes and consequentially the\nother agents alter their policies during execution. We empirically evaluated\nour method on a variety of common benchmark problems proposed for multi-agent\ndeep RL in the literature. Our experimental results show that the agents\ntrained by our algorithm have better adaptiveness in changing environments and\noutperform the state-of-the-art methods in all the tested environments.\n",
+      "similarity": 0.04120053710447502,
+      "distance": 23.271528244018555,
+      "rank": 16,
+      "hybrid_score": 0.020604395604395608
+    },
+    {
+      "id": "arxiv_29028",
+      "title": "The StarCraft Multi-Agent Challenge",
+      "abstract": "  In the last few years, deep multi-agent reinforcement learning (RL) has\nbecome a highly active area of research. A particularly challenging class of\nproblems in this area is partially observable, cooperative, multi-agent\nlearning, in which teams of agents must learn to coordinate their behaviour\nwhile conditioning only on their private observations. This is an attractive\nresearch area since such problems are relevant to a large number of real-world\nsystems and are also more amenable to evaluation than general-sum problems.\nStandardised environments such as the ALE and MuJoCo have allowed single-agent\nRL to move beyond toy domains, such as grid worlds. However, there is no\ncomparable benchmark for cooperative multi-agent RL. As a result, most papers\nin this field use one-off toy problems, making it difficult to measure real\nprogress. In this paper, we propose the StarCraft Multi-Agent Challenge (SMAC)\nas a benchmark problem to fill this gap. SMAC is based on the popular real-time\nstrategy game StarCraft II and focuses on micromanagement challenges where each\nunit is controlled by an independent agent that must act based on local\nobservations. We offer a diverse set of challenge maps and recommendations for\nbest practices in benchmarking and evaluations. We also open-source a deep\nmulti-agent RL learning framework including state-of-the-art algorithms. We\nbelieve that SMAC can provide a standard benchmark environment for years to\ncome. Videos of our best agents for several SMAC scenarios are available at:\nhttps://youtu.be/VZ7zmQ_obZ0.\n",
+      "similarity": 0.042831439437262225,
+      "distance": 22.347335815429688,
+      "rank": 17,
+      "hybrid_score": 0.020034843205574915
+    },
+    {
+      "id": "arxiv_77444",
+      "title": "Adversarial attacks in consensus-based multi-agent reinforcement\n  learning",
+      "abstract": "  Recently, many cooperative distributed multi-agent reinforcement learning\n(MARL) algorithms have been proposed in the literature. In this work, we study\nthe effect of adversarial attacks on a network that employs a consensus-based\nMARL algorithm. We show that an adversarial agent can persuade all the other\nagents in the network to implement policies that optimize an objective that it\ndesires. In this sense, the standard consensus-based MARL algorithms are\nfragile to attacks.\n",
+      "similarity": 0.04110943278818505,
+      "distance": 23.3253173828125,
+      "rank": 18,
+      "hybrid_score": 0.01994047619047619
+    },
+    {
+      "id": "arxiv_23304",
+      "title": "CM3: Cooperative Multi-goal Multi-stage Multi-agent Reinforcement\n  Learning",
+      "abstract": "  A variety of cooperative multi-agent control problems require agents to\nachieve individual goals while contributing to collective success. This\nmulti-goal multi-agent setting poses difficulties for recent algorithms, which\nprimarily target settings with a single global reward, due to two new\nchallenges: efficient exploration for learning both individual goal attainment\nand cooperation for others' success, and credit-assignment for interactions\nbetween actions and goals of different agents. To address both challenges, we\nrestructure the problem into a novel two-stage curriculum, in which\nsingle-agent goal attainment is learned prior to learning multi-agent\ncooperation, and we derive a new multi-goal multi-agent policy gradient with a\ncredit function for localized credit assignment. We use a function augmentation\nscheme to bridge value and policy functions across the curriculum. The complete\narchitecture, called CM3, learns significantly faster than direct adaptations\nof existing algorithms on three challenging multi-goal multi-agent problems:\ncooperative navigation in difficult formations, negotiating multi-vehicle lane\nchanges in the SUMO traffic simulator, and strategic cooperation in a Checkers\nenvironment.\n",
+      "similarity": 0.039377243983473045,
+      "distance": 24.39537811279297,
+      "rank": 19,
+      "hybrid_score": 0.019109840751327073
+    },
+    {
+      "id": "arxiv_40575",
+      "title": "Multi-Agent Actor-Critic with Hierarchical Graph Attention Network",
+      "abstract": "  Most previous studies on multi-agent reinforcement learning focus on deriving\ndecentralized and cooperative policies to maximize a common reward and rarely\nconsider the transferability of trained policies to new tasks. This prevents\nsuch policies from being applied to more complex multi-agent tasks. To resolve\nthese limitations, we propose a model that conducts both representation\nlearning for multiple agents using hierarchical graph attention network and\npolicy learning using multi-agent actor-critic. The hierarchical graph\nattention network is specially designed to model the hierarchical relationships\namong multiple agents that either cooperate or compete with each other to\nderive more advanced strategic policies. Two attention networks, the\ninter-agent and inter-group attention layers, are used to effectively model\nindividual and group level interactions, respectively. The two attention\nnetworks have been proven to facilitate the transfer of learned policies to new\ntasks with different agent compositions and allow one to interpret the learned\nstrategies. Empirically, we demonstrate that the proposed model outperforms\nexisting methods in several mixed cooperative and competitive tasks.\n",
+      "similarity": 0.04073771529303038,
+      "distance": 23.547277450561523,
+      "rank": 20,
+      "hybrid_score": 0.019053639154776952
+    },
+    {
+      "id": "arxiv_109877",
+      "title": "Trust-based Consensus in Multi-Agent Reinforcement Learning Systems",
+      "abstract": "  An often neglected issue in multi-agent reinforcement learning (MARL) is the\npotential presence of unreliable agents in the environment whose deviations\nfrom expected behavior can prevent a system from accomplishing its intended\ntasks. In particular, consensus is a fundamental underpinning problem of\ncooperative distributed multi-agent systems. Consensus requires different\nagents, situated in a decentralized communication network, to reach an\nagreement out of a set of initial proposals that they put forward.\nLearning-based agents should adopt a protocol that allows them to reach\nconsensus despite having one or more unreliable agents in the system. This\npaper investigates the problem of unreliable agents in MARL, considering\nconsensus as case study. Echoing established results in the distributed systems\nliterature, our experiments show that even a moderate fraction of such agents\ncan greatly impact the ability of reaching consensus in a networked\nenvironment. We propose Reinforcement Learning-based Trusted Consensus (RLTC),\na decentralized trust mechanism, in which agents can independently decide which\nneighbors to communicate with. We empirically demonstrate that our trust\nmechanism is able to deal with unreliable agents effectively, as evidenced by\nhigher consensus success rates.\n",
+      "similarity": 0.039948768703221706,
+      "distance": 24.032060623168945,
+      "rank": 21,
+      "hybrid_score": 0.018388362209872507
+    },
+    {
+      "id": "arxiv_115604",
+      "title": "Trust-based Consensus in Multi-Agent Reinforcement Learning Systems",
+      "abstract": "An often neglected issue in multi-agent reinforcement learning (MARL) is the\npotential presence of unreliable agents in the environment whose deviations\nfrom expected behavior can prevent a system from accomplishing its intended\ntasks. In particular, consensus is a fundamental underpinning problem of\ncooperative distributed multi-agent systems. Consensus requires different\nagents, situated in a decentralized communication network, to reach an\nagreement out of a set of initial proposals that they put forward.\nLearning-based agents should adopt a protocol that allows them to reach\nconsensus despite having one or more unreliable agents in the system. This\npaper investigates the problem of unreliable agents in MARL, considering\nconsensus as case study. Echoing established results in the distributed systems\nliterature, our experiments show that even a moderate fraction of such agents\ncan greatly impact the ability of reaching consensus in a networked\nenvironment. We propose Reinforcement Learning-based Trusted Consensus (RLTC),\na decentralized trust mechanism, in which agents can independently decide which\nneighbors to communicate with. We empirically demonstrate that our trust\nmechanism is able to deal with unreliable agents effectively, as evidenced by\nhigher consensus success rates.",
+      "similarity": 0.039948768703221706,
+      "distance": 24.032060623168945,
+      "rank": 22,
+      "hybrid_score": 0.018328445747800588
+    },
+    {
+      "id": "arxiv_103888",
+      "title": "Depthwise Convolution for Multi-Agent Communication with Enhanced\n  Mean-Field Approximation",
+      "abstract": "  Multi-agent settings remain a fundamental challenge in the reinforcement\nlearning (RL) domain due to the partial observability and the lack of accurate\nreal-time interactions across agents. In this paper, we propose a new method\nbased on local communication learning to tackle the multi-agent RL (MARL)\nchallenge within a large number of agents coexisting. First, we design a new\ncommunication protocol that exploits the ability of depthwise convolution to\nefficiently extract local relations and learn local communication between\nneighboring agents. To facilitate multi-agent coordination, we explicitly learn\nthe effect of joint actions by taking the policies of neighboring agents as\ninputs. Second, we introduce the mean-field approximation into our method to\nreduce the scale of agent interactions. To more effectively coordinate\nbehaviors of neighboring agents, we enhance the mean-field approximation by a\nsupervised policy rectification network (PRN) for rectifying real-time agent\ninteractions and by a learnable compensation term for correcting the\napproximation bias. The proposed method enables efficient coordination as well\nas outperforms several baseline approaches on the adaptive traffic signal\ncontrol (ATSC) task and the StarCraft II multi-agent challenge (SMAC).\n",
+      "similarity": 0.049368566014195085,
+      "distance": 19.25580406188965,
+      "rank": 23,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_102581",
+      "title": "DARL1N: Distributed multi-Agent Reinforcement Learning with One-hop\n  Neighbors",
+      "abstract": "  Most existing multi-agent reinforcement learning (MARL) methods are limited\nin the scale of problems they can handle. Particularly, with the increase of\nthe number of agents, their training costs grow exponentially. In this paper,\nwe address this limitation by introducing a scalable MARL method called\nDistributed multi-Agent Reinforcement Learning with One-hop Neighbors (DARL1N).\nDARL1N is an off-policy actor-critic method that breaks the curse of\ndimensionality by decoupling the global interactions among agents and\nrestricting information exchanges to one-hop neighbors. Each agent optimizes\nits action value and policy functions over a one-hop neighborhood,\nsignificantly reducing the learning complexity, yet maintaining expressiveness\nby training with varying numbers and states of neighbors. This structure allows\nus to formulate a distributed learning framework to further speed up the\ntraining procedure. Comparisons with state-of-the-art MARL methods show that\nDARL1N significantly reduces training time without sacrificing policy quality\nand is scalable as the number of agents increases.\n",
+      "similarity": 0.03957271658765025,
+      "distance": 24.269935607910156,
+      "rank": 24,
+      "hybrid_score": 0.0163265306122449
+    },
+    {
+      "id": "arxiv_81165",
+      "title": "Model-based Multi-agent Policy Optimization with Adaptive Opponent-wise\n  Rollouts",
+      "abstract": "  This paper investigates the model-based methods in multi-agent reinforcement\nlearning (MARL). We specify the dynamics sample complexity and the opponent\nsample complexity in MARL, and conduct a theoretic analysis of return\ndiscrepancy upper bound. To reduce the upper bound with the intention of low\nsample complexity during the whole learning process, we propose a novel\ndecentralized model-based MARL method, named Adaptive Opponent-wise Rollout\nPolicy Optimization (AORPO). In AORPO, each agent builds its multi-agent\nenvironment model, consisting of a dynamics model and multiple opponent models,\nand trains its policy with the adaptive opponent-wise rollout. We further prove\nthe theoretic convergence of AORPO under reasonable assumptions. Empirical\nexperiments on competitive and cooperative tasks demonstrate that AORPO can\nachieve improved sample efficiency with comparable asymptotic performance over\nthe compared MARL methods.\n",
+      "similarity": 0.040149968119751495,
+      "distance": 23.906620025634766,
+      "rank": 25,
+      "hybrid_score": 0.016264462809917356
+    },
+    {
+      "id": "arxiv_36277",
+      "title": "Voting-Based Multi-Agent Reinforcement Learning for Intelligent IoT",
+      "abstract": "  The recent success of single-agent reinforcement learning (RL) in Internet of\nthings (IoT) systems motivates the study of multi-agent reinforcement learning\n(MARL), which is more challenging but more useful in large-scale IoT. In this\npaper, we consider a voting-based MARL problem, in which the agents vote to\nmake group decisions and the goal is to maximize the globally averaged returns.\nTo this end, we formulate the MARL problem based on the linear programming form\nof the policy optimization problem and propose a distributed primal-dual\nalgorithm to obtain the optimal solution. We also propose a voting mechanism\nthrough which the distributed learning achieves the same sublinear convergence\nrate as centralized learning. In other words, the distributed decision making\ndoes not slow down the process of achieving global consensus on optimality.\nLastly, we verify the convergence of our proposed algorithm with numerical\nsimulations and conduct case studies in practical multi-agent IoT systems.\n",
+      "similarity": 0.03997533870020067,
+      "distance": 24.015422821044922,
+      "rank": 26,
+      "hybrid_score": 0.016254277441431954
+    },
+    {
+      "id": "arxiv_57070",
+      "title": "Learning to Incentivize Other Learning Agents",
+      "abstract": "  The challenge of developing powerful and general Reinforcement Learning (RL)\nagents has received increasing attention in recent years. Much of this effort\nhas focused on the single-agent setting, in which an agent maximizes a\npredefined extrinsic reward function. However, a long-term question inevitably\narises: how will such independent agents cooperate when they are continually\nlearning and acting in a shared multi-agent environment? Observing that humans\noften provide incentives to influence others' behavior, we propose to equip\neach RL agent in a multi-agent environment with the ability to give rewards\ndirectly to other agents, using a learned incentive function. Each agent learns\nits own incentive function by explicitly accounting for its impact on the\nlearning of recipients and, through them, the impact on its own extrinsic\nobjective. We demonstrate in experiments that such agents significantly\noutperform standard RL and opponent-shaping agents in challenging general-sum\nMarkov games, often by finding a near-optimal division of labor. Our work\npoints toward more opportunities and challenges along the path to ensure the\ncommon good in a multi-agent future.\n",
+      "similarity": 0.04845214808823576,
+      "distance": 19.638919830322266,
+      "rank": 27,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_82228",
+      "title": "KnowSR: Knowledge Sharing among Homogeneous Agents in Multi-agent\n  Reinforcement Learning",
+      "abstract": "  Recently, deep reinforcement learning (RL) algorithms have made great\nprogress in multi-agent domain. However, due to characteristics of RL, training\nfor complex tasks would be resource-intensive and time-consuming. To meet this\nchallenge, mutual learning strategy between homogeneous agents is essential,\nwhich is under-explored in previous studies, because most existing methods do\nnot consider to use the knowledge of agent models. In this paper, we present an\nadaptation method of the majority of multi-agent reinforcement learning (MARL)\nalgorithms called KnowSR which takes advantage of the differences in learning\nbetween agents. We employ the idea of knowledge distillation (KD) to share\nknowledge among agents to shorten the training phase. To empirically\ndemonstrate the robustness and effectiveness of KnowSR, we performed extensive\nexperiments on state-of-the-art MARL algorithms in collaborative and\ncompetitive scenarios. The results demonstrate that KnowSR outperforms recently\nreported methodologies, emphasizing the importance of the proposed knowledge\nsharing for MARL.\n",
+      "similarity": 0.045998899089458894,
+      "distance": 20.73965072631836,
+      "rank": 28,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_49130",
+      "title": "Resource Management in Wireless Networks via Multi-Agent Deep\n  Reinforcement Learning",
+      "abstract": "  We propose a mechanism for distributed resource management and interference\nmitigation in wireless networks using multi-agent deep reinforcement learning\n(RL). We equip each transmitter in the network with a deep RL agent that\nreceives delayed observations from its associated users, while also exchanging\nobservations with its neighboring agents, and decides on which user to serve\nand what transmit power to use at each scheduling interval. Our proposed\nframework enables agents to make decisions simultaneously and in a distributed\nmanner, unaware of the concurrent decisions of other agents. Moreover, our\ndesign of the agents' observation and action spaces is scalable, in the sense\nthat an agent trained on a scenario with a specific number of transmitters and\nusers can be applied to scenarios with different numbers of transmitters and/or\nusers. Simulation results demonstrate the superiority of our proposed approach\ncompared to decentralized baselines in terms of the tradeoff between average\nand $5^{th}$ percentile user rates, while achieving performance close to, and\neven in certain cases outperforming, that of a centralized\ninformation-theoretic baseline. We also show that our trained agents are robust\nand maintain their performance gains when experiencing mismatches between train\nand test deployments.\n",
+      "similarity": 0.04513233252555829,
+      "distance": 21.15706443786621,
+      "rank": 29,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_98710",
+      "title": "Learning Cooperative Multi-Agent Policies with Partial Reward Decoupling",
+      "abstract": "  One of the preeminent obstacles to scaling multi-agent reinforcement learning\nto large numbers of agents is assigning credit to individual agents' actions.\nIn this paper, we address this credit assignment problem with an approach that\nwe call \\textit{partial reward decoupling} (PRD), which attempts to decompose\nlarge cooperative multi-agent RL problems into decoupled subproblems involving\nsubsets of agents, thereby simplifying credit assignment. We empirically\ndemonstrate that decomposing the RL problem using PRD in an actor-critic\nalgorithm results in lower variance policy gradient estimates, which improves\ndata efficiency, learning stability, and asymptotic performance across a wide\narray of multi-agent RL tasks, compared to various other actor-critic\napproaches. Additionally, we relate our approach to counterfactual multi-agent\npolicy gradient (COMA), a state-of-the-art MARL algorithm, and empirically show\nthat our approach outperforms COMA by making better use of information in\nagents' reward streams, and by enabling recent advances in advantage estimation\nto be used.\n",
+      "bm25_score": 32.45221837823569,
+      "rank": 30,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_68299",
+      "title": "Cooperative Heterogeneous Deep Reinforcement Learning",
+      "abstract": "  Numerous deep reinforcement learning agents have been proposed, and each of\nthem has its strengths and flaws. In this work, we present a Cooperative\nHeterogeneous Deep Reinforcement Learning (CHDRL) framework that can learn a\npolicy by integrating the advantages of heterogeneous agents. Specifically, we\npropose a cooperative learning framework that classifies heterogeneous agents\ninto two classes: global agents and local agents. Global agents are off-policy\nagents that can utilize experiences from the other agents. Local agents are\neither on-policy agents or population-based evolutionary algorithms (EAs)\nagents that can explore the local area effectively. We employ global agents,\nwhich are sample-efficient, to guide the learning of local agents so that local\nagents can benefit from sample-efficient agents and simultaneously maintain\ntheir advantages, e.g., stability. Global agents also benefit from effective\nlocal searches. Experimental studies on a range of continuous control tasks\nfrom the Mujoco benchmark show that CHDRL achieves better performance compared\nwith state-of-the-art baselines.\n",
+      "similarity": 0.04508729445704256,
+      "distance": 21.179197311401367,
+      "rank": 31,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_28821",
+      "title": "Decentralized Multi-Agents by Imitation of a Centralized Controller",
+      "abstract": "  We consider a multi-agent reinforcement learning problem where each agent\nseeks to maximize a shared reward while interacting with other agents, and they\nmay or may not be able to communicate. Typically the agents do not have access\nto other agent policies and thus each agent is situated in a non-stationary and\npartially-observable environment. In order to obtain multi-agents that act in a\ndecentralized manner, we introduce a novel algorithm under the popular\nframework of centralized training, but decentralized execution. This training\nframework first obtains solutions to a multi-agent problem with a single\ncentralized joint-space learner, which is then used to guide imitation learning\nfor independent decentralized multi-agents. This framework has the flexibility\nto use any reinforcement learning algorithm to obtain the expert as well as any\nimitation learning algorithm to obtain the decentralized agents. This is in\ncontrast to other multi-agent learning algorithms that, for example, can\nrequire more specific structures. We present some theoretical bounds for our\nmethod, and we show that one can obtain decentralized solutions to a\nmulti-agent problem through imitation learning.\n",
+      "similarity": 0.04508539849765788,
+      "distance": 21.180130004882812,
+      "rank": 32,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_92508",
+      "title": "Multi-Agent MDP Homomorphic Networks",
+      "abstract": "  This paper introduces Multi-Agent MDP Homomorphic Networks, a class of\nnetworks that allows distributed execution using only local information, yet is\nable to share experience between global symmetries in the joint state-action\nspace of cooperative multi-agent systems. In cooperative multi-agent systems,\ncomplex symmetries arise between different configurations of the agents and\ntheir local observations. For example, consider a group of agents navigating:\nrotating the state globally results in a permutation of the optimal joint\npolicy. Existing work on symmetries in single agent reinforcement learning can\nonly be generalized to the fully centralized setting, because such approaches\nrely on the global symmetry in the full state-action spaces, and these can\nresult in correspondences across agents. To encode such symmetries while still\nallowing distributed execution we propose a factorization that decomposes\nglobal symmetries into local transformations. Our proposed factorization allows\nfor distributing the computation that enforces global symmetries over local\nagents and local interactions. We introduce a multi-agent equivariant policy\nnetwork based on this factorization. We show empirically on symmetric\nmulti-agent problems that globally symmetric distributable policies improve\ndata efficiency compared to non-equivariant baselines.\n",
+      "bm25_score": 30.452475923338493,
+      "rank": 33,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_52009",
+      "title": "Parallel Knowledge Transfer in Multi-Agent Reinforcement Learning",
+      "abstract": "  Multi-agent reinforcement learning is a standard framework for modeling\nmulti-agent interactions applied in real-world scenarios. Inspired by\nexperience sharing in human groups, learning knowledge parallel reusing between\nagents can potentially promote team learning performance, especially in\nmulti-task environments. When all agents interact with the environment and\nlearn simultaneously, how each independent agent selectively learns from other\nagents' behavior knowledge is a problem that we need to solve. This paper\nproposes a novel knowledge transfer framework in MARL, PAT (Parallel\nAttentional Transfer). We design two acting modes in PAT, student mode and\nself-learning mode. Each agent in our approach trains a decentralized student\nactor-critic to determine its acting mode at each time step. When agents are\nunfamiliar with the environment, the shared attention mechanism in student mode\neffectively selects learning knowledge from other agents to decide agents'\nactions. PAT outperforms state-of-the-art empirical evaluation results against\nthe prior advising approaches. Our approach not only significantly improves\nteam learning rate and global performance, but also is flexible and\ntransferable to be applied in various multi-agent systems.\n",
+      "similarity": 0.044895062774461925,
+      "distance": 21.2741641998291,
+      "rank": 34,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_103879",
+      "title": "Recursive Reasoning Graph for Multi-Agent Reinforcement Learning",
+      "abstract": "  Multi-agent reinforcement learning (MARL) provides an efficient way for\nsimultaneously learning policies for multiple agents interacting with each\nother. However, in scenarios requiring complex interactions, existing\nalgorithms can suffer from an inability to accurately anticipate the influence\nof self-actions on other agents. Incorporating an ability to reason about other\nagents' potential responses can allow an agent to formulate more effective\nstrategies. This paper adopts a recursive reasoning model in a\ncentralized-training-decentralized-execution framework to help learning agents\nbetter cooperate with or compete against others. The proposed algorithm,\nreferred to as the Recursive Reasoning Graph (R2G), shows state-of-the-art\nperformance on multiple multi-agent particle and robotics games.\n",
+      "similarity": 0.04421171648265357,
+      "distance": 21.618438720703125,
+      "rank": 35,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_49895",
+      "title": "Scalable Multi-Agent Inverse Reinforcement Learning via\n  Actor-Attention-Critic",
+      "abstract": "  Multi-agent adversarial inverse reinforcement learning (MA-AIRL) is a recent\napproach that applies single-agent AIRL to multi-agent problems where we seek\nto recover both policies for our agents and reward functions that promote\nexpert-like behavior. While MA-AIRL has promising results on cooperative and\ncompetitive tasks, it is sample-inefficient and has only been validated\nempirically for small numbers of agents -- its ability to scale to many agents\nremains an open question. We propose a multi-agent inverse RL algorithm that is\nmore sample-efficient and scalable than previous works. Specifically, we employ\nmulti-agent actor-attention-critic (MAAC) -- an off-policy multi-agent RL\n(MARL) method -- for the RL inner loop of the inverse RL procedure. In doing\nso, we are able to increase sample efficiency compared to state-of-the-art\nbaselines, across both small- and large-scale tasks. Moreover, the RL agents\ntrained on the rewards recovered by our method better match the experts than\nthose trained on the rewards derived from the baselines. Finally, our method\nrequires far fewer agent-environment interactions, particularly as the number\nof agents increases.\n",
+      "bm25_score": 29.371306783117014,
+      "rank": 36,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_21828",
+      "title": "Deep Reinforcement Learning for Swarm Systems",
+      "abstract": "  Recently, deep reinforcement learning (RL) methods have been applied\nsuccessfully to multi-agent scenarios. Typically, these methods rely on a\nconcatenation of agent states to represent the information content required for\ndecentralized decision making. However, concatenation scales poorly to swarm\nsystems with a large number of homogeneous agents as it does not exploit the\nfundamental properties inherent to these systems: (i) the agents in the swarm\nare interchangeable and (ii) the exact number of agents in the swarm is\nirrelevant. Therefore, we propose a new state representation for deep\nmulti-agent RL based on mean embeddings of distributions. We treat the agents\nas samples of a distribution and use the empirical mean embedding as input for\na decentralized policy. We define different feature spaces of the mean\nembedding using histograms, radial basis functions and a neural network learned\nend-to-end. We evaluate the representation on two well known problems from the\nswarm literature (rendezvous and pursuit evasion), in a globally and locally\nobservable setup. For the local setup we furthermore introduce simple\ncommunication protocols. Of all approaches, the mean embedding representation\nusing neural network features enables the richest information exchange between\nneighboring agents facilitating the development of more complex collective\nstrategies.\n",
+      "similarity": 0.04402655627109794,
+      "distance": 21.713563919067383,
+      "rank": 37,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_45060",
+      "title": "Optimization for Reinforcement Learning: From Single Agent to\n  Cooperative Agents",
+      "abstract": "  This article reviews recent advances in multi-agent reinforcement learning\nalgorithms for large-scale control systems and communication networks, which\nlearn to communicate and cooperate. We provide an overview of this emerging\nfield, with an emphasis on the decentralized setting under different\ncoordination protocols. We highlight the evolution of reinforcement learning\nalgorithms from single-agent to multi-agent systems, from a distributed\noptimization perspective, and conclude with future directions and challenges,\nin the hope to catalyze the growing synergy among distributed optimization,\nsignal processing, and reinforcement learning communities.\n",
+      "bm25_score": 29.153499057549325,
+      "rank": 38,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_95435",
+      "title": "DeCOM: Decomposed Policy for Constrained Cooperative Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  In recent years, multi-agent reinforcement learning (MARL) has presented\nimpressive performance in various applications. However, physical limitations,\nbudget restrictions, and many other factors usually impose \\textit{constraints}\non a multi-agent system (MAS), which cannot be handled by traditional MARL\nframeworks. Specifically, this paper focuses on constrained MASes where agents\nwork \\textit{cooperatively} to maximize the expected team-average return under\nvarious constraints on expected team-average costs, and develops a\n\\textit{constrained cooperative MARL} framework, named DeCOM, for such MASes.\nIn particular, DeCOM decomposes the policy of each agent into two modules,\nwhich empowers information sharing among agents to achieve better cooperation.\nIn addition, with such modularization, the training algorithm of DeCOM\nseparates the original constrained optimization into an unconstrained\noptimization on reward and a constraints satisfaction problem on costs. DeCOM\nthen iteratively solves these problems in a computationally efficient manner,\nwhich makes DeCOM highly scalable. We also provide theoretical guarantees on\nthe convergence of DeCOM's policy update algorithm. Finally, we validate the\neffectiveness of DeCOM with various types of costs in both toy and large-scale\n(with 500 agents) environments.\n",
+      "bm25_score": 28.866514812495556,
+      "rank": 39,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_34163",
+      "title": "Attentional Policies for Cross-Context Multi-Agent Reinforcement\n  Learning",
+      "abstract": "  Many potential applications of reinforcement learning in the real world\ninvolve interacting with other agents whose numbers vary over time. We propose\nnew neural policy architectures for these multi-agent problems. In contrast to\nother methods of training an individual, discrete policy for each agent and\nthen enforcing cooperation through some additional inter-policy mechanism, we\nfollow the spirit of recent work on the power of relational inductive biases in\ndeep networks by learning multi-agent relationships at the policy level via an\nattentional architecture. In our method, all agents share the same policy, but\nindependently apply it in their own context to aggregate the other agents'\nstate information when selecting their next action. The structure of our\narchitectures allow them to be applied on environments with varying numbers of\nagents. We demonstrate our architecture on a benchmark multi-agent autonomous\nvehicle coordination problem, obtaining superior results to a full-knowledge,\nfully-centralized reference solution, and significantly outperforming it when\nscaling to large numbers of agents.\n",
+      "similarity": 0.043958841240893505,
+      "distance": 21.748552322387695,
+      "rank": 40,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_91143",
+      "title": "Dimension-Free Rates for Natural Policy Gradient in Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  Cooperative multi-agent reinforcement learning is a decentralized paradigm in\nsequential decision making where agents distributed over a network iteratively\ncollaborate with neighbors to maximize global (network-wide) notions of\nrewards. Exact computations typically involve a complexity that scales\nexponentially with the number of agents. To address this curse of\ndimensionality, we design a scalable algorithm based on the Natural Policy\nGradient framework that uses local information and only requires agents to\ncommunicate with neighbors within a certain range. Under standard assumptions\non the spatial decay of correlations for the transition dynamics of the\nunderlying Markov process and the localized learning policy, we show that our\nalgorithm converges to the globally optimal policy with a dimension-free\nstatistical and computational complexity, incurring a localization error that\ndoes not depend on the number of agents and converges to zero exponentially\nfast as a function of the range of communication.\n",
+      "bm25_score": 28.182751918365103,
+      "rank": 41,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_91717",
+      "title": "Divergence-Regularized Multi-Agent Actor-Critic",
+      "abstract": "  Entropy regularization is a popular method in reinforcement learning (RL).\nAlthough it has many advantages, it alters the RL objective and makes the\nconverged policy deviate from the optimal policy of the original Markov\nDecision Process. Though divergence regularization has been proposed to settle\nthis problem, it cannot be trivially applied to cooperative multi-agent\nreinforcement learning (MARL). In this paper, we investigate divergence\nregularization in cooperative MARL and propose a novel off-policy cooperative\nMARL framework, divergence-regularized multi-agent actor-critic (DMAC).\nMathematically, we derive the update rule of DMAC which is naturally\noff-policy, guarantees a monotonic policy improvement and is not biased by the\nregularization. DMAC is a flexible framework and can be combined with many\nexisting MARL algorithms. We evaluate DMAC in a didactic stochastic game and\nStarCraft Multi-Agent Challenge and empirically show that DMAC substantially\nimproves the performance of existing MARL algorithms.\n",
+      "bm25_score": 27.980421736494804,
+      "rank": 42,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_96239",
+      "title": "Plan Better Amid Conservatism: Offline Multi-Agent Reinforcement\n  Learning with Actor Rectification",
+      "abstract": "  Conservatism has led to significant progress in offline reinforcement\nlearning (RL) where an agent learns from pre-collected datasets. However, as\nmany real-world scenarios involve interaction among multiple agents, it is\nimportant to resolve offline RL in the multi-agent setting. Given the recent\nsuccess of transferring online RL algorithms to the multi-agent setting, one\nmay expect that offline RL algorithms will also transfer to multi-agent\nsettings directly. Surprisingly, we empirically observe that conservative\noffline RL algorithms do not work well in the multi-agent setting -- the\nperformance degrades significantly with an increasing number of agents. Towards\nmitigating the degradation, we identify a key issue that non-concavity of the\nvalue function makes the policy gradient improvements prone to local optima.\nMultiple agents exacerbate the problem severely, since the suboptimal policy by\nany agent can lead to uncoordinated global failure. Following this intuition,\nwe propose a simple yet effective method, Offline Multi-Agent RL with Actor\nRectification (OMAR), which combines the first-order policy gradients and\nzeroth-order optimization methods to better optimize the conservative value\nfunctions over the actor parameters. Despite the simplicity, OMAR achieves\nstate-of-the-art results in a variety of multi-agent control tasks.\n",
+      "bm25_score": 27.452171686123044,
+      "rank": 43,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_24851",
+      "title": "Multi-Agent Common Knowledge Reinforcement Learning",
+      "abstract": "  Cooperative multi-agent reinforcement learning often requires decentralised\npolicies, which severely limit the agents' ability to coordinate their\nbehaviour. In this paper, we show that common knowledge between agents allows\nfor complex decentralised coordination. Common knowledge arises naturally in a\nlarge number of decentralised cooperative multi-agent tasks, for example, when\nagents can reconstruct parts of each others' observations. Since agents an\nindependently agree on their common knowledge, they can execute complex\ncoordinated policies that condition on this knowledge in a fully decentralised\nfashion. We propose multi-agent common knowledge reinforcement learning\n(MACKRL), a novel stochastic actor-critic algorithm that learns a hierarchical\npolicy tree. Higher levels in the hierarchy coordinate groups of agents by\nconditioning on their common knowledge, or delegate to lower levels with\nsmaller subgroups but potentially richer common knowledge. The entire policy\ntree can be executed in a fully decentralised fashion. As the lowest policy\ntree level consists of independent policies for each agent, MACKRL reduces to\nindependently learnt decentralised policies as a special case. We demonstrate\nthat our method can exploit common knowledge for superior performance on\ncomplex decentralised coordination tasks, including a stochastic matrix game\nand challenging problems in StarCraft II unit micromanagement.\n",
+      "bm25_score": 27.43633438196376,
+      "rank": 44,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_66778",
+      "title": "Multi-Agent Collaboration via Reward Attribution Decomposition",
+      "abstract": "  Recent advances in multi-agent reinforcement learning (MARL) have achieved\nsuper-human performance in games like Quake 3 and Dota 2. Unfortunately, these\ntechniques require orders-of-magnitude more training rounds than humans and\ndon't generalize to new agent configurations even on the same game. In this\nwork, we propose Collaborative Q-learning (CollaQ) that achieves\nstate-of-the-art performance in the StarCraft multi-agent challenge and\nsupports ad hoc team play. We first formulate multi-agent collaboration as a\njoint optimization on reward assignment and show that each agent has an\napproximately optimal policy that decomposes into two parts: one part that only\nrelies on the agent's own state, and the other part that is related to states\nof nearby agents. Following this novel finding, CollaQ decomposes the\nQ-function of each agent into a self term and an interactive term, with a\nMulti-Agent Reward Attribution (MARA) loss that regularizes the training.\nCollaQ is evaluated on various StarCraft maps and shows that it outperforms\nexisting state-of-the-art techniques (i.e., QMIX, QTRAN, and VDN) by improving\nthe win rate by 40% with the same number of samples. In the more challenging ad\nhoc team play setting (i.e., reweight/add/remove units without re-training or\nfinetuning), CollaQ outperforms previous SoTA by over 30%.\n",
+      "similarity": 0.04374296867621386,
+      "distance": 21.860816955566406,
+      "rank": 45,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_40614",
+      "title": "Interaction-Aware Multi-Agent Reinforcement Learning for Mobile Agents\n  with Individual Goals",
+      "abstract": "  In a multi-agent setting, the optimal policy of a single agent is largely\ndependent on the behavior of other agents. We investigate the problem of\nmulti-agent reinforcement learning, focusing on decentralized learning in\nnon-stationary domains for mobile robot navigation. We identify a cause for the\ndifficulty in training non-stationary policies: mutual adaptation to\nsub-optimal behaviors, and we use this to motivate a curriculum-based strategy\nfor learning interactive policies. The curriculum has two stages. First, the\nagent leverages policy gradient algorithms to learn a policy that is capable of\nachieving multiple goals. Second, the agent learns a modifier policy to learn\nhow to interact with other agents in a multi-agent setting. We evaluated our\napproach on both an autonomous driving lane-change domain and a robot\nnavigation domain.\n",
+      "similarity": 0.04373363131496434,
+      "distance": 21.865697860717773,
+      "rank": 46,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_75129",
+      "title": "Modeling the Interaction between Agents in Cooperative Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  Value-based methods of multi-agent reinforcement learning (MARL), especially\nthe value decomposition methods, have been demonstrated on a range of\nchallenging cooperative tasks. However, current methods pay little attention to\nthe interaction between agents, which is essential to teamwork in games or real\nlife. This limits the efficiency of value-based MARL algorithms in the two\naspects: collaborative exploration and value function estimation. In this\npaper, we propose a novel cooperative MARL algorithm named as interactive\nactor-critic~(IAC), which models the interaction of agents from the\nperspectives of policy and value function. On the policy side, a multi-agent\njoint stochastic policy is introduced by adopting a collaborative exploration\nmodule, which is trained by maximizing the entropy-regularized expected return.\nOn the value side, we use the shared attention mechanism to estimate the value\nfunction of each agent, which takes the impact of the teammates into\nconsideration. At the implementation level, we extend the value decomposition\nmethods to continuous control tasks and evaluate IAC on benchmark tasks\nincluding classic control and multi-agent particle environments. Experimental\nresults indicate that our method outperforms the state-of-the-art approaches\nand achieves better performance in terms of cooperation.\n",
+      "bm25_score": 27.23355862135822,
+      "rank": 47,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_45511",
+      "title": "Hierarchical Cooperative Multi-Agent Reinforcement Learning with Skill\n  Discovery",
+      "abstract": "  Human players in professional team sports achieve high level coordination by\ndynamically choosing complementary skills and executing primitive actions to\nperform these skills. As a step toward creating intelligent agents with this\ncapability for fully cooperative multi-agent settings, we propose a two-level\nhierarchical multi-agent reinforcement learning (MARL) algorithm with\nunsupervised skill discovery. Agents learn useful and distinct skills at the\nlow level via independent Q-learning, while they learn to select complementary\nlatent skill variables at the high level via centralized multi-agent training\nwith an extrinsic team reward. The set of low-level skills emerges from an\nintrinsic reward that solely promotes the decodability of latent skill\nvariables from the trajectory of a low-level skill, without the need for\nhand-crafted rewards for each skill. For scalable decentralized execution, each\nagent independently chooses latent skill variables and primitive actions based\non local observations. Our overall method enables the use of general\ncooperative MARL algorithms for training high level policies and single-agent\nRL for training low level skills. Experiments on a stochastic high dimensional\nteam game show the emergence of useful skills and cooperative team play. The\ninterpretability of the learned skills show the promise of the proposed method\nfor achieving human-AI cooperation in team sports games.\n",
+      "bm25_score": 26.246122782503612,
+      "rank": 48,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_114846",
+      "title": "DM$^2$: Distributed Multi-Agent Reinforcement Learning for Distribution Matching",
+      "abstract": "Current approaches to multi-agent cooperation rely heavily on centralized\nmechanisms or explicit communication protocols to ensure convergence. This\npaper studies the problem of distributed multi-agent learning without resorting\nto explicit coordination schemes. The proposed algorithm (DM$^2$) leverages\ndistribution matching to facilitate independent agents' coordination. Each\nindividual agent matches a target distribution of concurrently sampled\ntrajectories from a joint expert policy. The theoretical analysis shows that\nunder some conditions, if each agent optimizes their individual distribution\nmatching objective, the agents increase a lower bound on the objective of\nmatching the joint expert policy, allowing convergence to the joint expert\npolicy. Further, if the distribution matching objective is aligned with a joint\ntask, a combination of environment reward and distribution matching reward\nleads to the same equilibrium. Experimental validation on the StarCraft domain\nshows that combining the reward for distribution matching with the environment\nreward allows agents to outperform a fully distributed baseline. Additional\nexperiments probe the conditions under which expert demonstrations need to be\nsampled in order to outperform the fully distributed baseline.",
+      "similarity": 0.04310869568256079,
+      "distance": 22.197175979614258,
+      "rank": 49,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_53599",
+      "title": "F2A2: Flexible Fully-decentralized Approximate Actor-critic for\n  Cooperative Multi-agent Reinforcement Learning",
+      "abstract": "  Traditional centralized multi-agent reinforcement learning (MARL) algorithms\nare sometimes unpractical in complicated applications, due to non-interactivity\nbetween agents, curse of dimensionality and computation complexity. Hence,\nseveral decentralized MARL algorithms are motivated. However, existing\ndecentralized methods only handle the fully cooperative setting where massive\ninformation needs to be transmitted in training. The block coordinate gradient\ndescent scheme they used for successive independent actor and critic steps can\nsimplify the calculation, but it causes serious bias. In this paper, we propose\na flexible fully decentralized actor-critic MARL framework, which can combine\nmost of actor-critic methods, and handle large-scale general cooperative\nmulti-agent setting. A primal-dual hybrid gradient descent type algorithm\nframework is designed to learn individual agents separately for\ndecentralization. From the perspective of each agent, policy improvement and\nvalue evaluation are jointly optimized, which can stabilize multi-agent policy\nlearning. Furthermore, our framework can achieve scalability and stability for\nlarge-scale environment and reduce information transmission, by the parameter\nsharing mechanism and a novel modeling-other-agents methods based on\ntheory-of-mind and online supervised learning. Sufficient experiments in\ncooperative Multi-agent Particle Environment and StarCraft II show that our\ndecentralized MARL instantiation algorithms perform competitively against\nconventional centralized and decentralized methods.\n",
+      "bm25_score": 26.017300227398053,
+      "rank": 50,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_110614",
+      "title": "DM$^2$: Distributed Multi-Agent Reinforcement Learning for Distribution\n  Matching",
+      "abstract": "  Current approaches to multi-agent cooperation rely heavily on centralized\nmechanisms or explicit communication protocols to ensure convergence. This\npaper studies the problem of distributed multi-agent learning without resorting\nto explicit coordination schemes. The proposed algorithm (DM$^2$) leverages\ndistribution matching to facilitate independent agents' coordination. Each\nindividual agent matches a target distribution of concurrently sampled\ntrajectories from a joint expert policy. The theoretical analysis shows that\nunder some conditions, if each agent optimizes their individual distribution\nmatching objective, the agents increase a lower bound on the objective of\nmatching the joint expert policy, allowing convergence to the joint expert\npolicy. Further, if the distribution matching objective is aligned with a joint\ntask, a combination of environment reward and distribution matching reward\nleads to the same equilibrium. Experimental validation on the StarCraft domain\nshows that combining the reward for distribution matching with the environment\nreward allows agents to outperform a fully distributed baseline. Additional\nexperiments probe the conditions under which expert demonstrations need to be\nsampled in order to outperform the fully distributed baseline.\n",
+      "similarity": 0.04310869568256079,
+      "distance": 22.197175979614258,
+      "rank": 51,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_95600",
+      "title": "Resilient Consensus-based Multi-agent Reinforcement Learning with\n  Function Approximation",
+      "abstract": "  Adversarial attacks during training can strongly influence the performance of\nmulti-agent reinforcement learning algorithms. It is, thus, highly desirable to\naugment existing algorithms such that the impact of adversarial attacks on\ncooperative networks is eliminated, or at least bounded. In this work, we\nconsider a fully decentralized network, where each agent receives a local\nreward and observes the global state and action. We propose a resilient\nconsensus-based actor-critic algorithm, whereby each agent estimates the\nteam-average reward and value function, and communicates the associated\nparameter vectors to its immediate neighbors. We show that in the presence of\nByzantine agents, whose estimation and communication strategies are completely\narbitrary, the estimates of the cooperative agents converge to a bounded\nconsensus value with probability one, provided that there are at most $H$\nByzantine agents in the neighborhood of each cooperative agent and the network\nis $(2H+1)$-robust. Furthermore, we prove that the policy of the cooperative\nagents converges with probability one to a bounded neighborhood around a local\nmaximizer of their team-average objective function under the assumption that\nthe policies of the adversarial agents asymptotically become stationary.\n",
+      "bm25_score": 25.942368667670348,
+      "rank": 52,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_26475",
+      "title": "Multi-agent Deep Reinforcement Learning with Extremely Noisy\n  Observations",
+      "abstract": "  Multi-agent reinforcement learning systems aim to provide interacting agents\nwith the ability to collaboratively learn and adapt to the behaviour of other\nagents. In many real-world applications, the agents can only acquire a partial\nview of the world. Here we consider a setting whereby most agents' observations\nare also extremely noisy, hence only weakly correlated to the true state of the\nenvironment. Under these circumstances, learning an optimal policy becomes\nparticularly challenging, even in the unrealistic case that an agent's policy\ncan be made conditional upon all other agents' observations. To overcome these\ndifficulties, we propose a multi-agent deep deterministic policy gradient\nalgorithm enhanced by a communication medium (MADDPG-M), which implements a\ntwo-level, concurrent learning mechanism. An agent's policy depends on its own\nprivate observations as well as those explicitly shared by others through a\ncommunication medium. At any given point in time, an agent must decide whether\nits private observations are sufficiently informative to be shared with others.\nHowever, our environments provide no explicit feedback informing an agent\nwhether a communication action is beneficial, rather the communication policies\nmust also be learned through experience concurrently to the main policies. Our\nexperimental results demonstrate that the algorithm performs well in six highly\nnon-stationary environments of progressively higher complexity, and offers\nsubstantial performance gains compared to the baselines.\n",
+      "similarity": 0.04289620745646913,
+      "distance": 22.312084197998047,
+      "rank": 53,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_28272",
+      "title": "Value Propagation for Decentralized Networked Deep Multi-agent\n  Reinforcement Learning",
+      "abstract": "  We consider the networked multi-agent reinforcement learning (MARL) problem\nin a fully decentralized setting, where agents learn to coordinate to achieve\nthe joint success. This problem is widely encountered in many areas including\ntraffic control, distributed control, and smart grids. We assume that the\nreward function for each agent can be different and observed only locally by\nthe agent itself. Furthermore, each agent is located at a node of a\ncommunication network and can exchanges information only with its neighbors.\nUsing softmax temporal consistency and a decentralized optimization method, we\nobtain a principled and data-efficient iterative algorithm. In the first step\nof each iteration, an agent computes its local policy and value gradients and\nthen updates only policy parameters. In the second step, the agent propagates\nto its neighbors the messages based on its value function and then updates its\nown value function. Hence we name the algorithm value propagation. We prove a\nnon-asymptotic convergence rate 1/T with the nonlinear function approximation.\nTo the best of our knowledge, it is the first MARL algorithm with convergence\nguarantee in the control, off-policy and non-linear function approximation\nsetting. We empirically demonstrate the effectiveness of our approach in\nexperiments.\n",
+      "similarity": 0.04281308406941186,
+      "distance": 22.357345581054688,
+      "rank": 54,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_20476",
+      "title": "Multi-Agent Reinforcement Learning via Double Averaging Primal-Dual\n  Optimization",
+      "abstract": "  Despite the success of single-agent reinforcement learning, multi-agent\nreinforcement learning (MARL) remains challenging due to complex interactions\nbetween agents. Motivated by decentralized applications such as sensor\nnetworks, swarm robotics, and power grids, we study policy evaluation in MARL,\nwhere agents with jointly observed state-action pairs and private local rewards\ncollaborate to learn the value of a given policy. In this paper, we propose a\ndouble averaging scheme, where each agent iteratively performs averaging over\nboth space and time to incorporate neighboring gradient information and local\nreward information, respectively. We prove that the proposed algorithm\nconverges to the optimal solution at a global geometric rate. In particular,\nsuch an algorithm is built upon a primal-dual reformulation of the mean squared\nprojected Bellman error minimization problem, which gives rise to a\ndecentralized convex-concave saddle-point problem. To the best of our\nknowledge, the proposed double averaging primal-dual optimization algorithm is\nthe first to achieve fast finite-time convergence on decentralized\nconvex-concave saddle-point problems.\n",
+      "similarity": 0.04279337517597678,
+      "distance": 22.36810302734375,
+      "rank": 55,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_96476",
+      "title": "Distributed Policy Gradient with Variance Reduction in Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  This paper studies a distributed policy gradient in collaborative multi-agent\nreinforcement learning (MARL), where agents over a communication network aim to\nfind the optimal policy to maximize the average of all agents' local returns.\nDue to the non-concave performance function of policy gradient, the existing\ndistributed stochastic optimization methods for convex problems cannot be\ndirectly used for policy gradient in MARL. This paper proposes a distributed\npolicy gradient with variance reduction and gradient tracking to address the\nhigh variances of policy gradient, and utilizes importance weight to solve the\nnon-stationary problem in the sampling process. We then provide an upper bound\non the mean-squared stationary gap, which depends on the number of iterations,\nthe mini-batch size, the epoch size, the problem parameters, and the network\ntopology. We further establish the sample and communication complexity to\nobtain an $\\epsilon$-approximate stationary point. Numerical experiments on the\ncontrol problem in MARL are performed to validate the effectiveness of the\nproposed algorithm.\n",
+      "bm25_score": 25.638316286521977,
+      "rank": 56,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_94620",
+      "title": "Decentralized Multi-Agent Reinforcement Learning: An Off-Policy Method",
+      "abstract": "  We discuss the problem of decentralized multi-agent reinforcement learning\n(MARL) in this work. In our setting, the global state, action, and reward are\nassumed to be fully observable, while the local policy is protected as privacy\nby each agent, and thus cannot be shared with others. There is a communication\ngraph, among which the agents can exchange information with their neighbors.\nThe agents make individual decisions and cooperate to reach a higher\naccumulated reward.\n  Towards this end, we first propose a decentralized actor-critic (AC) setting.\nThen, the policy evaluation and policy improvement algorithms are designed for\ndiscrete and continuous state-action-space Markov Decision Process (MDP)\nrespectively. Furthermore, convergence analysis is given under the\ndiscrete-space case, which guarantees that the policy will be reinforced by\nalternating between the processes of policy evaluation and policy improvement.\nIn order to validate the effectiveness of algorithms, we design experiments and\ncompare them with previous algorithms, e.g., Q-learning \\cite{watkins1992q} and\nMADDPG \\cite{lowe2017multi}. The results show that our algorithms perform\nbetter from the aspects of both learning speed and final performance. Moreover,\nthe algorithms can be executed in an off-policy manner, which greatly improves\nthe data efficiency compared with on-policy algorithms.\n",
+      "similarity": 0.04247513450497067,
+      "distance": 22.54318618774414,
+      "rank": 57,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_33874",
+      "title": "Coordinated Exploration via Intrinsic Rewards for Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  Solving tasks with sparse rewards is one of the most important challenges in\nreinforcement learning. In the single-agent setting, this challenge is\naddressed by introducing intrinsic rewards that motivate agents to explore\nunseen regions of their state spaces; however, applying these techniques\nnaively to the multi-agent setting results in agents exploring independently,\nwithout any coordination among themselves. Exploration in cooperative\nmulti-agent settings can be accelerated and improved if agents coordinate their\nexploration. In this paper we introduce a framework for designing intrinsic\nrewards which consider what other agents have explored such that the agents can\ncoordinate. Then, we develop an approach for learning how to dynamically select\nbetween several exploration modalities to maximize extrinsic rewards.\nConcretely, we formulate the approach as a hierarchical policy where a\nhigh-level controller selects among sets of policies trained on diverse\nintrinsic rewards and the low-level controllers learn the action policies of\nall agents under these specific rewards. We demonstrate the effectiveness of\nthe proposed approach in cooperative domains with sparse rewards where\nstate-of-the-art methods fail and challenging multi-stage tasks that\nnecessitate changing modes of coordination.\n",
+      "bm25_score": 25.631199252910957,
+      "rank": 58,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_97226",
+      "title": "Distributed Adaptive Learning Under Communication Constraints",
+      "abstract": "  This work examines adaptive distributed learning strategies designed to\noperate under communication constraints. We consider a network of agents that\nmust solve an online optimization problem from continual observation of\nstreaming data. The agents implement a distributed cooperative strategy where\neach agent is allowed to perform local exchange of information with its\nneighbors. In order to cope with communication constraints, the exchanged\ninformation must be unavoidably compressed. We propose a diffusion strategy\nnicknamed as ACTC (Adapt-Compress-Then-Combine), which relies on the following\nsteps: i) an adaptation step where each agent performs an individual\nstochastic-gradient update with constant step-size; ii) a compression step that\nleverages a recently introduced class of stochastic compression operators; and\niii) a combination step where each agent combines the compressed updates\nreceived from its neighbors. The distinguishing elements of this work are as\nfollows. First, we focus on adaptive strategies, where constant (as opposed to\ndiminishing) step-sizes are critical to respond in real time to nonstationary\nvariations. Second, we consider the general class of directed graphs and\nleft-stochastic combination policies, which allow us to enhance the interplay\nbetween topology and learning. Third, in contrast with related works that\nassume strong convexity for all individual agents' cost functions, we require\nstrong convexity only at a network level, a condition satisfied even if a\nsingle agent has a strongly-convex cost and the remaining agents have\nnon-convex costs. Fourth, we focus on a diffusion (as opposed to consensus)\nstrategy. Under the demanding setting of compressed information, we establish\nthat the ACTC iterates fluctuate around the desired optimizer, achieving\nremarkable savings in terms of bits exchanged between neighboring agents.\n",
+      "similarity": 0.04236317423872207,
+      "distance": 22.60540771484375,
+      "rank": 59,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_25756",
+      "title": "Modelling the Dynamic Joint Policy of Teammates with Attention\n  Multi-agent DDPG",
+      "abstract": "  Modelling and exploiting teammates' policies in cooperative multi-agent\nsystems have long been an interest and also a big challenge for the\nreinforcement learning (RL) community. The interest lies in the fact that if\nthe agent knows the teammates' policies, it can adjust its own policy\naccordingly to arrive at proper cooperations; while the challenge is that the\nagents' policies are changing continuously due to they are learning\nconcurrently, which imposes difficulty to model the dynamic policies of\nteammates accurately. In this paper, we present \\emph{ATTention Multi-Agent\nDeep Deterministic Policy Gradient} (ATT-MADDPG) to address this challenge.\nATT-MADDPG extends DDPG, a single-agent actor-critic RL method, with two\nspecial designs. First, in order to model the teammates' policies, the agent\nshould get access to the observations and actions of teammates. ATT-MADDPG\nadopts a centralized critic to collect such information. Second, to model the\nteammates' policies using the collected information in an effective way,\nATT-MADDPG enhances the centralized critic with an attention mechanism. This\nattention mechanism introduces a special structure to explicitly model the\ndynamic joint policy of teammates, making sure that the collected information\ncan be processed efficiently. We evaluate ATT-MADDPG on both benchmark tasks\nand the real-world packet routing tasks. Experimental results show that it not\nonly outperforms the state-of-the-art RL-based methods and rule-based methods\nby a large margin, but also achieves better performance in terms of scalability\nand robustness.\n",
+      "similarity": 0.042263699761736266,
+      "distance": 22.660966873168945,
+      "rank": 60,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_59732",
+      "title": "Learning Implicit Credit Assignment for Cooperative Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  We present a multi-agent actor-critic method that aims to implicitly address\nthe credit assignment problem under fully cooperative settings. Our key\nmotivation is that credit assignment among agents may not require an explicit\nformulation as long as (1) the policy gradients derived from a centralized\ncritic carry sufficient information for the decentralized agents to maximize\ntheir joint action value through optimal cooperation and (2) a sustained level\nof exploration is enforced throughout training. Under the centralized training\nwith decentralized execution (CTDE) paradigm, we achieve the former by\nformulating the centralized critic as a hypernetwork such that a latent state\nrepresentation is integrated into the policy gradients through its\nmultiplicative association with the stochastic policies; to achieve the latter,\nwe derive a simple technique called adaptive entropy regularization where\nmagnitudes of the entropy gradients are dynamically rescaled based on the\ncurrent policy stochasticity to encourage consistent levels of exploration. Our\nalgorithm, referred to as LICA, is evaluated on several benchmarks including\nthe multi-agent particle environments and a set of challenging StarCraft II\nmicromanagement tasks, and we show that LICA significantly outperforms previous\nmethods.\n",
+      "bm25_score": 25.489761022122458,
+      "rank": 61,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_40940",
+      "title": "Reducing Overestimation Bias in Multi-Agent Domains Using Double\n  Centralized Critics",
+      "abstract": "  Many real world tasks require multiple agents to work together. Multi-agent\nreinforcement learning (RL) methods have been proposed in recent years to solve\nthese tasks, but current methods often fail to efficiently learn policies. We\nthus investigate the presence of a common weakness in single-agent RL, namely\nvalue function overestimation bias, in the multi-agent setting. Based on our\nfindings, we propose an approach that reduces this bias by using double\ncentralized critics. We evaluate it on six mixed cooperative-competitive tasks,\nshowing a significant advantage over current methods. Finally, we investigate\nthe application of multi-agent methods to high-dimensional robotic tasks and\nshow that our approach can be used to learn decentralized policies in this\ndomain.\n",
+      "similarity": 0.041983508743748274,
+      "distance": 22.818876266479492,
+      "rank": 62,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_70610",
+      "title": "Distributed Thompson Sampling",
+      "abstract": "  We study a cooperative multi-agent multi-armed bandits with M agents and K\narms. The goal of the agents is to minimized the cumulative regret. We adapt a\ntraditional Thompson Sampling algoirthm under the distributed setting. However,\nwith agent's ability to communicate, we note that communication may further\nreduce the upper bound of the regret for a distributed Thompson Sampling\napproach. To further improve the performance of distributed Thompson Sampling,\nwe propose a distributed Elimination based Thompson Sampling algorithm that\nallow the agents to learn collaboratively. We analyse the algorithm under\nBernoulli reward and derived a problem dependent upper bound on the cumulative\nregret.\n",
+      "bm25_score": 25.44196443609738,
+      "rank": 63,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_82959",
+      "title": "A Privacy-Preserving and Trustable Multi-agent Learning Framework",
+      "abstract": "  Distributed multi-agent learning enables agents to cooperatively train a\nmodel without requiring to share their datasets. While this setting ensures\nsome level of privacy, it has been shown that, even when data is not directly\nshared, the training process is vulnerable to privacy attacks including data\nreconstruction and model inversion attacks. Additionally, malicious agents that\ntrain on inverted labels or random data, may arbitrarily weaken the accuracy of\nthe global model. This paper addresses these challenges and presents\nPrivacy-preserving and trustable Distributed Learning (PT-DL), a fully\ndecentralized framework that relies on Differential Privacy to guarantee strong\nprivacy protections of the agents' data, and Ethereum smart contracts to ensure\ntrustability. The paper shows that PT-DL is resilient up to a 50% collusion\nattack, with high probability, in a malicious trust model and the experimental\nevaluation illustrates the benefits of the proposed model as a\nprivacy-preserving and trustable distributed multi-agent learning system on\nseveral classification tasks.\n",
+      "similarity": 0.04191681013688874,
+      "distance": 22.85677719116211,
+      "rank": 64,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_57490",
+      "title": "Non-local Policy Optimization via Diversity-regularized Collaborative\n  Exploration",
+      "abstract": "  Conventional Reinforcement Learning (RL) algorithms usually have one single\nagent learning to solve the task independently. As a result, the agent can only\nexplore a limited part of the state-action space while the learned behavior is\nhighly correlated to the agent's previous experience, making the training prone\nto a local minimum. In this work, we empower RL with the capability of teamwork\nand propose a novel non-local policy optimization framework called\nDiversity-regularized Collaborative Exploration (DiCE). DiCE utilizes a group\nof heterogeneous agents to explore the environment simultaneously and share the\ncollected experiences. A regularization mechanism is further designed to\nmaintain the diversity of the team and modulate the exploration. We implement\nthe framework in both on-policy and off-policy settings and the experimental\nresults show that DiCE can achieve substantial improvement over the baselines\nin the MuJoCo locomotion tasks.\n",
+      "similarity": 0.041864224735943124,
+      "distance": 22.886743545532227,
+      "rank": 65,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_99258",
+      "title": "Conditional Imitation Learning for Multi-Agent Games",
+      "abstract": "  While advances in multi-agent learning have enabled the training of\nincreasingly complex agents, most existing techniques produce a final policy\nthat is not designed to adapt to a new partner's strategy. However, we would\nlike our AI agents to adjust their strategy based on the strategies of those\naround them. In this work, we study the problem of conditional multi-agent\nimitation learning, where we have access to joint trajectory demonstrations at\ntraining time, and we must interact with and adapt to new partners at test\ntime. This setting is challenging because we must infer a new partner's\nstrategy and adapt our policy to that strategy, all without knowledge of the\nenvironment reward or dynamics. We formalize this problem of conditional\nmulti-agent imitation learning, and propose a novel approach to address the\ndifficulties of scalability and data scarcity. Our key insight is that\nvariations across partners in multi-agent games are often highly structured,\nand can be represented via a low-rank subspace. Leveraging tools from tensor\ndecomposition, our model learns a low-rank subspace over ego and partner agent\nstrategies, then infers and adapts to a new partner strategy by interpolating\nin the subspace. We experiments with a mix of collaborative tasks, including\nbandits, particle, and Hanabi environments. Additionally, we test our\nconditional policies against real human partners in a user study on the\nOvercooked game. Our model adapts better to new partners compared to baselines,\nand robustly handles diverse settings ranging from discrete/continuous actions\nand static/online evaluation with AI/human partners.\n",
+      "similarity": 0.04169048239290239,
+      "distance": 22.986289978027344,
+      "rank": 66,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_12655",
+      "title": "Learning Cooperative Visual Dialog Agents with Deep Reinforcement\n  Learning",
+      "abstract": "  We introduce the first goal-driven training for visual question answering and\ndialog agents. Specifically, we pose a cooperative 'image guessing' game\nbetween two agents -- Qbot and Abot -- who communicate in natural language\ndialog so that Qbot can select an unseen image from a lineup of images. We use\ndeep reinforcement learning (RL) to learn the policies of these agents\nend-to-end -- from pixels to multi-agent multi-round dialog to game reward.\n  We demonstrate two experimental results.\n  First, as a 'sanity check' demonstration of pure RL (from scratch), we show\nresults on a synthetic world, where the agents communicate in ungrounded\nvocabulary, i.e., symbols with no pre-specified meanings (X, Y, Z). We find\nthat two bots invent their own communication protocol and start using certain\nsymbols to ask/answer about certain visual attributes (shape/color/style).\nThus, we demonstrate the emergence of grounded language and communication among\n'visual' dialog agents with no human supervision.\n  Second, we conduct large-scale real-image experiments on the VisDial dataset,\nwhere we pretrain with supervised dialog data and show that the RL 'fine-tuned'\nagents significantly outperform SL agents. Interestingly, the RL Qbot learns to\nask questions that Abot is good at, ultimately resulting in more informative\ndialog and a better team.\n",
+      "bm25_score": 25.234305610882373,
+      "rank": 67,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_89383",
+      "title": "Influence-Based Reinforcement Learning for Intrinsically-Motivated\n  Agents",
+      "abstract": "  Discovering successful coordinated behaviors is a central challenge in\nMulti-Agent Reinforcement Learning (MARL) since it requires exploring a joint\naction space that grows exponentially with the number of agents. In this paper,\nwe propose a mechanism for achieving sufficient exploration and coordination in\na team of agents. Specifically, agents are rewarded for contributing to a more\ndiversified team behavior by employing proper intrinsic motivation functions.\nTo learn meaningful coordination protocols, we structure agents' interactions\nby introducing a novel framework, where at each timestep, an agent simulates\ncounterfactual rollouts of its policy and, through a sequence of computations,\nassesses the gap between other agents' current behaviors and their targets.\nActions that minimize the gap are considered highly influential and are\nrewarded. We evaluate our approach on a set of challenging tasks with sparse\nrewards and partial observability that require learning complex cooperative\nstrategies under a proper exploration scheme, such as the StarCraft Multi-Agent\nChallenge. Our methods show significantly improved performances over different\nbaselines across all tasks.\n",
+      "similarity": 0.04168131468880605,
+      "distance": 22.991565704345703,
+      "rank": 68,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_9547",
+      "title": "Distributed Cooperative Decision-Making in Multiarmed Bandits:\n  Frequentist and Bayesian Algorithms",
+      "abstract": "  We study distributed cooperative decision-making under the explore-exploit\ntradeoff in the multiarmed bandit (MAB) problem. We extend the state-of-the-art\nfrequentist and Bayesian algorithms for single-agent MAB problems to\ncooperative distributed algorithms for multi-agent MAB problems in which agents\ncommunicate according to a fixed network graph. We rely on a running consensus\nalgorithm for each agent's estimation of mean rewards from its own rewards and\nthe estimated rewards of its neighbors. We prove the performance of these\nalgorithms and show that they asymptotically recover the performance of a\ncentralized agent. Further, we rigorously characterize the influence of the\ncommunication graph structure on the decision-making performance of the group.\n",
+      "bm25_score": 25.165353184546817,
+      "rank": 69,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_49104",
+      "title": "Extended Markov Games to Learn Multiple Tasks in Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  The combination of Formal Methods with Reinforcement Learning (RL) has\nrecently attracted interest as a way for single-agent RL to learn multiple-task\nspecifications. In this paper we extend this convergence to multi-agent\nsettings and formally define Extended Markov Games as a general mathematical\nmodel that allows multiple RL agents to concurrently learn various\nnon-Markovian specifications. To introduce this new model we provide formal\ndefinitions and proofs as well as empirical tests of RL algorithms running on\nthis framework. Specifically, we use our model to train two different\nlogic-based multi-agent RL algorithms to solve diverse settings of\nnon-Markovian co-safe LTL specifications.\n",
+      "similarity": 0.04163764287903372,
+      "distance": 23.0167293548584,
+      "rank": 70,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_45550",
+      "title": "Decentralized Multi-Agent Reinforcement Learning with Networked Agents:\n  Recent Advances",
+      "abstract": "  Multi-agent reinforcement learning (MARL) has long been a significant and\neverlasting research topic in both machine learning and control. With the\nrecent development of (single-agent) deep RL, there is a resurgence of\ninterests in developing new MARL algorithms, especially those that are backed\nby theoretical analysis. In this paper, we review some recent advances a\nsub-area of this topic: decentralized MARL with networked agents. Specifically,\nmultiple agents perform sequential decision-making in a common environment,\nwithout the coordination of any central controller. Instead, the agents are\nallowed to exchange information with their neighbors over a communication\nnetwork. Such a setting finds broad applications in the control and operation\nof robots, unmanned vehicles, mobile sensor networks, and smart grid. This\nreview is built upon several our research endeavors in this direction, together\nwith some progresses made by other researchers along the line. We hope this\nreview to inspire the devotion of more research efforts to this exciting yet\nchallenging area.\n",
+      "similarity": 0.04155793425943937,
+      "distance": 23.062793731689453,
+      "rank": 71,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_20002",
+      "title": "Scalable Centralized Deep Multi-Agent Reinforcement Learning via Policy\n  Gradients",
+      "abstract": "  In this paper, we explore using deep reinforcement learning for problems with\nmultiple agents. Most existing methods for deep multi-agent reinforcement\nlearning consider only a small number of agents. When the number of agents\nincreases, the dimensionality of the input and control spaces increase as well,\nand these methods do not scale well. To address this, we propose casting the\nmulti-agent reinforcement learning problem as a distributed optimization\nproblem. Our algorithm assumes that for multi-agent settings, policies of\nindividual agents in a given population live close to each other in parameter\nspace and can be approximated by a single policy. With this simple assumption,\nwe show our algorithm to be extremely effective for reinforcement learning in\nmulti-agent settings. We demonstrate its effectiveness against existing\ncomparable approaches on co-operative and competitive tasks.\n",
+      "bm25_score": 25.092382080313836,
+      "rank": 72,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_48963",
+      "title": "Learning Multi-Agent Coordination through Connectivity-driven\n  Communication",
+      "abstract": "  In artificial multi-agent systems, the ability to learn collaborative\npolicies is predicated upon the agents' communication skills: they must be able\nto encode the information received from the environment and learn how to share\nit with other agents as required by the task at hand. We present a deep\nreinforcement learning approach, Connectivity Driven Communication (CDC), that\nfacilitates the emergence of multi-agent collaborative behaviour only through\nexperience. The agents are modelled as nodes of a weighted graph whose\nstate-dependent edges encode pair-wise messages that can be exchanged. We\nintroduce a graph-dependent attention mechanisms that controls how the agents'\nincoming messages are weighted. This mechanism takes into full account the\ncurrent state of the system as represented by the graph, and builds upon a\ndiffusion process that captures how the information flows on the graph. The\ngraph topology is not assumed to be known a priori, but depends dynamically on\nthe agents' observations, and is learnt concurrently with the attention\nmechanism and policy in an end-to-end fashion. Our empirical results show that\nCDC is able to learn effective collaborative policies and can over-perform\ncompeting learning algorithms on cooperative navigation tasks.\n",
+      "similarity": 0.04142357511254465,
+      "distance": 23.14084243774414,
+      "rank": 73,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_30582",
+      "title": "Distributed off-Policy Actor-Critic Reinforcement Learning with Policy\n  Consensus",
+      "abstract": "  In this paper, we propose a distributed off-policy actor critic method to\nsolve multi-agent reinforcement learning problems. Specifically, we assume that\nall agents keep local estimates of the global optimal policy parameter and\nupdate their local value function estimates independently. Then, we introduce\nan additional consensus step to let all the agents asymptotically achieve\nagreement on the global optimal policy function. The convergence analysis of\nthe proposed algorithm is provided and the effectiveness of the proposed\nalgorithm is validated using a distributed resource allocation example.\nCompared to relevant distributed actor critic methods, here the agents do not\nshare information about their local tasks, but instead they coordinate to\nestimate the global policy function.\n",
+      "bm25_score": 25.00744330266827,
+      "rank": 74,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_37927",
+      "title": "Promoting Coordination through Policy Regularization in Multi-Agent Deep\n  Reinforcement Learning",
+      "abstract": "  In multi-agent reinforcement learning, discovering successful collective\nbehaviors is challenging as it requires exploring a joint action space that\ngrows exponentially with the number of agents. While the tractability of\nindependent agent-wise exploration is appealing, this approach fails on tasks\nthat require elaborate group strategies. We argue that coordinating the agents'\npolicies can guide their exploration and we investigate techniques to promote\nsuch an inductive bias. We propose two policy regularization methods: TeamReg,\nwhich is based on inter-agent action predictability and CoachReg that relies on\nsynchronized behavior selection. We evaluate each approach on four challenging\ncontinuous control tasks with sparse rewards that require varying levels of\ncoordination as well as on the discrete action Google Research Football\nenvironment. Our experiments show improved performance across many cooperative\nmulti-agent problems. Finally, we analyze the effects of our proposed methods\non the policies that our agents learn and show that our methods successfully\nenforce the qualities that we propose as proxies for coordinated behaviors.\n",
+      "similarity": 0.041356681658905506,
+      "distance": 23.179889678955078,
+      "rank": 75,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_15535",
+      "title": "Robust Decentralized Learning Using ADMM with Unreliable Agents",
+      "abstract": "  Many machine learning problems can be formulated as consensus optimization\nproblems which can be solved efficiently via a cooperative multi-agent system.\nHowever, the agents in the system can be unreliable due to a variety of\nreasons: noise, faults and attacks. Providing erroneous updates leads the\noptimization process in a wrong direction, and degrades the performance of\ndistributed machine learning algorithms. This paper considers the problem of\ndecentralized learning using ADMM in the presence of unreliable agents. First,\nwe rigorously analyze the effect of erroneous updates (in ADMM learning\niterations) on the convergence behavior of multi-agent system. We show that the\nalgorithm linearly converges to a neighborhood of the optimal solution under\ncertain conditions and characterize the neighborhood size analytically. Next,\nwe provide guidelines for network design to achieve a faster convergence. We\nalso provide conditions on the erroneous updates for exact convergence to the\noptimal solution. Finally, to mitigate the influence of unreliable agents, we\npropose \\textsf{ROAD}, a robust variant of ADMM, and show its resilience to\nunreliable agents with an exact convergence to the optimum.\n",
+      "bm25_score": 24.925753367443747,
+      "rank": 76,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_68237",
+      "title": "A Policy Gradient Algorithm for Learning to Learn in Multiagent\n  Reinforcement Learning",
+      "abstract": "  A fundamental challenge in multiagent reinforcement learning is to learn\nbeneficial behaviors in a shared environment with other simultaneously learning\nagents. In particular, each agent perceives the environment as effectively\nnon-stationary due to the changing policies of other agents. Moreover, each\nagent is itself constantly learning, leading to natural non-stationarity in the\ndistribution of experiences encountered. In this paper, we propose a novel\nmeta-multiagent policy gradient theorem that directly accounts for the\nnon-stationary policy dynamics inherent to multiagent learning settings. This\nis achieved by modeling our gradient updates to consider both an agent's own\nnon-stationary policy dynamics and the non-stationary policy dynamics of other\nagents in the environment. We show that our theoretically grounded approach\nprovides a general solution to the multiagent learning problem, which\ninherently comprises all key aspects of previous state of the art approaches on\nthis topic. We test our method on a diverse suite of multiagent benchmarks and\ndemonstrate a more efficient ability to adapt to new agents as they learn than\nbaseline methods across the full spectrum of mixed incentive, competitive, and\ncooperative domains.\n",
+      "similarity": 0.041334637129476715,
+      "distance": 23.192785263061523,
+      "rank": 77,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_83884",
+      "title": "Cooperative Multi-Agent Fairness and Equivariant Policies",
+      "abstract": "  We study fairness through the lens of cooperative multi-agent learning. Our\nwork is motivated by empirical evidence that naive maximization of team reward\nyields unfair outcomes for individual team members. To address fairness in\nmulti-agent contexts, we introduce team fairness, a group-based fairness\nmeasure for multi-agent learning. We then prove that it is possible to enforce\nteam fairness during policy optimization by transforming the team's joint\npolicy into an equivariant map. We refer to our multi-agent learning strategy\nas Fairness through Equivariance (Fair-E) and demonstrate its effectiveness\nempirically. We then introduce Fairness through Equivariance Regularization\n(Fair-ER) as a soft-constraint version of Fair-E and show that it reaches\nhigher levels of utility than Fair-E and fairer outcomes than non-equivariant\npolicies. Finally, we present novel findings regarding the fairness-utility\ntrade-off in multi-agent settings; showing that the magnitude of the trade-off\nis dependent on agent skill.\n",
+      "bm25_score": 24.68674671397674,
+      "rank": 78,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_64615",
+      "title": "Lyapunov-Based Reinforcement Learning for Decentralized Multi-Agent\n  Control",
+      "abstract": "  Decentralized multi-agent control has broad applications, ranging from\nmulti-robot cooperation to distributed sensor networks. In decentralized\nmulti-agent control, systems are complex with unknown or highly uncertain\ndynamics, where traditional model-based control methods can hardly be applied.\nCompared with model-based control in control theory, deep reinforcement\nlearning (DRL) is promising to learn the controller/policy from data without\nthe knowing system dynamics. However, to directly apply DRL to decentralized\nmulti-agent control is challenging, as interactions among agents make the\nlearning environment non-stationary. More importantly, the existing multi-agent\nreinforcement learning (MARL) algorithms cannot ensure the closed-loop\nstability of a multi-agent system from a control-theoretic perspective, so the\nlearned control polices are highly possible to generate abnormal or dangerous\nbehaviors in real applications. Hence, without stability guarantee, the\napplication of the existing MARL algorithms to real multi-agent systems is of\ngreat concern, e.g., UAVs, robots, and power systems, etc. In this paper, we\naim to propose a new MARL algorithm for decentralized multi-agent control with\na stability guarantee. The new MARL algorithm, termed as a multi-agent\nsoft-actor critic (MASAC), is proposed under the well-known framework of\n\"centralized-training-with-decentralized-execution\". The closed-loop stability\nis guaranteed by the introduction of a stability constraint during the policy\nimprovement in our MASAC algorithm. The stability constraint is designed based\non Lyapunov's method in control theory. To demonstrate the effectiveness, we\npresent a multi-agent navigation example to show the efficiency of the proposed\nMASAC algorithm.\n",
+      "similarity": 0.04123588417288385,
+      "distance": 23.250722885131836,
+      "rank": 79,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_65333",
+      "title": "Cooperative Path Integral Control for Stochastic Multi-Agent Systems",
+      "abstract": "  A distributed stochastic optimal control solution is presented for\ncooperative multi-agent systems. The network of agents is partitioned into\nmultiple factorial subsystems, each of which consists of a central agent and\nneighboring agents. Local control actions that rely only on agents' local\nobservations are designed to optimize the joint cost functions of subsystems.\nWhen solving for the local control actions, the joint optimality equation for\neach subsystem is cast as a linear partial differential equation and solved\nusing the Feynman-Kac formula. The solution and the optimal control action are\nthen formulated as path integrals and approximated by a Monte-Carlo method.\nNumerical verification is provided through a simulation example consisting of a\nteam of cooperative UAVs.\n",
+      "bm25_score": 24.6526942672692,
+      "rank": 80,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_30330",
+      "title": "A Multi-Agent Off-Policy Actor-Critic Algorithm for Distributed\n  Reinforcement Learning",
+      "abstract": "  This paper extends off-policy reinforcement learning to the multi-agent case\nin which a set of networked agents communicating with their neighbors according\nto a time-varying graph collaboratively evaluates and improves a target policy\nwhile following a distinct behavior policy. To this end, the paper develops a\nmulti-agent version of emphatic temporal difference learning for off-policy\npolicy evaluation, and proves convergence under linear function approximation.\nThe paper then leverages this result, in conjunction with a novel multi-agent\noff-policy policy gradient theorem and recent work in both multi-agent\non-policy and single-agent off-policy actor-critic methods, to develop and give\nconvergence guarantees for a new multi-agent off-policy actor-critic algorithm.\n",
+      "bm25_score": 24.356416418648596,
+      "rank": 81,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_112257",
+      "title": "Learning to Cooperate via Policy Search",
+      "abstract": "  Cooperative games are those in which both agents share the same payoff\nstructure. Value-based reinforcement-learning algorithms, such as variants of\nQ-learning, have been applied to learning cooperative games, but they only\napply when the game state is completely observable to both agents. Policy\nsearch methods are a reasonable alternative to value-based methods for\npartially observable environments. In this paper, we provide a gradient-based\ndistributed policy-search method for cooperative games and compare the notion\nof local optimum to that of Nash equilibrium. We demonstrate the effectiveness\nof this method experimentally in a small, partially observable simulated soccer\ndomain.\n",
+      "bm25_score": 24.224117691262972,
+      "rank": 82,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_90771",
+      "title": "Regularize! Don't Mix: Multi-Agent Reinforcement Learning without\n  Explicit Centralized Structures",
+      "abstract": "  We propose using regularization for Multi-Agent Reinforcement Learning rather\nthan learning explicit cooperative structures called {\\em Multi-Agent\nRegularized Q-learning} (MARQ). Many MARL approaches leverage centralized\nstructures in order to exploit global state information or removing\ncommunication constraints when the agents act in a decentralized manner.\nInstead of learning redundant structures which is removed during agent\nexecution, we propose instead to leverage shared experiences of the agents to\nregularize the individual policies in order to promote structured exploration.\nWe examine several different approaches to how MARQ can either explicitly or\nimplicitly regularize our policies in a multi-agent setting. MARQ aims to\naddress these limitations in the MARL context through applying regularization\nconstraints which can correct bias in off-policy out-of-distribution agent\nexperiences and promote diverse exploration. Our algorithm is evaluated on\nseveral benchmark multi-agent environments and we show that MARQ consistently\noutperforms several baselines and state-of-the-art algorithms; learning in\nfewer steps and converging to higher returns.\n",
+      "similarity": 0.040964762153600356,
+      "distance": 23.411224365234375,
+      "rank": 83,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_95478",
+      "title": "PowerGridworld: A Framework for Multi-Agent Reinforcement Learning in\n  Power Systems",
+      "abstract": "  We present the PowerGridworld software package to provide users with a\nlightweight, modular, and customizable framework for creating\npower-systems-focused, multi-agent Gym environments that readily integrate with\nexisting training frameworks for reinforcement learning (RL). Although many\nframeworks exist for training multi-agent RL (MARL) policies, none can rapidly\nprototype and develop the environments themselves, especially in the context of\nheterogeneous (composite, multi-device) power systems where power flow\nsolutions are required to define grid-level variables and costs. PowerGridworld\nis an open-source software package that helps to fill this gap. To highlight\nPowerGridworld's key features, we present two case studies and demonstrate\nlearning MARL policies using both OpenAI's multi-agent deep deterministic\npolicy gradient (MADDPG) and RLLib's proximal policy optimization (PPO)\nalgorithms. In both cases, at least some subset of agents incorporates elements\nof the power flow solution at each time step as part of their reward (negative\ncost) structures.\n",
+      "bm25_score": 24.09264144829738,
+      "rank": 84,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_15768",
+      "title": "Diff-DAC: Distributed Actor-Critic for Average Multitask Deep\n  Reinforcement Learning",
+      "abstract": "  We propose a fully distributed actor-critic algorithm approximated by deep\nneural networks, named \\textit{Diff-DAC}, with application to single-task and\nto average multitask reinforcement learning (MRL). Each agent has access to\ndata from its local task only, but it aims to learn a policy that performs well\non average for the whole set of tasks. During the learning process, agents\ncommunicate their value-policy parameters to their neighbors, diffusing the\ninformation across the network, so that they converge to a common policy, with\nno need for a central node. The method is scalable, since the computational and\ncommunication costs per agent grow with its number of neighbors. We derive\nDiff-DAC's from duality theory and provide novel insights into the standard\nactor-critic framework, showing that it is actually an instance of the dual\nascent method that approximates the solution of a linear program. Experiments\nsuggest that Diff-DAC can outperform the single previous distributed MRL\napproach (i.e., Dist-MTLPS) and even the centralized architecture.\n",
+      "similarity": 0.0409587552378291,
+      "distance": 23.414804458618164,
+      "rank": 85,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_47190",
+      "title": "Multi-Robot Formation Control Using Reinforcement Learning",
+      "abstract": "  In this paper, we present a machine learning approach to move a group of\nrobots in a formation. We model the problem as a multi-agent reinforcement\nlearning problem. Our aim is to design a control policy for maintaining a\ndesired formation among a number of agents (robots) while moving towards a\ndesired goal. This is achieved by training our agents to track two agents of\nthe group and maintain the formation with respect to those agents. We consider\nall agents to be homogeneous and model them as unicycle [1]. In contrast to the\nleader-follower approach, where each agent has an independent goal, our\napproach aims to train the agents to be cooperative and work towards the common\ngoal. Our motivation to use this method is to make a fully decentralized\nmulti-agent formation system and scalable for a number of agents.\n",
+      "bm25_score": 24.018043892612344,
+      "rank": 86,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_109741",
+      "title": "Graph Convolutional Reinforcement Learning for Collaborative Queuing\n  Agents",
+      "abstract": "  In this paper, we explore the use of multi-agent deep learning as well as\nlearning to cooperate principles to meet stringent service level agreements, in\nterms of throughput and end-to-end delay, for a set of classified network\nflows. We consider agents built on top of a weighted fair queuing algorithm\nthat continuously set weights for three flow groups: gold, silver, and bronze.\nWe rely on a novel graph-convolution based, multi-agent reinforcement learning\napproach known as DGN. As benchmarks, we propose centralized and distributed\ndeep Q-network approaches and evaluate their performances in different network,\ntraffic, and routing scenarios, highlighting the effectiveness of our proposals\nand the importance of agent cooperation. We show that our DGN-based approach\nmeets stringent throughput and delay requirements across all scenarios.\n",
+      "similarity": 0.04091983781855356,
+      "distance": 23.438024520874023,
+      "rank": 87,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_94724",
+      "title": "Investigation of Independent Reinforcement Learning Algorithms in\n  Multi-Agent Environments",
+      "abstract": "  Independent reinforcement learning algorithms have no theoretical guarantees\nfor finding the best policy in multi-agent settings. However, in practice,\nprior works have reported good performance with independent algorithms in some\ndomains and bad performance in others. Moreover, a comprehensive study of the\nstrengths and weaknesses of independent algorithms is lacking in the\nliterature. In this paper, we carry out an empirical comparison of the\nperformance of independent algorithms on four PettingZoo environments that span\nthe three main categories of multi-agent environments, i.e., cooperative,\ncompetitive, and mixed. We show that in fully-observable environments,\nindependent algorithms can perform on par with multi-agent algorithms in\ncooperative and competitive settings. For the mixed environments, we show that\nagents trained via independent algorithms learn to perform well individually,\nbut fail to learn to cooperate with allies and compete with enemies. We also\nshow that adding recurrence improves the learning of independent algorithms in\ncooperative partially observable environments.\n",
+      "bm25_score": 24.004675409090563,
+      "rank": 88,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_115745",
+      "title": "Graph Convolutional Reinforcement Learning for Collaborative Queuing Agents",
+      "abstract": "In this paper, we explore the use of multi-agent deep learning as well as\nlearning to cooperate principles to meet stringent service level agreements, in\nterms of throughput and end-to-end delay, for a set of classified network\nflows. We consider agents built on top of a weighted fair queuing algorithm\nthat continuously set weights for three flow groups: gold, silver, and bronze.\nWe rely on a novel graph-convolution based, multi-agent reinforcement learning\napproach known as DGN. As benchmarks, we propose centralized and distributed\ndeep Q-network approaches and evaluate their performances in different network,\ntraffic, and routing scenarios, highlighting the effectiveness of our proposals\nand the importance of agent cooperation. We show that our DGN-based approach\nmeets stringent throughput and delay requirements across all scenarios.",
+      "similarity": 0.04091983781855356,
+      "distance": 23.438024520874023,
+      "rank": 89,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_38701",
+      "title": "Universal Policies to Learn Them All",
+      "abstract": "  We explore a collaborative and cooperative multi-agent reinforcement learning\nsetting where a team of reinforcement learning agents attempt to solve a single\ncooperative task in a multi-scenario setting. We propose a novel multi-agent\nreinforcement learning algorithm inspired by universal value function\napproximators that not only generalizes over state space but also over a set of\ndifferent scenarios. Additionally, to prove our claim, we are introducing a\nchallenging 2D multi-agent urban security environment where the learning agents\nare trying to protect a person from nearby bystanders in a variety of\nscenarios. Our study shows that state-of-the-art multi-agent reinforcement\nlearning algorithms fail to generalize a single task over multiple scenarios\nwhile our proposed solution works equally well as scenario-dependent policies.\n",
+      "bm25_score": 23.965839997377497,
+      "rank": 90,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_91399",
+      "title": "Deep Reinforcement Learning with Adjustments",
+      "abstract": "  Deep reinforcement learning (RL) algorithms can learn complex policies to\noptimize agent operation over time. RL algorithms have shown promising results\nin solving complicated problems in recent years. However, their application on\nreal-world physical systems remains limited. Despite the advancements in RL\nalgorithms, the industries often prefer traditional control strategies.\nTraditional methods are simple, computationally efficient and easy to adjust.\nIn this paper, we first propose a new Q-learning algorithm for continuous\naction space, which can bridge the control and RL algorithms and bring us the\nbest of both worlds. Our method can learn complex policies to achieve long-term\ngoals and at the same time it can be easily adjusted to address short-term\nrequirements without retraining. Next, we present an approximation of our\nalgorithm which can be applied to address short-term requirements of any\npre-trained RL algorithm. The case studies demonstrate that both our proposed\nmethod as well as its practical approximation can achieve short-term and\nlong-term goals without complex reward functions.\n",
+      "similarity": 0.04091015991923589,
+      "distance": 23.443805694580078,
+      "rank": 91,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_92739",
+      "title": "Learning Efficient Multi-Agent Cooperative Visual Exploration",
+      "abstract": "  We tackle the problem of cooperative visual exploration where multiple agents\nneed to jointly explore unseen regions as fast as possible based on visual\nsignals. Classical planning-based methods often suffer from expensive\ncomputation overhead at each step and a limited expressiveness of complex\ncooperation strategy. By contrast, reinforcement learning (RL) has recently\nbecome a popular paradigm for tackling this challenge due to its modeling\ncapability of arbitrarily complex strategies and minimal inference overhead. In\nthis paper, we extend the state-of-the-art single-agent visual navigation\nmethod, Active Neural SLAM (ANS), to the multi-agent setting by introducing a\nnovel RL-based planning module, Multi-agent Spatial Planner (MSP).MSP leverages\na transformer-based architecture, Spatial-TeamFormer, which effectively\ncaptures spatial relations and intra-agent interactions via hierarchical\nspatial self-attentions. In addition, we also implement a few multi-agent\nenhancements to process local information from each agent for an aligned\nspatial representation and more precise planning. Finally, we perform policy\ndistillation to extract a meta policy to significantly improve the\ngeneralization capability of final policy. We call this overall solution,\nMulti-Agent Active Neural SLAM (MAANS). MAANS substantially outperforms\nclassical planning-based baselines for the first time in a photo-realistic 3D\nsimulator, Habitat. Code and videos can be found at\nhttps://sites.google.com/view/maans.\n",
+      "bm25_score": 23.902911198626644,
+      "rank": 92,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_88327",
+      "title": "Safe Deep Reinforcement Learning for Multi-Agent Systems with Continuous\n  Action Spaces",
+      "abstract": "  Multi-agent control problems constitute an interesting area of application\nfor deep reinforcement learning models with continuous action spaces. Such\nreal-world applications, however, typically come with critical safety\nconstraints that must not be violated. In order to ensure safety, we enhance\nthe well-known multi-agent deep deterministic policy gradient (MADDPG)\nframework by adding a safety layer to the deep policy network. In particular,\nwe extend the idea of linearizing the single-step transition dynamics, as was\ndone for single-agent systems in Safe DDPG (Dalal et al., 2018), to multi-agent\nsettings. We additionally propose to circumvent infeasibility problems in the\naction correction step using soft constraints (Kerrigan & Maciejowski, 2000).\nResults from the theory of exact penalty functions can be used to guarantee\nconstraint satisfaction of the soft constraints under mild assumptions. We\nempirically find that the soft formulation achieves a dramatic decrease in\nconstraint violations, making safety available even during the learning\nprocedure.\n",
+      "similarity": 0.04088217694348399,
+      "distance": 23.46053695678711,
+      "rank": 93,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_114960",
+      "title": "Multi-Agent Learning of Numerical Methods for Hyperbolic PDEs with Factored Dec-MDP",
+      "abstract": "Factored decentralized Markov decision process (Dec-MDP) is a framework for\nmodeling sequential decision making problems in multi-agent systems. In this\npaper, we formalize the learning of numerical methods for hyperbolic partial\ndifferential equations (PDEs), specifically the Weighted Essentially\nNon-Oscillatory (WENO) scheme, as a factored Dec-MDP problem. We show that\ndifferent reward formulations lead to either reinforcement learning (RL) or\nbehavior cloning, and a homogeneous policy could be learned for all agents\nunder the RL formulation with a policy gradient algorithm. Because the trained\nagents only act on their local observations, the multi-agent system can be used\nas a general numerical method for hyperbolic PDEs and generalize to different\nspatial discretizations, episode lengths, dimensions, and even equation types.",
+      "bm25_score": 23.885664928857725,
+      "rank": 94,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_110506",
+      "title": "Multi-Agent Learning of Numerical Methods for Hyperbolic PDEs with\n  Factored Dec-MDP",
+      "abstract": "  Factored decentralized Markov decision process (Dec-MDP) is a framework for\nmodeling sequential decision making problems in multi-agent systems. In this\npaper, we formalize the learning of numerical methods for hyperbolic partial\ndifferential equations (PDEs), specifically the Weighted Essentially\nNon-Oscillatory (WENO) scheme, as a factored Dec-MDP problem. We show that\ndifferent reward formulations lead to either reinforcement learning (RL) or\nbehavior cloning, and a homogeneous policy could be learned for all agents\nunder the RL formulation with a policy gradient algorithm. Because the trained\nagents only act on their local observations, the multi-agent system can be used\nas a general numerical method for hyperbolic PDEs and generalize to different\nspatial discretizations, episode lengths, dimensions, and even equation types.\n",
+      "bm25_score": 23.885664928857725,
+      "rank": 95,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_62062",
+      "title": "Offline Meta Learning of Exploration",
+      "abstract": "  Consider the following instance of the Offline Meta Reinforcement Learning\n(OMRL) problem: given the complete training logs of $N$ conventional RL agents,\ntrained on $N$ different tasks, design a meta-agent that can quickly maximize\nreward in a new, unseen task from the same task distribution. In particular,\nwhile each conventional RL agent explored and exploited its own different task,\nthe meta-agent must identify regularities in the data that lead to effective\nexploration/exploitation in the unseen task. Here, we take a Bayesian RL (BRL)\nview, and seek to learn a Bayes-optimal policy from the offline data. Building\non the recent VariBAD BRL approach, we develop an off-policy BRL method that\nlearns to plan an exploration strategy based on an adaptive neural belief\nestimate. However, learning to infer such a belief from offline data brings a\nnew identifiability issue we term MDP ambiguity. We characterize the problem,\nand suggest resolutions via data collection and modification procedures.\nFinally, we evaluate our framework on a diverse set of domains, including\ndifficult sparse reward tasks, and demonstrate learning of effective\nexploration behavior that is qualitatively different from the exploration used\nby any RL agent in the data.\n",
+      "similarity": 0.04071254722953822,
+      "distance": 23.56245231628418,
+      "rank": 96,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_50489",
+      "title": "Distributed Cooperative Decision Making in Multi-agent Multi-armed\n  Bandits",
+      "abstract": "  We study a distributed decision-making problem in which multiple agents face\nthe same multi-armed bandit (MAB), and each agent makes sequential choices\namong arms to maximize its own individual reward. The agents cooperate by\nsharing their estimates over a fixed communication graph. We consider an\nunconstrained reward model in which two or more agents can choose the same arm\nand collect independent rewards. And we consider a constrained reward model in\nwhich agents that choose the same arm at the same time receive no reward. We\ndesign a dynamic, consensus-based, distributed estimation algorithm for\ncooperative estimation of mean rewards at each arm. We leverage the estimates\nfrom this algorithm to develop two distributed algorithms: coop-UCB2 and\ncoop-UCB2-selective-learning, for the unconstrained and constrained reward\nmodels, respectively. We show that both algorithms achieve group performance\nclose to the performance of a centralized fusion center. Further, we\ninvestigate the influence of the communication graph structure on performance.\nWe propose a novel graph explore-exploit index that predicts the relative\nperformance of groups in terms of the communication graph, and we propose a\nnovel nodal explore-exploit centrality index that predicts the relative\nperformance of agents in terms of the agent locations in the communication\ngraph.\n",
+      "bm25_score": 23.82962159451703,
+      "rank": 97,
+      "hybrid_score": 0.008771929824561403
+    },
+    {
+      "id": "arxiv_62885",
+      "title": "BGC: Multi-Agent Group Belief with Graph Clustering",
+      "abstract": "  Recent advances have witnessed that value decomposed-based multi-agent\nreinforcement learning methods make an efficient performance in coordination\ntasks. Most current methods assume that agents can make communication to assist\ndecisions, which is impractical in some situations. In this paper, we propose a\nsemi-communication method to enable agents can exchange information without\ncommunication. Specifically, we introduce a group concept to help agents\nlearning a belief which is a type of consensus. With this consensus, adjacent\nagents tend to accomplish similar sub-tasks to achieve cooperation. We design a\nnovel agent structure named Belief in Graph Clustering(BGC), composed of an\nagent characteristic module, a belief module, and a fusion module. To represent\neach agent characteristic, we use an MLP-based characteristic module to\ngenerate agent unique features. Inspired by the neighborhood cognitive\nconsistency, we propose a group-based module to divide adjacent agents into a\nsmall group and minimize in-group agents' beliefs to accomplish similar\nsub-tasks. Finally, we use a hyper-network to merge these features and produce\nagent actions. To overcome the agent consistent problem brought by GAT, a split\nloss is introduced to distinguish different agents. Results reveal that the\nproposed method achieves a significant improvement in the SMAC benchmark.\nBecause of the group concept, our approach maintains excellent performance with\nan increase in the number of agents.\n",
+      "similarity": 0.0406699596409481,
+      "distance": 23.588172912597656,
+      "rank": 98,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_101899",
+      "title": "Group-Agent Reinforcement Learning",
+      "abstract": "  It can largely benefit the reinforcement learning process of each agent if\nmultiple agents perform their separate reinforcement learning tasks\ncooperatively. Different from multi-agent reinforcement learning where multiple\nagents are in a common environment and should learn to cooperate or compete\nwith each other, in this case each agent has its separate environment and only\ncommunicate with others to share knowledge without any cooperative or\ncompetitive behaviour as a learning outcome. In fact, this learning scenario is\nnot well understood yet and not well formulated. As the first effort, we\npropose group-agent reinforcement learning as a formulation of this scenario\nand the third type of reinforcement learning problem with respect to\nsingle-agent and multi-agent reinforcement learning. We then propose the first\ndistributed reinforcement learning framework called DDAL (Decentralised\nDistributed Asynchronous Learning) designed for group-agent reinforcement\nlearning. We show through experiments that DDAL achieved desirable performance\nwith very stable training and has good scalability.\n",
+      "bm25_score": 23.764243316058735,
+      "rank": 99,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_76775",
+      "title": "Cross-Gradient Aggregation for Decentralized Learning from Non-IID data",
+      "abstract": "  Decentralized learning enables a group of collaborative agents to learn\nmodels using a distributed dataset without the need for a central parameter\nserver. Recently, decentralized learning algorithms have demonstrated\nstate-of-the-art results on benchmark data sets, comparable with centralized\nalgorithms. However, the key assumption to achieve competitive performance is\nthat the data is independently and identically distributed (IID) among the\nagents which, in real-life applications, is often not applicable. Inspired by\nideas from continual learning, we propose Cross-Gradient Aggregation (CGA), a\nnovel decentralized learning algorithm where (i) each agent aggregates\ncross-gradient information, i.e., derivatives of its model with respect to its\nneighbors' datasets, and (ii) updates its model using a projected gradient\nbased on quadratic programming (QP). We theoretically analyze the convergence\ncharacteristics of CGA and demonstrate its efficiency on non-IID data\ndistributions sampled from the MNIST and CIFAR-10 datasets. Our empirical\ncomparisons show superior learning performance of CGA over existing\nstate-of-the-art decentralized learning algorithms, as well as maintaining the\nimproved performance under information compression to reduce peer-to-peer\ncommunication overhead. The code is available here on GitHub.\n",
+      "similarity": 0.04066292871461796,
+      "distance": 23.592424392700195,
+      "rank": 100,
+      "hybrid_score": 0.008620689655172414
+    }
+  ]
+}

@@ -1,0 +1,859 @@
+{
+  "topic": "graph neural networks for relational data",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_94473",
+      "title": "Topological Relational Learning on Graphs",
+      "abstract": "  Graph neural networks (GNNs) have emerged as a powerful tool for graph\nclassification and representation learning. However, GNNs tend to suffer from\nover-smoothing problems and are vulnerable to graph perturbations. To address\nthese challenges, we propose a novel topological neural framework of\ntopological relational inference (TRI) which allows for integrating\nhigher-order graph information to GNNs and for systematically learning a local\ngraph structure. The key idea is to rewire the original graph by using the\npersistent homology of the small neighborhoods of nodes and then to incorporate\nthe extracted topological summaries as the side information into the local\nalgorithm. As a result, the new framework enables us to harness both the\nconventional information on the graph structure and information on the graph\nhigher order topological properties. We derive theoretical stability guarantees\nfor the new local topological representation and discuss their implications on\nthe graph algebraic connectivity. The experimental results on node\nclassification tasks demonstrate that the new TRI-GNN outperforms all 14\nstate-of-the-art baselines on 6 out 7 graphs and exhibit higher robustness to\nperturbations, yielding up to 10\\% better performance under noisy scenarios.\n",
+      "similarity": 0.05677768078170675,
+      "distance": 16.6125545501709,
+      "rank": 1,
+      "hybrid_score": 0.03128054740957967
+    },
+    {
+      "id": "arxiv_51202",
+      "title": "Evaluating Logical Generalization in Graph Neural Networks",
+      "abstract": "  Recent research has highlighted the role of relational inductive biases in\nbuilding learning agents that can generalize and reason in a compositional\nmanner. However, while relational learning algorithms such as graph neural\nnetworks (GNNs) show promise, we do not understand how effectively these\napproaches can adapt to new tasks. In this work, we study the task of logical\ngeneralization using GNNs by designing a benchmark suite grounded in\nfirst-order logic. Our benchmark suite, GraphLog, requires that learning\nalgorithms perform rule induction in different synthetic logics, represented as\nknowledge graphs. GraphLog consists of relation prediction tasks on 57 distinct\nlogical domains. We use GraphLog to evaluate GNNs in three different setups:\nsingle-task supervised learning, multi-task pretraining, and continual\nlearning. Unlike previous benchmarks, our approach allows us to precisely\ncontrol the logical relationship between the different tasks. We find that the\nability for models to generalize and adapt is strongly determined by the\ndiversity of the logical rules they encounter during training, and our results\nhighlight new challenges for the design of GNN models. We publicly release the\ndataset and code used to generate and interact with the dataset at\nhttps://www.cs.mcgill.ca/~ksinha4/graphlog.\n",
+      "similarity": 0.050378060299392624,
+      "distance": 18.849910736083984,
+      "rank": 2,
+      "hybrid_score": 0.01937557392102847
+    },
+    {
+      "id": "arxiv_23498",
+      "title": "Multitask Learning on Graph Neural Networks: Learning Multiple Graph\n  Centrality Measures with a Unified Network",
+      "abstract": "  The application of deep learning to symbolic domains remains an active\nresearch endeavour. Graph neural networks (GNN), consisting of trained neural\nmodules which can be arranged in different topologies at run time, are sound\nalternatives to tackle relational problems which lend themselves to graph\nrepresentations. In this paper, we show that GNNs are capable of multitask\nlearning, which can be naturally enforced by training the model to refine a\nsingle set of multidimensional embeddings $\\in \\mathbb{R}^d$ and decode them\ninto multiple outputs by connecting MLPs at the end of the pipeline. We\ndemonstrate the multitask learning capability of the model in the relevant\nrelational problem of estimating network centrality measures, focusing\nprimarily on producing rankings based on these measures, i.e. is vertex $v_1$\nmore central than vertex $v_2$ given centrality $c$?. We then show that a GNN\ncan be trained to develop a \\emph{lingua franca} of vertex embeddings from\nwhich all relevant information about any of the trained centrality measures can\nbe decoded. The proposed model achieves $89\\%$ accuracy on a test dataset of\nrandom instances with up to 128 vertices and is shown to generalise to larger\nproblem sizes. The model is also shown to obtain reasonable accuracy on a\ndataset of real world instances with up to 4k vertices, vastly surpassing the\nsizes of the largest instances with which the model was trained ($n=128$).\nFinally, we believe that our contributions attest to the potential of GNNs in\nsymbolic domains in general and in relational learning in particular.\n",
+      "similarity": 0.05117405815079484,
+      "distance": 18.54115104675293,
+      "rank": 3,
+      "hybrid_score": 0.018162393162393164
+    },
+    {
+      "id": "arxiv_41905",
+      "title": "Dynamic Graph Convolutional Networks Using the Tensor M-Product",
+      "abstract": "  Many irregular domains such as social networks, financial transactions,\nneuron connections, and natural language constructs are represented using graph\nstructures. In recent years, a variety of graph neural networks (GNNs) have\nbeen successfully applied for representation learning and prediction on such\ngraphs. In many of the real-world applications, the underlying graph changes\nover time, however, most of the existing GNNs are inadequate for handling such\ndynamic graphs. In this paper we propose a novel technique for learning\nembeddings of dynamic graphs using a tensor algebra framework. Our method\nextends the popular graph convolutional network (GCN) for learning\nrepresentations of dynamic graphs using the recently proposed tensor M-product\ntechnique. Theoretical results presented establish a connection between the\nproposed tensor approach and spectral convolution of tensors. The proposed\nmethod TM-GCN is consistent with the Message Passing Neural Network (MPNN)\nframework, accounting for both spatial and temporal message passing. Numerical\nexperiments on real-world datasets demonstrate the performance of the proposed\nmethod for edge classification and link prediction tasks on dynamic graphs. We\nalso consider an application related to the COVID-19 pandemic, and show how our\nmethod can be used for early detection of infected individuals from contact\ntracing data.\n",
+      "similarity": 0.06079362601985004,
+      "distance": 15.449092864990234,
+      "rank": 4,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_60388",
+      "title": "Graph Structure of Neural Networks",
+      "abstract": "  Neural networks are often represented as graphs of connections between\nneurons. However, despite their wide use, there is currently little\nunderstanding of the relationship between the graph structure of the neural\nnetwork and its predictive performance. Here we systematically investigate how\ndoes the graph structure of neural networks affect their predictive\nperformance. To this end, we develop a novel graph-based representation of\nneural networks called relational graph, where layers of neural network\ncomputation correspond to rounds of message exchange along the graph structure.\nUsing this representation we show that: (1) a \"sweet spot\" of relational graphs\nleads to neural networks with significantly improved predictive performance;\n(2) neural network's performance is approximately a smooth function of the\nclustering coefficient and average path length of its relational graph; (3) our\nfindings are consistent across many different tasks and datasets; (4) the sweet\nspot can be identified efficiently; (5) top-performing neural networks have\ngraph structure surprisingly similar to those of real biological neural\nnetworks. Our work opens new directions for the design of neural architectures\nand the understanding on neural networks in general.\n",
+      "bm25_score": 39.967128787835584,
+      "rank": 5,
+      "hybrid_score": 0.01639344262295082
+    },
+    {
+      "id": "arxiv_42717",
+      "title": "Hyperbolic Graph Neural Networks",
+      "abstract": "  Learning from graph-structured data is an important task in machine learning\nand artificial intelligence, for which Graph Neural Networks (GNNs) have shown\ngreat promise. Motivated by recent advances in geometric representation\nlearning, we propose a novel GNN architecture for learning representations on\nRiemannian manifolds with differentiable exponential and logarithmic maps. We\ndevelop a scalable algorithm for modeling the structural properties of graphs,\ncomparing Euclidean and hyperbolic geometry. In our experiments, we show that\nhyperbolic GNNs can lead to substantial improvements on various benchmark\ndatasets.\n",
+      "similarity": 0.058403573137306125,
+      "distance": 16.12224006652832,
+      "rank": 6,
+      "hybrid_score": 0.016129032258064516
+    },
+    {
+      "id": "arxiv_58153",
+      "title": "Temporal Graph Networks for Deep Learning on Dynamic Graphs",
+      "abstract": "  Graph Neural Networks (GNNs) have recently become increasingly popular due to\ntheir ability to learn complex systems of relations or interactions arising in\na broad spectrum of problems ranging from biology and particle physics to\nsocial networks and recommendation systems. Despite the plethora of different\nmodels for deep learning on graphs, few approaches have been proposed thus far\nfor dealing with graphs that present some sort of dynamic nature (e.g. evolving\nfeatures or connectivity over time). In this paper, we present Temporal Graph\nNetworks (TGNs), a generic, efficient framework for deep learning on dynamic\ngraphs represented as sequences of timed events. Thanks to a novel combination\nof memory modules and graph-based operators, TGNs are able to significantly\noutperform previous approaches being at the same time more computationally\nefficient. We furthermore show that several previous models for learning on\ndynamic graphs can be cast as specific instances of our framework. We perform a\ndetailed ablation study of different components of our framework and devise the\nbest configuration that achieves state-of-the-art performance on several\ntransductive and inductive prediction tasks for dynamic graphs.\n",
+      "similarity": 0.058251076664082364,
+      "distance": 16.167064666748047,
+      "rank": 7,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_65520",
+      "title": "The Surprising Power of Graph Neural Networks with Random Node\n  Initialization",
+      "abstract": "  Graph neural networks (GNNs) are effective models for representation learning\non relational data. However, standard GNNs are limited in their expressive\npower, as they cannot distinguish graphs beyond the capability of the\nWeisfeiler-Leman graph isomorphism heuristic. In order to break this\nexpressiveness barrier, GNNs have been enhanced with random node initialization\n(RNI), where the idea is to train and run the models with randomized initial\nnode features. In this work, we analyze the expressive power of GNNs with RNI,\nand prove that these models are universal, a first such result for GNNs not\nrelying on computationally demanding higher-order properties. This universality\nresult holds even with partially randomized initial node features, and\npreserves the invariance properties of GNNs in expectation. We then empirically\nanalyze the effect of RNI on GNNs, based on carefully constructed datasets. Our\nempirical findings support the superior performance of GNNs with RNI over\nstandard GNNs.\n",
+      "bm25_score": 35.736571423066394,
+      "rank": 8,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_97261",
+      "title": "Fast Graph Neural Tangent Kernel via Kronecker Sketching",
+      "abstract": "  Many deep learning tasks have to deal with graphs (e.g., protein structures,\nsocial networks, source code abstract syntax trees). Due to the importance of\nthese tasks, people turned to Graph Neural Networks (GNNs) as the de facto\nmethod for learning on graphs. GNNs have become widely applied due to their\nconvincing performance. Unfortunately, one major barrier to using GNNs is that\nGNNs require substantial time and resources to train. Recently, a new method\nfor learning on graph data is Graph Neural Tangent Kernel (GNTK) [Du, Hou,\nSalakhutdinov, Poczos, Wang and Xu 19]. GNTK is an application of Neural\nTangent Kernel (NTK) [Jacot, Gabriel and Hongler 18] (a kernel method) on graph\ndata, and solving NTK regression is equivalent to using gradient descent to\ntrain an infinite-wide neural network. The key benefit of using GNTK is that,\nsimilar to any kernel method, GNTK's parameters can be solved directly in a\nsingle step. This can avoid time-consuming gradient descent. Meanwhile,\nsketching has become increasingly used in speeding up various optimization\nproblems, including solving kernel regression. Given a kernel matrix of $n$\ngraphs, using sketching in solving kernel regression can reduce the running\ntime to $o(n^3)$. But unfortunately such methods usually require extensive\nknowledge about the kernel matrix beforehand, while in the case of GNTK we find\nthat the construction of the kernel matrix is already $O(n^2N^4)$, assuming\neach graph has $N$ nodes. The kernel matrix construction time can be a major\nperformance bottleneck when the size of graphs $N$ increases. A natural\nquestion to ask is thus whether we can speed up the kernel matrix construction\nto improve GNTK regression's end-to-end running time. This paper provides the\nfirst algorithm to construct the kernel matrix in $o(n^2N^3)$ running time.\n",
+      "similarity": 0.05790390360540949,
+      "distance": 16.26999282836914,
+      "rank": 9,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_11636",
+      "title": "Graph-based semi-supervised learning for relational networks",
+      "abstract": "  We address the problem of semi-supervised learning in relational networks,\nnetworks in which nodes are entities and links are the relationships or\ninteractions between them. Typically this problem is confounded with the\nproblem of graph-based semi-supervised learning (GSSL), because both problems\nrepresent the data as a graph and predict the missing class labels of nodes.\nHowever, not all graphs are created equally. In GSSL a graph is constructed,\noften from independent data, based on similarity. As such, edges tend to\nconnect instances with the same class label. Relational networks, however, can\nbe more heterogeneous and edges do not always indicate similarity. For\ninstance, instead of links being more likely to connect nodes with the same\nclass label, they may occur more frequently between nodes with different class\nlabels (link-heterogeneity). Or nodes with the same class label do not\nnecessarily have the same type of connectivity across the whole network\n(class-heterogeneity), e.g. in a network of sexual interactions we may observe\nlinks between opposite genders in some parts of the graph and links between the\nsame genders in others. Performing classification in networks with different\ntypes of heterogeneity is a hard problem that is made harder still when we do\nnot know a-priori the type or level of heterogeneity. Here we present two\nscalable approaches for graph-based semi-supervised learning for the more\ngeneral case of relational networks. We demonstrate these approaches on\nsynthetic and real-world networks that display different link patterns within\nand between classes. Compared to state-of-the-art approaches, ours give better\nclassification performance without prior knowledge of how classes interact. In\nparticular, our two-step label propagation algorithm gives consistently good\naccuracy and runs on networks of over 1.6 million nodes and 30 million edges in\naround 12 seconds.\n",
+      "bm25_score": 35.42336213214832,
+      "rank": 10,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_49699",
+      "title": "Memory-Based Graph Networks",
+      "abstract": "  Graph neural networks (GNNs) are a class of deep models that operate on data\nwith arbitrary topology represented as graphs. We introduce an efficient memory\nlayer for GNNs that can jointly learn node representations and coarsen the\ngraph. We also introduce two new networks based on this layer: memory-based GNN\n(MemGNN) and graph memory network (GMN) that can learn hierarchical graph\nrepresentations. The experimental results shows that the proposed models\nachieve state-of-the-art results in eight out of nine graph classification and\nregression benchmarks. We also show that the learned representations could\ncorrespond to chemical features in the molecule data. Code and reference\nimplementations are released at: https://github.com/amirkhas/GraphMemoryNet\n",
+      "similarity": 0.0567954561728476,
+      "distance": 16.60704231262207,
+      "rank": 11,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_116313",
+      "title": "Relational representation learning with spike trains",
+      "abstract": "Relational representation learning has lately received an increase in\ninterest due to its flexibility in modeling a variety of systems like\ninteracting particles, materials and industrial projects for, e.g., the design\nof spacecraft. A prominent method for dealing with relational data are\nknowledge graph embedding algorithms, where entities and relations of a\nknowledge graph are mapped to a low-dimensional vector space while preserving\nits semantic structure. Recently, a graph embedding method has been proposed\nthat maps graph elements to the temporal domain of spiking neural networks.\nHowever, it relies on encoding graph elements through populations of neurons\nthat only spike once. Here, we present a model that allows us to learn spike\ntrain-based embeddings of knowledge graphs, requiring only one neuron per graph\nelement by fully utilizing the temporal domain of spike patterns. This coding\nscheme can be implemented with arbitrary spiking neuron models as long as\ngradients with respect to spike times can be calculated, which we demonstrate\nfor the integrate-and-fire neuron model. In general, the presented results show\nhow relational knowledge can be integrated into spike-based systems, opening up\nthe possibility of merging event-based computing and relational data to build\npowerful and energy efficient artificial intelligence applications and\nreasoning systems.",
+      "bm25_score": 34.58163862455455,
+      "rank": 12,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_109153",
+      "title": "Relational representation learning with spike trains",
+      "abstract": "  Relational representation learning has lately received an increase in\ninterest due to its flexibility in modeling a variety of systems like\ninteracting particles, materials and industrial projects for, e.g., the design\nof spacecraft. A prominent method for dealing with relational data are\nknowledge graph embedding algorithms, where entities and relations of a\nknowledge graph are mapped to a low-dimensional vector space while preserving\nits semantic structure. Recently, a graph embedding method has been proposed\nthat maps graph elements to the temporal domain of spiking neural networks.\nHowever, it relies on encoding graph elements through populations of neurons\nthat only spike once. Here, we present a model that allows us to learn spike\ntrain-based embeddings of knowledge graphs, requiring only one neuron per graph\nelement by fully utilizing the temporal domain of spike patterns. This coding\nscheme can be implemented with arbitrary spiking neuron models as long as\ngradients with respect to spike times can be calculated, which we demonstrate\nfor the integrate-and-fire neuron model. In general, the presented results show\nhow relational knowledge can be integrated into spike-based systems, opening up\nthe possibility of merging event-based computing and relational data to build\npowerful and energy efficient artificial intelligence applications and\nreasoning systems.\n",
+      "bm25_score": 34.58163862455455,
+      "rank": 13,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_30787",
+      "title": "Learning Discrete Structures for Graph Neural Networks",
+      "abstract": "  Graph neural networks (GNNs) are a popular class of machine learning models\nwhose major advantage is their ability to incorporate a sparse and discrete\ndependency structure between data points. Unfortunately, GNNs can only be used\nwhen such a graph-structure is available. In practice, however, real-world\ngraphs are often noisy and incomplete or might not be available at all. With\nthis work, we propose to jointly learn the graph structure and the parameters\nof graph convolutional networks (GCNs) by approximately solving a bilevel\nprogram that learns a discrete probability distribution on the edges of the\ngraph. This allows one to apply GCNs not only in scenarios where the given\ngraph is incomplete or corrupted but also in those where a graph is not\navailable. We conduct a series of experiments that analyze the behavior of the\nproposed method and demonstrate that it outperforms related methods by a\nsignificant margin.\n",
+      "similarity": 0.05669663954148531,
+      "distance": 16.63772964477539,
+      "rank": 14,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_100525",
+      "title": "Jointly Learning Knowledge Embedding and Neighborhood Consensus with\n  Relational Knowledge Distillation for Entity Alignment",
+      "abstract": "  Entity alignment aims at integrating heterogeneous knowledge from different\nknowledge graphs. Recent studies employ embedding-based methods by first\nlearning the representation of Knowledge Graphs and then performing entity\nalignment via measuring the similarity between entity embeddings. However, they\nfailed to make good use of the relation semantic information due to the\ntrade-off problem caused by the different objectives of learning knowledge\nembedding and neighborhood consensus. To address this problem, we propose\nRelational Knowledge Distillation for Entity Alignment (RKDEA), a Graph\nConvolutional Network (GCN) based model equipped with knowledge distillation\nfor entity alignment. We adopt GCN-based models to learn the representation of\nentities by considering the graph structure and incorporating the relation\nsemantic information into GCN via knowledge distillation. Then, we introduce a\nnovel adaptive mechanism to transfer relational knowledge so as to jointly\nlearn entity embedding and neighborhood consensus. Experimental results on\nseveral benchmarking datasets demonstrate the effectiveness of our proposed\nmodel.\n",
+      "bm25_score": 34.48192285871784,
+      "rank": 15,
+      "hybrid_score": 0.014925373134328358
+    },
+    {
+      "id": "arxiv_85286",
+      "title": "Visualizing Graph Neural Networks with CorGIE: Corresponding a Graph to\n  Its Embedding",
+      "abstract": "  Graph neural networks (GNNs) are a class of powerful machine learning tools\nthat model node relations for making predictions of nodes or links. GNN\ndevelopers rely on quantitative metrics of the predictions to evaluate a GNN,\nbut similar to many other neural networks, it is difficult for them to\nunderstand if the GNN truly learns characteristics of a graph as expected. We\npropose an approach to corresponding an input graph to its node embedding (aka\nlatent space), a common component of GNNs that is later used for prediction. We\nabstract the data and tasks, and develop an interactive multi-view interface\ncalled CorGIE to instantiate the abstraction. As the key function in CorGIE, we\npropose the K-hop graph layout to show topological neighbors in hops and their\nclustering structure. To evaluate the functionality and usability of CorGIE, we\npresent how to use CorGIE in two usage scenarios, and conduct a case study with\nfive GNN experts.\n",
+      "similarity": 0.056241567728551364,
+      "distance": 16.78044319152832,
+      "rank": 16,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_41981",
+      "title": "Relational Graph Representation Learning for Open-Domain Question\n  Answering",
+      "abstract": "  We introduce a relational graph neural network with bi-directional attention\nmechanism and hierarchical representation learning for open-domain question\nanswering task. Our model can learn contextual representation by jointly\nlearning and updating the query, knowledge graph, and document representations.\nThe experiments suggest that our model achieves state-of-the-art on the\nWebQuestionsSP benchmark.\n",
+      "bm25_score": 34.32712519290565,
+      "rank": 17,
+      "hybrid_score": 0.014705882352941176
+    },
+    {
+      "id": "arxiv_43948",
+      "title": "Graph Transformer Networks",
+      "abstract": "  Graph neural networks (GNNs) have been widely used in representation learning\non graphs and achieved state-of-the-art performance in tasks such as node\nclassification and link prediction. However, most existing GNNs are designed to\nlearn node representations on the fixed and homogeneous graphs. The limitations\nespecially become problematic when learning representations on a misspecified\ngraph or a heterogeneous graph that consists of various types of nodes and\nedges. In this paper, we propose Graph Transformer Networks (GTNs) that are\ncapable of generating new graph structures, which involve identifying useful\nconnections between unconnected nodes on the original graph, while learning\neffective node representation on the new graphs in an end-to-end fashion. Graph\nTransformer layer, a core layer of GTNs, learns a soft selection of edge types\nand composite relations for generating useful multi-hop connections so-called\nmeta-paths. Our experiments show that GTNs learn new graph structures, based on\ndata and tasks without domain knowledge, and yield powerful node representation\nvia convolution on the new graphs. Without domain-specific graph preprocessing,\nGTNs achieved the best performance in all three benchmark node classification\ntasks against the state-of-the-art methods that require pre-defined meta-paths\nfrom domain knowledge.\n",
+      "similarity": 0.05622973315737232,
+      "distance": 16.7841854095459,
+      "rank": 18,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_1440",
+      "title": "Transforming Graph Representations for Statistical Relational Learning",
+      "abstract": "  Relational data representations have become an increasingly important topic\ndue to the recent proliferation of network datasets (e.g., social, biological,\ninformation networks) and a corresponding increase in the application of\nstatistical relational learning (SRL) algorithms to these domains. In this\narticle, we examine a range of representation issues for graph-based relational\ndata. Since the choice of relational data representation for the nodes, links,\nand features can dramatically affect the capabilities of SRL algorithms, we\nsurvey approaches and opportunities for relational representation\ntransformation designed to improve the performance of these algorithms. This\nleads us to introduce an intuitive taxonomy for data representation\ntransformations in relational domains that incorporates link transformation and\nnode transformation as symmetric representation tasks. In particular, the\ntransformation tasks for both nodes and links include (i) predicting their\nexistence, (ii) predicting their label or type, (iii) estimating their weight\nor importance, and (iv) systematically constructing their relevant features. We\nmotivate our taxonomy through detailed examples and use it to survey and\ncompare competing approaches for each of these tasks. We also discuss general\nconditions for transforming links, nodes, and features. Finally, we highlight\nchallenges that remain to be addressed.\n",
+      "bm25_score": 34.21422411448472,
+      "rank": 19,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_72598",
+      "title": "Graph Networks with Spectral Message Passing",
+      "abstract": "  Graph Neural Networks (GNNs) are the subject of intense focus by the machine\nlearning community for problems involving relational reasoning. GNNs can be\nbroadly divided into spatial and spectral approaches. Spatial approaches use a\nform of learned message-passing, in which interactions among vertices are\ncomputed locally, and information propagates over longer distances on the graph\nwith greater numbers of message-passing steps. Spectral approaches use\neigendecompositions of the graph Laplacian to produce a generalization of\nspatial convolutions to graph structured data which access information over\nshort and long time scales simultaneously. Here we introduce the Spectral Graph\nNetwork, which applies message passing to both the spatial and spectral\ndomains. Our model projects vertices of the spatial graph onto the Laplacian\neigenvectors, which are each represented as vertices in a fully connected\n\"spectral graph\", and then applies learned message passing to them. We apply\nthis model to various benchmark tasks including a graph-based variant of MNIST\nclassification, molecular property prediction on MoleculeNet and QM9, and\nshortest path problems on random graphs. Our results show that the Spectral GN\npromotes efficient training, reaching high performance with fewer training\niterations despite having more parameters. The model also provides robustness\nto edge dropout and outperforms baselines for the classification tasks. We also\nexplore how these performance benefits depend on properties of the dataset.\n",
+      "similarity": 0.05005093990618504,
+      "distance": 18.979644775390625,
+      "rank": 20,
+      "hybrid_score": 0.014329113924050632
+    },
+    {
+      "id": "arxiv_80154",
+      "title": "GraphTheta: A Distributed Graph Neural Network Learning System With\n  Flexible Training Strategy",
+      "abstract": "  Graph neural networks (GNNs) have been demonstrated as a powerful tool for\nanalysing non-Euclidean graph data. However, the lack of efficient distributed\ngraph learning systems severely hinders applications of GNNs, especially when\ngraphs are big, of high density or with highly skewed node degree\ndistributions. In this paper, we present a new distributed graph learning\nsystem GraphTheta, which supports multiple training strategies and enables\nefficient and scalable learning on big graphs. GraphTheta implements both\nlocalized and globalized graph convolutions on graphs, where a new graph\nlearning abstraction NN-TGAR is designed to bridge the gap between graph\nprocessing and graph learning frameworks. A distributed graph engine is\nproposed to conduct the stochastic gradient descent optimization with\nhybrid-parallel execution. Moreover, we add support for a new cluster-batched\ntraining strategy in addition to the conventional global-batched and\nmini-batched ones. We evaluate GraphTheta using a number of network data with\nnetwork size ranging from small-, modest- to large-scale. Experimental results\nshow that GraphTheta scales almost linearly to 1,024 workers and trains an\nin-house developed GNN model within 26 hours on Alipay dataset of 1.4 billion\nnodes and 4.1 billion attributed edges. Moreover, GraphTheta also obtains\nbetter prediction results than the state-of-the-art GNN methods. To the best of\nour knowledge, this work represents the largest edge-attributed GNN learning\ntask conducted on a billion-scale network in the literature.\n",
+      "similarity": 0.05583879716878145,
+      "distance": 16.908695220947266,
+      "rank": 21,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_74820",
+      "title": "Grid-to-Graph: Flexible Spatial Relational Inductive Biases for\n  Reinforcement Learning",
+      "abstract": "  Although reinforcement learning has been successfully applied in many domains\nin recent years, we still lack agents that can systematically generalize. While\nrelational inductive biases that fit a task can improve generalization of RL\nagents, these biases are commonly hard-coded directly in the agent's neural\narchitecture. In this work, we show that we can incorporate relational\ninductive biases, encoded in the form of relational graphs, into agents. Based\non this insight, we propose Grid-to-Graph (GTG), a mapping from grid structures\nto relational graphs that carry useful spatial relational inductive biases when\nprocessed through a Relational Graph Convolution Network (R-GCN). We show that,\nwith GTG, R-GCNs generalize better both in terms of in-distribution and\nout-of-distribution compared to baselines based on Convolutional Neural\nNetworks and Neural Logic Machines on challenging procedurally generated\nenvironments and MinAtar. Furthermore, we show that GTG produces agents that\ncan jointly reason over observations and environment dynamics encoded in\nknowledge bases.\n",
+      "bm25_score": 33.89024684288675,
+      "rank": 22,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_31885",
+      "title": "Exploring Structure-Adaptive Graph Learning for Robust Semi-Supervised\n  Classification",
+      "abstract": "  Graph Convolutional Neural Networks (GCNNs) are generalizations of CNNs to\ngraph-structured data, in which convolution is guided by the graph topology. In\nmany cases where graphs are unavailable, existing methods manually construct\ngraphs or learn task-driven adaptive graphs. In this paper, we propose Graph\nLearning Neural Networks (GLNNs), which exploit the optimization of graphs (the\nadjacency matrix in particular) from both data and tasks. Leveraging on\nspectral graph theory, we propose the objective of graph learning from a\nsparsity constraint, properties of a valid adjacency matrix as well as a graph\nLaplacian regularizer via maximum a posteriori estimation. The optimization\nobjective is then integrated into the loss function of the GCNN, which adapts\nthe graph topology to not only labels of a specific task but also the input\ndata. Experimental results show that our proposed GLNN outperforms\nstate-of-the-art approaches over widely adopted social network datasets and\ncitation network datasets for semi-supervised classification.\n",
+      "similarity": 0.05572450314457922,
+      "distance": 16.94542694091797,
+      "rank": 23,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_12636",
+      "title": "Modeling Relational Data with Graph Convolutional Networks",
+      "abstract": "  Knowledge graphs enable a wide variety of applications, including question\nanswering and information retrieval. Despite the great effort invested in their\ncreation and maintenance, even the largest (e.g., Yago, DBPedia or Wikidata)\nremain incomplete. We introduce Relational Graph Convolutional Networks\n(R-GCNs) and apply them to two standard knowledge base completion tasks: Link\nprediction (recovery of missing facts, i.e. subject-predicate-object triples)\nand entity classification (recovery of missing entity attributes). R-GCNs are\nrelated to a recent class of neural networks operating on graphs, and are\ndeveloped specifically to deal with the highly multi-relational data\ncharacteristic of realistic knowledge bases. We demonstrate the effectiveness\nof R-GCNs as a stand-alone model for entity classification. We further show\nthat factorization models for link prediction such as DistMult can be\nsignificantly improved by enriching them with an encoder model to accumulate\nevidence over multiple inference steps in the relational graph, demonstrating a\nlarge improvement of 29.8% on FB15k-237 over a decoder-only baseline.\n",
+      "bm25_score": 33.77918171083985,
+      "rank": 24,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_27188",
+      "title": "Graph Neural Networks: A Review of Methods and Applications",
+      "abstract": "  Lots of learning tasks require dealing with graph data which contains rich\nrelation information among elements. Modeling physics systems, learning\nmolecular fingerprints, predicting protein interface, and classifying diseases\ndemand a model to learn from graph inputs. In other domains such as learning\nfrom non-structural data like texts and images, reasoning on extracted\nstructures (like the dependency trees of sentences and the scene graphs of\nimages) is an important research topic which also needs graph reasoning models.\nGraph neural networks (GNNs) are neural models that capture the dependence of\ngraphs via message passing between the nodes of graphs. In recent years,\nvariants of GNNs such as graph convolutional network (GCN), graph attention\nnetwork (GAT), graph recurrent network (GRN) have demonstrated ground-breaking\nperformances on many deep learning tasks. In this survey, we propose a general\ndesign pipeline for GNN models and discuss the variants of each component,\nsystematically categorize the applications, and propose four open problems for\nfuture research.\n",
+      "similarity": 0.05566296877589521,
+      "distance": 16.96526527404785,
+      "rank": 25,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_32908",
+      "title": "GMNN: Graph Markov Neural Networks",
+      "abstract": "  This paper studies semi-supervised object classification in relational data,\nwhich is a fundamental problem in relational data modeling. The problem has\nbeen extensively studied in the literature of both statistical relational\nlearning (e.g. relational Markov networks) and graph neural networks (e.g.\ngraph convolutional networks). Statistical relational learning methods can\neffectively model the dependency of object labels through conditional random\nfields for collective classification, whereas graph neural networks learn\neffective object representations for classification through end-to-end\ntraining. In this paper, we propose the Graph Markov Neural Network (GMNN) that\ncombines the advantages of both worlds. A GMNN models the joint distribution of\nobject labels with a conditional random field, which can be effectively trained\nwith the variational EM algorithm. In the E-step, one graph neural network\nlearns effective object representations for approximating the posterior\ndistributions of object labels. In the M-step, another graph neural network is\nused to model the local label dependency. Experiments on object classification,\nlink classification, and unsupervised node representation learning show that\nGMNN achieves state-of-the-art results.\n",
+      "bm25_score": 33.62628042911763,
+      "rank": 26,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_106939",
+      "title": "Theory of Graph Neural Networks: Representation and Learning",
+      "abstract": "  Graph Neural Networks (GNNs), neural network architectures targeted to\nlearning representations of graphs, have become a popular learning model for\nprediction tasks on nodes, graphs and configurations of points, with wide\nsuccess in practice. This article summarizes a selection of the emerging\ntheoretical results on approximation and learning properties of widely used\nmessage passing GNNs and higher-order GNNs, focusing on representation,\ngeneralization and extrapolation. Along the way, it summarizes mathematical\nconnections.\n",
+      "similarity": 0.05526700964691236,
+      "distance": 17.093976974487305,
+      "rank": 27,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_32750",
+      "title": "Learning to Exploit Long-term Relational Dependencies in Knowledge\n  Graphs",
+      "abstract": "  We study the problem of knowledge graph (KG) embedding. A widely-established\nassumption to this problem is that similar entities are likely to have similar\nrelational roles. However, existing related methods derive KG embeddings mainly\nbased on triple-level learning, which lack the capability of capturing\nlong-term relational dependencies of entities. Moreover, triple-level learning\nis insufficient for the propagation of semantic information among entities,\nespecially for the case of cross-KG embedding. In this paper, we propose\nrecurrent skipping networks (RSNs), which employ a skipping mechanism to bridge\nthe gaps between entities. RSNs integrate recurrent neural networks (RNNs) with\nresidual learning to efficiently capture the long-term relational dependencies\nwithin and between KGs. We design an end-to-end framework to support RSNs on\ndifferent tasks. Our experimental results showed that RSNs outperformed\nstate-of-the-art embedding-based methods for entity alignment and achieved\ncompetitive performance for KG completion.\n",
+      "bm25_score": 33.54186784724102,
+      "rank": 28,
+      "hybrid_score": 0.0136986301369863
+    },
+    {
+      "id": "arxiv_114818",
+      "title": "Augmenting Message Passing by Retrieving Similar Graphs",
+      "abstract": "Graph Neural Networks (GNNs) are effective tools for graph representation\nlearning. Most GNNs rely on a recursive neighborhood aggregation scheme, named\nmessage passing. In this paper, motivated by the success of retrieval-based\nmodels, we propose a non-parametric scheme called GraphRetrieval, in which\nsimilar training graphs associated with their ground-truth labels are retrieved\nto be jointly utilized with the input graph representation to complete various\ngraph-based predictive tasks. In particular, we take a well-trained model with\nits parameters fixed and then we add an adapter based on self-attention with\nonly a few trainable parameters per task to explicitly learn the interaction\nbetween an input graph and its retrieved similar graphs. Our experiments on 12\ndifferent datasets involving different tasks (classification and regression)\nshow that GraphRetrieval is able to achieve substantial improvements on all\ntwelve datasets compared to three strong GNN baseline models. Our work\ndemonstrates that GraphRetrieval is a promising augmentation for message\npassing.",
+      "similarity": 0.054971887469352186,
+      "distance": 17.191116333007812,
+      "rank": 29,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_50324",
+      "title": "Graph Neural Networks Meet Neural-Symbolic Computing: A Survey and\n  Perspective",
+      "abstract": "  Neural-symbolic computing has now become the subject of interest of both\nacademic and industry research laboratories. Graph Neural Networks (GNN) have\nbeen widely used in relational and symbolic domains, with widespread\napplication of GNNs in combinatorial optimization, constraint satisfaction,\nrelational reasoning and other scientific domains. The need for improved\nexplainability, interpretability and trust of AI systems in general demands\nprincipled methodologies, as suggested by neural-symbolic computing. In this\npaper, we review the state-of-the-art on the use of GNNs as a model of\nneural-symbolic computing. This includes the application of GNNs in several\ndomains as well as its relationship to current developments in neural-symbolic\ncomputing.\n",
+      "bm25_score": 33.435206048458824,
+      "rank": 30,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_110640",
+      "title": "Augmenting Message Passing by Retrieving Similar Graphs",
+      "abstract": "  Graph Neural Networks (GNNs) are effective tools for graph representation\nlearning. Most GNNs rely on a recursive neighborhood aggregation scheme, named\nmessage passing. In this paper, motivated by the success of retrieval-based\nmodels, we propose a non-parametric scheme called GraphRetrieval, in which\nsimilar training graphs associated with their ground-truth labels are retrieved\nto be jointly utilized with the input graph representation to complete various\ngraph-based predictive tasks. In particular, we take a well-trained model with\nits parameters fixed and then we add an adapter based on self-attention with\nonly a few trainable parameters per task to explicitly learn the interaction\nbetween an input graph and its retrieved similar graphs. Our experiments on 12\ndifferent datasets involving different tasks (classification and regression)\nshow that GraphRetrieval is able to achieve substantial improvements on all\ntwelve datasets compared to three strong GNN baseline models. Our work\ndemonstrates that GraphRetrieval is a promising augmentation for message\npassing.\n",
+      "similarity": 0.054971887469352186,
+      "distance": 17.191116333007812,
+      "rank": 31,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_90341",
+      "title": "r-GAT: Relational Graph Attention Network for Multi-Relational Graphs",
+      "abstract": "  Graph Attention Network (GAT) focuses on modelling simple undirected and\nsingle relational graph data only. This limits its ability to deal with more\ngeneral and complex multi-relational graphs that contain entities with directed\nlinks of different labels (e.g., knowledge graphs). Therefore, directly\napplying GAT on multi-relational graphs leads to sub-optimal solutions. To\ntackle this issue, we propose r-GAT, a relational graph attention network to\nlearn multi-channel entity representations. Specifically, each channel\ncorresponds to a latent semantic aspect of an entity. This enables us to\naggregate neighborhood information for the current aspect using relation\nfeatures. We further propose a query-aware attention mechanism for subsequent\ntasks to select useful aspects. Extensive experiments on link prediction and\nentity classification tasks show that our r-GAT can model multi-relational\ngraphs effectively. Also, we show the interpretability of our approach by case\nstudy.\n",
+      "bm25_score": 32.80964095901579,
+      "rank": 32,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_89556",
+      "title": "Position-based Hash Embeddings For Scaling Graph Neural Networks",
+      "abstract": "  Graph Neural Networks (GNNs) bring the power of deep representation learning\nto graph and relational data and achieve state-of-the-art performance in many\napplications. GNNs compute node representations by taking into account the\ntopology of the node's ego-network and the features of the ego-network's nodes.\nWhen the nodes do not have high-quality features, GNNs learn an embedding layer\nto compute node embeddings and use them as input features. However, the size of\nthe embedding layer is linear to the product of the number of nodes in the\ngraph and the dimensionality of the embedding and does not scale to big data\nand graphs with hundreds of millions of nodes. To reduce the memory associated\nwith this embedding layer, hashing-based approaches, commonly used in\napplications like NLP and recommender systems, can potentially be used.\nHowever, a direct application of these ideas fails to exploit the fact that in\nmany real-world graphs, nodes that are topologically close will tend to be\nrelated to each other (homophily) and as such their representations will be\nsimilar.\n  In this work, we present approaches that take advantage of the nodes'\nposition in the graph to dramatically reduce the memory required, with minimal\nif any degradation in the quality of the resulting GNN model. Our approaches\ndecompose a node's embedding into two components: a position-specific component\nand a node-specific component. The position-specific component models homophily\nand the node-specific component models the node-to-node variation. Extensive\nexperiments using different datasets and GNN models show that our methods are\nable to reduce the memory requirements by 88% to 97% while achieving, in nearly\nall cases, better classification accuracy than other competing approaches,\nincluding the full embeddings.\n",
+      "similarity": 0.048632205311819526,
+      "distance": 19.5625057220459,
+      "rank": 33,
+      "hybrid_score": 0.013300927971718956
+    },
+    {
+      "id": "arxiv_38455",
+      "title": "Feature Interaction-aware Graph Neural Networks",
+      "abstract": "  Inspired by the immense success of deep learning, graph neural networks\n(GNNs) are widely used to learn powerful node representations and have\ndemonstrated promising performance on different graph learning tasks. However,\nmost real-world graphs often come with high-dimensional and sparse node\nfeatures, rendering the learned node representations from existing GNN\narchitectures less expressive. In this paper, we propose \\textit{Feature\nInteraction-aware Graph Neural Networks (FI-GNNs)}, a plug-and-play GNN\nframework for learning node representations encoded with informative feature\ninteractions. Specifically, the proposed framework is able to highlight\ninformative feature interactions in a personalized manner and further learn\nhighly expressive node representations on feature-sparse graphs. Extensive\nexperiments on various datasets demonstrate the superior capability of FI-GNNs\nfor graph learning tasks.\n",
+      "similarity": 0.05458032360845097,
+      "distance": 17.32162094116211,
+      "rank": 34,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_60348",
+      "title": "Beyond Graph Neural Networks with Lifted Relational Neural Networks",
+      "abstract": "  We demonstrate a declarative differentiable programming framework based on\nthe language of Lifted Relational Neural Networks, where small parameterized\nlogic programs are used to encode relational learning scenarios. When presented\nwith relational data, such as various forms of graphs, the program interpreter\ndynamically unfolds differentiable computational graphs to be used for the\nprogram parameter optimization by standard means. Following from the used\ndeclarative Datalog abstraction, this results into compact and elegant learning\nprograms, in contrast with the existing procedural approaches operating\ndirectly on the computational graph level. We illustrate how this idea can be\nused for an efficient encoding of a diverse range of existing advanced neural\narchitectures, with a particular focus on Graph Neural Networks (GNNs).\nAdditionally, we show how the contemporary GNN models can be easily extended\ntowards higher relational expressiveness. In the experiments, we demonstrate\ncorrectness and computation efficiency through comparison against specialized\nGNN deep learning frameworks, while shedding some light on the learning\nperformance of existing GNN models.\n",
+      "bm25_score": 32.79520471339553,
+      "rank": 35,
+      "hybrid_score": 0.013157894736842105
+    },
+    {
+      "id": "arxiv_21129",
+      "title": "Hierarchical Graph Representation Learning with Differentiable Pooling",
+      "abstract": "  Recently, graph neural networks (GNNs) have revolutionized the field of graph\nrepresentation learning through effectively learned node embeddings, and\nachieved state-of-the-art results in tasks such as node classification and link\nprediction. However, current GNN methods are inherently flat and do not learn\nhierarchical representations of graphs---a limitation that is especially\nproblematic for the task of graph classification, where the goal is to predict\nthe label associated with an entire graph. Here we propose DiffPool, a\ndifferentiable graph pooling module that can generate hierarchical\nrepresentations of graphs and can be combined with various graph neural network\narchitectures in an end-to-end fashion. DiffPool learns a differentiable soft\ncluster assignment for nodes at each layer of a deep GNN, mapping nodes to a\nset of clusters, which then form the coarsened input for the next GNN layer.\nOur experimental results show that combining existing GNN methods with DiffPool\nyields an average improvement of 5-10% accuracy on graph classification\nbenchmarks, compared to all existing pooling approaches, achieving a new\nstate-of-the-art on four out of five benchmark data sets.\n",
+      "similarity": 0.054555782665515244,
+      "distance": 17.329862594604492,
+      "rank": 36,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_51136",
+      "title": "Heterogeneous Relational Reasoning in Knowledge Graphs with\n  Reinforcement Learning",
+      "abstract": "  Path-based relational reasoning over knowledge graphs has become increasingly\npopular due to a variety of downstream applications such as question answering\nin dialogue systems, fact prediction, and recommender systems. In recent years,\nreinforcement learning (RL) has provided solutions that are more interpretable\nand explainable than other deep learning models. However, these solutions still\nface several challenges, including large action space for the RL agent and\naccurate representation of entity neighborhood structure. We address these\nproblems by introducing a type-enhanced RL agent that uses the local\nneighborhood information for efficient path-based reasoning over knowledge\ngraphs. Our solution uses graph neural network (GNN) for encoding the\nneighborhood information and utilizes entity types to prune the action space.\nExperiments on real-world dataset show that our method outperforms\nstate-of-the-art RL methods and discovers more novel paths during the training\nprocedure.\n",
+      "bm25_score": 32.7453493417248,
+      "rank": 37,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_76599",
+      "title": "CogDL: A Toolkit for Deep Learning on Graphs",
+      "abstract": "  Deep learning on graphs has attracted tremendous attention from the graph\nlearning community in recent years. It has been widely adopted in various\nreal-world applications from diverse domains, such as social and information\nnetworks, biological graphs, and molecular graphs. In this paper, we present\nCogDL--an extensive toolkit for deep learning on graphs--that allows\nresearchers and developers to easily conduct experiments and build\napplications. In CogDL, we propose a unified design for the training loop of\ngraph neural network (GNN) models, making it unique among existing graph\nlearning libraries. By utilizing this unified trainer, we can optimize the GNN\ntraining loop with several training techniques such as distributed training and\nmixed precision training. Moreover, we develop efficient sparse operators for\nCogDL, enabling it to become the most competitive graph library for efficiency.\nAdditionally, another important CogDL feature is its focus on ease of use with\nthe goal of facilitating open, robust, and reproducible graph learning\nresearch. We leverage CogDL to report and maintain benchmark results on the\nfundamental graph tasks such as node classification and graph classification,\nwhich can be reproduced and directly used by the community. Finally, we\ndemonstrate the effectiveness and efficiency of CogDL for real-world\napplications in AMiner--a large-scale academic mining and search system. The\nCogDL toolkit is available at: https://github.com/thudm/cogdl.\n",
+      "similarity": 0.05413342361628013,
+      "distance": 17.472875595092773,
+      "rank": 38,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_21957",
+      "title": "LinkNBed: Multi-Graph Representation Learning with Entity Linkage",
+      "abstract": "  Knowledge graphs have emerged as an important model for studying complex\nmulti-relational data. This has given rise to the construction of numerous\nlarge scale but incomplete knowledge graphs encoding information extracted from\nvarious resources. An effective and scalable approach to jointly learn over\nmultiple graphs and eventually construct a unified graph is a crucial next step\nfor the success of knowledge-based inference for many downstream applications.\nTo this end, we propose LinkNBed, a deep relational learning framework that\nlearns entity and relationship representations across multiple graphs. We\nidentify entity linkage across graphs as a vital component to achieve our goal.\nWe design a novel objective that leverage entity linkage and build an efficient\nmulti-task training procedure. Experiments on link prediction and entity\nlinkage demonstrate substantial improvements over the state-of-the-art\nrelational learning approaches.\n",
+      "bm25_score": 32.58784188468759,
+      "rank": 39,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_63569",
+      "title": "Lifelong Graph Learning",
+      "abstract": "  Graph neural networks (GNN) are powerful models for many graph-structured\ntasks. Existing models often assume that the complete structure of the graph is\navailable during training. In practice, however, graph-structured data is\nusually formed in a streaming fashion so that learning a graph continuously is\noften necessary. In this paper, we bridge GNN and lifelong learning by\nconverting a continual graph learning problem to a regular graph learning\nproblem so GNN can inherit the lifelong learning techniques developed for\nconvolutional neural networks (CNN). We propose a new topology, the feature\ngraph, which takes features as new nodes and turns nodes into independent\ngraphs. This successfully converts the original problem of node classification\nto graph classification. In the experiments, we demonstrate the efficiency and\neffectiveness of feature graph networks (FGN) by continuously learning a\nsequence of classical graph datasets. We also show that FGN achieves superior\nperformance in two applications, i.e., lifelong human action recognition with\nwearable devices and feature matching. To the best of our knowledge, FGN is the\nfirst method to bridge graph learning and lifelong learning via a novel graph\ntopology. Source code is available at https://github.com/wang-chen/LGL\n",
+      "similarity": 0.05387609509291912,
+      "distance": 17.561107635498047,
+      "rank": 40,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_21298",
+      "title": "A Comparative Study of Distributional and Symbolic Paradigms for\n  Relational Learning",
+      "abstract": "  Many real-world domains can be expressed as graphs and, more generally, as\nmulti-relational knowledge graphs. Though reasoning and learning with knowledge\ngraphs has traditionally been addressed by symbolic approaches, recent methods\nin (deep) representation learning has shown promising results for specialized\ntasks such as knowledge base completion. These approaches abandon the\ntraditional symbolic paradigm by replacing symbols with vectors in Euclidean\nspace. With few exceptions, symbolic and distributional approaches are explored\nin different communities and little is known about their respective strengths\nand weaknesses. In this work, we compare representation learning and relational\nlearning on various relational classification and clustering tasks and analyse\nthe complexity of the rules used implicitly by these approaches. Preliminary\nresults reveal possible indicators that could help in choosing one approach\nover the other for particular knowledge graphs.\n",
+      "bm25_score": 32.54894616261147,
+      "rank": 41,
+      "hybrid_score": 0.012658227848101266
+    },
+    {
+      "id": "arxiv_79774",
+      "title": "Reinforced Neighborhood Selection Guided Multi-Relational Graph Neural\n  Networks",
+      "abstract": "  Graph Neural Networks (GNNs) have been widely used for the representation\nlearning of various structured graph data. While promising, most existing GNNs\noversimplified the complexity and diversity of the edges in the graph, and thus\ninefficient to cope with ubiquitous heterogeneous graphs, which are typically\nin the form of multi-relational graph representations. In this paper, we\npropose RioGNN, a novel Reinforced, recursive and flexible neighborhood\nselection guided multi-relational Graph Neural Network architecture, to\nnavigate complexity of neural network structures whilst maintaining\nrelation-dependent representations. We first construct a multi-relational\ngraph, according to the practical task, to reflect the heterogeneity of nodes,\nedges, attributes and labels. To avoid the embedding over-assimilation among\ndifferent types of nodes, we employ a label-aware neural similarity measure to\nascertain the most similar neighbors based on node attributes. A reinforced\nrelation-aware neighbor selection mechanism is developed to choose the most\nsimilar neighbors of a targeting node within a relation before aggregating all\nneighborhood information from different relations to obtain the eventual node\nembedding. Particularly, to improve the efficiency of neighbor selecting, we\npropose a new recursive and scalable reinforcement learning framework with\nestimable depth and width for different scales of multi-relational graphs.\nRioGNN can learn more discriminative node embedding with enhanced\nexplainability due to the recognition of individual importance of each relation\nvia the filtering threshold mechanism. Comprehensive experiments on real-world\ngraph data and practical tasks demonstrate the advancements of effectiveness,\nefficiency and the model explainability, as opposed to other comparative GNN\nmodels.\n",
+      "similarity": 0.05372638900189599,
+      "distance": 17.61282730102539,
+      "rank": 42,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_47388",
+      "title": "Inferring Individual Level Causal Models from Graph-based Relational\n  Time Series",
+      "abstract": "  In this work, we formalize the problem of causal inference over graph-based\nrelational time-series data where each node in the graph has one or more\ntime-series associated to it. We propose causal inference models for this\nproblem that leverage both the graph topology and time-series to accurately\nestimate local causal effects of nodes. Furthermore, the relational time-series\ncausal inference models are able to estimate local effects for individual nodes\nby exploiting local node-centric temporal dependencies and\ntopological/structural dependencies. We show that simpler causal models that do\nnot consider the graph topology are recovered as special cases of the proposed\nrelational time-series causal inference model. We describe the conditions under\nwhich the resulting estimate can be used to estimate a causal effect, and\ndescribe how the Durbin-Wu-Hausman test of specification can be used to test\nfor the consistency of the proposed estimator from data. Empirically, we\ndemonstrate the effectiveness of the causal inference models on both synthetic\ndata with known ground-truth and a large-scale observational relational\ntime-series data set collected from Wikipedia.\n",
+      "bm25_score": 31.805866995692313,
+      "rank": 43,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_83246",
+      "title": "SpreadGNN: Serverless Multi-task Federated Learning for Graph Neural\n  Networks",
+      "abstract": "  Graph Neural Networks (GNNs) are the first choice methods for graph machine\nlearning problems thanks to their ability to learn state-of-the-art level\nrepresentations from graph-structured data. However, centralizing a massive\namount of real-world graph data for GNN training is prohibitive due to\nuser-side privacy concerns, regulation restrictions, and commercial\ncompetition. Federated Learning is the de-facto standard for collaborative\ntraining of machine learning models over many distributed edge devices without\nthe need for centralization. Nevertheless, training graph neural networks in a\nfederated setting is vaguely defined and brings statistical and systems\nchallenges. This work proposes SpreadGNN, a novel multi-task federated training\nframework capable of operating in the presence of partial labels and absence of\na central server for the first time in the literature. SpreadGNN extends\nfederated multi-task learning to realistic serverless settings for GNNs, and\nutilizes a novel optimization algorithm with a convergence guarantee,\nDecentralized Periodic Averaging SGD (DPA-SGD), to solve decentralized\nmulti-task learning problems. We empirically demonstrate the efficacy of our\nframework on a variety of non-I.I.D. distributed graph-level molecular property\nprediction datasets with partial labels. Our results show that SpreadGNN\noutperforms GNN models trained over a central server-dependent federated\nlearning system, even in constrained topologies. The source code is publicly\navailable at https://github.com/FedML-AI/SpreadGNN\n",
+      "similarity": 0.05353552382334282,
+      "distance": 17.67918586730957,
+      "rank": 44,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_37954",
+      "title": "Tripartite Heterogeneous Graph Propagation for Large-scale Social\n  Recommendation",
+      "abstract": "  Graph Neural Networks (GNNs) have been emerging as a promising method for\nrelational representation including recommender systems. However, various\nchallenging issues of social graphs hinder the practical usage of GNNs for\nsocial recommendation, such as their complex noisy connections and high\nheterogeneity. The oversmoothing of GNNs is an obstacle of GNN-based social\nrecommendation as well. Here we propose a new graph embedding method\nHeterogeneous Graph Propagation (HGP) to tackle these issues. HGP uses a\ngroup-user-item tripartite graph as input to reduce the number of edges and the\ncomplexity of paths in a social graph. To solve the oversmoothing issue, HGP\nembeds nodes under a personalized PageRank based propagation scheme, separately\nfor group-user graph and user-item graph. Node embeddings from each graph are\nintegrated using an attention mechanism. We evaluate our HGP on a large-scale\nreal-world dataset consisting of 1,645,279 nodes and 4,711,208 edges. The\nexperimental results show that HGP outperforms several baselines in terms of\nAUC and F1-score metrics.\n",
+      "bm25_score": 31.758096493087148,
+      "rank": 45,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_44234",
+      "title": "GraphTER: Unsupervised Learning of Graph Transformation Equivariant\n  Representations via Auto-Encoding Node-wise Transformations",
+      "abstract": "  Recent advances in Graph Convolutional Neural Networks (GCNNs) have shown\ntheir efficiency for non-Euclidean data on graphs, which often require a large\namount of labeled data with high cost. It it thus critical to learn graph\nfeature representations in an unsupervised manner in practice. To this end, we\npropose a novel unsupervised learning of Graph Transformation Equivariant\nRepresentations (GraphTER), aiming to capture intrinsic patterns of graph\nstructure under both global and local transformations. Specifically, we allow\nto sample different groups of nodes from a graph and then transform them\nnode-wise isotropically or anisotropically. Then, we self-train a\nrepresentation encoder to capture the graph structures by reconstructing these\nnode-wise transformations from the feature representations of the original and\ntransformed graphs. In experiments, we apply the learned GraphTER to graphs of\n3D point cloud data, and results on point cloud segmentation/classification\nshow that GraphTER significantly outperforms state-of-the-art unsupervised\napproaches and pushes greatly closer towards the upper bound set by the fully\nsupervised counterparts. The code is available at:\nhttps://github.com/gyshgx868/graph-ter.\n",
+      "similarity": 0.05352327606289981,
+      "distance": 17.683460235595703,
+      "rank": 46,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_115488",
+      "title": "Sparse Graph Learning for Spatiotemporal Time Series",
+      "abstract": "Outstanding achievements of graph neural networks for spatiotemporal time\nseries prediction show that relational constraints introduce a positive\ninductive bias into neural forecasting architectures. Often, however, the\nrelational information characterizing the underlying data generating process is\nunavailable; the practitioner is then left with the problem of inferring from\ndata which relational graph to use in the subsequent processing stages. We\npropose novel, principled -- yet practical -- probabilistic methods that learn\nthe relational dependencies by modeling distributions over graphs while\nmaximizing, at the same time, end-to-end the forecasting accuracy. Our novel\ngraph learning approach, based on consolidated variance reduction techniques\nfor Monte Carlo score-based gradient estimation, is theoretically grounded and\neffective. We show that tailoring the gradient estimators to the graph learning\nproblem allows us also for achieving state-of-the-art forecasting performance\nwhile controlling, at the same time, both the sparsity of the learned graph and\nthe computational burden. We empirically assess the effectiveness of the\nproposed method on synthetic and real-world benchmarks, showing that the\nproposed solution can be used as a stand-alone graph identification procedure\nas well as a learned component of an end-to-end forecasting architecture.",
+      "bm25_score": 31.629431934627434,
+      "rank": 47,
+      "hybrid_score": 0.012195121951219513
+    },
+    {
+      "id": "arxiv_31868",
+      "title": "GraphNAS: Graph Neural Architecture Search with Reinforcement Learning",
+      "abstract": "  Graph Neural Networks (GNNs) have been popularly used for analyzing\nnon-Euclidean data such as social network data and biological data. Despite\ntheir success, the design of graph neural networks requires a lot of manual\nwork and domain knowledge. In this paper, we propose a Graph Neural\nArchitecture Search method (GraphNAS for short) that enables automatic search\nof the best graph neural architecture based on reinforcement learning.\nSpecifically, GraphNAS first uses a recurrent network to generate\nvariable-length strings that describe the architectures of graph neural\nnetworks, and then trains the recurrent network with reinforcement learning to\nmaximize the expected accuracy of the generated architectures on a validation\ndata set. Extensive experimental results on node classification tasks in both\ntransductive and inductive learning settings demonstrate that GraphNAS can\nachieve consistently better performance on the Cora, Citeseer, Pubmed citation\nnetwork, and protein-protein interaction network. On node classification tasks,\nGraphNAS can design a novel network architecture that rivals the best\nhuman-invented architecture in terms of test set accuracy.\n",
+      "similarity": 0.05341260680473644,
+      "distance": 17.722171783447266,
+      "rank": 48,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_109998",
+      "title": "Sparse Graph Learning for Spatiotemporal Time Series",
+      "abstract": "  Outstanding achievements of graph neural networks for spatiotemporal time\nseries prediction show that relational constraints introduce a positive\ninductive bias into neural forecasting architectures. Often, however, the\nrelational information characterizing the underlying data generating process is\nunavailable; the practitioner is then left with the problem of inferring from\ndata which relational graph to use in the subsequent processing stages. We\npropose novel, principled -- yet practical -- probabilistic methods that learn\nthe relational dependencies by modeling distributions over graphs while\nmaximizing, at the same time, end-to-end the forecasting accuracy. Our novel\ngraph learning approach, based on consolidated variance reduction techniques\nfor Monte Carlo score-based gradient estimation, is theoretically grounded and\neffective. We show that tailoring the gradient estimators to the graph learning\nproblem allows us also for achieving state-of-the-art forecasting performance\nwhile controlling, at the same time, both the sparsity of the learned graph and\nthe computational burden. We empirically assess the effectiveness of the\nproposed method on synthetic and real-world benchmarks, showing that the\nproposed solution can be used as a stand-alone graph identification procedure\nas well as a learned component of an end-to-end forecasting architecture.\n",
+      "bm25_score": 31.629431934627434,
+      "rank": 49,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_74475",
+      "title": "Learning Graph Representations",
+      "abstract": "  Social and information networks are gaining huge popularity recently due to\ntheir various applications. Knowledge representation through graphs in the form\nof nodes and edges should preserve as many characteristics of the original data\nas possible. Some of the interesting and useful applications on these graphs\nare graph classification, node classification, link prediction, etc. The Graph\nNeural Networks have evolved over the last few years. Graph Neural Networks\n(GNNs) are efficient ways to get insight into large and dynamic graph datasets\ncapturing relationships among billions of entities also known as knowledge\ngraphs.\n  In this paper, we discuss the graph convolutional neural networks graph\nautoencoders and spatio-temporal graph neural networks. The representations of\nthe graph in lower dimensions can be learned using these methods. The\nrepresentations in lower dimensions can be used further for downstream machine\nlearning tasks.\n",
+      "similarity": 0.05337623348192756,
+      "distance": 17.73493003845215,
+      "rank": 50,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_89705",
+      "title": "Edge-featured Graph Neural Architecture Search",
+      "abstract": "  Graph neural networks (GNNs) have been successfully applied to learning\nrepresentation on graphs in many relational tasks. Recently, researchers study\nneural architecture search (NAS) to reduce the dependence of human expertise\nand explore better GNN architectures, but they over-emphasize entity features\nand ignore latent relation information concealed in the edges. To solve this\nproblem, we incorporate edge features into graph search space and propose\nEdge-featured Graph Neural Architecture Search to find the optimal GNN\narchitecture. Specifically, we design rich entity and edge updating operations\nto learn high-order representations, which convey more generic message passing\nmechanisms. Moreover, the architecture topology in our search space allows to\nexplore complex feature dependence of both entities and edges, which can be\nefficiently optimized by differentiable search strategy. Experiments at three\ngraph tasks on six datasets show EGNAS can search better GNNs with higher\nperformance than current state-of-the-art human-designed and searched-based\nGNNs.\n",
+      "bm25_score": 31.62372444044209,
+      "rank": 51,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_106622",
+      "title": "Multi-view graph structure learning using subspace merging on Grassmann\n  manifold",
+      "abstract": "  Many successful learning algorithms have been recently developed to represent\ngraph-structured data. For example, Graph Neural Networks (GNNs) have achieved\nconsiderable successes in various tasks such as node classification, graph\nclassification, and link prediction. However, these methods are highly\ndependent on the quality of the input graph structure. One used approach to\nalleviate this problem is to learn the graph structure instead of relying on a\nmanually designed graph. In this paper, we introduce a new graph structure\nlearning approach using multi-view learning, named MV-GSL (Multi-View Graph\nStructure Learning), in which we aggregate different graph structure learning\nmethods using subspace merging on Grassmann manifold to improve the quality of\nthe learned graph structures. Extensive experiments are performed to evaluate\nthe effectiveness of the proposed method on two benchmark datasets, Cora and\nCiteseer. Our experiments show that the proposed method has promising\nperformance compared to single and other combined graph structure learning\nmethods.\n",
+      "similarity": 0.053321421931705526,
+      "distance": 17.754188537597656,
+      "rank": 52,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_48370",
+      "title": "Supervised Learning on Relational Databases with Graph Neural Networks",
+      "abstract": "  The majority of data scientists and machine learning practitioners use\nrelational data in their work [State of ML and Data Science 2017, Kaggle,\nInc.]. But training machine learning models on data stored in relational\ndatabases requires significant data extraction and feature engineering efforts.\nThese efforts are not only costly, but they also destroy potentially important\nrelational structure in the data. We introduce a method that uses Graph Neural\nNetworks to overcome these challenges. Our proposed method outperforms\nstate-of-the-art automatic feature engineering methods on two out of three\ndatasets.\n",
+      "bm25_score": 31.392392455111914,
+      "rank": 53,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_39284",
+      "title": "NEAR: Neighborhood Edge AggregatoR for Graph Classification",
+      "abstract": "  Learning graph-structured data with graph neural networks (GNNs) has been\nrecently emerging as an important field because of its wide applicability in\nbioinformatics, chemoinformatics, social network analysis and data mining.\nRecent GNN algorithms are based on neural message passing, which enables GNNs\nto integrate local structures and node features recursively. However, past GNN\nalgorithms based on 1-hop neighborhood neural message passing are exposed to a\nrisk of loss of information on local structures and relationships. In this\npaper, we propose Neighborhood Edge AggregatoR (NEAR), a framework that\naggregates relations between the nodes in the neighborhood via edges. NEAR,\nwhich can be orthogonally combined with Graph Isomorphism Network (GIN), gives\nintegrated information that describes which nodes in the neighborhood are\nconnected. Therefore, NEAR can reflect additional information of a local\nstructure of each node beyond the nodes themselves in 1-hop neighborhood.\nExperimental results on multiple graph classification tasks show that our\nalgorithm makes a good improvement over other existing 1-hop based GNN-based\nalgorithms.\n",
+      "similarity": 0.05328890964614358,
+      "distance": 17.7656307220459,
+      "rank": 54,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_18372",
+      "title": "Learning Deep Generative Models of Graphs",
+      "abstract": "  Graphs are fundamental data structures which concisely capture the relational\nstructure in many important real-world domains, such as knowledge graphs,\nphysical and social interactions, language, and chemistry. Here we introduce a\npowerful new approach for learning generative models over graphs, which can\ncapture both their structure and attributes. Our approach uses graph neural\nnetworks to express probabilistic dependencies among a graph's nodes and edges,\nand can, in principle, learn distributions over any arbitrary graph. In a\nseries of experiments our results show that once trained, our models can\ngenerate good quality samples of both synthetic graphs as well as real\nmolecular graphs, both unconditionally and conditioned on data. Compared to\nbaselines that do not use graph-structured representations, our models often\nperform far better. We also explore key challenges of learning generative\nmodels of graphs, such as how to handle symmetries and ordering of elements\nduring the graph generation process, and offer possible solutions. Our work is\nthe first and most general approach for learning generative models over\narbitrary graphs, and opens new directions for moving away from restrictions of\nvector- and sequence-like knowledge representations, toward more expressive and\nflexible relational data structures.\n",
+      "bm25_score": 31.35443433446659,
+      "rank": 55,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_78347",
+      "title": "Rethinking Graph Neural Architecture Search from Message-passing",
+      "abstract": "  Graph neural networks (GNNs) emerged recently as a standard toolkit for\nlearning from data on graphs. Current GNN designing works depend on immense\nhuman expertise to explore different message-passing mechanisms, and require\nmanual enumeration to determine the proper message-passing depth. Inspired by\nthe strong searching capability of neural architecture search (NAS) in CNN,\nthis paper proposes Graph Neural Architecture Search (GNAS) with novel-designed\nsearch space. The GNAS can automatically learn better architecture with the\noptimal depth of message passing on the graph. Specifically, we design Graph\nNeural Architecture Paradigm (GAP) with tree-topology computation procedure and\ntwo types of fine-grained atomic operations (feature filtering and neighbor\naggregation) from message-passing mechanism to construct powerful graph network\nsearch space. Feature filtering performs adaptive feature selection, and\nneighbor aggregation captures structural information and calculates neighbors'\nstatistics. Experiments show that our GNAS can search for better GNNs with\nmultiple message-passing mechanisms and optimal message-passing depth. The\nsearched network achieves remarkable improvement over state-of-the-art manual\ndesigned and search-based GNNs on five large-scale datasets at three classical\ngraph tasks. Codes can be found at https://github.com/phython96/GNAS-MP.\n",
+      "similarity": 0.053274706443856845,
+      "distance": 17.770633697509766,
+      "rank": 56,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_104917",
+      "title": "Meta-Weight Graph Neural Network: Push the Limits Beyond Global\n  Homophily",
+      "abstract": "  Graph Neural Networks (GNNs) show strong expressive power on graph data\nmining, by aggregating information from neighbors and using the integrated\nrepresentation in the downstream tasks. The same aggregation methods and\nparameters for each node in a graph are used to enable the GNNs to utilize the\nhomophily relational data. However, not all graphs are homophilic, even in the\nsame graph, the distributions may vary significantly. Using the same\nconvolution over all nodes may lead to the ignorance of various graph patterns.\nFurthermore, many existing GNNs integrate node features and structure\nidentically, which ignores the distributions of nodes and further limits the\nexpressive power of GNNs. To solve these problems, we propose Meta Weight Graph\nNeural Network (MWGNN) to adaptively construct graph convolution layers for\ndifferent nodes. First, we model the Node Local Distribution (NLD) from node\nfeature, topological structure and positional identity aspects with the\nMeta-Weight. Then, based on the Meta-Weight, we generate the adaptive graph\nconvolutions to perform a node-specific weighted aggregation and boost the node\nrepresentations. Finally, we design extensive experiments on real-world and\nsynthetic benchmarks to evaluate the effectiveness of MWGNN. These experiments\nshow the excellent expressive power of MWGNN in dealing with graph data with\nvarious distributions.\n",
+      "bm25_score": 31.282055151536653,
+      "rank": 57,
+      "hybrid_score": 0.011494252873563218
+    },
+    {
+      "id": "arxiv_33989",
+      "title": "Graph Learning Network: A Structure Learning Algorithm",
+      "abstract": "  Recently, graph neural networks (GNNs) have proved to be suitable in tasks on\nunstructured data. Particularly in tasks as community detection, node\nclassification, and link prediction. However, most GNN models still operate\nwith static relationships. We propose the Graph Learning Network (GLN), a\nsimple yet effective process to learn node embeddings and structure prediction\nfunctions. Our model uses graph convolutions to propose expected node features,\nand predict the best structure based on them. We repeat these steps recursively\nto enhance the prediction and the embeddings.\n",
+      "similarity": 0.05323888284131342,
+      "distance": 17.78326416015625,
+      "rank": 58,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_115784",
+      "title": "Graph Neural Networks Intersect Probabilistic Graphical Models: A Survey",
+      "abstract": "Graphs are a powerful data structure to represent relational data and are\nwidely used to describe complex real-world data structures. Probabilistic\nGraphical Models (PGMs) have been well-developed in the past years to\nmathematically model real-world scenarios in compact graphical representations\nof distributions of variables. Graph Neural Networks (GNNs) are new inference\nmethods developed in recent years and are attracting growing attention due to\ntheir effectiveness and flexibility in solving inference and learning problems\nover graph-structured data. These two powerful approaches have different\nadvantages in capturing relations from observations and how they conduct\nmessage passing, and they can benefit each other in various tasks. In this\nsurvey, we broadly study the intersection of GNNs and PGMs. Specifically, we\nfirst discuss how GNNs can benefit from learning structured representations in\nPGMs, generate explainable predictions by PGMs, and how PGMs can infer object\nrelationships. Then we discuss how GNNs are implemented in PGMs for more\nefficient inference and structure learning. In the end, we summarize the\nbenchmark datasets used in recent studies and discuss promising future\ndirections.",
+      "bm25_score": 31.20997730859364,
+      "rank": 59,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_57139",
+      "title": "Wide and Deep Graph Neural Networks with Distributed Online Learning",
+      "abstract": "  Graph neural networks (GNNs) learn representations from network data with\nnaturally distributed architectures, rendering them well-suited candidates for\ndecentralized learning. Oftentimes, this decentralized graph support changes\nwith time due to link failures or topology variations. These changes create a\nmismatch between the graphs on which GNNs were trained and the ones on which\nthey are tested. Online learning can be used to retrain GNNs at testing time,\novercoming this issue. However, most online algorithms are centralized and work\non convex problems (which GNNs rarely lead to). This paper proposes the Wide\nand Deep GNN (WD-GNN), a novel architecture that can be easily updated with\ndistributed online learning mechanisms. The WD-GNN comprises two components:\nthe wide part is a bank of linear graph filters and the deep part is a GNN. At\ntraining time, the joint architecture learns a nonlinear representation from\ndata. At testing time, the deep part (nonlinear) is left unchanged, while the\nwide part is retrained online, leading to a convex problem. We derive\nconvergence guarantees for this online retraining procedure and further propose\na decentralized alternative. Experiments on the robot swarm control for\nflocking corroborate theory and show potential of the proposed architecture for\ndistributed online learning.\n",
+      "similarity": 0.052935562729118396,
+      "distance": 17.890892028808594,
+      "rank": 60,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_111758",
+      "title": "Graph Neural Networks Intersect Probabilistic Graphical Models: A Survey",
+      "abstract": "  Graphs are a powerful data structure to represent relational data and are\nwidely used to describe complex real-world data structures. Probabilistic\nGraphical Models (PGMs) have been well-developed in the past years to\nmathematically model real-world scenarios in compact graphical representations\nof distributions of variables. Graph Neural Networks (GNNs) are new inference\nmethods developed in recent years and are attracting growing attention due to\ntheir effectiveness and flexibility in solving inference and learning problems\nover graph-structured data. These two powerful approaches have different\nadvantages in capturing relations from observations and how they conduct\nmessage passing, and they can benefit each other in various tasks. In this\nsurvey, we broadly study the intersection of GNNs and PGMs. Specifically, we\nfirst discuss how GNNs can benefit from learning structured representations in\nPGMs, generate explainable predictions by PGMs, and how PGMs can infer object\nrelationships. Then we discuss how GNNs are implemented in PGMs for more\nefficient inference and structure learning. In the end, we summarize the\nbenchmark datasets used in recent studies and discuss promising future\ndirections.\n",
+      "bm25_score": 31.20997730859364,
+      "rank": 61,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_46285",
+      "title": "How Robust Are Graph Neural Networks to Structural Noise?",
+      "abstract": "  Graph neural networks (GNNs) are an emerging model for learning graph\nembeddings and making predictions on graph structured data. However, robustness\nof graph neural networks is not yet well-understood. In this work, we focus on\nnode structural identity predictions, where a representative GNN model is able\nto achieve near-perfect accuracy. We also show that the same GNN model is not\nrobust to addition of structural noise, through a controlled dataset and set of\nexperiments. Finally, we show that under the right conditions, graph-augmented\ntraining is capable of significantly improving robustness to structural noise.\n",
+      "similarity": 0.05267400804223823,
+      "distance": 17.984695434570312,
+      "rank": 62,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_62382",
+      "title": "Quaternion Graph Neural Networks",
+      "abstract": "  Recently, graph neural networks (GNNs) have become an important and active\nresearch direction in deep learning. It is worth noting that most of the\nexisting GNN-based methods learn graph representations within the Euclidean\nvector space. Beyond the Euclidean space, learning representation and\nembeddings in hyper-complex space have also shown to be a promising and\neffective approach. To this end, we propose Quaternion Graph Neural Networks\n(QGNN) to learn graph representations within the Quaternion space. As\ndemonstrated, the Quaternion space, a hyper-complex vector space, provides\nhighly meaningful computations and analogical calculus through Hamilton product\ncompared to the Euclidean and complex vector spaces. Our QGNN obtains\nstate-of-the-art results on a range of benchmark datasets for graph\nclassification and node classification. Besides, regarding knowledge graphs,\nour QGNN-based embedding model achieves state-of-the-art results on three new\nand challenging benchmark datasets for knowledge graph completion. Our code is\navailable at: \\url{https://github.com/daiquocnguyen/QGNN}.\n",
+      "similarity": 0.052442324875585415,
+      "distance": 18.068567276000977,
+      "rank": 63,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_111910",
+      "title": "Exploring Representation of Horn Clauses using GNNs",
+      "abstract": "  Learning program semantics from raw source code is challenging due to the\ncomplexity of real-world programming language syntax and due to the difficulty\nof reconstructing long-distance relational information implicitly represented\nin programs using identifiers. Addressing the first point, we consider\nConstrained Horn Clauses (CHCs) as a standard representation of program\nverification problems, providing a simple and programming language-independent\nsyntax. For the second challenge, we explore graph representations of CHCs, and\npropose a new Relational Hypergraph Neural Network (R-HyGNN) architecture to\nlearn program features. We introduce two different graph representations of\nCHCs. One is called constraint graph (CG), and emphasizes syntactic information\nof CHCs by translating the symbols and their relations in CHCs as typed nodes\nand binary edges, respectively, and constructing the constraints as abstract\nsyntax trees. The second one is called control- and data-flow hypergraph\n(CDHG), and emphasizes semantic information of CHCs by representing the control\nand data flow through ternary hyperedges. We then propose a new GNN\narchitecture, R-HyGNN, extending Relational Graph Convolutional Networks, to\nhandle hypergraphs. To evaluate the ability of R-HyGNN to extract semantic\ninformation from programs, we use R-HyGNNs to train models on the two graph\nrepresentations, and on five proxy tasks with increasing difficulty, using\nbenchmarks from CHC-COMP 2021 as training data. The most difficult proxy task\nrequires the model to predict the occurrence of clauses in counter-examples,\nwhich subsumes satisfiability of CHCs. CDHG achieves 90.59% accuracy in this\ntask. Furthermore, R-HyGNN has perfect predictions on one of the graphs\nconsisting of more than 290 clauses. Overall, our experiments indicate that\nR-HyGNN can capture intricate program features for guiding verification\nproblems.\n",
+      "bm25_score": 31.0626836490497,
+      "rank": 64,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_81267",
+      "title": "Graph Attention Networks with Positional Embeddings",
+      "abstract": "  Graph Neural Networks (GNNs) are deep learning methods which provide the\ncurrent state of the art performance in node classification tasks. GNNs often\nassume homophily -- neighboring nodes having similar features and labels--, and\ntherefore may not be at their full potential when dealing with non-homophilic\ngraphs. In this work, we focus on addressing this limitation and enable Graph\nAttention Networks (GAT), a commonly used variant of GNNs, to explore the\nstructural information within each graph locality. Inspired by the positional\nencoding in the Transformers, we propose a framework, termed Graph Attentional\nNetworks with Positional Embeddings (GAT-POS), to enhance GATs with positional\nembeddings which capture structural and positional information of the nodes in\nthe graph. In this framework, the positional embeddings are learned by a model\npredictive of the graph context, plugged into an enhanced GAT architecture,\nwhich is able to leverage both the positional and content information of each\nnode. The model is trained jointly to optimize for the task of node\nclassification as well as the task of predicting graph context. Experimental\nresults show that GAT-POS reaches remarkable improvement compared to strong GNN\nbaselines and recent structural embedding enhanced GNNs on non-homophilic\ngraphs.\n",
+      "similarity": 0.05223980682686178,
+      "distance": 18.14249038696289,
+      "rank": 65,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_49548",
+      "title": "Guiding Graph Embeddings using Path-Ranking Methods for Error Detection\n  innoisy Knowledge Graphs",
+      "abstract": "  Nowadays Knowledge Graphs constitute a mainstream approach for the\nrepresentation of relational information on big heterogeneous data, however,\nthey may contain a big amount of imputed noise when constructed automatically.\nTo address this problem, different error detection methodologies have been\nproposed, mainly focusing on path ranking and representation learning. This\nwork presents various mainstream approaches and proposes a hybrid and modular\nmethodology for the task. We compare different methods on two benchmarks and\none real-world biomedical publications dataset, showcasing the potential of our\napproach and providing insights on graph embeddings when dealing with noisy\nKnowledge Graphs.\n",
+      "bm25_score": 30.99158362154525,
+      "rank": 66,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_80664",
+      "title": "The Logic of Graph Neural Networks",
+      "abstract": "  Graph neural networks (GNNs) are deep learning architectures for machine\nlearning problems on graphs. It has recently been shown that the expressiveness\nof GNNs can be characterised precisely by the combinatorial Weisfeiler-Leman\nalgorithms and by finite variable counting logics. The correspondence has even\nled to new, higher-order GNNs corresponding to the WL algorithm in higher\ndimensions.\n  The purpose of this paper is to explain these descriptive characterisations\nof GNNs.\n",
+      "similarity": 0.05202759957142487,
+      "distance": 18.22056770324707,
+      "rank": 67,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_113557",
+      "title": "Exploring Representation of Horn Clauses using GNNs (technique report)",
+      "abstract": "Learning program semantics from raw source code is challenging due to the\ncomplexity of real-world programming language syntax and due to the difficulty\nof reconstructing long-distance relational information implicitly represented\nin programs using identifiers. Addressing the first point, we consider\nConstrained Horn Clauses (CHCs) as a standard representation of program\nverification problems, providing a simple and programming language-independent\nsyntax. For the second challenge, we explore graph representations of CHCs, and\npropose a new Relational Hypergraph Neural Network (R-HyGNN) architecture to\nlearn program features. We introduce two different graph representations of\nCHCs. One is called constraint graph (CG), and emphasizes syntactic information\nof CHCs by translating the symbols and their relations in CHCs as typed nodes\nand binary edges, respectively, and constructing the constraints as abstract\nsyntax trees. The second one is called control- and data-flow hypergraph\n(CDHG), and emphasizes semantic information of CHCs by representing the control\nand data flow through ternary hyperedges. We then propose a new GNN\narchitecture, R-HyGNN, extending Relational Graph Convolutional Networks, to\nhandle hypergraphs. To evaluate the ability of R-HyGNN to extract semantic\ninformation from programs, we use R-HyGNNs to train models on the two graph\nrepresentations, and on five proxy tasks with increasing difficulty, using\nbenchmarks from CHC-COMP 2021 as training data. The most difficult proxy task\nrequires the model to predict the occurrence of clauses in counter-examples,\nwhich subsumes satisfiability of CHCs. CDHG achieves 90.59% accuracy in this\ntask. Furthermore, R-HyGNN has perfect predictions on one of the graphs\nconsisting of more than 290 clauses. Overall, our experiments indicate that\nR-HyGNN can capture intricate program features for guiding verification\nproblems.",
+      "bm25_score": 30.972503282089832,
+      "rank": 68,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_54613",
+      "title": "Machine Learning on Graphs: A Model and Comprehensive Taxonomy",
+      "abstract": "  There has been a surge of recent interest in learning representations for\ngraph-structured data. Graph representation learning methods have generally\nfallen into three main categories, based on the availability of labeled data.\nThe first, network embedding (such as shallow graph embedding or graph\nauto-encoders), focuses on learning unsupervised representations of relational\nstructure. The second, graph regularized neural networks, leverages graphs to\naugment neural network losses with a regularization objective for\nsemi-supervised learning. The third, graph neural networks, aims to learn\ndifferentiable functions over discrete topologies with arbitrary structure.\nHowever, despite the popularity of these areas there has been surprisingly\nlittle work on unifying the three paradigms. Here, we aim to bridge the gap\nbetween graph neural networks, network embedding and graph regularization\nmodels. We propose a comprehensive taxonomy of representation learning methods\nfor graph-structured data, aiming to unify several disparate bodies of work.\nSpecifically, we propose a Graph Encoder Decoder Model (GRAPHEDM), which\ngeneralizes popular algorithms for semi-supervised learning on graphs (e.g.\nGraphSage, Graph Convolutional Networks, Graph Attention Networks), and\nunsupervised learning of graph representations (e.g. DeepWalk, node2vec, etc)\ninto a single consistent approach. To illustrate the generality of this\napproach, we fit over thirty existing methods into this framework. We believe\nthat this unifying view both provides a solid foundation for understanding the\nintuition behind these methods, and enables future research in the area.\n",
+      "similarity": 0.05200937559148007,
+      "distance": 18.22730255126953,
+      "rank": 69,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_54485",
+      "title": "Neural-Symbolic Relational Reasoning on Graph Models: Effective Link\n  Inference and Computation from Knowledge Bases",
+      "abstract": "  The recent developments and growing interest in neural-symbolic models has\nshown that hybrid approaches can offer richer models for Artificial\nIntelligence. The integration of effective relational learning and reasoning\nmethods is one of the key challenges in this direction, as neural learning and\nsymbolic reasoning offer complementary characteristics that can benefit the\ndevelopment of AI systems. Relational labelling or link prediction on knowledge\ngraphs has become one of the main problems in deep learning-based natural\nlanguage processing research. Moreover, other fields which make use of\nneural-symbolic techniques may also benefit from such research endeavours.\nThere have been several efforts towards the identification of missing facts\nfrom existing ones in knowledge graphs. Two lines of research try and predict\nknowledge relations between two entities by considering all known facts\nconnecting them or several paths of facts connecting them. We propose a\nneural-symbolic graph neural network which applies learning over all the paths\nby feeding the model with the embedding of the minimal subset of the knowledge\ngraph containing such paths. By learning to produce representations for\nentities and facts corresponding to word embeddings, we show how the model can\nbe trained end-to-end to decode these representations and infer relations\nbetween entities in a multitask approach. Our contribution is two-fold: a\nneural-symbolic methodology leverages the resolution of relational inference in\nlarge graphs, and we also demonstrate that such neural-symbolic model is shown\nmore effective than path-based approaches\n",
+      "bm25_score": 30.60269991251919,
+      "rank": 70,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_55432",
+      "title": "Learning Semantic Program Embeddings with Graph Interval Neural Network",
+      "abstract": "  Learning distributed representations of source code has been a challenging\ntask for machine learning models. Earlier works treated programs as text so\nthat natural language methods can be readily applied. Unfortunately, such\napproaches do not capitalize on the rich structural information possessed by\nsource code. Of late, Graph Neural Network (GNN) was proposed to learn\nembeddings of programs from their graph representations. Due to the homogeneous\nand expensive message-passing procedure, GNN can suffer from precision issues,\nespecially when dealing with programs rendered into large graphs. In this\npaper, we present a new graph neural architecture, called Graph Interval Neural\nNetwork (GINN), to tackle the weaknesses of the existing GNN. Unlike the\nstandard GNN, GINN generalizes from a curated graph representation obtained\nthrough an abstraction method designed to aid models to learn. In particular,\nGINN focuses exclusively on intervals for mining the feature representation of\na program, furthermore, GINN operates on a hierarchy of intervals for scaling\nthe learning to large graphs. We evaluate GINN for two popular downstream\napplications: variable misuse prediction and method name prediction. Results\nshow in both cases GINN outperforms the state-of-the-art models by a\ncomfortable margin. We have also created a neural bug detector based on GINN to\ncatch null pointer deference bugs in Java code. While learning from the same\n9,000 methods extracted from 64 projects, GINN-based bug detector significantly\noutperforms GNN-based bug detector on 13 unseen test projects. Next, we deploy\nour trained GINN-based bug detector and Facebook Infer to scan the codebase of\n20 highly starred projects on GitHub. Through our manual inspection, we confirm\n38 bugs out of 102 warnings raised by GINN-based bug detector compared to 34\nbugs out of 129 warnings for Facebook Infer.\n",
+      "similarity": 0.05197858746467472,
+      "distance": 18.238691329956055,
+      "rank": 71,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_30004",
+      "title": "Relational Pooling for Graph Representations",
+      "abstract": "  This work generalizes graph neural networks (GNNs) beyond those based on the\nWeisfeiler-Lehman (WL) algorithm, graph Laplacians, and diffusions. Our\napproach, denoted Relational Pooling (RP), draws from the theory of finite\npartial exchangeability to provide a framework with maximal representation\npower for graphs. RP can work with existing graph representation models and,\nsomewhat counterintuitively, can make them even more powerful than the original\nWL isomorphism test. Additionally, RP allows architectures like Recurrent\nNeural Networks and Convolutional Neural Networks to be used in a theoretically\nsound approach for graph classification. We demonstrate improved performance of\nRP-based graph representations over state-of-the-art methods on a number of\ntasks.\n",
+      "bm25_score": 30.494627889770072,
+      "rank": 72,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_94554",
+      "title": "Node Feature Extraction by Self-Supervised Multi-scale Neighborhood\n  Prediction",
+      "abstract": "  Learning on graphs has attracted significant attention in the learning\ncommunity due to numerous real-world applications. In particular, graph neural\nnetworks (GNNs), which take numerical node features and graph structure as\ninputs, have been shown to achieve state-of-the-art performance on various\ngraph-related learning tasks. Recent works exploring the correlation between\nnumerical node features and graph structure via self-supervised learning have\npaved the way for further performance improvements of GNNs. However, methods\nused for extracting numerical node features from raw data are still\ngraph-agnostic within standard GNN pipelines. This practice is sub-optimal as\nit prevents one from fully utilizing potential correlations between graph\ntopology and node attributes. To mitigate this issue, we propose a new\nself-supervised learning framework, Graph Information Aided Node feature\nexTraction (GIANT). GIANT makes use of the eXtreme Multi-label Classification\n(XMC) formalism, which is crucial for fine-tuning the language model based on\ngraph information, and scales to large datasets. We also provide a theoretical\nanalysis that justifies the use of XMC over link prediction and motivates\nintegrating XR-Transformers, a powerful method for solving XMC problems, into\nthe GIANT framework. We demonstrate the superior performance of GIANT over the\nstandard GNN pipeline on Open Graph Benchmark datasets: For example, we improve\nthe accuracy of the top-ranked method GAMLP from $68.25\\%$ to $69.67\\%$, SGC\nfrom $63.29\\%$ to $66.10\\%$ and MLP from $47.24\\%$ to $61.10\\%$ on the\nogbn-papers100M dataset by leveraging GIANT.\n",
+      "similarity": 0.051931941153018496,
+      "distance": 18.255971908569336,
+      "rank": 73,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_49228",
+      "title": "Relational Message Passing for Knowledge Graph Completion",
+      "abstract": "  Knowledge graph completion aims to predict missing relations between entities\nin a knowledge graph. In this work, we propose a relational message passing\nmethod for knowledge graph completion. Different from existing embedding-based\nmethods, relational message passing only considers edge features (i.e.,\nrelation types) without entity IDs in the knowledge graph, and passes\nrelational messages among edges iteratively to aggregate neighborhood\ninformation. Specifically, two kinds of neighborhood topology are modeled for a\ngiven entity pair under the relational message passing framework: (1)\nRelational context, which captures the relation types of edges adjacent to the\ngiven entity pair; (2) Relational paths, which characterize the relative\nposition between the given two entities in the knowledge graph. The two message\npassing modules are combined together for relation prediction. Experimental\nresults on knowledge graph benchmarks as well as our newly proposed dataset\nshow that, our method PathCon outperforms state-of-the-art knowledge graph\ncompletion methods by a large margin. PathCon is also shown applicable to\ninductive settings where entities are not seen in training stage, and it is\nable to provide interpretable explanations for the predicted results. The code\nand all datasets are available at https://github.com/hwwang55/PathCon.\n",
+      "bm25_score": 30.453929374959312,
+      "rank": 74,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_113258",
+      "title": "A Robust Stacking Framework for Training Deep Graph Models with Multifaceted Node Features",
+      "abstract": "Graph Neural Networks (GNNs) with numerical node features and graph structure\nas inputs have demonstrated superior performance on various supervised learning\ntasks with graph data. However the numerical node features utilized by GNNs are\ncommonly extracted from raw data which is of text or tabular\n(numeric/categorical) type in most real-world applications. The best models for\nsuch data types in most standard supervised learning settings with IID\n(non-graph) data are not simple neural network layers and thus are not easily\nincorporated into a GNN. Here we propose a robust stacking framework that fuses\ngraph-aware propagation with arbitrary models intended for IID data, which are\nensembled and stacked in multiple layers. Our layer-wise framework leverages\nbagging and stacking strategies to enjoy strong generalization, in a manner\nwhich effectively mitigates label leakage and overfitting. Across a variety of\ngraph datasets with tabular/text node features, our method achieves comparable\nor superior performance relative to both tabular/text and graph neural network\nmodels, as well as existing state-of-the-art hybrid strategies that combine the\ntwo.",
+      "similarity": 0.05171483022539127,
+      "distance": 18.33681297302246,
+      "rank": 75,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_62776",
+      "title": "Relational Reflection Entity Alignment",
+      "abstract": "  Entity alignment aims to identify equivalent entity pairs from different\nKnowledge Graphs (KGs), which is essential in integrating multi-source KGs.\nRecently, with the introduction of GNNs into entity alignment, the\narchitectures of recent models have become more and more complicated. We even\nfind two counter-intuitive phenomena within these methods: (1) The standard\nlinear transformation in GNNs is not working well. (2) Many advanced KG\nembedding models designed for link prediction task perform poorly in entity\nalignment. In this paper, we abstract existing entity alignment methods into a\nunified framework, Shape-Builder & Alignment, which not only successfully\nexplains the above phenomena but also derives two key criteria for an ideal\ntransformation operation. Furthermore, we propose a novel GNNs-based method,\nRelational Reflection Entity Alignment (RREA). RREA leverages Relational\nReflection Transformation to obtain relation specific embeddings for each\nentity in a more efficient way. The experimental results on real-world datasets\nshow that our model significantly outperforms the state-of-the-art methods,\nexceeding by 5.8%-10.9% on Hits@1.\n",
+      "bm25_score": 30.381070485625415,
+      "rank": 76,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_72014",
+      "title": "Hop-Hop Relation-aware Graph Neural Networks",
+      "abstract": "  Graph Neural Networks (GNNs) are widely used in graph representation\nlearning. However, most GNN methods are designed for either homogeneous or\nheterogeneous graphs. In this paper, we propose a new model, Hop-Hop\nRelation-aware Graph Neural Network (HHR-GNN), to unify representation learning\nfor these two types of graphs. HHR-GNN learns a personalized receptive field\nfor each node by leveraging knowledge graph embedding to learn relation scores\nbetween the central node's representations at different hops. In neighborhood\naggregation, our model simultaneously allows for hop-aware projection and\naggregation. This mechanism enables the central node to learn a hop-wise\nneighborhood mixing that can be applied to both homogeneous and heterogeneous\ngraphs. Experimental results on five benchmarks show the competitive\nperformance of our model compared to state-of-the-art GNNs, e.g., up to 13K\nfaster in terms of time cost per training epoch on large heterogeneous graphs.\n",
+      "similarity": 0.05164448044000568,
+      "distance": 18.3631534576416,
+      "rank": 77,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_110498",
+      "title": "Automatic Relation-aware Graph Network Proliferation",
+      "abstract": "  Graph neural architecture search has sparked much attention as Graph Neural\nNetworks (GNNs) have shown powerful reasoning capability in many relational\ntasks. However, the currently used graph search space overemphasizes learning\nnode features and neglects mining hierarchical relational information.\nMoreover, due to diverse mechanisms in the message passing, the graph search\nspace is much larger than that of CNNs. This hinders the straightforward\napplication of classical search strategies for exploring complicated graph\nsearch space. We propose Automatic Relation-aware Graph Network Proliferation\n(ARGNP) for efficiently searching GNNs with a relation-guided message passing\nmechanism. Specifically, we first devise a novel dual relation-aware graph\nsearch space that comprises both node and relation learning operations. These\noperations can extract hierarchical node/relational information and provide\nanisotropic guidance for message passing on a graph. Second, analogous to cell\nproliferation, we design a network proliferation search paradigm to\nprogressively determine the GNN architectures by iteratively performing network\ndivision and differentiation. The experiments on six datasets for four graph\nlearning tasks demonstrate that GNNs produced by our method are superior to the\ncurrent state-of-the-art hand-crafted and search-based GNNs. Codes are\navailable at https://github.com/phython96/ARGNP.\n",
+      "bm25_score": 30.32243645874797,
+      "rank": 78,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_63676",
+      "title": "CAGNN: Cluster-Aware Graph Neural Networks for Unsupervised Graph\n  Representation Learning",
+      "abstract": "  Unsupervised graph representation learning aims to learn low-dimensional node\nembeddings without supervision while preserving graph topological structures\nand node attributive features. Previous graph neural networks (GNN) require a\nlarge number of labeled nodes, which may not be accessible in real-world graph\ndata. In this paper, we present a novel cluster-aware graph neural network\n(CAGNN) model for unsupervised graph representation learning using\nself-supervised techniques. In CAGNN, we perform clustering on the node\nembeddings and update the model parameters by predicting the cluster\nassignments. Moreover, we observe that graphs often contain inter-class edges,\nwhich mislead the GNN model to aggregate noisy information from neighborhood\nnodes. We further refine the graph topology by strengthening intra-class edges\nand reducing node connections between different classes based on cluster\nlabels, which better preserves cluster structures in the embedding space. We\nconduct comprehensive experiments on two benchmark tasks using real-world\ndatasets. The results demonstrate the superior performance of the proposed\nmodel over existing baseline methods. Notably, our model gains over 7%\nimprovements in terms of accuracy on node clustering over state-of-the-arts.\n",
+      "similarity": 0.05138940810945969,
+      "distance": 18.45926284790039,
+      "rank": 79,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_114969",
+      "title": "Automatic Relation-aware Graph Network Proliferation",
+      "abstract": "Graph neural architecture search has sparked much attention as Graph Neural\nNetworks (GNNs) have shown powerful reasoning capability in many relational\ntasks. However, the currently used graph search space overemphasizes learning\nnode features and neglects mining hierarchical relational information.\nMoreover, due to diverse mechanisms in the message passing, the graph search\nspace is much larger than that of CNNs. This hinders the straightforward\napplication of classical search strategies for exploring complicated graph\nsearch space. We propose Automatic Relation-aware Graph Network Proliferation\n(ARGNP) for efficiently searching GNNs with a relation-guided message passing\nmechanism. Specifically, we first devise a novel dual relation-aware graph\nsearch space that comprises both node and relation learning operations. These\noperations can extract hierarchical node/relational information and provide\nanisotropic guidance for message passing on a graph. Second, analogous to cell\nproliferation, we design a network proliferation search paradigm to\nprogressively determine the GNN architectures by iteratively performing network\ndivision and differentiation. The experiments on six datasets for four graph\nlearning tasks demonstrate that GNNs produced by our method are superior to the\ncurrent state-of-the-art hand-crafted and search-based GNNs. Codes are\navailable at https://github.com/phython96/ARGNP.",
+      "bm25_score": 30.32243645874797,
+      "rank": 80,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_77137",
+      "title": "Learning Graph Neural Networks with Positive and Unlabeled Nodes",
+      "abstract": "  Graph neural networks (GNNs) are important tools for transductive learning\ntasks, such as node classification in graphs, due to their expressive power in\ncapturing complex interdependency between nodes. To enable graph neural network\nlearning, existing works typically assume that labeled nodes, from two or\nmultiple classes, are provided, so that a discriminative classifier can be\nlearned from the labeled data. In reality, this assumption might be too\nrestrictive for applications, as users may only provide labels of interest in a\nsingle class for a small number of nodes. In addition, most GNN models only\naggregate information from short distances (e.g., 1-hop neighbors) in each\nround, and fail to capture long distance relationship in graphs. In this paper,\nwe propose a novel graph neural network framework, long-short distance\naggregation networks (LSDAN), to overcome these limitations. By generating\nmultiple graphs at different distance levels, based on the adjacency matrix, we\ndevelop a long-short distance attention model to model these graphs. The direct\nneighbors are captured via a short-distance attention mechanism, and neighbors\nwith long distance are captured by a long distance attention mechanism. Two\nnovel risk estimators are further employed to aggregate long-short-distance\nnetworks, for PU learning and the loss is back-propagated for model learning.\nExperimental results on real-world datasets demonstrate the effectiveness of\nour algorithm.\n",
+      "similarity": 0.051381944267494074,
+      "distance": 18.46208953857422,
+      "rank": 81,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_58696",
+      "title": "Non-Parametric Graph Learning for Bayesian Graph Neural Networks",
+      "abstract": "  Graphs are ubiquitous in modelling relational structures. Recent endeavours\nin machine learning for graph-structured data have led to many architectures\nand learning algorithms. However, the graph used by these algorithms is often\nconstructed based on inaccurate modelling assumptions and/or noisy data. As a\nresult, it fails to represent the true relationships between nodes. A Bayesian\nframework which targets posterior inference of the graph by considering it as a\nrandom quantity can be beneficial. In this paper, we propose a novel\nnon-parametric graph model for constructing the posterior distribution of graph\nadjacency matrices. The proposed model is flexible in the sense that it can\neffectively take into account the output of graph-based learning algorithms\nthat target specific tasks. In addition, model inference scales well to large\ngraphs. We demonstrate the advantages of this model in three different problem\nsettings: node classification, link prediction and recommendation.\n",
+      "bm25_score": 29.854597622403695,
+      "rank": 82,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_87154",
+      "title": "Wide and Deep Graph Neural Network with Distributed Online Learning",
+      "abstract": "  Graph neural networks (GNNs) are naturally distributed architectures for\nlearning representations from network data. This renders them suitable\ncandidates for decentralized tasks. In these scenarios, the underlying graph\noften changes with time due to link failures or topology variations, creating a\nmismatch between the graphs on which GNNs were trained and the ones on which\nthey are tested. Online learning can be leveraged to retrain GNNs at testing\ntime to overcome this issue. However, most online algorithms are centralized\nand usually offer guarantees only on convex problems, which GNNs rarely lead\nto. This paper develops the Wide and Deep GNN (WD-GNN), a novel architecture\nthat can be updated with distributed online learning mechanisms. The WD-GNN\nconsists of two components: the wide part is a linear graph filter and the deep\npart is a nonlinear GNN. At training time, the joint wide and deep architecture\nlearns nonlinear representations from data. At testing time, the wide, linear\npart is retrained, while the deep, nonlinear one remains fixed. This often\nleads to a convex formulation. We further propose a distributed online learning\nalgorithm that can be implemented in a decentralized setting. We also show the\nstability of the WD-GNN to changes of the underlying graph and analyze the\nconvergence of the proposed online learning procedure. Experiments on movie\nrecommendation, source localization and robot swarm control corroborate\ntheoretical findings and show the potential of the WD-GNN for distributed\nonline learning.\n",
+      "similarity": 0.05132949670095434,
+      "distance": 18.481975555419922,
+      "rank": 83,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_103813",
+      "title": "R-GCN: The R Could Stand for Random",
+      "abstract": "  The inception of the Relational Graph Convolutional Network (R-GCN) marked a\nmilestone in the Semantic Web domain as a widely cited method that generalises\nend-to-end hierarchical representation learning to Knowledge Graphs (KGs).\nR-GCNs generate representations for nodes of interest by repeatedly aggregating\nparameterised, relation-specific transformations of their neighbours. However,\nin this paper, we argue that the the R-GCN's main contribution lies in this\n\"message passing\" paradigm, rather than the learned weights. To this end, we\nintroduce the \"Random Relational Graph Convolutional Network\" (RR-GCN), which\nleaves all parameters untrained and thus constructs node embeddings by\naggregating randomly transformed random representations from neighbours, i.e.,\nwith no learned parameters. We empirically show that RR-GCNs can compete with\nfully trained R-GCNs in both node classification and link prediction settings.\n",
+      "bm25_score": 29.848082949360585,
+      "rank": 84,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_117184",
+      "title": "LPGNet: Link Private Graph Networks for Node Classification",
+      "abstract": "Classification tasks on labeled graph-structured data have many important\napplications ranging from social recommendation to financial modeling. Deep\nneural networks are increasingly being used for node classification on graphs,\nwherein nodes with similar features have to be given the same label. Graph\nconvolutional networks (GCNs) are one such widely studied neural network\narchitecture that perform well on this task. However, powerful link-stealing\nattacks on GCNs have recently shown that even with black-box access to the\ntrained model, inferring which links (or edges) are present in the training\ngraph is practical. In this paper, we present a new neural network architecture\ncalled LPGNet for training on graphs with privacy-sensitive edges. LPGNet\nprovides differential privacy (DP) guarantees for edges using a novel design\nfor how graph edge structure is used during training. We empirically show that\nLPGNet models often lie in the sweet spot between providing privacy and\nutility: They can offer better utility than \"trivially\" private architectures\nwhich use no edge information (e.g., vanilla MLPs) and better resilience\nagainst existing link-stealing attacks than vanilla GCNs which use the full\nedge structure. LPGNet also offers consistently better privacy-utility\ntradeoffs than DPGCN, which is the state-of-the-art mechanism for retrofitting\ndifferential privacy into conventional GCNs, in most of our evaluated datasets.",
+      "similarity": 0.051179173475012656,
+      "distance": 18.53919792175293,
+      "rank": 85,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_92297",
+      "title": "Recent Advances in Heterogeneous Relation Learning for Recommendation",
+      "abstract": "  Recommender systems have played a critical role in many web applications to\nmeet user's personalized interests and alleviate the information overload. In\nthis survey, we review the development of recommendation frameworks with the\nfocus on heterogeneous relational learning, which consists of different types\nof dependencies among users and items. The objective of this task is to map\nheterogeneous relational data into latent representation space, such that the\nstructural and relational properties from both user and item domain can be well\npreserved. To address this problem, recent research developments can fall into\nthree major lines: social recommendation, knowledge graph-enhanced recommender\nsystem, and multi-behavior recommendation. We discuss the learning approaches\nin each category, such as matrix factorization, attention mechanism and graph\nneural networks, for effectively distilling heterogeneous contextual\ninformation. Finally, we present an exploratory outlook to highlight several\npromising directions and opportunities in heterogeneous relational learning\nframeworks for recommendation.\n",
+      "bm25_score": 29.831662309959476,
+      "rank": 86,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_108282",
+      "title": "LPGNet: Link Private Graph Networks for Node Classification",
+      "abstract": "  Classification tasks on labeled graph-structured data have many important\napplications ranging from social recommendation to financial modeling. Deep\nneural networks are increasingly being used for node classification on graphs,\nwherein nodes with similar features have to be given the same label. Graph\nconvolutional networks (GCNs) are one such widely studied neural network\narchitecture that perform well on this task. However, powerful link-stealing\nattacks on GCNs have recently shown that even with black-box access to the\ntrained model, inferring which links (or edges) are present in the training\ngraph is practical. In this paper, we present a new neural network architecture\ncalled LPGNet for training on graphs with privacy-sensitive edges. LPGNet\nprovides differential privacy (DP) guarantees for edges using a novel design\nfor how graph edge structure is used during training. We empirically show that\nLPGNet models often lie in the sweet spot between providing privacy and\nutility: They can offer better utility than \"trivially\" private architectures\nwhich use no edge information (e.g., vanilla MLPs) and better resilience\nagainst existing link-stealing attacks than vanilla GCNs which use the full\nedge structure. LPGNet also offers consistently better privacy-utility\ntradeoffs than DPGCN, which is the state-of-the-art mechanism for retrofitting\ndifferential privacy into conventional GCNs, in most of our evaluated datasets.\n",
+      "similarity": 0.051179173475012656,
+      "distance": 18.53919792175293,
+      "rank": 87,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_1581",
+      "title": "kLog: A Language for Logical and Relational Learning with Kernels",
+      "abstract": "  We introduce kLog, a novel approach to statistical relational learning.\nUnlike standard approaches, kLog does not represent a probability distribution\ndirectly. It is rather a language to perform kernel-based learning on\nexpressive logical and relational representations. kLog allows users to specify\nlearning problems declaratively. It builds on simple but powerful concepts:\nlearning from interpretations, entity/relationship data modeling, logic\nprogramming, and deductive databases. Access by the kernel to the rich\nrepresentation is mediated by a technique we call graphicalization: the\nrelational representation is first transformed into a graph --- in particular,\na grounded entity/relationship diagram. Subsequently, a choice of graph kernel\ndefines the feature space. kLog supports mixed numerical and symbolic data, as\nwell as background knowledge in the form of Prolog or Datalog programs as in\ninductive logic programming systems. The kLog framework can be applied to\ntackle the same range of tasks that has made statistical relational learning so\npopular, including classification, regression, multitask learning, and\ncollective classification. We also report about empirical comparisons, showing\nthat kLog can be either more accurate, or much faster at the same level of\naccuracy, than Tilde and Alchemy. kLog is GPLv3 licensed and is available at\nhttp://klog.dinfo.unifi.it along with tutorials.\n",
+      "bm25_score": 29.61976944075898,
+      "rank": 88,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_109475",
+      "title": "Learning Meta Representations of One-shot Relations for Temporal\n  Knowledge Graph Link Prediction",
+      "abstract": "  Few-shot relational learning for static knowledge graphs (KGs) has drawn\ngreater interest in recent years, while few-shot learning for temporal\nknowledge graphs (TKGs) has hardly been studied. Compared to KGs, TKGs contain\nrich temporal information, thus requiring temporal reasoning techniques for\nmodeling. This poses a greater challenge in learning few-shot relations in the\ntemporal context. In this paper, we revisit the previous work related to\nfew-shot relational learning in KGs and extend two existing TKG reasoning\ntasks, i.e., interpolated and extrapolated link prediction, to the one-shot\nsetting. We propose four new large-scale benchmark datasets and develop a TKG\nreasoning model for learning one-shot relations in TKGs. Experimental results\nshow that our model can achieve superior performance on all datasets in both\ninterpolation and extrapolation tasks.\n",
+      "bm25_score": 29.45833092246911,
+      "rank": 89,
+      "hybrid_score": 0.009615384615384616
+    },
+    {
+      "id": "arxiv_87385",
+      "title": "Ego-GNNs: Exploiting Ego Structures in Graph Neural Networks",
+      "abstract": "  Graph neural networks (GNNs) have achieved remarkable success as a framework\nfor deep learning on graph-structured data. However, GNNs are fundamentally\nlimited by their tree-structured inductive bias: the WL-subtree kernel\nformulation bounds the representational capacity of GNNs, and polynomial-time\nGNNs are provably incapable of recognizing triangles in a graph. In this work,\nwe propose to augment the GNN message-passing operations with information\ndefined on ego graphs (i.e., the induced subgraph surrounding each node). We\nterm these approaches Ego-GNNs and show that Ego-GNNs are provably more\npowerful than standard message-passing GNNs. In particular, we show that\nEgo-GNNs are capable of recognizing closed triangles, which is essential given\nthe prominence of transitivity in real-world graphs. We also motivate our\napproach from the perspective of graph signal processing as a form of multiplex\ngraph convolution. Experimental results on node classification using synthetic\nand real data highlight the achievable performance gains using this approach.\n",
+      "similarity": 0.05102971324888402,
+      "distance": 18.596426010131836,
+      "rank": 90,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_116003",
+      "title": "Learning Meta Representations of One-shot Relations for Temporal Knowledge Graph Link Prediction",
+      "abstract": "Few-shot relational learning for static knowledge graphs (KGs) has drawn\ngreater interest in recent years, while few-shot learning for temporal\nknowledge graphs (TKGs) has hardly been studied. Compared to KGs, TKGs contain\nrich temporal information, thus requiring temporal reasoning techniques for\nmodeling. This poses a greater challenge in learning few-shot relations in the\ntemporal context. In this paper, we revisit the previous work related to\nfew-shot relational learning in KGs and extend two existing TKG reasoning\ntasks, i.e., interpolated and extrapolated link prediction, to the one-shot\nsetting. We propose four new large-scale benchmark datasets and develop a TKG\nreasoning model for learning one-shot relations in TKGs. Experimental results\nshow that our model can achieve superior performance on all datasets in both\ninterpolation and extrapolation tasks.",
+      "bm25_score": 29.45833092246911,
+      "rank": 91,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_107620",
+      "title": "SCGC : Self-Supervised Contrastive Graph Clustering",
+      "abstract": "  Graph clustering discovers groups or communities within networks. Deep\nlearning methods such as autoencoders (AE) extract effective clustering and\ndownstream representations but cannot incorporate rich structural information.\nWhile Graph Neural Networks (GNN) have shown great success in encoding graph\nstructure, typical GNNs based on convolution or attention variants suffer from\nover-smoothing, noise, heterophily, are computationally expensive and typically\nrequire the complete graph being present. Instead, we propose Self-Supervised\nContrastive Graph Clustering (SCGC), which imposes graph-structure via\ncontrastive loss signals to learn discriminative node representations and\niteratively refined soft cluster labels. We also propose SCGC*, with a more\neffective, novel, Influence Augmented Contrastive (IAC) loss to fuse richer\nstructural information, and half the original model parameters. SCGC(*) is\nfaster with simple linear units, completely eliminate convolutions and\nattention of traditional GNNs, yet efficiently incorporates structure. It is\nimpervious to layer depth and robust to over-smoothing, incorrect edges and\nheterophily. It is scalable by batching, a limitation in many prior GNN models,\nand trivially parallelizable. We obtain significant improvements over\nstate-of-the-art on a wide range of benchmark graph datasets, including images,\nsensor data, text, and citation networks efficiently. Specifically, 20% on ARI\nand 18% on NMI for DBLP; overall 55% reduction in training time and overall,\n81% reduction on inference time. Our code is available at :\nhttps://github.com/gayanku/SCGC\n",
+      "similarity": 0.051015849721362236,
+      "distance": 18.60175132751465,
+      "rank": 92,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_35191",
+      "title": "Utilizing Edge Features in Graph Neural Networks via Variational\n  Information Maximization",
+      "abstract": "  Graph Neural Networks (GNNs) achieve an impressive performance on structured\ngraphs by recursively updating the representation vector of each node based on\nits neighbors, during which parameterized transformation matrices should be\nlearned for the node feature updating. However, existing propagation schemes\nare far from being optimal since they do not fully utilize the relational\ninformation between nodes. We propose the information maximizing graph neural\nnetworks (IGNN), which maximizes the mutual information between edge states and\ntransform parameters. We reformulate the mutual information as a differentiable\nobjective via a variational approach. We compare our model against several\nrecent variants of GNNs and show that our model achieves the state-of-the-art\nperformance on multiple tasks including quantum chemistry regression on QM9\ndataset, generalization capability from QM9 to larger molecular graphs, and\nprediction of molecular bioactivities relevant for drug discovery. The IGNN\nmodel is based on an elegant and fundamental idea in information theory as\nexplained in the main text, and it could be easily generalized beyond the\ncontexts of molecular graphs considered in this work. To encourage more future\nwork in this area, all datasets and codes used in this paper will be released\nfor public access.\n",
+      "bm25_score": 29.428206494394697,
+      "rank": 93,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_101515",
+      "title": "Graph Self-supervised Learning with Accurate Discrepancy Learning",
+      "abstract": "  Self-supervised learning of graph neural networks (GNNs) aims to learn an\naccurate representation of the graphs in an unsupervised manner, to obtain\ntransferable representations of them for diverse downstream tasks. Predictive\nlearning and contrastive learning are the two most prevalent approaches for\ngraph self-supervised learning. However, they have their own drawbacks. While\nthe predictive learning methods can learn the contextual relationships between\nneighboring nodes and edges, they cannot learn global graph-level similarities.\nContrastive learning, while it can learn global graph-level similarities, its\nobjective to maximize the similarity between two differently perturbed graphs\nmay result in representations that cannot discriminate two similar graphs with\ndifferent properties. To tackle such limitations, we propose a framework that\naims to learn the exact discrepancy between the original and the perturbed\ngraphs, coined as Discrepancy-based Self-supervised LeArning (D-SLA).\nSpecifically, we create multiple perturbations of the given graph with varying\ndegrees of similarity, and train the model to predict whether each graph is the\noriginal graph or the perturbed one. Moreover, we further aim to accurately\ncapture the amount of discrepancy for each perturbed graph using the graph edit\ndistance. We validate our D-SLA on various graph-related downstream tasks,\nincluding molecular property prediction, protein function prediction, and link\nprediction tasks, on which ours largely outperforms relevant baselines.\n",
+      "similarity": 0.05097308019202795,
+      "distance": 18.61819839477539,
+      "rank": 94,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_6041",
+      "title": "A Review of Relational Machine Learning for Knowledge Graphs",
+      "abstract": "  Relational machine learning studies methods for the statistical analysis of\nrelational, or graph-structured, data. In this paper, we provide a review of\nhow such statistical models can be \"trained\" on large knowledge graphs, and\nthen used to predict new facts about the world (which is equivalent to\npredicting new edges in the graph). In particular, we discuss two fundamentally\ndifferent kinds of statistical relational models, both of which can scale to\nmassive datasets. The first is based on latent feature models such as tensor\nfactorization and multiway neural networks. The second is based on mining\nobservable patterns in the graph. We also show how to combine these latent and\nobservable models to get improved modeling power at decreased computational\ncost. Finally, we discuss how such statistical models of graphs can be combined\nwith text-based information extraction methods for automatically constructing\nknowledge graphs from the Web. To this end, we also discuss Google's Knowledge\nVault project as an example of such combination.\n",
+      "bm25_score": 29.392000894853666,
+      "rank": 95,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_64190",
+      "title": "Implicit Graph Neural Networks",
+      "abstract": "  Graph Neural Networks (GNNs) are widely used deep learning models that learn\nmeaningful representations from graph-structured data. Due to the finite nature\nof the underlying recurrent structure, current GNN methods may struggle to\ncapture long-range dependencies in underlying graphs. To overcome this\ndifficulty, we propose a graph learning framework, called Implicit Graph Neural\nNetworks (IGNN), where predictions are based on the solution of a fixed-point\nequilibrium equation involving implicitly defined \"state\" vectors. We use the\nPerron-Frobenius theory to derive sufficient conditions that ensure\nwell-posedness of the framework. Leveraging implicit differentiation, we derive\na tractable projected gradient descent method to train the framework.\nExperiments on a comprehensive range of tasks show that IGNNs consistently\ncapture long-range dependencies and outperform the state-of-the-art GNN models.\n",
+      "similarity": 0.05091471846808352,
+      "distance": 18.64068603515625,
+      "rank": 96,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_60111",
+      "title": "Learning Graph Structure With A Finite-State Automaton Layer",
+      "abstract": "  Graph-based neural network models are producing strong results in a number of\ndomains, in part because graphs provide flexibility to encode domain knowledge\nin the form of relational structure (edges) between nodes in the graph. In\npractice, edges are used both to represent intrinsic structure (e.g., abstract\nsyntax trees of programs) and more abstract relations that aid reasoning for a\ndownstream task (e.g., results of relevant program analyses). In this work, we\nstudy the problem of learning to derive abstract relations from the intrinsic\ngraph structure. Motivated by their power in program analyses, we consider\nrelations defined by paths on the base graph accepted by a finite-state\nautomaton. We show how to learn these relations end-to-end by relaxing the\nproblem into learning finite-state automata policies on a graph-based POMDP and\nthen training these policies using implicit differentiation. The result is a\ndifferentiable Graph Finite-State Automaton (GFSA) layer that adds a new edge\ntype (expressed as a weighted adjacency matrix) to a base graph. We demonstrate\nthat this layer can find shortcuts in grid-world graphs and reproduce simple\nstatic analyses on Python programs. Additionally, we combine the GFSA layer\nwith a larger graph-based model trained end-to-end on the variable misuse\nprogram understanding task, and find that using the GFSA layer leads to better\nperformance than using hand-engineered semantic edges or other baseline methods\nfor adding learned edge types.\n",
+      "bm25_score": 29.363327503407632,
+      "rank": 97,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_88628",
+      "title": "AdaGNN: A multi-modal latent representation meta-learner for GNNs based\n  on AdaBoosting",
+      "abstract": "  As a special field in deep learning, Graph Neural Networks (GNNs) focus on\nextracting intrinsic network features and have drawn unprecedented popularity\nin both academia and industry. Most of the state-of-the-art GNN models offer\nexpressive, robust, scalable and inductive solutions empowering social network\nrecommender systems with rich network features that are computationally\ndifficult to leverage with graph traversal based methods.\n  Most recent GNNs follow an encoder-decoder paradigm to encode high\ndimensional heterogeneous information from a subgraph onto one low dimensional\nembedding space. However, one single embedding space usually fails to capture\nall aspects of graph signals. In this work, we propose boosting-based meta\nlearner for GNNs, which automatically learns multiple projections and the\ncorresponding embedding spaces that captures different aspects of the graph\nsignals. As a result, similarities between sub-graphs are quantified by\nembedding proximity on multiple embedding spaces. AdaGNN performs exceptionally\nwell for applications with rich and diverse node neighborhood information.\nMoreover, AdaGNN is compatible with any inductive GNNs for both node-level and\nedge-level tasks.\n",
+      "similarity": 0.05088218510165024,
+      "distance": 18.653244018554688,
+      "rank": 98,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_85792",
+      "title": "Relational VAE: A Continuous Latent Variable Model for Graph Structured\n  Data",
+      "abstract": "  Graph Networks (GNs) enable the fusion of prior knowledge and relational\nreasoning with flexible function approximations. In this work, a general\nGN-based model is proposed which takes full advantage of the relational\nmodeling capabilities of GNs and extends these to probabilistic modeling with\nVariational Bayes (VB). To that end, we combine complementary pre-existing\napproaches on VB for graph data and propose an approach that relies on\ngraph-structured latent and conditioning variables. It is demonstrated that\nNeural Processes can also be viewed through the lens of the proposed model. We\nshow applications on the problem of structured probability density modeling for\nsimulated and real wind farm monitoring data, as well as on the meta-learning\nof simulated Gaussian Process data. We release the source code, along with the\nsimulated datasets.\n",
+      "bm25_score": 29.281565787969914,
+      "rank": 99,
+      "hybrid_score": 0.009174311926605505
+    },
+    {
+      "id": "arxiv_100859",
+      "title": "Learning Robust Representation through Graph Adversarial Contrastive\n  Learning",
+      "abstract": "  Existing studies show that node representations generated by graph neural\nnetworks (GNNs) are vulnerable to adversarial attacks, such as unnoticeable\nperturbations of adjacent matrix and node features. Thus, it is requisite to\nlearn robust representations in graph neural networks. To improve the\nrobustness of graph representation learning, we propose a novel Graph\nAdversarial Contrastive Learning framework (GraphACL) by introducing\nadversarial augmentations into graph self-supervised learning. In this\nframework, we maximize the mutual information between local and global\nrepresentations of a perturbed graph and its adversarial augmentations, where\nthe adversarial graphs can be generated in either supervised or unsupervised\napproaches. Based on the Information Bottleneck Principle, we theoretically\nprove that our method could obtain a much tighter bound, thus improving the\nrobustness of graph representation learning. Empirically, we evaluate several\nmethods on a range of node classification benchmarks and the results\ndemonstrate GraphACL could achieve comparable accuracy over previous supervised\nmethods.\n",
+      "similarity": 0.05083636608334892,
+      "distance": 18.670957565307617,
+      "rank": 100,
+      "hybrid_score": 0.00909090909090909
+    }
+  ]
+}

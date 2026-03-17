@@ -1,0 +1,806 @@
+{
+  "topic": "neural architecture search and automl",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_73698",
+      "title": "PyGlove: Symbolic Programming for Automated Machine Learning",
+      "abstract": "  Neural networks are sensitive to hyper-parameter and architecture choices.\nAutomated Machine Learning (AutoML) is a promising paradigm for automating\nthese choices. Current ML software libraries, however, are quite limited in\nhandling the dynamic interactions among the components of AutoML. For example,\nefficientNAS algorithms, such as ENAS and DARTS, typically require an\nimplementation coupling between the search space and search algorithm, the two\nkey components in AutoML. Furthermore, implementing a complex search flow, such\nas searching architectures within a loop of searching hardware configurations,\nis difficult. To summarize, changing the search space, search algorithm, or\nsearch flow in current ML libraries usually requires a significant change in\nthe program logic. In this paper, we introduce a new way of programming AutoML\nbased on symbolic programming. Under this paradigm, ML programs are mutable,\nthus can be manipulated easily by another program. As a result, AutoML can be\nreformulated as an automated process of symbolic manipulation. With this\nformulation, we decouple the triangle of the search algorithm, the search space\nand the child program. This decoupling makes it easy to change the search space\nand search algorithm (without and with weight sharing), as well as to add\nsearch capabilities to existing code and implement complex search flows. We\nthen introduce PyGlove, a new Python library that implements this paradigm.\nThrough case studies on ImageNet and NAS-Bench-101, we show that with PyGlove\nusers can easily convert a static program into a search space, quickly iterate\non the search spaces and search algorithms, and craft complex search flows to\nachieve better results.\n",
+      "similarity": 0.04206873464813107,
+      "distance": 22.77062225341797,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_50464",
+      "title": "RandomNet: Towards Fully Automatic Neural Architecture Design for\n  Multimodal Learning",
+      "abstract": "  Almost all neural architecture search methods are evaluated in terms of\nperformance (i.e. test accuracy) of the model structures that it finds. Should\nit be the only metric for a good autoML approach? To examine aspects beyond\nperformance, we propose a set of criteria aimed at evaluating the core of\nautoML problem: the amount of human intervention required to deploy these\nmethods into real world scenarios. Based on our proposed evaluation checklist,\nwe study the effectiveness of a random search strategy for fully automated\nmultimodal neural architecture search. Compared to traditional methods that\nrely on manually crafted feature extractors, our method selects each modality\nfrom a large search space with minimal human supervision. We show that our\nproposed random search strategy performs close to the state of the art on the\nAV-MNIST dataset while meeting the desirable characteristics for a fully\nautomated design process.\n",
+      "similarity": 0.037531860396609815,
+      "distance": 25.64402961730957,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_78531",
+      "title": "Rethinking Neural Operations for Diverse Tasks",
+      "abstract": "  An important goal of AutoML is to automate-away the design of neural networks\non new tasks in under-explored domains. Motivated by this goal, we study the\nproblem of enabling users to discover the right neural operations given data\nfrom their specific domain. We introduce a search space of operations called\nXD-Operations that mimic the inductive bias of standard multi-channel\nconvolutions while being much more expressive: we prove that it includes many\nnamed operations across multiple application areas. Starting with any standard\nbackbone such as ResNet, we show how to transform it into a search space over\nXD-operations and how to traverse the space using a simple weight-sharing\nscheme. On a diverse set of tasks -- solving PDEs, distance prediction for\nprotein folding, and music modeling -- our approach consistently yields models\nwith lower error than baseline networks and often even lower error than\nexpert-designed domain-specific approaches.\n",
+      "similarity": 0.037304900793588676,
+      "distance": 25.806129455566406,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_63275",
+      "title": "NASirt: AutoML based learning with instance-level complexity information",
+      "abstract": "  Designing adequate and precise neural architectures is a challenging task,\noften done by highly specialized personnel. AutoML is a machine learning field\nthat aims to generate good performing models in an automated way. Spectral data\nsuch as those obtained from biological analysis have generally a lot of\nimportant information, and these data are specifically well suited to\nConvolutional Neural Networks (CNN) due to their image-like shape. In this work\nwe present NASirt, an AutoML methodology based on Neural Architecture Search\n(NAS) that finds high accuracy CNN architectures for spectral datasets. The\nproposed methodology relies on the Item Response Theory (IRT) for obtaining\ncharacteristics from an instance level, such as discrimination and difficulty,\nand it is able to define a rank of top performing submodels. Several\nexperiments are performed in order to demonstrate the methodology's performance\nwith different spectral datasets. Accuracy results are compared to other\nbenchmarks methods, such as a high performing, manually crafted CNN and the\nAuto-Keras AutoML tool. The results show that our method performs, in most\ncases, better than the benchmarks, achieving average accuracy as high as\n97.40%.\n",
+      "similarity": 0.03644269201647667,
+      "distance": 26.440343856811523,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_58776",
+      "title": "Auto-PyTorch Tabular: Multi-Fidelity MetaLearning for Efficient and\n  Robust AutoDL",
+      "abstract": "  While early AutoML frameworks focused on optimizing traditional ML pipelines\nand their hyperparameters, a recent trend in AutoML is to focus on neural\narchitecture search. In this paper, we introduce Auto-PyTorch, which brings the\nbest of these two worlds together by jointly and robustly optimizing the\narchitecture of networks and the training hyperparameters to enable fully\nautomated deep learning (AutoDL). Auto-PyTorch achieves state-of-the-art\nperformance on several tabular benchmarks by combining multi-fidelity\noptimization with portfolio construction for warmstarting and ensembling of\ndeep neural networks (DNNs) and common baselines for tabular data. To\nthoroughly study our assumptions on how to design such an AutoDL system, we\nadditionally introduce a new benchmark on learning curves for DNNs, dubbed\nLCBench, and run extensive ablation studies of the full Auto-PyTorch on typical\nAutoML benchmarks, eventually showing that Auto-PyTorch performs better than\nseveral state-of-the-art competitors on average.\n",
+      "similarity": 0.035854400583859504,
+      "distance": 26.890579223632812,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_18342",
+      "title": "Transfer Learning with Neural AutoML",
+      "abstract": "  We reduce the computational cost of Neural AutoML with transfer learning.\nAutoML relieves human effort by automating the design of ML algorithms. Neural\nAutoML has become popular for the design of deep learning architectures,\nhowever, this method has a high computation cost. To address this we propose\nTransfer Neural AutoML that uses knowledge from prior tasks to speed up network\ndesign. We extend RL-based architecture search methods to support parallel\ntraining on multiple tasks and then transfer the search strategy to new tasks.\nOn language and image classification tasks, Transfer Neural AutoML reduces\nconvergence time over single-task training by over an order of magnitude on\nmany tasks.\n",
+      "similarity": 0.03523326020623656,
+      "distance": 27.382272720336914,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_37175",
+      "title": "Techniques for Automated Machine Learning",
+      "abstract": "  Automated machine learning (AutoML) aims to find optimal machine learning\nsolutions automatically given a machine learning problem. It could release the\nburden of data scientists from the multifarious manual tuning process and\nenable the access of domain experts to the off-the-shelf machine learning\nsolutions without extensive experience. In this paper, we review the current\ndevelopments of AutoML in terms of three categories, automated feature\nengineering (AutoFE), automated model and hyperparameter learning (AutoMHL),\nand automated deep learning (AutoDL). State-of-the-art techniques adopted in\nthe three categories are presented, including Bayesian optimization,\nreinforcement learning, evolutionary algorithm, and gradient-based approaches.\nWe summarize popular AutoML frameworks and conclude with current open\nchallenges of AutoML.\n",
+      "similarity": 0.03418852465216635,
+      "distance": 28.24958038330078,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_50781",
+      "title": "AutoML-Zero: Evolving Machine Learning Algorithms From Scratch",
+      "abstract": "  Machine learning research has advanced in multiple aspects, including model\nstructures and learning methods. The effort to automate such research, known as\nAutoML, has also made significant progress. However, this progress has largely\nfocused on the architecture of neural networks, where it has relied on\nsophisticated expert-designed layers as building blocks---or similarly\nrestrictive search spaces. Our goal is to show that AutoML can go further: it\nis possible today to automatically discover complete machine learning\nalgorithms just using basic mathematical operations as building blocks. We\ndemonstrate this by introducing a novel framework that significantly reduces\nhuman bias through a generic search space. Despite the vastness of this space,\nevolutionary search can still discover two-layer neural networks trained by\nbackpropagation. These simple neural networks can then be surpassed by evolving\ndirectly on tasks of interest, e.g. CIFAR-10 variants, where modern techniques\nemerge in the top algorithms, such as bilinear interactions, normalized\ngradients, and weight averaging. Moreover, evolution adapts algorithms to\ndifferent task types: e.g., dropout-like techniques appear when little data is\navailable. We believe these preliminary successes in discovering machine\nlearning algorithms from scratch indicate a promising new direction for the\nfield.\n",
+      "similarity": 0.033549472046052714,
+      "distance": 28.80672836303711,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_63715",
+      "title": "HyperTendril: Visual Analytics for User-Driven Hyperparameter\n  Optimization of Deep Neural Networks",
+      "abstract": "  To mitigate the pain of manually tuning hyperparameters of deep neural\nnetworks, automated machine learning (AutoML) methods have been developed to\nsearch for an optimal set of hyperparameters in large combinatorial search\nspaces. However, the search results of AutoML methods significantly depend on\ninitial configurations, making it a non-trivial task to find a proper\nconfiguration. Therefore, human intervention via a visual analytic approach\nbears huge potential in this task. In response, we propose HyperTendril, a\nweb-based visual analytics system that supports user-driven hyperparameter\ntuning processes in a model-agnostic environment. HyperTendril takes a novel\napproach to effectively steering hyperparameter optimization through an\niterative, interactive tuning procedure that allows users to refine the search\nspaces and the configuration of the AutoML method based on their own insights\nfrom given results. Using HyperTendril, users can obtain insights into the\ncomplex behaviors of various hyperparameter search algorithms and diagnose\ntheir configurations. In addition, HyperTendril supports variable importance\nanalysis to help the users refine their search spaces based on the analysis of\nrelative importance of different hyperparameters and their interaction effects.\nWe present the evaluation demonstrating how HyperTendril helps users steer\ntheir tuning processes via a longitudinal user study based on the analysis of\ninteraction logs and in-depth interviews while we deploy our system in a\nprofessional industrial environment.\n",
+      "similarity": 0.03332794912219242,
+      "distance": 29.004846572875977,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_77835",
+      "title": "Naive Automated Machine Learning -- A Late Baseline for AutoML",
+      "abstract": "  Automated Machine Learning (AutoML) is the problem of automatically finding\nthe pipeline with the best generalization performance on some given dataset.\nAutoML has received enormous attention in the last decade and has been\naddressed with sophisticated black-box optimization techniques such as Bayesian\nOptimization, Grammar-Based Genetic Algorithms, and tree search algorithms. In\ncontrast to those approaches, we present Naive AutoML, a very simple solution\nto AutoML that exploits important meta-knowledge about machine learning\nproblems and makes simplifying, yet, effective assumptions to quickly come to\nhigh-quality solutions. While Naive AutoML can be considered a baseline for the\nhighly sophisticated black-box solvers, we empirically show that those solvers\nare not able to outperform Naive AutoML; sometimes the contrary is true. On the\nother hand, Naive AutoML comes with strong advantages such as interpretability\nand flexibility and poses a strong challenge to current tools.\n",
+      "similarity": 0.03295382455706324,
+      "distance": 29.345491409301758,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_28085",
+      "title": "DarwinML: A Graph-based Evolutionary Algorithm for Automated Machine\n  Learning",
+      "abstract": "  As an emerging field, Automated Machine Learning (AutoML) aims to reduce or\neliminate manual operations that require expertise in machine learning. In this\npaper, a graph-based architecture is employed to represent flexible\ncombinations of ML models, which provides a large searching space compared to\ntree-based and stacking-based architectures. Based on this, an evolutionary\nalgorithm is proposed to search for the best architecture, where the mutation\nand heredity operators are the key for architecture evolution. With Bayesian\nhyper-parameter optimization, the proposed approach can automate the workflow\nof machine learning. On the PMLB dataset, the proposed approach shows the\nstate-of-the-art performance compared with TPOT, Autostacker, and auto-sklearn.\nSome of the optimized models are with complex structures which are difficult to\nobtain in manual design.\n",
+      "similarity": 0.032922412286576344,
+      "distance": 29.37444496154785,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_114241",
+      "title": "DeepCAVE: An Interactive Analysis Tool for Automated Machine Learning",
+      "abstract": "Automated Machine Learning (AutoML) is used more than ever before to support\nusers in determining efficient hyperparameters, neural architectures, or even\nfull machine learning pipelines. However, users tend to mistrust the\noptimization process and its results due to a lack of transparency, making\nmanual tuning still widespread. We introduce DeepCAVE, an interactive framework\nto analyze and monitor state-of-the-art optimization procedures for AutoML\neasily and ad hoc. By aiming for full and accessible transparency, DeepCAVE\nbuilds a bridge between users and AutoML and contributes to establishing trust.\nOur framework's modular and easy-to-extend nature provides users with\nautomatically generated text, tables, and graphic visualizations. We show the\nvalue of DeepCAVE in an exemplary use-case of outlier detection, in which our\nframework makes it easy to identify problems, compare multiple runs and\ninterpret optimization processes. The package is freely available on GitHub\nhttps://github.com/automl/DeepCAVE.",
+      "similarity": 0.03280023853444955,
+      "distance": 29.48758316040039,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_111267",
+      "title": "DeepCAVE: An Interactive Analysis Tool for Automated Machine Learning",
+      "abstract": "  Automated Machine Learning (AutoML) is used more than ever before to support\nusers in determining efficient hyperparameters, neural architectures, or even\nfull machine learning pipelines. However, users tend to mistrust the\noptimization process and its results due to a lack of transparency, making\nmanual tuning still widespread. We introduce DeepCAVE, an interactive framework\nto analyze and monitor state-of-the-art optimization procedures for AutoML\neasily and ad hoc. By aiming for full and accessible transparency, DeepCAVE\nbuilds a bridge between users and AutoML and contributes to establishing trust.\nOur framework's modular and easy-to-extend nature provides users with\nautomatically generated text, tables, and graphic visualizations. We show the\nvalue of DeepCAVE in an exemplary use-case of outlier detection, in which our\nframework makes it easy to identify problems, compare multiple runs and\ninterpret optimization processes. The package is freely available on GitHub\nhttps://github.com/automl/DeepCAVE.\n",
+      "similarity": 0.03280023853444955,
+      "distance": 29.48758316040039,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_42986",
+      "title": "DeepLine: AutoML Tool for Pipelines Generation using Deep Reinforcement\n  Learning and Hierarchical Actions Filtering",
+      "abstract": "  Automatic machine learning (AutoML) is an area of research aimed at\nautomating machine learning (ML) activities that currently require human\nexperts. One of the most challenging tasks in this field is the automatic\ngeneration of end-to-end ML pipelines: combining multiple types of ML\nalgorithms into a single architecture used for end-to-end analysis of\npreviously-unseen data. This task has two challenging aspects: the first is the\nneed to explore a large search space of algorithms and pipeline architectures.\nThe second challenge is the computational cost of training and evaluating\nmultiple pipelines. In this study we present DeepLine, a reinforcement learning\nbased approach for automatic pipeline generation. Our proposed approach\nutilizes an efficient representation of the search space and leverages past\nknowledge gained from previously-analyzed datasets to make the problem more\ntractable. Additionally, we propose a novel hierarchical-actions algorithm that\nserves as a plugin, mediating the environment-agent interaction in deep\nreinforcement learning problems. The plugin significantly speeds up the\ntraining process of our model. Evaluation on 56 datasets shows that DeepLine\noutperforms state-of-the-art approaches both in accuracy and in computational\ncost.\n",
+      "similarity": 0.032317677403638355,
+      "distance": 29.94281768798828,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_68181",
+      "title": "AgEBO-Tabular: Joint Neural Architecture and Hyperparameter Search with\n  Autotuned Data-Parallel Training for Tabular Data",
+      "abstract": "  Developing high-performing predictive models for large tabular data sets is a\nchallenging task. The state-of-the-art methods are based on expert-developed\nmodel ensembles from different supervised learning methods. Recently, automated\nmachine learning (AutoML) is emerging as a promising approach to automate\npredictive model development. Neural architecture search (NAS) is an AutoML\napproach that generates and evaluates multiple neural network architectures\nconcurrently and improves the accuracy of the generated models iteratively. A\nkey issue in NAS, particularly for large data sets, is the large computation\ntime required to evaluate each generated architecture. While data-parallel\ntraining is a promising approach that can address this issue, its use within\nNAS is difficult. For different data sets, the data-parallel training settings\nsuch as the number of parallel processes, learning rate, and batch size need to\nbe adapted to achieve high accuracy and reduction in training time. To that\nend, we have developed AgEBO-Tabular, an approach to combine aging evolution\n(AgE), a parallel NAS method that searches over neural architecture space, and\nan asynchronous Bayesian optimization method for tuning the hyperparameters of\nthe data-parallel training simultaneously. We demonstrate the efficacy of the\nproposed method to generate high-performing neural network models for large\ntabular benchmark data sets. Furthermore, we demonstrate that the automatically\ndiscovered neural network models using our method outperform the\nstate-of-the-art AutoML ensemble models in inference speed by two orders of\nmagnitude while reaching similar accuracy values.\n",
+      "similarity": 0.0322985208134017,
+      "distance": 29.961170196533203,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_71791",
+      "title": "Joint Search of Data Augmentation Policies and Network Architectures",
+      "abstract": "  The common pipeline of training deep neural networks consists of several\nbuilding blocks such as data augmentation and network architecture selection.\nAutoML is a research field that aims at automatically designing those parts,\nbut most methods explore each part independently because it is more challenging\nto simultaneously search all the parts. In this paper, we propose a joint\noptimization method for data augmentation policies and network architectures to\nbring more automation to the design of training pipeline. The core idea of our\napproach is to make the whole part differentiable. The proposed method combines\ndifferentiable methods for augmentation policy search and network architecture\nsearch to jointly optimize them in the end-to-end manner. The experimental\nresults show our method achieves competitive or superior performance to the\nindependently searched results.\n",
+      "similarity": 0.03208476888370783,
+      "distance": 30.167436599731445,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_106919",
+      "title": "Efficient Architecture Search for Diverse Tasks",
+      "abstract": "  While neural architecture search (NAS) has enabled automated machine learning\n(AutoML) for well-researched areas, its application to tasks beyond computer\nvision is still under-explored. As less-studied domains are precisely those\nwhere we expect AutoML to have the greatest impact, in this work we study NAS\nfor efficiently solving diverse problems. Seeking an approach that is fast,\nsimple, and broadly applicable, we fix a standard convolutional network (CNN)\ntopology and propose to search for the right kernel sizes and dilations its\noperations should take on. This dramatically expands the model's capacity to\nextract features at multiple resolutions for different types of data while only\nrequiring search over the operation space. To overcome the efficiency\nchallenges of naive weight-sharing in this search space, we introduce DASH, a\ndifferentiable NAS algorithm that computes the mixture-of-operations using the\nFourier diagonalization of convolution, achieving both a better asymptotic\ncomplexity and an up-to-10x search time speedup in practice. We evaluate DASH\non ten tasks spanning a variety of application domains such as PDE solving,\nprotein folding, and heart disease detection. DASH outperforms state-of-the-art\nAutoML methods in aggregate, attaining the best-known automated performance on\nseven tasks. Meanwhile, on six of the ten tasks, the combined search and\nretraining time is less than 2x slower than simply training a CNN backbone that\nis far less accurate.\n",
+      "similarity": 0.031774055898649414,
+      "distance": 30.472217559814453,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_62849",
+      "title": "Automated Machine Learning -- a brief review at the end of the early\n  years",
+      "abstract": "  Automated machine learning (AutoML) is the sub-field of machine learning that\naims at automating, to some extend, all stages of the design of a machine\nlearning system. In the context of supervised learning, AutoML is concerned\nwith feature extraction, pre processing, model design and post processing.\nMajor contributions and achievements in AutoML have been taking place during\nthe recent decade. We are therefore in perfect timing to look back and realize\nwhat we have learned. This chapter aims to summarize the main findings in the\nearly years of AutoML. More specifically, in this chapter an introduction to\nAutoML for supervised learning is provided and an historical review of progress\nin this field is presented. Likewise, the main paradigms of AutoML are\ndescribed and research opportunities are outlined.\n",
+      "similarity": 0.03176287186068654,
+      "distance": 30.483299255371094,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_102716",
+      "title": "Mining Robust Default Configurations for Resource-constrained AutoML",
+      "abstract": "  Automatic machine learning (AutoML) is a key enabler of the mass deployment\nof the next generation of machine learning systems. A key desideratum for\nfuture ML systems is the automatic selection of models and hyperparameters. We\npresent a novel method of selecting performant configurations for a given task\nby performing offline autoML and mining over a diverse set of tasks. By mining\nthe training tasks, we can select a compact portfolio of configurations that\nperform well over a wide variety of tasks, as well as learn a strategy to\nselect portfolio configurations for yet-unseen tasks. The algorithm runs in a\nzero-shot manner, that is without training any models online except the chosen\none. In a compute- or time-constrained setting, this virtually instant\nselection is highly performant. Further, we show that our approach is effective\nfor warm-starting existing autoML platforms. In both settings, we demonstrate\nan improvement on the state-of-the-art by testing over 62 classification and\nregression datasets. We also demonstrate the utility of recommending\ndata-dependent default configurations that outperform widely used hand-crafted\ndefaults.\n",
+      "similarity": 0.03141810727548678,
+      "distance": 30.828779220581055,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_33054",
+      "title": "AutoDispNet: Improving Disparity Estimation With AutoML",
+      "abstract": "  Much research work in computer vision is being spent on optimizing existing\nnetwork architectures to obtain a few more percentage points on benchmarks.\nRecent AutoML approaches promise to relieve us from this effort. However, they\nare mainly designed for comparatively small-scale classification tasks. In this\nwork, we show how to use and extend existing AutoML techniques to efficiently\noptimize large-scale U-Net-like encoder-decoder architectures. In particular,\nwe leverage gradient-based neural architecture search and Bayesian optimization\nfor hyperparameter search. The resulting optimization does not require a\nlarge-scale compute cluster. We show results on disparity estimation that\nclearly outperform the manually optimized baseline and reach state-of-the-art\nperformance.\n",
+      "similarity": 0.031307933019434714,
+      "distance": 30.940786361694336,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_87150",
+      "title": "Incorporating domain knowledge into neural-guided search",
+      "abstract": "  Many AutoML problems involve optimizing discrete objects under a black-box\nreward. Neural-guided search provides a flexible means of searching these\ncombinatorial spaces using an autoregressive recurrent neural network. A major\nbenefit of this approach is that builds up objects sequentially--this provides\nan opportunity to incorporate domain knowledge into the search by directly\nmodifying the logits emitted during sampling. In this work, we formalize a\nframework for incorporating such in situ priors and constraints into\nneural-guided search, and provide sufficient conditions for enforcing\nconstraints. We integrate several priors and constraints from existing works\ninto this framework, propose several new ones, and demonstrate their efficacy\nin informing the task of symbolic regression.\n",
+      "similarity": 0.031231403248402383,
+      "distance": 31.019054412841797,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_90324",
+      "title": "DHA: End-to-End Joint Optimization of Data Augmentation Policy,\n  Hyper-parameter and Architecture",
+      "abstract": "  Automated machine learning (AutoML) usually involves several crucial\ncomponents, such as Data Augmentation (DA) policy, Hyper-Parameter Optimization\n(HPO), and Neural Architecture Search (NAS). Although many strategies have been\ndeveloped for automating these components in separation, joint optimization of\nthese components remains challenging due to the largely increased search\ndimension and the variant input types of each component. Meanwhile, conducting\nthese components in a sequence often requires careful coordination by human\nexperts and may lead to sub-optimal results. In parallel to this, the common\npractice of searching for the optimal architecture first and then retraining it\nbefore deployment in NAS often suffers from low performance correlation between\nthe search and retraining stages. An end-to-end solution that integrates the\nAutoML components and returns a ready-to-use model at the end of the search is\ndesirable. In view of these, we propose DHA, which achieves joint optimization\nof Data augmentation policy, Hyper-parameter and Architecture. Specifically,\nend-to-end NAS is achieved in a differentiable manner by optimizing a\ncompressed lower-dimensional feature space, while DA policy and HPO are updated\ndynamically at the same time. Experiments show that DHA achieves\nstate-of-the-art (SOTA) results on various datasets, especially 77.4\\% accuracy\non ImageNet with cell based search space, which is higher than current SOTA by\n0.5\\%. To the best of our knowledge, we are the first to efficiently and\njointly optimize DA policy, NAS, and HPO in an end-to-end manner without\nretraining.\n",
+      "similarity": 0.03111477662871305,
+      "distance": 31.139070510864258,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_114276",
+      "title": "SubStrat: A Subset-Based Strategy for Faster AutoML",
+      "abstract": "Automated machine learning (AutoML) frameworks have become important tools in\nthe data scientists' arsenal, as they dramatically reduce the manual work\ndevoted to the construction of ML pipelines. Such frameworks intelligently\nsearch among millions of possible ML pipelines - typically containing feature\nengineering, model selection and hyper parameters tuning steps - and finally\noutput an optimal pipeline in terms of predictive accuracy. However, when the\ndataset is large, each individual configuration takes longer to execute,\ntherefore the overall AutoML running times become increasingly high. To this\nend, we present SubStrat, an AutoML optimization strategy that tackles the data\nsize, rather than configuration space. It wraps existing AutoML tools, and\ninstead of executing them directly on the entire dataset, SubStrat uses a\ngenetic-based algorithm to find a small yet representative data subset which\npreserves a particular characteristic of the full data. It then employs the\nAutoML tool on the small subset, and finally, it refines the resulted pipeline\nby executing a restricted, much shorter, AutoML process on the large dataset.\nOur experimental results, performed on two popular AutoML frameworks,\nAuto-Sklearn and TPOT, show that SubStrat reduces their running times by 79%\n(on average), with less than 2% average loss in the accuracy of the resulted ML\npipeline.",
+      "similarity": 0.031087580277820107,
+      "distance": 31.167186737060547,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_111177",
+      "title": "SubStrat: A Subset-Based Strategy for Faster AutoML",
+      "abstract": "  Automated machine learning (AutoML) frameworks have become important tools in\nthe data scientists' arsenal, as they dramatically reduce the manual work\ndevoted to the construction of ML pipelines. Such frameworks intelligently\nsearch among millions of possible ML pipelines - typically containing feature\nengineering, model selection and hyper parameters tuning steps - and finally\noutput an optimal pipeline in terms of predictive accuracy. However, when the\ndataset is large, each individual configuration takes longer to execute,\ntherefore the overall AutoML running times become increasingly high. To this\nend, we present SubStrat, an AutoML optimization strategy that tackles the data\nsize, rather than configuration space. It wraps existing AutoML tools, and\ninstead of executing them directly on the entire dataset, SubStrat uses a\ngenetic-based algorithm to find a small yet representative data subset which\npreserves a particular characteristic of the full data. It then employs the\nAutoML tool on the small subset, and finally, it refines the resulted pipeline\nby executing a restricted, much shorter, AutoML process on the large dataset.\nOur experimental results, performed on two popular AutoML frameworks,\nAuto-Sklearn and TPOT, show that SubStrat reduces their running times by 79%\n(on average), with less than 2% average loss in the accuracy of the resulted ML\npipeline.\n",
+      "similarity": 0.031087580277820107,
+      "distance": 31.167186737060547,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_63667",
+      "title": "Can AutoML outperform humans? An evaluation on popular OpenML datasets\n  using AutoML Benchmark",
+      "abstract": "  In the last few years, Automated Machine Learning (AutoML) has gained much\nattention. With that said, the question arises whether AutoML can outperform\nresults achieved by human data scientists. This paper compares four AutoML\nframeworks on 12 different popular datasets from OpenML; six of them supervised\nclassification tasks and the other six supervised regression ones.\nAdditionally, we consider a real-life dataset from one of our recent projects.\nThe results show that the automated frameworks perform better or equal than the\nmachine learning community in 7 out of 12 OpenML tasks.\n",
+      "similarity": 0.03097336820137321,
+      "distance": 31.28580093383789,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_73326",
+      "title": "Robusta: Robust AutoML for Feature Selection via Reinforcement Learning",
+      "abstract": "  Several AutoML approaches have been proposed to automate the machine learning\n(ML) process, such as searching for the ML model architectures and\nhyper-parameters. However, these AutoML pipelines only focus on improving the\nlearning accuracy of benign samples while ignoring the ML model robustness\nunder adversarial attacks. As ML systems are increasingly being used in a\nvariety of mission-critical applications, improving the robustness of ML\nsystems has become of utmost importance. In this paper, we propose the first\nrobust AutoML framework, Robusta--based on reinforcement learning (RL)--to\nperform feature selection, aiming to select features that lead to both accurate\nand robust ML systems. We show that a variation of the 0-1 robust loss can be\ndirectly optimized via an RL-based combinatorial search in the feature\nselection scenario. In addition, we employ heuristics to accelerate the search\nprocedure based on feature scoring metrics, which are mutual information\nscores, tree-based classifiers feature importance scores, F scores, and\nIntegrated Gradient (IG) scores, as well as their combinations. We conduct\nextensive experiments and show that the proposed framework is able to improve\nthe model robustness by up to 22% while maintaining competitive accuracy on\nbenign samples compared with other feature selection methods.\n",
+      "similarity": 0.030939285205307185,
+      "distance": 31.321367263793945,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_85137",
+      "title": "MONCAE: Multi-Objective Neuroevolution of Convolutional Autoencoders",
+      "abstract": "  In this paper, we present a novel neuroevolutionary method to identify the\narchitecture and hyperparameters of convolutional autoencoders. Remarkably, we\nused a hypervolume indicator in the context of neural architecture search for\nautoencoders, for the first time to our current knowledge. Results show that\nimages were compressed by a factor of more than 10, while still retaining\nenough information to achieve image classification for the majority of the\ntasks. Thus, this new approach can be used to speed up the AutoML pipeline for\nimage compression.\n",
+      "similarity": 0.03092002417278196,
+      "distance": 31.341501235961914,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_102785",
+      "title": "SapientML: Synthesizing Machine Learning Pipelines by Learning from\n  Human-Written Solutions",
+      "abstract": "  Automatic machine learning, or AutoML, holds the promise of truly\ndemocratizing the use of machine learning (ML), by substantially automating the\nwork of data scientists. However, the huge combinatorial search space of\ncandidate pipelines means that current AutoML techniques, generate sub-optimal\npipelines, or none at all, especially on large, complex datasets. In this work\nwe propose an AutoML technique SapientML, that can learn from a corpus of\nexisting datasets and their human-written pipelines, and efficiently generate a\nhigh-quality pipeline for a predictive task on a new dataset. To combat the\nsearch space explosion of AutoML, SapientML employs a novel divide-and-conquer\nstrategy realized as a three-stage program synthesis approach, that reasons on\nsuccessively smaller search spaces. The first stage uses a machine-learned\nmodel to predict a set of plausible ML components to constitute a pipeline. In\nthe second stage, this is then refined into a small pool of viable concrete\npipelines using syntactic constraints derived from the corpus and the\nmachine-learned model. Dynamically evaluating these few pipelines, in the third\nstage, provides the best solution. We instantiate SapientML as part of a fully\nautomated tool-chain that creates a cleaned, labeled learning corpus by mining\nKaggle, learns from it, and uses the learned models to then synthesize\npipelines for new predictive tasks. We have created a training corpus of 1094\npipelines spanning 170 datasets, and evaluated SapientML on a set of 41\nbenchmark datasets, including 10 new, large, real-world datasets from Kaggle,\nand against 3 state-of-the-art AutoML tools and 2 baselines. Our evaluation\nshows that SapientML produces the best or comparable accuracy on 27 of the\nbenchmarks while the second best tool fails to even produce a pipeline on 9 of\nthe instances.\n",
+      "similarity": 0.030706897390873077,
+      "distance": 31.56597328186035,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_41285",
+      "title": "AutoML using Metadata Language Embeddings",
+      "abstract": "  As a human choosing a supervised learning algorithm, it is natural to begin\nby reading a text description of the dataset and documentation for the\nalgorithms you might use. We demonstrate that the same idea improves the\nperformance of automated machine learning methods. We use language embeddings\nfrom modern NLP to improve state-of-the-art AutoML systems by augmenting their\nrecommendations with vector embeddings of datasets and of algorithms. We use\nthese embeddings in a neural architecture to learn the distance between\nbest-performing pipelines. The resulting (meta-)AutoML framework improves on\nthe performance of existing AutoML frameworks. Our zero-shot AutoML system\nusing dataset metadata embeddings provides good solutions instantaneously,\nrunning in under one second of computation. Performance is competitive with\nAutoML systems OBOE, AutoSklearn, AlphaD3M, and TPOT when each framework is\nallocated a minute of computation. We make our data, models, and code publicly\navailable.\n",
+      "similarity": 0.03065031781944334,
+      "distance": 31.626089096069336,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_29134",
+      "title": "ATMSeer: Increasing Transparency and Controllability in Automated\n  Machine Learning",
+      "abstract": "  To relieve the pain of manually selecting machine learning algorithms and\ntuning hyperparameters, automated machine learning (AutoML) methods have been\ndeveloped to automatically search for good models. Due to the huge model search\nspace, it is impossible to try all models. Users tend to distrust automatic\nresults and increase the search budget as much as they can, thereby undermining\nthe efficiency of AutoML. To address these issues, we design and implement\nATMSeer, an interactive visualization tool that supports users in refining the\nsearch space of AutoML and analyzing the results. To guide the design of\nATMSeer, we derive a workflow of using AutoML based on interviews with machine\nlearning experts. A multi-granularity visualization is proposed to enable users\nto monitor the AutoML process, analyze the searched models, and refine the\nsearch space in real time. We demonstrate the utility and usability of ATMSeer\nthrough two case studies, expert interviews, and a user study with 13 end\nusers.\n",
+      "similarity": 0.03061341628203899,
+      "distance": 31.665416717529297,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_58870",
+      "title": "Fast, Accurate, and Simple Models for Tabular Data via Augmented\n  Distillation",
+      "abstract": "  Automated machine learning (AutoML) can produce complex model ensembles by\nstacking, bagging, and boosting many individual models like trees, deep\nnetworks, and nearest neighbor estimators. While highly accurate, the resulting\npredictors are large, slow, and opaque as compared to their constituents. To\nimprove the deployment of AutoML on tabular data, we propose FAST-DAD to\ndistill arbitrarily complex ensemble predictors into individual models like\nboosted trees, random forests, and deep networks. At the heart of our approach\nis a data augmentation strategy based on Gibbs sampling from a self-attention\npseudolikelihood estimator. Across 30 datasets spanning regression and\nbinary/multiclass classification tasks, FAST-DAD distillation produces\nsignificantly better individual models than one obtains through standard\ntraining on the original data. Our individual distilled models are over 10x\nfaster and more accurate than ensemble predictors produced by AutoML tools like\nH2O/AutoSklearn.\n",
+      "similarity": 0.0301267882407794,
+      "distance": 32.193050384521484,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_85282",
+      "title": "Evaluation of Representation Models for Text Classification with AutoML\n  Tools",
+      "abstract": "  Automated Machine Learning (AutoML) has gained increasing success on tabular\ndata in recent years. However, processing unstructured data like text is a\nchallenge and not widely supported by open-source AutoML tools. This work\ncompares three manually created text representations and text embeddings\nautomatically created by AutoML tools. Our benchmark includes four popular\nopen-source AutoML tools and eight datasets for text classification purposes.\nThe results show that straightforward text representations perform better than\nAutoML tools with automatically created text embeddings.\n",
+      "similarity": 0.030071248062789147,
+      "distance": 32.254356384277344,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_22587",
+      "title": "Benchmarking Automatic Machine Learning Frameworks",
+      "abstract": "  AutoML serves as the bridge between varying levels of expertise when\ndesigning machine learning systems and expedites the data science process. A\nwide range of techniques is taken to address this, however there does not exist\nan objective comparison of these techniques. We present a benchmark of current\nopen source AutoML solutions using open source datasets. We test auto-sklearn,\nTPOT, auto_ml, and H2O's AutoML solution against a compiled set of regression\nand classification datasets sourced from OpenML and find that auto-sklearn\nperforms the best across classification datasets and TPOT performs the best\nacross regression datasets.\n",
+      "similarity": 0.030068357614149967,
+      "distance": 32.25755310058594,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_73309",
+      "title": "A Neophyte With AutoML: Evaluating the Promises of Automatic Machine\n  Learning Tools",
+      "abstract": "  This paper discusses modern Auto Machine Learning (AutoML) tools from the\nperspective of a person with little prior experience in Machine Learning (ML).\nThere are many AutoML tools both ready-to-use and under development, which are\ncreated to simplify and democratize usage of ML technologies in everyday life.\nOur position is that ML should be easy to use and available to a greater number\nof people. Prior research has identified the need for intuitive AutoML tools.\nThis work seeks to understand how well AutoML tools have achieved that goal in\npractice. We evaluate three AutoML Tools to evaluate the end-user experience\nand system performance. We evaluate the tools by having them create models from\na competition dataset on banking data. We report on their performance and the\ndetails of our experience. This process provides a unique understanding of the\nstate of the art of AutoML tools. Finally, we use these experiences to inform a\ndiscussion on how future AutoML tools can improve the user experience for\nneophytes of Machine Learning.\n",
+      "similarity": 0.030056353369449937,
+      "distance": 32.270835876464844,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_85447",
+      "title": "Privileged Zero-Shot AutoML",
+      "abstract": "  This work improves the quality of automated machine learning (AutoML) systems\nby using dataset and function descriptions while significantly decreasing\ncomputation time from minutes to milliseconds by using a zero-shot approach.\nGiven a new dataset and a well-defined machine learning task, humans begin by\nreading a description of the dataset and documentation for the algorithms to be\nused. This work is the first to use these textual descriptions, which we call\nprivileged information, for AutoML. We use a pre-trained Transformer model to\nprocess the privileged text and demonstrate that using this information\nimproves AutoML performance. Thus, our approach leverages the progress of\nunsupervised representation learning in natural language processing to provide\na significant boost to AutoML. We demonstrate that using only textual\ndescriptions of the data and functions achieves reasonable classification\nperformance, and adding textual descriptions to data meta-features improves\nclassification across tabular datasets. To achieve zero-shot AutoML we train a\ngraph neural network with these description embeddings and the data\nmeta-features. Each node represents a training dataset, which we use to predict\nthe best machine learning pipeline for a new test dataset in a zero-shot\nfashion. Our zero-shot approach rapidly predicts a high-quality pipeline for a\nsupervised learning task and dataset. In contrast, most AutoML systems require\ntens or hundreds of pipeline evaluations. We show that zero-shot AutoML reduces\nrunning and prediction times from minutes to milliseconds, consistently across\ndatasets. By speeding up AutoML by orders of magnitude this work demonstrates\nreal-time AutoML.\n",
+      "similarity": 0.029988006810630696,
+      "distance": 32.34666442871094,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_113030",
+      "title": "Efficient End-to-End AutoML via Scalable Search Space Decomposition",
+      "abstract": "End-to-end AutoML has attracted intensive interests from both academia and\nindustry which automatically searches for ML pipelines in a space induced by\nfeature engineering, algorithm/model selection, and hyper-parameter tuning.\nExisting AutoML systems, however, suffer from scalability issues when applying\nto application domains with large, high-dimensional search spaces. We present\nVolcanoML, a scalable and extensible framework that facilitates systematic\nexploration of large AutoML search spaces. VolcanoML introduces and implements\nbasic building blocks that decompose a large search space into smaller ones,\nand allows users to utilize these building blocks to compose an execution plan\nfor the AutoML problem at hand. VolcanoML further supports a Volcano-style\nexecution model -- akin to the one supported by modern database systems -- to\nexecute the plan constructed. Our evaluation demonstrates that, not only does\nVolcanoML raise the level of expressiveness for search space decomposition in\nAutoML, it also leads to actual findings of decomposition strategies that are\nsignificantly more efficient than the ones employed by state-of-the-art AutoML\nsystems such as auto-sklearn. This paper is the extended version of the initial\nVolcanoML paper appeared in VLDB 2021.",
+      "similarity": 0.029979374770203376,
+      "distance": 32.356266021728516,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_105626",
+      "title": "AutoCoMet: Smart Neural Architecture Search via Co-Regulated Shaping\n  Reinforcement",
+      "abstract": "  Designing suitable deep model architectures, for AI-driven on-device apps and\nfeatures, at par with rapidly evolving mobile hardware and increasingly complex\ntarget scenarios is a difficult task. Though Neural Architecture Search\n(NAS/AutoML) has made this easier by shifting paradigm from extensive manual\neffort to automated architecture learning from data, yet it has major\nlimitations, leading to critical bottlenecks in the context of mobile devices,\nincluding model-hardware fidelity, prohibitive search times and deviation from\nprimary target objective(s). Thus, we propose AutoCoMet that can learn the most\nsuitable DNN architecture optimized for varied types of device hardware and\ntask contexts, ~ 3x faster. Our novel co-regulated shaping reinforcement\ncontroller together with the high fidelity hardware meta-behavior predictor\nproduces a smart, fast NAS framework that adapts to context via a generalized\nformalism for any kind of multi-criteria optimization.\n",
+      "similarity": 0.02991098497079804,
+      "distance": 32.432533264160156,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_87098",
+      "title": "VolcanoML: Speeding up End-to-End AutoML via Scalable Search Space\n  Decomposition",
+      "abstract": "  End-to-end AutoML has attracted intensive interests from both academia and\nindustry, which automatically searches for ML pipelines in a space induced by\nfeature engineering, algorithm/model selection, and hyper-parameter tuning.\nExisting AutoML systems, however, suffer from scalability issues when applying\nto application domains with large, high-dimensional search spaces. We present\nVolcanoML, a scalable and extensible framework that facilitates systematic\nexploration of large AutoML search spaces. VolcanoML introduces and implements\nbasic building blocks that decompose a large search space into smaller ones,\nand allows users to utilize these building blocks to compose an execution plan\nfor the AutoML problem at hand. VolcanoML further supports a Volcano-style\nexecution model - akin to the one supported by modern database systems - to\nexecute the plan constructed. Our evaluation demonstrates that, not only does\nVolcanoML raise the level of expressiveness for search space decomposition in\nAutoML, it also leads to actual findings of decomposition strategies that are\nsignificantly more efficient than the ones employed by state-of-the-art AutoML\nsystems such as auto-sklearn.\n",
+      "similarity": 0.029892266785379446,
+      "distance": 32.453468322753906,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_68197",
+      "title": "Resource-Aware Pareto-Optimal Automated Machine Learning Platform",
+      "abstract": "  In this study, we introduce a novel platform Resource-Aware AutoML\n(RA-AutoML) which enables flexible and generalized algorithms to build machine\nlearning models subjected to multiple objectives, as well as resource and\nhard-ware constraints. RA-AutoML intelligently conducts Hyper-Parameter\nSearch(HPS) as well as Neural Architecture Search (NAS) to build models\noptimizing predefined objectives. RA-AutoML is a versatile framework that\nallows user to prescribe many resource/hardware constraints along with\nobjectives demanded by the problem at hand or business requirements. At its\ncore, RA-AutoML relies on our in-house search-engine algorithm,MOBOGA, which\ncombines a modified constraint-aware Bayesian Optimization and Genetic\nAlgorithm to construct Pareto optimal candidates. Our experiments on CIFAR-10\ndataset shows very good accuracy compared to results obtained by state-of-art\nneural network models, while subjected to resource constraints in the form of\nmodel size.\n",
+      "similarity": 0.029891598712037712,
+      "distance": 32.45421600341797,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_70916",
+      "title": "Leveraging Automated Machine Learning for Text Classification:\n  Evaluation of AutoML Tools and Comparison with Human Performance",
+      "abstract": "  Recently, Automated Machine Learning (AutoML) has registered increasing\nsuccess with respect to tabular data. However, the question arises whether\nAutoML can also be applied effectively to text classification tasks. This work\ncompares four AutoML tools on 13 different popular datasets, including Kaggle\ncompetitions, and opposes human performance. The results show that the AutoML\ntools perform better than the machine learning community in 4 out of 13 tasks\nand that two stand out.\n",
+      "similarity": 0.029846311035622953,
+      "distance": 32.50497817993164,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_93249",
+      "title": "NeuralArTS: Structuring Neural Architecture Search with Type Theory",
+      "abstract": "  Neural Architecture Search (NAS) algorithms automate the task of finding\noptimal deep learning architectures given an initial search space of possible\noperations. Developing these search spaces is usually a manual affair with\npre-optimized search spaces being more efficient, rather than searching from\nscratch. In this paper we present a new framework called Neural Architecture\nType System (NeuralArTS) that categorizes the infinite set of network\noperations in a structured type system. We further demonstrate how NeuralArTS\ncan be applied to convolutional layers and propose several future directions.\n",
+      "similarity": 0.029818828413426843,
+      "distance": 32.535858154296875,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_25019",
+      "title": "Taking Human out of Learning Applications: A Survey on Automated Machine\n  Learning",
+      "abstract": "  Machine learning techniques have deeply rooted in our everyday life. However,\nsince it is knowledge- and labor-intensive to pursue good learning performance,\nhuman experts are heavily involved in every aspect of machine learning. In\norder to make machine learning techniques easier to apply and reduce the demand\nfor experienced human experts, automated machine learning (AutoML) has emerged\nas a hot topic with both industrial and academic interest. In this paper, we\nprovide an up to date survey on AutoML. First, we introduce and define the\nAutoML problem, with inspiration from both realms of automation and machine\nlearning. Then, we propose a general AutoML framework that not only covers most\nexisting approaches to date but also can guide the design for new methods.\nSubsequently, we categorize and review the existing works from two aspects,\ni.e., the problem setup and the employed techniques. Finally, we provide a\ndetailed analysis of AutoML approaches and explain the reasons underneath their\nsuccessful applications. We hope this survey can serve as not only an\ninsightful guideline for AutoML beginners but also an inspiration for future\nresearch.\n",
+      "similarity": 0.029523466935100044,
+      "distance": 32.871360778808594,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_30900",
+      "title": "Adaptive Bayesian Linear Regression for Automated Machine Learning",
+      "abstract": "  To solve a machine learning problem, one typically needs to perform data\npreprocessing, modeling, and hyperparameter tuning, which is known as model\nselection and hyperparameter optimization.The goal of automated machine\nlearning (AutoML) is to design methods that can automatically perform model\nselection and hyperparameter optimization without human interventions for a\ngiven dataset. In this paper, we propose a meta-learning method that can search\nfor a high-performance machine learning pipeline from the predefined set of\ncandidate pipelines for supervised classification datasets in an efficient way\nby leveraging meta-data collected from previous experiments. More specifically,\nour method combines an adaptive Bayesian regression model with a neural network\nbasis function and the acquisition function from Bayesian optimization. The\nadaptive Bayesian regression model is able to capture knowledge from previous\nmeta-data and thus make predictions of the performances of machine learning\npipelines on a new dataset. The acquisition function is then used to guide the\nsearch of possible pipelines based on the predictions.The experiments\ndemonstrate that our approach can quickly identify high-performance pipelines\nfor a range of test datasets and outperforms the baseline methods.\n",
+      "similarity": 0.029517526312749263,
+      "distance": 32.878177642822266,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_36216",
+      "title": "An Open Source AutoML Benchmark",
+      "abstract": "  In recent years, an active field of research has developed around automated\nmachine learning (AutoML). Unfortunately, comparing different AutoML systems is\nhard and often done incorrectly. We introduce an open, ongoing, and extensible\nbenchmark framework which follows best practices and avoids common mistakes.\nThe framework is open-source, uses public datasets and has a website with\nup-to-date results. We use the framework to conduct a thorough comparison of 4\nAutoML systems across 39 datasets and analyze the results.\n",
+      "similarity": 0.029313574760160492,
+      "distance": 33.113887786865234,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_67157",
+      "title": "AutoML to Date and Beyond: Challenges and Opportunities",
+      "abstract": "  As big data becomes ubiquitous across domains, and more and more stakeholders\naspire to make the most of their data, demand for machine learning tools has\nspurred researchers to explore the possibilities of automated machine learning\n(AutoML). AutoML tools aim to make machine learning accessible for non-machine\nlearning experts (domain experts), to improve the efficiency of machine\nlearning, and to accelerate machine learning research. But although automation\nand efficiency are among AutoML's main selling points, the process still\nrequires human involvement at a number of vital steps, including understanding\nthe attributes of domain-specific data, defining prediction problems, creating\na suitable training data set, and selecting a promising machine learning\ntechnique. These steps often require a prolonged back-and-forth that makes this\nprocess inefficient for domain experts and data scientists alike, and keeps\nso-called AutoML systems from being truly automatic. In this review article, we\nintroduce a new classification system for AutoML systems, using a seven-tiered\nschematic to distinguish these systems based on their level of autonomy. We\nbegin by describing what an end-to-end machine learning pipeline actually looks\nlike, and which subtasks of the machine learning pipeline have been automated\nso far. We highlight those subtasks which are still done manually - generally\nby a data scientist - and explain how this limits domain experts' access to\nmachine learning. Next, we introduce our novel level-based taxonomy for AutoML\nsystems and define each level according to the scope of automation support\nprovided. Finally, we lay out a roadmap for the future, pinpointing the\nresearch required to further automate the end-to-end machine learning pipeline\nand discussing important challenges that stand in the way of this ambitious\ngoal.\n",
+      "similarity": 0.029284224227896467,
+      "distance": 33.14807891845703,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_94559",
+      "title": "A Scalable AutoML Approach Based on Graph Neural Networks",
+      "abstract": "  AutoML systems build machine learning models automatically by performing a\nsearch over valid data transformations and learners, along with hyper-parameter\noptimization for each learner. Many AutoML systems use meta-learning to guide\nsearch for optimal pipelines. In this work, we present a novel meta-learning\nsystem called KGpip which, (1) builds a database of datasets and corresponding\npipelines by mining thousands of scripts with program analysis, (2) uses\ndataset embeddings to find similar datasets in the database based on its\ncontent instead of metadata-based features, (3) models AutoML pipeline creation\nas a graph generation problem, to succinctly characterize the diverse pipelines\nseen for a single dataset. KGpip's meta-learning is a sub-component for AutoML\nsystems. We demonstrate this by integrating KGpip with two AutoML systems. Our\ncomprehensive evaluation using 126 datasets, including those used by the\nstate-of-the-art systems, shows that KGpip significantly outperforms these\nsystems.\n",
+      "similarity": 0.02916273501208031,
+      "distance": 33.29033660888672,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_37746",
+      "title": "AutoML: A Survey of the State-of-the-Art",
+      "abstract": "  Deep learning (DL) techniques have penetrated all aspects of our lives and\nbrought us great convenience. However, building a high-quality DL system for a\nspecific task highly relies on human expertise, hindering the applications of\nDL to more areas. Automated machine learning (AutoML) becomes a promising\nsolution to build a DL system without human assistance, and a growing number of\nresearchers focus on AutoML. In this paper, we provide a comprehensive and\nup-to-date review of the state-of-the-art (SOTA) in AutoML. First, we introduce\nAutoML methods according to the pipeline, covering data preparation, feature\nengineering, hyperparameter optimization, and neural architecture search (NAS).\nWe focus more on NAS, as it is currently very hot sub-topic of AutoML. We\nsummarize the performance of the representative NAS algorithms on the CIFAR-10\nand ImageNet datasets and further discuss several worthy studying directions of\nNAS methods: one/two-stage NAS, one-shot NAS, and joint hyperparameter and\narchitecture optimization. Finally, we discuss some open problems of the\nexisting AutoML methods for future research.\n",
+      "similarity": 0.02903736629102764,
+      "distance": 33.438385009765625,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_112581",
+      "title": "HANF: Hyperparameter And Neural Architecture Search in Federated Learning",
+      "abstract": "Automated machine learning (AutoML) is an important step to make machine\nlearning models being widely applied to solve real world problems. Despite\nnumerous research advancement, machine learning methods are not fully utilized\nby industries mainly due to their data privacy and security regulations, high\ncost involved in storing and computing increasing amount of data at central\nlocation and most importantly lack of expertise. Hence, we introduce a novel\nframework, HANF - $\\textbf{H}$yperparameter $\\textbf{A}$nd $\\textbf{N}$eural\narchitecture search in $\\textbf{F}$ederated learning as a step towards building\nan AutoML framework for data distributed across several data owner servers\nwithout any need for bringing the data to a central location. HANF jointly\noptimizes a neural architecture and non-architectural hyperparameters of a\nlearning algorithm using gradient-based neural architecture search and\n$n$-armed bandit approach respectively in data distributed setting. We show\nthat HANF efficiently finds the optimized neural architecture and also tunes\nthe hyperparameters on data owner servers. Additionally, HANF can be applied in\nboth, federated and non-federated settings. Empirically, we show that HANF\nconverges towards well-suited architectures and non-architectural\nhyperparameter-sets using image-classification tasks.",
+      "similarity": 0.029002493840078924,
+      "distance": 33.479793548583984,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_33466",
+      "title": "Automatic Machine Learning by Pipeline Synthesis using Model-Based\n  Reinforcement Learning and a Grammar",
+      "abstract": "  Automatic machine learning is an important problem in the forefront of\nmachine learning. The strongest AutoML systems are based on neural networks,\nevolutionary algorithms, and Bayesian optimization. Recently AlphaD3M reached\nstate-of-the-art results with an order of magnitude speedup using reinforcement\nlearning with self-play. In this work we extend AlphaD3M by using a pipeline\ngrammar and a pre-trained model which generalizes from many different datasets\nand similar tasks. Our results demonstrate improved performance compared with\nour earlier work and existing methods on AutoML benchmark datasets for\nclassification and regression tasks. In the spirit of reproducible research we\nmake our data, models, and code publicly available.\n",
+      "similarity": 0.028976238277563897,
+      "distance": 33.51103591918945,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_45886",
+      "title": "AutoAIViz: Opening the Blackbox of Automated Artificial Intelligence\n  with Conditional Parallel Coordinates",
+      "abstract": "  Artificial Intelligence (AI) can now automate the algorithm selection,\nfeature engineering, and hyperparameter tuning steps in a machine learning\nworkflow. Commonly known as AutoML or AutoAI, these technologies aim to relieve\ndata scientists from the tedious manual work. However, today's AutoAI systems\noften present only limited to no information about the process of how they\nselect and generate model results. Thus, users often do not understand the\nprocess, neither do they trust the outputs. In this short paper, we provide a\nfirst user evaluation by 10 data scientists of an experimental system,\nAutoAIViz, that aims to visualize AutoAI's model generation process. We find\nthat the proposed system helps users to complete the data science tasks, and\nincreases their understanding, toward the goal of increasing trust in the\nAutoAI system.\n",
+      "similarity": 0.02892790711429825,
+      "distance": 33.568695068359375,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_109898",
+      "title": "Concurrent Neural Tree and Data Preprocessing AutoML for Image\n  Classification",
+      "abstract": "  Deep Neural Networks (DNN's) are a widely-used solution for a variety of\nmachine learning problems. However, it is often necessary to invest a\nsignificant amount of a data scientist's time to pre-process input data, test\ndifferent neural network architectures, and tune hyper-parameters for optimal\nperformance. Automated machine learning (autoML) methods automatically search\nthe architecture and hyper-parameter space for optimal neural networks.\nHowever, current state-of-the-art (SOTA) methods do not include traditional\nmethods for manipulating input data as part of the algorithmic search space. We\nadapt the Evolutionary Multi-objective Algorithm Design Engine (EMADE), a\nmulti-objective evolutionary search framework for traditional machine learning\nmethods, to perform neural architecture search. We also integrate EMADE's\nsignal processing and image processing primitives. These primitives allow EMADE\nto manipulate input data before ingestion into the simultaneously evolved DNN.\nWe show that including these methods as part of the search space shows\npotential to provide benefits to performance on the CIFAR-10 image\nclassification benchmark dataset.\n",
+      "similarity": 0.028715081595856784,
+      "distance": 33.82490539550781,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_115585",
+      "title": "Concurrent Neural Tree and Data Preprocessing AutoML for Image Classification",
+      "abstract": "Deep Neural Networks (DNN's) are a widely-used solution for a variety of\nmachine learning problems. However, it is often necessary to invest a\nsignificant amount of a data scientist's time to pre-process input data, test\ndifferent neural network architectures, and tune hyper-parameters for optimal\nperformance. Automated machine learning (autoML) methods automatically search\nthe architecture and hyper-parameter space for optimal neural networks.\nHowever, current state-of-the-art (SOTA) methods do not include traditional\nmethods for manipulating input data as part of the algorithmic search space. We\nadapt the Evolutionary Multi-objective Algorithm Design Engine (EMADE), a\nmulti-objective evolutionary search framework for traditional machine learning\nmethods, to perform neural architecture search. We also integrate EMADE's\nsignal processing and image processing primitives. These primitives allow EMADE\nto manipulate input data before ingestion into the simultaneously evolved DNN.\nWe show that including these methods as part of the search space shows\npotential to provide benefits to performance on the CIFAR-10 image\nclassification benchmark dataset.",
+      "similarity": 0.028715081595856784,
+      "distance": 33.82490539550781,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_54503",
+      "title": "Testing the Robustness of AutoML Systems",
+      "abstract": "  Automated machine learning (AutoML) systems aim at finding the best machine\nlearning (ML) pipeline that automatically matches the task and data at hand. We\ninvestigate the robustness of machine learning pipelines generated with three\nAutoML systems, TPOT, H2O, and AutoKeras. In particular, we study the influence\nof dirty data on accuracy, and consider how using dirty training data may help\ncreate more robust solutions. Furthermore, we also analyze how the structure of\nthe generated pipelines differs in different cases.\n",
+      "similarity": 0.028647144126354118,
+      "distance": 33.907493591308594,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_76056",
+      "title": "Interpret-able feedback for AutoML systems",
+      "abstract": "  Automated machine learning (AutoML) systems aim to enable training machine\nlearning (ML) models for non-ML experts. A shortcoming of these systems is that\nwhen they fail to produce a model with high accuracy, the user has no path to\nimprove the model other than hiring a data scientist or learning ML -- this\ndefeats the purpose of AutoML and limits its adoption. We introduce an\ninterpretable data feedback solution for AutoML. Our solution suggests new data\npoints for the user to label (without requiring a pool of unlabeled data) to\nimprove the model's accuracy. Our solution analyzes how features influence the\nprediction among all ML models in an AutoML ensemble, and we suggest more data\nsamples from feature ranges that have high variance in such analysis. Our\nevaluation shows that our solution can improve the accuracy of AutoML by 7-8%\nand significantly outperforms popular active learning solutions in data\nefficiency, all the while providing the added benefit of being interpretable.\n",
+      "similarity": 0.028608836605917926,
+      "distance": 33.9542350769043,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_91668",
+      "title": "DAAS: Differentiable Architecture and Augmentation Policy Search",
+      "abstract": "  Neural architecture search (NAS) has been an active direction of automatic\nmachine learning (Auto-ML), aiming to explore efficient network structures. The\nsearched architecture is evaluated by training on datasets with fixed data\naugmentation policies. However, recent works on auto-augmentation show that the\nsuited augmentation policies can vary over different structures. Therefore,\nthis work considers the possible coupling between neural architectures and data\naugmentation and proposes an effective algorithm jointly searching for them.\nSpecifically, 1) for the NAS task, we adopt a single-path based differentiable\nmethod with Gumbel-softmax reparameterization strategy due to its memory\nefficiency; 2) for the auto-augmentation task, we introduce a novel search\nmethod based on policy gradient algorithm, which can significantly reduce the\ncomputation complexity. Our approach achieves 97.91% accuracy on CIFAR-10 and\n76.6% Top-1 accuracy on ImageNet dataset, showing the outstanding performance\nof our search algorithm.\n",
+      "similarity": 0.028507326980271478,
+      "distance": 34.07870101928711,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_96695",
+      "title": "Naive Automated Machine Learning",
+      "abstract": "  An essential task of Automated Machine Learning (AutoML) is the problem of\nautomatically finding the pipeline with the best generalization performance on\na given dataset. This problem has been addressed with sophisticated black-box\noptimization techniques such as Bayesian Optimization, Grammar-Based Genetic\nAlgorithms, and tree search algorithms. Most of the current approaches are\nmotivated by the assumption that optimizing the components of a pipeline in\nisolation may yield sub-optimal results. We present Naive AutoML, an approach\nthat does precisely this: It optimizes the different algorithms of a\npre-defined pipeline scheme in isolation. The finally returned pipeline is\nobtained by just taking the best algorithm of each slot. The isolated\noptimization leads to substantially reduced search spaces, and, surprisingly,\nthis approach yields comparable and sometimes even better performance than\ncurrent state-of-the-art optimizers.\n",
+      "similarity": 0.028481634982137048,
+      "distance": 34.11034393310547,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_57218",
+      "title": "Is deep learning necessary for simple classification tasks?",
+      "abstract": "  Automated machine learning (AutoML) and deep learning (DL) are two\ncutting-edge paradigms used to solve a myriad of inductive learning tasks. In\nspite of their successes, little guidance exists for when to choose one\napproach over the other in the context of specific real-world problems.\nFurthermore, relatively few tools exist that allow the integration of both\nAutoML and DL in the same analysis to yield results combining both of their\nstrengths. Here, we seek to address both of these issues, by (1.) providing a\nhead-to-head comparison of AutoML and DL in the context of binary\nclassification on 6 well-characterized public datasets, and (2.) evaluating a\nnew tool for genetic programming-based AutoML that incorporates deep\nestimators. Our observations suggest that AutoML outperforms simple DL\nclassifiers when trained on similar datasets for binary classification but\nintegrating DL into AutoML improves classification performance even further.\nHowever, the substantial time needed to train AutoML+DL pipelines will likely\noutweigh performance advantages in many applications.\n",
+      "similarity": 0.028459161932049497,
+      "distance": 34.13806915283203,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_71659",
+      "title": "Amazon SageMaker Autopilot: a white box AutoML solution at scale",
+      "abstract": "  AutoML systems provide a black-box solution to machine learning problems by\nselecting the right way of processing features, choosing an algorithm and\ntuning the hyperparameters of the entire pipeline. Although these systems\nperform well on many datasets, there is still a non-negligible number of\ndatasets for which the one-shot solution produced by each particular system\nwould provide sub-par performance. In this paper, we present Amazon SageMaker\nAutopilot: a fully managed system providing an automated ML solution that can\nbe modified when needed. Given a tabular dataset and the target column name,\nAutopilot identifies the problem type, analyzes the data and produces a diverse\nset of complete ML pipelines including feature preprocessing and ML algorithms,\nwhich are tuned to generate a leaderboard of candidate models. In the scenario\nwhere the performance is not satisfactory, a data scientist is able to view and\nedit the proposed ML pipelines in order to infuse their expertise and business\nknowledge without having to revert to a fully manual solution. This paper\ndescribes the different components of Autopilot, emphasizing the infrastructure\nchoices that allow scalability, high quality models, editable ML pipelines,\nconsumption of artifacts of offline meta-learning, and a convenient integration\nwith the entire SageMaker suite allowing these trained models to be used in a\nproduction setting.\n",
+      "similarity": 0.028450754485912458,
+      "distance": 34.14845275878906,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_95457",
+      "title": "Towards Green Automated Machine Learning: Status Quo and Future\n  Directions",
+      "abstract": "  Automated machine learning (AutoML) strives for the automatic configuration\nof machine learning algorithms and their composition into an overall (software)\nsolution - a machine learning pipeline - tailored to the learning task\n(dataset) at hand. Over the last decade, AutoML has developed into an\nindependent research field with hundreds of contributions. While AutoML offers\nmany prospects, it is also known to be quite resource-intensive, which is one\nof its major points of criticism. The primary cause for a high resource\nconsumption is that many approaches rely on the (costly) evaluation of many\nmachine learning pipelines while searching for good candidates. This problem is\namplified in the context of research on AutoML methods, due to large scale\nexperiments conducted with many datasets and approaches, each of them being run\nwith several repetitions to rule out random effects. In the spirit of recent\nwork on Green AI, this paper is written in an attempt to raise the awareness of\nAutoML researchers for the problem and to elaborate on possible remedies. To\nthis end, we identify four categories of actions the community may take towards\nmore sustainable research on AutoML, i.e. Green AutoML: design of AutoML\nsystems, benchmarking, transparency and research incentives.\n",
+      "similarity": 0.028430577750977577,
+      "distance": 34.173397064208984,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_18219",
+      "title": "Autostacker: A Compositional Evolutionary Learning System",
+      "abstract": "  We introduce an automatic machine learning (AutoML) modeling architecture\ncalled Autostacker, which combines an innovative hierarchical stacking\narchitecture and an Evolutionary Algorithm (EA) to perform efficient parameter\nsearch. Neither prior domain knowledge about the data nor feature preprocessing\nis needed. Using EA, Autostacker quickly evolves candidate pipelines with high\npredictive accuracy. These pipelines can be used as is or as a starting point\nfor human experts to build on. Autostacker finds innovative combinations and\nstructures of machine learning models, rather than selecting a single model and\noptimizing its hyperparameters. Compared with other AutoML systems on fifteen\ndatasets, Autostacker achieves state-of-art or competitive performance both in\nterms of test accuracy and time cost.\n",
+      "similarity": 0.028386863711997386,
+      "distance": 34.227561950683594,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_54203",
+      "title": "DriveML: An R Package for Driverless Machine Learning",
+      "abstract": "  In recent years, the concept of automated machine learning has become very\npopular. Automated Machine Learning (AutoML) mainly refers to the automated\nmethods for model selection and hyper-parameter optimization of various\nalgorithms such as random forests, gradient boosting, neural networks, etc. In\nthis paper, we introduce a new package i.e. DriveML for automated machine\nlearning. DriveML helps in implementing some of the pillars of an automated\nmachine learning pipeline such as automated data preparation, feature\nengineering, model building and model explanation by running the function\ninstead of writing lengthy R codes. The DriveML package is available in CRAN.\nWe compare the DriveML package with other relevant packages in CRAN/Github and\nfind that DriveML performs the best across different parameters. We also\nprovide an illustration by applying the DriveML package with default\nconfiguration on a real world dataset. Overall, the main benefits of DriveML\nare in development time savings, reduce developer's errors, optimal tuning of\nmachine learning models and reproducibility.\n",
+      "similarity": 0.02837674484711875,
+      "distance": 34.2401237487793,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_57159",
+      "title": "Adaptation Strategies for Automated Machine Learning on Evolving Data",
+      "abstract": "  Automated Machine Learning (AutoML) systems have been shown to efficiently\nbuild good models for new datasets. However, it is often not clear how well\nthey can adapt when the data evolves over time. The main goal of this study is\nto understand the effect of data stream challenges such as concept drift on the\nperformance of AutoML methods, and which adaptation strategies can be employed\nto make them more robust. To that end, we propose 6 concept drift adaptation\nstrategies and evaluate their effectiveness on different AutoML approaches. We\ndo this for a variety of AutoML approaches for building machine learning\npipelines, including those that leverage Bayesian optimization, genetic\nprogramming, and random search with automated stacking. These are evaluated\nempirically on real-world and synthetic data streams with different types of\nconcept drift. Based on this analysis, we propose ways to develop more\nsophisticated and robust AutoML techniques.\n",
+      "similarity": 0.0282823457266032,
+      "distance": 34.35774612426758,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_18447",
+      "title": "Gradient Augmented Information Retrieval with Autoencoders and Semantic\n  Hashing",
+      "abstract": "  This paper will explore the use of autoencoders for semantic hashing in the\ncontext of Information Retrieval. This paper will summarize how to efficiently\ntrain an autoencoder in order to create meaningful and low-dimensional\nencodings of data. This paper will demonstrate how computing and storing the\nclosest encodings to an input query can help speed up search time and improve\nthe quality of our search results. The novel contributions of this paper\ninvolve using the representation of the data learned by an auto-encoder in\norder to augment our search query in various ways. I present and evaluate the\nnew gradient search augmentation (GSA) approach, as well as the more well-known\npseudo-relevance-feedback (PRF) adjustment. I find that GSA helps to improve\nthe performance of the TF-IDF based information retrieval system, and PRF\ncombined with GSA works best overall for the systems compared in this paper.\n",
+      "similarity": 0.02825975334163196,
+      "distance": 34.38601303100586,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_30981",
+      "title": "A PCA-like Autoencoder",
+      "abstract": "  An autoencoder is a neural network which data projects to and from a lower\ndimensional latent space, where this data is easier to understand and model.\nThe autoencoder consists of two sub-networks, the encoder and the decoder,\nwhich carry out these transformations. The neural network is trained such that\nthe output is as close to the input as possible, the data having gone through\nan information bottleneck : the latent space. This tool bears significant\nressemblance to Principal Component Analysis (PCA), with two main differences.\nFirstly, the autoencoder is a non-linear transformation, contrary to PCA, which\nmakes the autoencoder more flexible and powerful. Secondly, the axes found by a\nPCA are orthogonal, and are ordered in terms of the amount of variability which\nthe data presents along these axes. This makes the interpretability of the PCA\nmuch greater than that of the autoencoder, which does not have these\nattributes. Ideally, then, we would like an autoencoder whose latent space\nconsists of independent components, ordered by decreasing importance to the\ndata. In this paper, we propose an algorithm to create such a network. We\ncreate an iterative algorithm which progressively increases the size of the\nlatent space, learning a new dimension at each step. Secondly, we propose a\ncovariance loss term to add to the standard autoencoder loss function, as well\nas a normalisation layer just before the latent space, which encourages the\nlatent space components to be statistically independent. We demonstrate the\nresults of this autoencoder on simple geometric shapes, and find that the\nalgorithm indeed finds a meaningful representation in the latent space. This\nmeans that subsequent interpolation in the latent space has meaning with\nrespect to the geometric properties of the images.\n",
+      "similarity": 0.028195788550946378,
+      "distance": 34.46628952026367,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_100321",
+      "title": "Online AutoML: An adaptive AutoML framework for online learning",
+      "abstract": "  Automated Machine Learning (AutoML) has been used successfully in settings\nwhere the learning task is assumed to be static. In many real-world scenarios,\nhowever, the data distribution will evolve over time, and it is yet to be shown\nwhether AutoML techniques can effectively design online pipelines in dynamic\nenvironments. This study aims to automate pipeline design for online learning\nwhile continuously adapting to data drift. For this purpose, we design an\nadaptive Online Automated Machine Learning (OAML) system, searching the\ncomplete pipeline configuration space of online learners, including\npreprocessing algorithms and ensembling techniques. This system combines the\ninherent adaptation capabilities of online learners with the fast automated\npipeline (re)optimization capabilities of AutoML. Focusing on optimization\ntechniques that can adapt to evolving objectives, we evaluate asynchronous\ngenetic programming and asynchronous successive halving to optimize these\npipelines continually. We experiment on real and artificial data streams with\nvarying types of concept drift to test the performance and adaptation\ncapabilities of the proposed system. The results confirm the utility of OAML\nover popular online learning algorithms and underscore the benefits of\ncontinuous pipeline redesign in the presence of data drift.\n",
+      "similarity": 0.028182502517293154,
+      "distance": 34.483009338378906,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_35665",
+      "title": "Meta-learning of textual representations",
+      "abstract": "  Recent progress in AutoML has lead to state-of-the-art methods (e.g.,\nAutoSKLearn) that can be readily used by non-experts to approach any supervised\nlearning problem. Whereas these methods are quite effective, they are still\nlimited in the sense that they work for tabular (matrix formatted) data only.\nThis paper describes one step forward in trying to automate the design of\nsupervised learning methods in the context of text mining. We introduce a meta\nlearning methodology for automatically obtaining a representation for text\nmining tasks starting from raw text. We report experiments considering 60\ndifferent textual representations and more than 80 text mining datasets\nassociated to a wide variety of tasks. Experimental results show the proposed\nmethodology is a promising solution to obtain highly effective off the shell\ntext classification pipelines.\n",
+      "similarity": 0.02816500093795951,
+      "distance": 34.50505828857422,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_53435",
+      "title": "On the Compressive Power of Boolean Threshold Autoencoders",
+      "abstract": "  An autoencoder is a layered neural network whose structure can be viewed as\nconsisting of an encoder, which compresses an input vector of dimension $D$ to\na vector of low dimension $d$, and a decoder which transforms the\nlow-dimensional vector back to the original input vector (or one that is very\nsimilar). In this paper we explore the compressive power of autoencoders that\nare Boolean threshold networks by studying the numbers of nodes and layers that\nare required to ensure that the numbers of nodes and layers that are required\nto ensure that each vector in a given set of distinct input binary vectors is\ntransformed back to its original. We show that for any set of $n$ distinct\nvectors there exists a seven-layer autoencoder with the smallest possible\nmiddle layer, (i.e., its size is logarithmic in $n$), but that there is a set\nof $n$ vectors for which there is no three-layer autoencoder with a middle\nlayer of the same size. In addition we present a kind of trade-off: if a\nconsiderably larger middle layer is permissible then a five-layer autoencoder\ndoes exist. We also study encoding by itself. The results we obtain suggest\nthat it is the decoding that constitutes the bottleneck of autoencoding. For\nexample, there always is a three-layer Boolean threshold encoder that\ncompresses $n$ vectors into a dimension that is reduced to twice the logarithm\nof $n$.\n",
+      "similarity": 0.02808778805240402,
+      "distance": 34.6026611328125,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_18551",
+      "title": "AutoML from Service Provider's Perspective: Multi-device, Multi-tenant\n  Model Selection with GP-EI",
+      "abstract": "  AutoML has become a popular service that is provided by most leading cloud\nservice providers today. In this paper, we focus on the AutoML problem from the\n\\emph{service provider's perspective}, motivated by the following practical\nconsideration: When an AutoML service needs to serve {\\em multiple users} with\n{\\em multiple devices} at the same time, how can we allocate these devices to\nusers in an efficient way? We focus on GP-EI, one of the most popular\nalgorithms for automatic model selection and hyperparameter tuning, used by\nsystems such as Google Vizer. The technical contribution of this paper is the\nfirst multi-device, multi-tenant algorithm for GP-EI that is aware of\n\\emph{multiple} computation devices and multiple users sharing the same set of\ncomputation devices. Theoretically, given $N$ users and $M$ devices, we obtain\na regret bound of $O((\\text{\\bf {MIU}}(T,K) + M)\\frac{N^2}{M})$, where\n$\\text{\\bf {MIU}}(T,K)$ refers to the maximal incremental uncertainty up to\ntime $T$ for the covariance matrix $K$. Empirically, we evaluate our algorithm\non two applications of automatic model selection, and show that our algorithm\nsignificantly outperforms the strategy of serving users independently.\nMoreover, when multiple computation devices are available, we achieve\nnear-linear speedup when the number of users is much larger than the number of\ndevices.\n",
+      "similarity": 0.0280697125634193,
+      "distance": 34.625587463378906,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_54713",
+      "title": "A Showcase of the Use of Autoencoders in Feature Learning Applications",
+      "abstract": "  Autoencoders are techniques for data representation learning based on\nartificial neural networks. Differently to other feature learning methods which\nmay be focused on finding specific transformations of the feature space, they\ncan be adapted to fulfill many purposes, such as data visualization, denoising,\nanomaly detection and semantic hashing. This work presents these applications\nand provides details on how autoencoders can perform them, including code\nsamples making use of an R package with an easy-to-use interface for\nautoencoder design and training, \\texttt{ruta}. Along the way, the explanations\non how each learning task has been achieved are provided with the aim to help\nthe reader design their own autoencoders for these or other objectives.\n",
+      "similarity": 0.027968852558363042,
+      "distance": 34.754058837890625,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_51193",
+      "title": "AutoGluon-Tabular: Robust and Accurate AutoML for Structured Data",
+      "abstract": "  We introduce AutoGluon-Tabular, an open-source AutoML framework that requires\nonly a single line of Python to train highly accurate machine learning models\non an unprocessed tabular dataset such as a CSV file. Unlike existing AutoML\nframeworks that primarily focus on model/hyperparameter selection,\nAutoGluon-Tabular succeeds by ensembling multiple models and stacking them in\nmultiple layers. Experiments reveal that our multi-layer combination of many\nmodels offers better use of allocated training time than seeking out the best.\nA second contribution is an extensive evaluation of public and commercial\nAutoML platforms including TPOT, H2O, AutoWEKA, auto-sklearn, AutoGluon, and\nGoogle AutoML Tables. Tests on a suite of 50 classification and regression\ntasks from Kaggle and the OpenML AutoML Benchmark reveal that AutoGluon is\nfaster, more robust, and much more accurate. We find that AutoGluon often even\noutperforms the best-in-hindsight combination of all of its competitors. In two\npopular Kaggle competitions, AutoGluon beat 99% of the participating data\nscientists after merely 4h of training on the raw data.\n",
+      "similarity": 0.027628166430024047,
+      "distance": 35.1949462890625,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_59883",
+      "title": "AEGCN: An Autoencoder-Constrained Graph Convolutional Network",
+      "abstract": "  We propose a novel neural network architecture, called\nautoencoder-constrained graph convolutional network, to solve node\nclassification task on graph domains. As suggested by its name, the core of\nthis model is a convolutional network operating directly on graphs, whose\nhidden layers are constrained by an autoencoder. Comparing with vanilla graph\nconvolutional networks, the autoencoder step is added to reduce the information\nloss brought by Laplacian smoothing. We consider applying our model on both\nhomogeneous graphs and heterogeneous graphs. For homogeneous graphs, the\nautoencoder approximates to the adjacency matrix of the input graph by taking\nhidden layer representations as encoder and another one-layer graph\nconvolutional network as decoder. For heterogeneous graphs, since there are\nmultiple adjacency matrices corresponding to different types of edges, the\nautoencoder approximates to the feature matrix of the input graph instead, and\nchanges the encoder to a particularly designed multi-channel pre-processing\nnetwork with two layers. In both cases, the error occurred in the autoencoder\napproximation goes to the penalty term in the loss function. In extensive\nexperiments on citation networks and other heterogeneous graphs, we demonstrate\nthat adding autoencoder constraints significantly improves the performance of\ngraph convolutional networks. Further, we notice that our technique can be\napplied on graph attention network to improve the performance as well. This\nreveals the wide applicability of the proposed autoencoder technique.\n",
+      "similarity": 0.027569049350306258,
+      "distance": 35.272560119628906,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_51127",
+      "title": "Autoencoders",
+      "abstract": "  An autoencoder is a specific type of a neural network, which is mainly\ndesigned to encode the input into a compressed and meaningful representation,\nand then decode it back such that the reconstructed input is similar as\npossible to the original one. This chapter surveys the different types of\nautoencoders that are mainly used today. It also describes various applications\nand use-cases of autoencoders.\n",
+      "similarity": 0.027458667553241077,
+      "distance": 35.418373107910156,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_90290",
+      "title": "Automatic Componentwise Boosting: An Interpretable AutoML System",
+      "abstract": "  In practice, machine learning (ML) workflows require various different steps,\nfrom data preprocessing, missing value imputation, model selection, to model\ntuning as well as model evaluation. Many of these steps rely on human ML\nexperts. AutoML - the field of automating these ML pipelines - tries to help\npractitioners to apply ML off-the-shelf without any expert knowledge. Most\nmodern AutoML systems like auto-sklearn, H20-AutoML or TPOT aim for high\npredictive performance, thereby generating ensembles that consist almost\nexclusively of black-box models. This, in turn, makes the interpretation for\nthe layperson more intricate and adds another layer of opacity for users. We\npropose an AutoML system that constructs an interpretable additive model that\ncan be fitted using a highly scalable componentwise boosting algorithm. Our\nsystem provides tools for easy model interpretation such as visualizing partial\neffects and pairwise interactions, allows for a straightforward calculation of\nfeature importance, and gives insights into the required model complexity to\nfit the given task. We introduce the general framework and outline its\nimplementation autocompboost. To demonstrate the frameworks efficacy, we\ncompare autocompboost to other existing systems based on the OpenML\nAutoML-Benchmark. Despite its restriction to an interpretable model space, our\nsystem is competitive in terms of predictive performance on most data sets\nwhile being more user-friendly and transparent.\n",
+      "similarity": 0.027456763641238772,
+      "distance": 35.4208984375,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_20984",
+      "title": "Auto-Meta: Automated Gradient Based Meta Learner Search",
+      "abstract": "  Fully automating machine learning pipelines is one of the key challenges of\ncurrent artificial intelligence research, since practical machine learning\noften requires costly and time-consuming human-powered processes such as model\ndesign, algorithm development, and hyperparameter tuning. In this paper, we\nverify that automated architecture search synergizes with the effect of\ngradient-based meta learning. We adopt the progressive neural architecture\nsearch \\cite{liu:pnas_google:DBLP:journals/corr/abs-1712-00559} to find optimal\narchitectures for meta-learners. The gradient based meta-learner whose\narchitecture was automatically found achieved state-of-the-art results on the\n5-shot 5-way Mini-ImageNet classification problem with $74.65\\%$ accuracy,\nwhich is $11.54\\%$ improvement over the result obtained by the first\ngradient-based meta-learner called MAML\n\\cite{finn:maml:DBLP:conf/icml/FinnAL17}. To our best knowledge, this work is\nthe first successful neural architecture search implementation in the context\nof meta learning.\n",
+      "similarity": 0.027431798530149352,
+      "distance": 35.454044342041016,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_37378",
+      "title": "Towards AutoML in the presence of Drift: first results",
+      "abstract": "  Research progress in AutoML has lead to state of the art solutions that can\ncope quite wellwith supervised learning task, e.g., classification with\nAutoSklearn. However, so far thesesystems do not take into account the changing\nnature of evolving data over time (i.e., theystill assume i.i.d. data); even\nwhen this sort of domains are increasingly available in realapplications (e.g.,\nspam filtering, user preferences, etc.). We describe a first attempt to\nde-velop an AutoML solution for scenarios in which data distribution changes\nrelatively slowlyover time and in which the problem is approached in a lifelong\nlearning setting. We extendAuto-Sklearn with sound and intuitive mechanisms\nthat allow it to cope with this sort ofproblems. The extended Auto-Sklearn is\ncombined with concept drift detection techniquesthat allow it to automatically\ndetermine when the initial models have to be adapted. Wereport experimental\nresults in benchmark data from AutoML competitions that adhere tothis scenario.\nResults demonstrate the effectiveness of the proposed methodology.\n",
+      "similarity": 0.027347020613960143,
+      "distance": 35.567054748535156,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_96420",
+      "title": "AutoDC: Automated data-centric processing",
+      "abstract": "  AutoML (automated machine learning) has been extensively developed in the\npast few years for the model-centric approach. As for the data-centric\napproach, the processes to improve the dataset, such as fixing incorrect\nlabels, adding examples that represent edge cases, and applying data\naugmentation, are still very artisanal and expensive. Here we develop an\nautomated data-centric tool (AutoDC), similar to the purpose of AutoML, aims to\nspeed up the dataset improvement processes. In our preliminary tests on 3 open\nsource image classification datasets, AutoDC is estimated to reduce roughly 80%\nof the manual time for data improvement tasks, at the same time, improve the\nmodel accuracy by 10-15% with the fixed ML code.\n",
+      "similarity": 0.027312114864579757,
+      "distance": 35.61378860473633,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_76572",
+      "title": "Automated Machine Learning on Graphs: A Survey",
+      "abstract": "  Machine learning on graphs has been extensively studied in both academic and\nindustry. However, as the literature on graph learning booms with a vast number\nof emerging methods and techniques, it becomes increasingly difficult to\nmanually design the optimal machine learning algorithm for different\ngraph-related tasks. To solve this critical challenge, automated machine\nlearning (AutoML) on graphs which combines the strength of graph machine\nlearning and AutoML together, is gaining attention from the research community.\nTherefore, we comprehensively survey AutoML on graphs in this paper, primarily\nfocusing on hyper-parameter optimization (HPO) and neural architecture search\n(NAS) for graph machine learning. We further overview libraries related to\nautomated graph machine learning and in-depth discuss AutoGL, the first\ndedicated open-source library for AutoML on graphs. In the end, we share our\ninsights on future research directions for automated graph machine learning.\nThis paper is the first systematic and comprehensive review of automated\nmachine learning on graphs to the best of our knowledge.\n",
+      "similarity": 0.027304132501868836,
+      "distance": 35.62449264526367,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_52289",
+      "title": "Deep-n-Cheap: An Automated Search Framework for Low Complexity Deep\n  Learning",
+      "abstract": "  We present Deep-n-Cheap -- an open-source AutoML framework to search for deep\nlearning models. This search includes both architecture and training\nhyperparameters, and supports convolutional neural networks and multi-layer\nperceptrons. Our framework is targeted for deployment on both benchmark and\ncustom datasets, and as a result, offers a greater degree of search space\ncustomizability as compared to a more limited search over only pre-existing\nmodels from literature. We also introduce the technique of 'search transfer',\nwhich demonstrates the generalization capabilities of the models found by our\nframework to multiple datasets.\n  Deep-n-Cheap includes a user-customizable complexity penalty which trades off\nperformance with training time or number of parameters. Specifically, our\nframework results in models offering performance comparable to state-of-the-art\nwhile taking 1-2 orders of magnitude less time to train than models from other\nAutoML and model search frameworks. Additionally, this work investigates and\ndevelops various insights regarding the search process. In particular, we show\nthe superiority of a greedy strategy and justify our choice of Bayesian\noptimization as the primary search methodology over random / grid search.\n",
+      "similarity": 0.027279472442575475,
+      "distance": 35.65760040283203,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_116855",
+      "title": "Efficient Automated Deep Learning for Time Series Forecasting",
+      "abstract": "Recent years have witnessed tremendously improved efficiency of Automated\nMachine Learning (AutoML), especially Automated Deep Learning (AutoDL) systems,\nbut recent work focuses on tabular, image, or NLP tasks. So far, little\nattention has been paid to general AutoDL frameworks for time series\nforecasting, despite the enormous success in applying different novel\narchitectures to such tasks. In this paper, we propose an efficient approach\nfor the joint optimization of neural architecture and hyperparameters of the\nentire data processing pipeline for time series forecasting. In contrast to\ncommon NAS search spaces, we designed a novel neural architecture search space\ncovering various state-of-the-art architectures, allowing for an efficient\nmacro-search over different DL approaches. To efficiently search in such a\nlarge configuration space, we use Bayesian optimization with multi-fidelity\noptimization. We empirically study several different budget types enabling\nefficient multi-fidelity optimization on different forecasting datasets.\nFurthermore, we compared our resulting system, dubbed Auto-PyTorch-TS, against\nseveral established baselines and show that it significantly outperforms all of\nthem across several datasets.",
+      "similarity": 0.02711451794062307,
+      "distance": 35.880611419677734,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_108592",
+      "title": "Efficient Automated Deep Learning for Time Series Forecasting",
+      "abstract": "  Recent years have witnessed tremendously improved efficiency of Automated\nMachine Learning (AutoML), especially Automated Deep Learning (AutoDL) systems,\nbut recent work focuses on tabular, image, or NLP tasks. So far, little\nattention has been paid to general AutoDL frameworks for time series\nforecasting, despite the enormous success in applying different novel\narchitectures to such tasks. In this paper, we propose an efficient approach\nfor the joint optimization of neural architecture and hyperparameters of the\nentire data processing pipeline for time series forecasting. In contrast to\ncommon NAS search spaces, we designed a novel neural architecture search space\ncovering various state-of-the-art architectures, allowing for an efficient\nmacro-search over different DL approaches. To efficiently search in such a\nlarge configuration space, we use Bayesian optimization with multi-fidelity\noptimization. We empirically study several different budget types enabling\nefficient multi-fidelity optimization on different forecasting datasets.\nFurthermore, we compared our resulting system, dubbed Auto-PyTorch-TS, against\nseveral established baselines and show that it significantly outperforms all of\nthem across several datasets.\n",
+      "similarity": 0.02711451794062307,
+      "distance": 35.880611419677734,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_55191",
+      "title": "A Robust Experimental Evaluation of Automated Multi-Label Classification\n  Methods",
+      "abstract": "  Automated Machine Learning (AutoML) has emerged to deal with the selection\nand configuration of algorithms for a given learning task. With the progression\nof AutoML, several effective methods were introduced, especially for\ntraditional classification and regression problems. Apart from the AutoML\nsuccess, several issues remain open. One issue, in particular, is the lack of\nability of AutoML methods to deal with different types of data. Based on this\nscenario, this paper approaches AutoML for multi-label classification (MLC)\nproblems. In MLC, each example can be simultaneously associated to several\nclass labels, unlike the standard classification task, where an example is\nassociated to just one class label. In this work, we provide a general\ncomparison of five automated multi-label classification methods -- two\nevolutionary methods, one Bayesian optimization method, one random search and\none greedy search -- on 14 datasets and three designed search spaces. Overall,\nwe observe that the most prominent method is the one based on a canonical\ngrammar-based genetic programming (GGP) search method, namely\nAuto-MEKA$_{GGP}$. Auto-MEKA$_{GGP}$ presented the best average results in our\ncomparison and was statistically better than all the other methods in different\nsearch spaces and evaluated measures, except when compared to the greedy search\nmethod.\n",
+      "similarity": 0.027087052743413453,
+      "distance": 35.918006896972656,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_25492",
+      "title": "Automated Multi-Label Classification based on ML-Plan",
+      "abstract": "  Automated machine learning (AutoML) has received increasing attention in the\nrecent past. While the main tools for AutoML, such as Auto-WEKA, TPOT, and\nauto-sklearn, mainly deal with single-label classification and regression,\nthere is very little work on other types of machine learning tasks. In\nparticular, there is almost no work on automating the engineering of machine\nlearning applications for multi-label classification. This paper makes two\ncontributions. First, it discusses the usefulness and feasibility of an AutoML\napproach for multi-label classification. Second, we show how the scope of\nML-Plan, an AutoML-tool for multi-class classification, can be extended towards\nmulti-label classification using MEKA, which is a multi-label extension of the\nwell-known Java library WEKA. The resulting approach recursively refines MEKA's\nmulti-label classifiers, which sometimes nest another multi-label classifier,\nup to the selection of a single-label base learner provided by WEKA. In our\nevaluation, we find that the proposed approach yields superb results and\nperforms significantly better than a set of baselines.\n",
+      "similarity": 0.027085580614897565,
+      "distance": 35.920013427734375,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_59985",
+      "title": "Auto-Sklearn 2.0: Hands-free AutoML via Meta-Learning",
+      "abstract": "  Automated Machine Learning (AutoML) supports practitioners and researchers\nwith the tedious task of designing machine learning pipelines and has recently\nachieved substantial success. In this paper we introduce new AutoML approaches\nmotivated by our winning submission to the second ChaLearn AutoML challenge. We\ndevelop PoSH Auto-sklearn, which enables AutoML systems to work well on large\ndatasets under rigid time limits using a new, simple and meta-feature-free\nmeta-learning technique and employs a successful bandit strategy for budget\nallocation. However, PoSH Auto-sklearn introduces even more ways of running\nAutoML and might make it harder for users to set it up correctly. Therefore, we\nalso go one step further and study the design space of AutoML itself, proposing\na solution towards truly hands-free AutoML. Together, these changes give rise\nto the next generation of our AutoML system, Auto-sklearn 2.0 . We verify the\nimprovements by these additions in a large experimental study on 39 AutoML\nbenchmark datasets and conclude the paper by comparing to other popular AutoML\nframeworks and Auto-sklearn 1.0 , reducing the relative error by up to a factor\nof 4.5, and yielding a performance in 10 minutes that is substantially better\nthan what Auto-sklearn 1.0 achieves within an hour.\n",
+      "similarity": 0.026935910690949923,
+      "distance": 36.125160217285156,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_34265",
+      "title": "Automated Machine Learning with Monte-Carlo Tree Search",
+      "abstract": "  The AutoML task consists of selecting the proper algorithm in a machine\nlearning portfolio, and its hyperparameter values, in order to deliver the best\nperformance on the dataset at hand. Mosaic, a Monte-Carlo tree search (MCTS)\nbased approach, is presented to handle the AutoML hybrid structural and\nparametric expensive black-box optimization problem. Extensive empirical\nstudies are conducted to independently assess and compare: i) the optimization\nprocesses based on Bayesian optimization or MCTS; ii) its warm-start\ninitialization; iii) the ensembling of the solutions gathered along the search.\nMosaic is assessed on the OpenML 100 benchmark and the Scikit-learn portfolio,\nwith statistically significant gains over Auto-Sklearn, winner of former\ninternational AutoML challenges.\n",
+      "similarity": 0.026853576893287087,
+      "distance": 36.23898696899414,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_52748",
+      "title": "Adversarial Latent Autoencoders",
+      "abstract": "  Autoencoder networks are unsupervised approaches aiming at combining\ngenerative and representational properties by learning simultaneously an\nencoder-generator map. Although studied extensively, the issues of whether they\nhave the same generative power of GANs, or learn disentangled representations,\nhave not been fully addressed. We introduce an autoencoder that tackles these\nissues jointly, which we call Adversarial Latent Autoencoder (ALAE). It is a\ngeneral architecture that can leverage recent improvements on GAN training\nprocedures. We designed two autoencoders: one based on a MLP encoder, and\nanother based on a StyleGAN generator, which we call StyleALAE. We verify the\ndisentanglement properties of both architectures. We show that StyleALAE can\nnot only generate 1024x1024 face images with comparable quality of StyleGAN,\nbut at the same resolution can also produce face reconstructions and\nmanipulations based on real images. This makes ALAE the first autoencoder able\nto compare with, and go beyond the capabilities of a generator-only type of\narchitecture.\n",
+      "similarity": 0.0268392801727664,
+      "distance": 36.25882339477539,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_19372",
+      "title": "From Principal Subspaces to Principal Components with Linear\n  Autoencoders",
+      "abstract": "  The autoencoder is an effective unsupervised learning model which is widely\nused in deep learning. It is well known that an autoencoder with a single\nfully-connected hidden layer, a linear activation function and a squared error\ncost function trains weights that span the same subspace as the one spanned by\nthe principal component loading vectors, but that they are not identical to the\nloading vectors. In this paper, we show how to recover the loading vectors from\nthe autoencoder weights.\n",
+      "similarity": 0.026834392538977552,
+      "distance": 36.26560974121094,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_71232",
+      "title": "Lookahead optimizer improves the performance of Convolutional\n  Autoencoders for reconstruction of natural images",
+      "abstract": "  Autoencoders are a class of artificial neural networks which have gained a\nlot of attention in the recent past. Using the encoder block of an autoencoder\nthe input image can be compressed into a meaningful representation. Then a\ndecoder is employed to reconstruct the compressed representation back to a\nversion which looks like the input image. It has plenty of applications in the\nfield of data compression and denoising. Another version of Autoencoders (AE)\nexist, called Variational AE (VAE) which acts as a generative model like GAN.\nRecently, an optimizer was introduced which is known as lookahead optimizer\nwhich significantly enhances the performances of Adam as well as SGD. In this\npaper, we implement Convolutional Autoencoders (CAE) and Convolutional\nVariational Autoencoders (CVAE) with lookahead optimizer (with Adam) and\ncompare them with the Adam (only) optimizer counterparts. For this purpose, we\nhave used a movie dataset comprising of natural images for the former case and\nCIFAR100 for the latter case. We show that lookahead optimizer (with Adam)\nimproves the performance of CAEs for reconstruction of natural images.\n",
+      "similarity": 0.02681339241722614,
+      "distance": 36.294795989990234,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_18644",
+      "title": "What do Deep Networks Like to See?",
+      "abstract": "  We propose a novel way to measure and understand convolutional neural\nnetworks by quantifying the amount of input signal they let in. To do this, an\nautoencoder (AE) was fine-tuned on gradients from a pre-trained classifier with\nfixed parameters. We compared the reconstructed samples from AEs that were\nfine-tuned on a set of image classifiers (AlexNet, VGG16, ResNet-50, and\nInception~v3) and found substantial differences. The AE learns which aspects of\nthe input space to preserve and which ones to ignore, based on the information\nencoded in the backpropagated gradients. Measuring the changes in accuracy when\nthe signal of one classifier is used by a second one, a relation of total order\nemerges. This order depends directly on each classifier's input signal but it\ndoes not correlate with classification accuracy or network size. Further\nevidence of this phenomenon is provided by measuring the normalized mutual\ninformation between original images and auto-encoded reconstructions from\ndifferent fine-tuned AEs. These findings break new ground in the area of neural\nnetwork understanding, opening a new way to reason, debug, and interpret their\nresults. We present four concrete examples in the literature where observations\ncan now be explained in terms of the input signal that a model uses.\n",
+      "similarity": 0.02679420516439334,
+      "distance": 36.321502685546875,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_38244",
+      "title": "Towards Automated Machine Learning: Evaluation and Comparison of AutoML\n  Approaches and Tools",
+      "abstract": "  There has been considerable growth and interest in industrial applications of\nmachine learning (ML) in recent years. ML engineers, as a consequence, are in\nhigh demand across the industry, yet improving the efficiency of ML engineers\nremains a fundamental challenge. Automated machine learning (AutoML) has\nemerged as a way to save time and effort on repetitive tasks in ML pipelines,\nsuch as data pre-processing, feature engineering, model selection,\nhyperparameter optimization, and prediction result analysis. In this paper, we\ninvestigate the current state of AutoML tools aiming to automate these tasks.\nWe conduct various evaluations of the tools on many datasets, in different data\nsegments, to examine their performance, and compare their advantages and\ndisadvantages on different test cases.\n",
+      "similarity": 0.026663954268974915,
+      "distance": 36.503814697265625,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_91254",
+      "title": "Profiling Neural Blocks and Design Spaces for Mobile Neural Architecture\n  Search",
+      "abstract": "  Neural architecture search automates neural network design and has achieved\nstate-of-the-art results in many deep learning applications. While recent\nliterature has focused on designing networks to maximize accuracy, little work\nhas been conducted to understand the compatibility of architecture design\nspaces to varying hardware. In this paper, we analyze the neural blocks used to\nbuild Once-for-All (MobileNetV3), ProxylessNAS and ResNet families, in order to\nunderstand their predictive power and inference latency on various devices,\nincluding Huawei Kirin 9000 NPU, RTX 2080 Ti, AMD Threadripper 2990WX, and\nSamsung Note10. We introduce a methodology to quantify the friendliness of\nneural blocks to hardware and the impact of their placement in a macro network\non overall network performance via only end-to-end measurements. Based on\nextensive profiling results, we derive design insights and apply them to\nhardware-specific search space reduction. We show that searching in the reduced\nsearch space generates better accuracy-latency Pareto frontiers than searching\nin the original search spaces, customizing architecture search according to the\nhardware. Moreover, insights derived from measurements lead to notably higher\nImageNet top-1 scores on all search spaces investigated.\n",
+      "similarity": 0.026644178593974385,
+      "distance": 36.53165054321289,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_73117",
+      "title": "Fits and Starts: Enterprise Use of AutoML and the Role of Humans in the\n  Loop",
+      "abstract": "  AutoML systems can speed up routine data science work and make machine\nlearning available to those without expertise in statistics and computer\nscience. These systems have gained traction in enterprise settings where pools\nof skilled data workers are limited. In this study, we conduct interviews with\n29 individuals from organizations of different sizes to characterize how they\ncurrently use, or intend to use, AutoML systems in their data science work. Our\ninvestigation also captures how data visualization is used in conjunction with\nAutoML systems. Our findings identify three usage scenarios for AutoML that\nresulted in a framework summarizing the level of automation desired by data\nworkers with different levels of expertise. We surfaced the tension between\nspeed and human oversight and found that data visualization can do a poor job\nbalancing the two. Our findings have implications for the design and\nimplementation of human-in-the-loop visual analytics approaches.\n",
+      "similarity": 0.02664145181603024,
+      "distance": 36.535491943359375,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_73964",
+      "title": "Incremental Search Space Construction for Machine Learning Pipeline\n  Synthesis",
+      "abstract": "  Automated machine learning (AutoML) aims for constructing machine learning\n(ML) pipelines automatically. Many studies have investigated efficient methods\nfor algorithm selection and hyperparameter optimization. However, methods for\nML pipeline synthesis and optimization considering the impact of complex\npipeline structures containing multiple preprocessing and classification\nalgorithms have not been studied thoroughly. In this paper, we propose a\ndata-centric approach based on meta-features for pipeline construction and\nhyperparameter optimization inspired by human behavior. By expanding the\npipeline search space incrementally in combination with meta-features of\nintermediate data sets, we are able to prune the pipeline structure search\nspace efficiently. Consequently, flexible and data set specific ML pipelines\ncan be constructed. We prove the effectiveness and competitiveness of our\napproach on 28 data sets used in well-established AutoML benchmarks in\ncomparison with state-of-the-art AutoML frameworks.\n",
+      "similarity": 0.026609173701028457,
+      "distance": 36.581024169921875,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_10094",
+      "title": "Identifying and Harnessing the Building Blocks of Machine Learning\n  Pipelines for Sensible Initialization of a Data Science Automation Tool",
+      "abstract": "  As data science continues to grow in popularity, there will be an increasing\nneed to make data science tools more scalable, flexible, and accessible. In\nparticular, automated machine learning (AutoML) systems seek to automate the\nprocess of designing and optimizing machine learning pipelines. In this\nchapter, we present a genetic programming-based AutoML system called TPOT that\noptimizes a series of feature preprocessors and machine learning models with\nthe goal of maximizing classification accuracy on a supervised classification\nproblem. Further, we analyze a large database of pipelines that were previously\nused to solve various supervised classification problems and identify 100 short\nseries of machine learning operations that appear the most frequently, which we\ncall the building blocks of machine learning pipelines. We harness these\nbuilding blocks to initialize TPOT with promising solutions, and find that this\nsensible initialization method significantly improves TPOT's performance on one\nbenchmark at no cost of significantly degrading performance on the others.\nThus, sensible initialization with machine learning pipeline building blocks\nshows promise for GP-based AutoML systems, and should be further refined in\nfuture work.\n",
+      "similarity": 0.02660807444381863,
+      "distance": 36.582576751708984,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_60508",
+      "title": "AutoRec: An Automated Recommender System",
+      "abstract": "  Realistic recommender systems are often required to adapt to ever-changing\ndata and tasks or to explore different models systematically. To address the\nneed, we present AutoRec, an open-source automated machine learning (AutoML)\nplatform extended from the TensorFlow ecosystem and, to our knowledge, the\nfirst framework to leverage AutoML for model search and hyperparameter tuning\nin deep recommendation models. AutoRec also supports a highly flexible pipeline\nthat accommodates both sparse and dense inputs, rating prediction and\nclick-through rate (CTR) prediction tasks, and an array of recommendation\nmodels. Lastly, AutoRec provides a simple, user-friendly API. Experiments\nconducted on the benchmark datasets reveal AutoRec is reliable and can identify\nmodels which resemble the best model without prior knowledge.\n",
+      "similarity": 0.026539320905850327,
+      "distance": 36.67993927001953,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_13228",
+      "title": "KATE: K-Competitive Autoencoder for Text",
+      "abstract": "  Autoencoders have been successful in learning meaningful representations from\nimage datasets. However, their performance on text datasets has not been widely\nstudied. Traditional autoencoders tend to learn possibly trivial\nrepresentations of text documents due to their confounding properties such as\nhigh-dimensionality, sparsity and power-law word distributions. In this paper,\nwe propose a novel k-competitive autoencoder, called KATE, for text documents.\nDue to the competition between the neurons in the hidden layer, each neuron\nbecomes specialized in recognizing specific data patterns, and overall the\nmodel can learn meaningful representations of textual data. A comprehensive set\nof experiments show that KATE can learn better representations than traditional\nautoencoders including denoising, contractive, variational, and k-sparse\nautoencoders. Our model also outperforms deep generative models, probabilistic\ntopic models, and even word representation models (e.g., Word2Vec) in terms of\nseveral downstream tasks such as document classification, regression, and\nretrieval.\n",
+      "similarity": 0.02649721805693065,
+      "distance": 36.739810943603516,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_34225",
+      "title": "Cascaded Algorithm-Selection and Hyper-Parameter Optimization with\n  Extreme-Region Upper Confidence Bound Bandit",
+      "abstract": "  An automatic machine learning (AutoML) task is to select the best algorithm\nand its hyper-parameters simultaneously. Previously, the hyper-parameters of\nall algorithms are joint as a single search space, which is not only huge but\nalso redundant, because many dimensions of hyper-parameters are irrelevant with\nthe selected algorithms. In this paper, we propose a cascaded approach for\nalgorithm selection and hyper-parameter optimization. While a search procedure\nis employed at the level of hyper-parameter optimization, a bandit strategy\nruns at the level of algorithm selection to allocate the budget based on the\nsearch feedbacks. Since the bandit is required to select the algorithm with the\nmaximum performance, instead of the average performance, we thus propose the\nextreme-region upper confidence bound (ER-UCB) strategy, which focuses on the\nextreme region of the underlying feedback distribution. We show theoretically\nthat the ER-UCB has a regret upper bound $O\\left(K \\ln n\\right)$ with\nindependent feedbacks, which is as efficient as the classical UCB bandit. We\nalso conduct experiments on a synthetic problem as well as a set of AutoML\ntasks. The results verify the effectiveness of the proposed method.\n",
+      "similarity": 0.026454893500343572,
+      "distance": 36.80018997192383,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_28142",
+      "title": "Semantic Classification of Tabular Datasets via Character-Level\n  Convolutional Neural Networks",
+      "abstract": "  A character-level convolutional neural network (CNN) motivated by\napplications in \"automated machine learning\" (AutoML) is proposed to\nsemantically classify columns in tabular data. Simulated data containing a set\nof base classes is first used to learn an initial set of weights. Hand-labeled\ndata from the CKAN repository is then used in a transfer-learning paradigm to\nadapt the initial weights to a more sophisticated representation of the problem\n(e.g., including more classes). In doing so, realistic data imperfections are\nlearned and the set of classes handled can be expanded from the base set with\nreduced labeled data and computing power requirements. Results show the\neffectiveness and flexibility of this approach in three diverse domains:\nsemantic classification of tabular data, age prediction from social media\nposts, and email spam classification. In addition to providing further evidence\nof the effectiveness of transfer learning in natural language processing (NLP),\nour experiments suggest that analyzing the semantic structure of language at\nthe character level without additional metadata---i.e., network structure,\nheaders, etc.---can produce competitive accuracy for type classification, spam\nclassification, and social media age prediction. We present our open-source\ntoolkit SIMON, an acronym for Semantic Inference for the Modeling of\nONtologies, which implements this approach in a user-friendly and\nscalable/parallelizable fashion.\n",
+      "similarity": 0.02643818602561381,
+      "distance": 36.82407760620117,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_71186",
+      "title": "Ensemble Squared: A Meta AutoML System",
+      "abstract": "  There are currently many barriers that prevent non-experts from exploiting\nmachine learning solutions ranging from the lack of intuition on statistical\nlearning techniques to the trickiness of hyperparameter tuning. Such barriers\nhave led to an explosion of interest in automated machine learning (AutoML),\nwhereby an off-the-shelf system can take care of many of the steps for\nend-users without the need for expertise in machine learning. This paper\npresents Ensemble Squared (Ensemble$^2$), an AutoML system that ensembles the\nresults of state-of-the-art open-source AutoML systems. Ensemble$^2$ exploits\nthe diversity of existing AutoML systems by leveraging the differences in their\nmodel search space and heuristics. Empirically, we show that diversity of each\nAutoML system is sufficient to justify ensembling at the AutoML system level.\nIn demonstrating this, we also establish new state-of-the-art AutoML results on\nthe OpenML tabular classification benchmark.\n",
+      "similarity": 0.02643482680329931,
+      "distance": 36.82888412475586,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_21239",
+      "title": "MONAS: Multi-Objective Neural Architecture Search using Reinforcement\n  Learning",
+      "abstract": "  Recent studies on neural architecture search have shown that automatically\ndesigned neural networks perform as good as expert-crafted architectures. While\nmost existing works aim at finding architectures that optimize the prediction\naccuracy, these architectures may have complexity and is therefore not suitable\nbeing deployed on certain computing environment (e.g., with limited power\nbudgets). We propose MONAS, a framework for Multi-Objective Neural\nArchitectural Search that employs reward functions considering both prediction\naccuracy and other important objectives (e.g., power consumption) when\nsearching for neural network architectures. Experimental results showed that,\ncompared to the state-ofthe-arts, models found by MONAS achieve comparable or\nbetter classification accuracy on computer vision applications, while\nsatisfying the additional objectives such as peak power.\n",
+      "similarity": 0.026391999683469974,
+      "distance": 36.8902702331543,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_25414",
+      "title": "Using Known Information to Accelerate HyperParameters Optimization Based\n  on SMBO",
+      "abstract": "  Automl is the key technology for machine learning problem. Current state of\nart hyperparameter optimization methods are based on traditional black-box\noptimization methods like SMBO (SMAC, TPE). The objective function of black-box\noptimization is non-smooth, or time-consuming to evaluate, or in some way\nnoisy. Recent years, many researchers offered the work about the properties of\nhyperparameters. However, traditional hyperparameter optimization methods do\nnot take those information into consideration. In this paper, we use gradient\ninformation and machine learning model analysis information to accelerate\ntraditional hyperparameter optimization methods SMBO. In our L2 norm\nexperiments, our method yielded state-of-the-art performance, and in many cases\noutperformed the previous best configuration approach.\n",
+      "similarity": 0.026391308860685834,
+      "distance": 36.89126205444336,
+      "rank": 100
+    }
+  ]
+}

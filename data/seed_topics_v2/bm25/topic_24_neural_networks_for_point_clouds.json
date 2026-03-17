@@ -1,0 +1,706 @@
+{
+  "topic": "neural networks for point clouds",
+  "method": "bm25",
+  "papers": [
+    {
+      "id": "arxiv_55832",
+      "title": "Permutation Matters: Anisotropic Convolutional Layer for Learning on\n  Point Clouds",
+      "abstract": "  It has witnessed a growing demand for efficient representation learning on\npoint clouds in many 3D computer vision applications. Behind the success story\nof convolutional neural networks (CNNs) is that the data (e.g., images) are\nEuclidean structured. However, point clouds are irregular and unordered.\nVarious point neural networks have been developed with isotropic filters or\nusing weighting matrices to overcome the structure inconsistency on point\nclouds. However, isotropic filters or weighting matrices limit the\nrepresentation power. In this paper, we propose a permutable anisotropic\nconvolutional operation (PAI-Conv) that calculates soft-permutation matrices\nfor each point using dot-product attention according to a set of evenly\ndistributed kernel points on a sphere's surface and performs shared anisotropic\nfilters. In fact, dot product with kernel points is by analogy with the\ndot-product with keys in Transformer as widely used in natural language\nprocessing (NLP). From this perspective, PAI-Conv can be regarded as the\ntransformer for point clouds, which is physically meaningful and is robust to\ncooperate with the efficient random point sampling method. Comprehensive\nexperiments on point clouds demonstrate that PAI-Conv produces competitive\nresults in classification and semantic segmentation tasks compared to\nstate-of-the-art methods.\n",
+      "bm25_score": 20.59353408201489,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_28134",
+      "title": "Self-Supervised Deep Learning on Point Clouds by Reconstructing Space",
+      "abstract": "  Point clouds provide a flexible and natural representation usable in\ncountless applications such as robotics or self-driving cars. Recently, deep\nneural networks operating on raw point cloud data have shown promising results\non supervised learning tasks such as object classification and semantic\nsegmentation. While massive point cloud datasets can be captured using modern\nscanning technology, manually labelling such large 3D point clouds for\nsupervised learning tasks is a cumbersome process. This necessitates methods\nthat can learn from unlabelled data to significantly reduce the number of\nannotated samples needed in supervised learning. We propose a self-supervised\nlearning task for deep learning on raw point cloud data in which a neural\nnetwork is trained to reconstruct point clouds whose parts have been randomly\nrearranged. While solving this task, representations that capture semantic\nproperties of the point cloud are learned. Our method is agnostic of network\narchitecture and outperforms current unsupervised learning approaches in\ndownstream object classification tasks. We show experimentally, that\npre-training with our method before supervised training improves the\nperformance of state-of-the-art models and significantly improves sample\nefficiency.\n",
+      "bm25_score": 20.120078382730252,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_23455",
+      "title": "Generating 3D Adversarial Point Clouds",
+      "abstract": "  Deep neural networks are known to be vulnerable to adversarial examples which\nare carefully crafted instances to cause the models to make wrong predictions.\nWhile adversarial examples for 2D images and CNNs have been extensively\nstudied, less attention has been paid to 3D data such as point clouds. Given\nmany safety-critical 3D applications such as autonomous driving, it is\nimportant to study how adversarial point clouds could affect current deep 3D\nmodels. In this work, we propose several novel algorithms to craft adversarial\npoint clouds against PointNet, a widely used deep neural network for point\ncloud processing. Our algorithms work in two ways: adversarial point\nperturbation and adversarial point generation. For point perturbation, we shift\nexisting points negligibly. For point generation, we generate either a set of\nindependent and scattered points or a small number (1-3) of point clusters with\nmeaningful shapes such as balls and airplanes which could be hidden in the\nhuman psyche. In addition, we formulate six perturbation measurement metrics\ntailored to the attacks in point clouds and conduct extensive experiments to\nevaluate the proposed algorithms on the ModelNet40 3D shape classification\ndataset. Overall, our attack algorithms achieve a success rate higher than 99%\nfor all targeted attacks\n",
+      "bm25_score": 20.06214682629219,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_51086",
+      "title": "Learning to Segment 3D Point Clouds in 2D Image Space",
+      "abstract": "  In contrast to the literature where local patterns in 3D point clouds are\ncaptured by customized convolutional operators, in this paper we study the\nproblem of how to effectively and efficiently project such point clouds into a\n2D image space so that traditional 2D convolutional neural networks (CNNs) such\nas U-Net can be applied for segmentation. To this end, we are motivated by\ngraph drawing and reformulate it as an integer programming problem to learn the\ntopology-preserving graph-to-grid mapping for each individual point cloud. To\naccelerate the computation in practice, we further propose a novel hierarchical\napproximate algorithm. With the help of the Delaunay triangulation for graph\nconstruction from point clouds and a multi-scale U-Net for segmentation, we\nmanage to demonstrate the state-of-the-art performance on ShapeNet and PartNet,\nrespectively, with significant improvement over the literature. Code is\navailable at https://github.com/Zhang-VISLab.\n",
+      "bm25_score": 20.017365723478875,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_16781",
+      "title": "Pointwise Convolutional Neural Networks",
+      "abstract": "  Deep learning with 3D data such as reconstructed point clouds and CAD models\nhas received great research interests recently. However, the capability of\nusing point clouds with convolutional neural network has been so far not fully\nexplored. In this paper, we present a convolutional neural network for semantic\nsegmentation and object recognition with 3D point clouds. At the core of our\nnetwork is pointwise convolution, a new convolution operator that can be\napplied at each point of a point cloud. Our fully convolutional network design,\nwhile being surprisingly simple to implement, can yield competitive accuracy in\nboth semantic segmentation and object recognition task.\n",
+      "bm25_score": 19.92388055387539,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_38816",
+      "title": "Blended Convolution and Synthesis for Efficient Discrimination of 3D\n  Shapes",
+      "abstract": "  Existing networks directly learn feature representations on 3D point clouds\nfor shape analysis. We argue that 3D point clouds are highly redundant and hold\nirregular (permutation-invariant) structure, which makes it difficult to\nachieve inter-class discrimination efficiently. In this paper, we propose a\ntwo-faceted solution to this problem that is seamlessly integrated in a single\n`Blended Convolution and Synthesis' layer. This fully differentiable layer\nperforms two critical tasks in succession. In the first step, it projects the\ninput 3D point clouds into a latent 3D space to synthesize a highly compact and\nmore inter-class discriminative point cloud representation. Since, 3D point\nclouds do not follow a Euclidean topology, standard 2/3D Convolutional Neural\nNetworks offer limited representation capability. Therefore, in the second\nstep, it uses a novel 3D convolution operator functioning inside the unit ball\n($\\mathbb{B}^3$) to extract useful volumetric features. We extensively derive\nformulae to achieve both translation and rotation of our novel convolution\nkernels. Finally, using the proposed techniques we present an extremely\nlight-weight, end-to-end architecture that achieves compelling results on 3D\nshape recognition and retrieval.\n",
+      "bm25_score": 19.655067903316954,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_61765",
+      "title": "Self-supervised Learning of Point Clouds via Orientation Estimation",
+      "abstract": "  Point clouds provide a compact and efficient representation of 3D shapes.\nWhile deep neural networks have achieved impressive results on point cloud\nlearning tasks, they require massive amounts of manually labeled data, which\ncan be costly and time-consuming to collect. In this paper, we leverage 3D\nself-supervision for learning downstream tasks on point clouds with fewer\nlabels. A point cloud can be rotated in infinitely many ways, which provides a\nrich label-free source for self-supervision. We consider the auxiliary task of\npredicting rotations that in turn leads to useful features for other tasks such\nas shape classification and 3D keypoint prediction. Using experiments on\nShapeNet and ModelNet, we demonstrate that our approach outperforms the\nstate-of-the-art. Moreover, features learned by our model are complementary to\nother self-supervised methods and combining them leads to further performance\nimprovement.\n",
+      "bm25_score": 19.369740929940704,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_41862",
+      "title": "Conditional Invertible Flow for Point Cloud Generation",
+      "abstract": "  This paper focuses on a novel generative approach for 3D point clouds that\nmakes use of invertible flow-based models. The main idea of the method is to\ntreat a point cloud as a probability density in 3D space that is modeled using\na cloud-specific neural network. To capture the similarity between point clouds\nwe rely on parameter sharing among networks, with each cloud having only a\nsmall embedding vector that defines it. We use invertible flows networks to\ngenerate the individual point clouds, and to regularize the embedding vectors.\nWe evaluate the generative capabilities of the model both in qualitative and\nquantitative manner.\n",
+      "bm25_score": 19.13796645677087,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_76288",
+      "title": "A deep perceptual metric for 3D point clouds",
+      "abstract": "  Point clouds are essential for storage and transmission of 3D content. As\nthey can entail significant volumes of data, point cloud compression is crucial\nfor practical usage. Recently, point cloud geometry compression approaches\nbased on deep neural networks have been explored. In this paper, we evaluate\nthe ability to predict perceptual quality of typical voxel-based loss functions\nemployed to train these networks. We find that the commonly used focal loss and\nweighted binary cross entropy are poorly correlated with human perception. We\nthus propose a perceptual loss function for 3D point clouds which outperforms\nexisting loss functions on the ICIP2020 subjective dataset. In addition, we\npropose a novel truncated distance field voxel grid representation and find\nthat it leads to sparser latent spaces and loss functions that are more\ncorrelated with perceived visual quality compared to a binary representation.\nThe source code is available at\nhttps://github.com/mauriceqch/2021_pc_perceptual_loss.\n",
+      "bm25_score": 19.06944864765458,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_65257",
+      "title": "Self-Supervised Few-Shot Learning on Point Clouds",
+      "abstract": "  The increased availability of massive point clouds coupled with their utility\nin a wide variety of applications such as robotics, shape synthesis, and\nself-driving cars has attracted increased attention from both industry and\nacademia. Recently, deep neural networks operating on labeled point clouds have\nshown promising results on supervised learning tasks like classification and\nsegmentation. However, supervised learning leads to the cumbersome task of\nannotating the point clouds. To combat this problem, we propose two novel\nself-supervised pre-training tasks that encode a hierarchical partitioning of\nthe point clouds using a cover-tree, where point cloud subsets lie within balls\nof varying radii at each level of the cover-tree. Furthermore, our\nself-supervised learning network is restricted to pre-train on the support set\n(comprising of scarce training examples) used to train the downstream network\nin a few-shot learning (FSL) setting. Finally, the fully-trained\nself-supervised network's point embeddings are input to the downstream task's\nnetwork. We present a comprehensive empirical evaluation of our method on both\ndownstream classification and segmentation tasks and show that supervised\nmethods pre-trained with our self-supervised learning method significantly\nimprove the accuracy of state-of-the-art methods. Additionally, our method also\noutperforms previous unsupervised methods in downstream classification tasks.\n",
+      "bm25_score": 18.908968364375365,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_33901",
+      "title": "NPTC-net: Narrow-Band Parallel Transport Convolutional Neural Network on\n  Point Clouds",
+      "abstract": "  Convolution plays a crucial role in various applications in signal and image\nprocessing, analysis, and recognition. It is also the main building block of\nconvolution neural networks (CNNs). Designing appropriate convolution neural\nnetworks on manifold-structured point clouds can inherit and empower recent\nadvances of CNNs to analyzing and processing point cloud data. However, one of\nthe major challenges is to define a proper way to \"sweep\" filters through the\npoint cloud as a natural generalization of the planar convolution and to\nreflect the point cloud's geometry at the same time. In this paper, we consider\ngeneralizing convolution by adapting parallel transport on the point cloud.\nInspired by a triangulated surface-based method [Stefan C. Schonsheck, Bin\nDong, and Rongjie Lai, arXiv:1805.07857.], we propose the Narrow-Band Parallel\nTransport Convolution (NPTC) using a specifically defined connection on a\nvoxel-based narrow-band approximation of point cloud data. With that, we\nfurther propose a deep convolutional neural network based on NPTC (called\nNPTC-net) for point cloud classification and segmentation. Comprehensive\nexperiments show that the proposed NPTC-net achieves similar or better results\nthan current state-of-the-art methods on point cloud classification and\nsegmentation.\n",
+      "bm25_score": 18.754523806852404,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_62228",
+      "title": "LiDAR Data Enrichment Using Deep Learning Based on High-Resolution\n  Image: An Approach to Achieve High-Performance LiDAR SLAM Using Low-cost\n  LiDAR",
+      "abstract": "  LiDAR-based SLAM algorithms are extensively studied to providing robust and\naccurate positioning for autonomous driving vehicles (ADV) in the past decades.\nSatisfactory performance can be obtained using high-grade 3D LiDAR with 64\nchannels, which can provide dense point clouds. Unfortunately, the high price\nsignificantly prevents its extensive commercialization in ADV. The\ncost-effective 3D LiDAR with 16 channels is a promising replacement. However,\nonly limited and sparse point clouds can be provided by the 16 channels LiDAR,\nwhich cannot guarantee sufficient positioning accuracy for ADV in challenging\ndynamic environments. The high-resolution image from the low-cost camera can\nprovide ample information about the surroundings. However, the explicit depth\ninformation is not available from the image. Inspired by the complementariness\nof 3D LiDAR and camera, this paper proposes to make use of the high-resolution\nimages from a camera to enrich the raw 3D point clouds from the low-cost 16\nchannels LiDAR based on a state-of-the-art deep learning algorithm. An ERFNet\nis firstly employed to segment the image with the aid of the raw sparse 3D\npoint clouds. Meanwhile, the sparse convolutional neural network is employed to\npredict the dense point clouds based on raw sparse 3D point clouds. Then, the\npredicted dense point clouds are fused with the segmentation outputs from\nERFnet using a novel multi-layer convolutional neural network to refine the\npredicted 3D point clouds. Finally, the enriched point clouds are employed to\nperform LiDAR SLAM based on the state-of-the-art normal distribution transform\n(NDT). We tested our approach on the re-edited KITTI datasets: (1)the sparse 3D\npoint clouds are significantly enriched with a mean square error of 1.1m MSE.\n(2)the map generated from the LiDAR SLAM is denser which includes more details\nwithout significant accuracy loss.\n",
+      "bm25_score": 18.248835032124635,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_29727",
+      "title": "Adversarial Attack and Defense on Point Sets",
+      "abstract": "  Emergence of the utility of 3D point cloud data in safety-critical vision\ntasks (e.g., ADAS) urges researchers to pay more attention to the robustness of\n3D representations and deep networks. To this end, we develop an attack and\ndefense scheme, dedicated to 3D point cloud data, for preventing 3D point\nclouds from manipulated as well as pursuing noise-tolerable 3D representation.\nA set of novel 3D point cloud attack operations are proposed via pointwise\ngradient perturbation and adversarial point attachment / detachment. We then\ndevelop a flexible perturbation-measurement scheme for 3D point cloud data to\ndetect potential attack data or noisy sensing data. Notably, the proposed\ndefense methods are even effective to detect the adversarial point clouds\ngenerated by a proof-of-concept attack directly targeting the defense.\nTransferability of adversarial attacks between several point cloud networks is\naddressed, and we propose an momentum-enhanced pointwise gradient to improve\nthe attack transferability. We further analyze the transferability from\nadversarial point clouds to grid CNNs and the inverse. Extensive experimental\nresults on common point cloud benchmarks demonstrate the validity of the\nproposed 3D attack and defense framework.\n",
+      "bm25_score": 17.852985070630197,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_46516",
+      "title": "Deep Learning for 3D Point Clouds: A Survey",
+      "abstract": "  Point cloud learning has lately attracted increasing attention due to its\nwide applications in many areas, such as computer vision, autonomous driving,\nand robotics. As a dominating technique in AI, deep learning has been\nsuccessfully used to solve various 2D vision problems. However, deep learning\non point clouds is still in its infancy due to the unique challenges faced by\nthe processing of point clouds with deep neural networks. Recently, deep\nlearning on point clouds has become even thriving, with numerous methods being\nproposed to address different problems in this area. To stimulate future\nresearch, this paper presents a comprehensive review of recent progress in deep\nlearning methods for point clouds. It covers three major tasks, including 3D\nshape classification, 3D object detection and tracking, and 3D point cloud\nsegmentation. It also presents comparative results on several publicly\navailable datasets, together with insightful observations and inspiring future\nresearch directions.\n",
+      "bm25_score": 17.830810448838683,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_26161",
+      "title": "Iterative Transformer Network for 3D Point Cloud",
+      "abstract": "  3D point cloud is an efficient and flexible representation of 3D structures.\nRecently, neural networks operating on point clouds have shown superior\nperformance on 3D understanding tasks such as shape classification and part\nsegmentation. However, performance on such tasks is evaluated on complete\nshapes aligned in a canonical frame, while real world 3D data are partial and\nunaligned. A key challenge in learning from partial, unaligned point cloud data\nis to learn features that are invariant or equivariant with respect to\ngeometric transformations. To address this challenge, we propose the Iterative\nTransformer Network (IT-Net), a network module that canonicalizes the pose of a\npartial object with a series of 3D rigid transformations predicted in an\niterative fashion. We demonstrate the efficacy of IT-Net as an anytime pose\nestimator from partial point clouds without using complete object models.\nFurther, we show that IT-Net achieves superior performance over alternative 3D\ntransformer networks on various tasks, such as partial shape classification and\nobject part segmentation.\n",
+      "bm25_score": 17.794330048248188,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_21529",
+      "title": "Data-driven Upsampling of Point Clouds",
+      "abstract": "  High quality upsampling of sparse 3D point clouds is critically useful for a\nwide range of geometric operations such as reconstruction, rendering, meshing,\nand analysis. In this paper, we propose a data-driven algorithm that enables an\nupsampling of 3D point clouds without the need for hard-coded rules. Our\napproach uses a deep network with Chamfer distance as the loss function,\ncapable of learning the latent features in point clouds belonging to different\nobject categories. We evaluate our algorithm across different amplification\nfactors, with upsampling learned and performed on objects belonging to the same\ncategory as well as different categories. We also explore the desirable\ncharacteristics of input point clouds as a function of the distribution of the\npoint samples. Finally, we demonstrate the performance of our algorithm in\nsingle-category training versus multi-category training scenarios. The final\nproposed model is compared against a baseline, optimization-based upsampling\nmethod. Results indicate that our algorithm is capable of generating more\nuniform and accurate upsamplings.\n",
+      "bm25_score": 17.73097298498192,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_37747",
+      "title": "L2G Auto-encoder: Understanding Point Clouds by Local-to-Global\n  Reconstruction with Hierarchical Self-Attention",
+      "abstract": "  Auto-encoder is an important architecture to understand point clouds in an\nencoding and decoding procedure of self reconstruction. Current auto-encoder\nmainly focuses on the learning of global structure by global shape\nreconstruction, while ignoring the learning of local structures. To resolve\nthis issue, we propose Local-to-Global auto-encoder (L2G-AE) to simultaneously\nlearn the local and global structure of point clouds by local to global\nreconstruction. Specifically, L2G-AE employs an encoder to encode the geometry\ninformation of multiple scales in a local region at the same time. In addition,\nwe introduce a novel hierarchical self-attention mechanism to highlight the\nimportant points, scales and regions at different levels in the information\naggregation of the encoder. Simultaneously, L2G-AE employs a recurrent neural\nnetwork (RNN) as decoder to reconstruct a sequence of scales in a local region,\nbased on which the global point cloud is incrementally reconstructed. Our\noutperforming results in shape classification, retrieval and upsampling show\nthat L2G-AE can understand point clouds better than state-of-the-art methods.\n",
+      "bm25_score": 17.72983818951073,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_82650",
+      "title": "Z2P: Instant Visualization of Point Clouds",
+      "abstract": "  We present a technique for visualizing point clouds using a neural network.\nOur technique allows for an instant preview of any point cloud, and bypasses\nthe notoriously difficult surface reconstruction problem or the need to\nestimate oriented normals for splat-based rendering. We cast the preview\nproblem as a conditional image-to-image translation task, and design a neural\nnetwork that translates point depth-map directly into an image, where the point\ncloud is visualized as though a surface was reconstructed from it. Furthermore,\nthe resulting appearance of the visualized point cloud can be, optionally,\nconditioned on simple control variables (e.g., color and light). We demonstrate\nthat our technique instantly produces plausible images, and can, on-the-fly\neffectively handle noise, non-uniform sampling, and thin surfaces sheets.\n",
+      "bm25_score": 17.634583810384687,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_52605",
+      "title": "MNEW: Multi-domain Neighborhood Embedding and Weighting for Sparse Point\n  Clouds Segmentation",
+      "abstract": "  Point clouds have been widely adopted in 3D semantic scene understanding.\nHowever, point clouds for typical tasks such as 3D shape segmentation or indoor\nscenario parsing are much denser than outdoor LiDAR sweeps for the application\nof autonomous driving perception. Due to the spatial property disparity, many\nsuccessful methods designed for dense point clouds behave depreciated\neffectiveness on the sparse data. In this paper, we focus on the semantic\nsegmentation task of sparse outdoor point clouds. We propose a new method\ncalled MNEW, including multi-domain neighborhood embedding, and attention\nweighting based on their geometry distance, feature similarity, and\nneighborhood sparsity. The network architecture inherits PointNet which\ndirectly process point clouds to capture pointwise details and global\nsemantics, and is improved by involving multi-scale local neighborhoods in\nstatic geometry domain and dynamic feature space. The distance/similarity\nattention and sparsity-adapted weighting mechanism of MNEW enable its\ncapability for a wide range of data sparsity distribution. With experiments\nconducted on virtual and real KITTI semantic datasets, MNEW achieves the top\nperformance for sparse point clouds, which is important to the application of\nLiDAR-based automated driving perception.\n",
+      "bm25_score": 17.522897196418192,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_65453",
+      "title": "Discriminative and Generative Models for Anatomical Shape Analysison\n  Point Clouds with Deep Neural Networks",
+      "abstract": "  We introduce deep neural networks for the analysis of anatomical shapes that\nlearn a low-dimensional shape representation from the given task, instead of\nrelying on hand-engineered representations. Our framework is modular and\nconsists of several computing blocks that perform fundamental shape processing\ntasks. The networks operate on unordered point clouds and provide invariance to\nsimilarity transformations, avoiding the need to identify point correspondences\nbetween shapes. Based on the framework, we assemble a discriminative model for\ndisease classification and age regression, as well as a generative model for\nthe accruate reconstruction of shapes. In particular, we propose a conditional\ngenerative model, where the condition vector provides a mechanism to control\nthe generative process. instance, it enables to assess shape variations\nspecific to a particular diagnosis, when passing it as side information. Next\nto working on single shapes, we introduce an extension for the joint analysis\nof multiple anatomical structures, where the simultaneous modeling of multiple\nstructures can lead to a more compact encoding and a better understanding of\ndisorders. We demonstrate the advantages of our framework in comprehensive\nexperiments on real and synthetic data. The key insights are that (i) learning\na shape representation specific to the given task yields higher performance\nthan alternative shape descriptors, (ii) multi-structure analysis is both more\nefficient and more accurate than single-structure analysis, and (iii) point\nclouds generated by our model capture morphological differences associated to\nAlzheimers disease, to the point that they can be used to train a\ndiscriminative model for disease classification. Our framework naturally scales\nto the analysis of large datasets, giving it the potential to learn\ncharacteristic variations in large populations.\n",
+      "bm25_score": 17.470820404218696,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_36086",
+      "title": "PointFlow: 3D Point Cloud Generation with Continuous Normalizing Flows",
+      "abstract": "  As 3D point clouds become the representation of choice for multiple vision\nand graphics applications, the ability to synthesize or reconstruct\nhigh-resolution, high-fidelity point clouds becomes crucial. Despite the recent\nsuccess of deep learning models in discriminative tasks of point clouds,\ngenerating point clouds remains challenging. This paper proposes a principled\nprobabilistic framework to generate 3D point clouds by modeling them as a\ndistribution of distributions. Specifically, we learn a two-level hierarchy of\ndistributions where the first level is the distribution of shapes and the\nsecond level is the distribution of points given a shape. This formulation\nallows us to both sample shapes and sample an arbitrary number of points from a\nshape. Our generative model, named PointFlow, learns each level of the\ndistribution with a continuous normalizing flow. The invertibility of\nnormalizing flows enables the computation of the likelihood during training and\nallows us to train our model in the variational inference framework.\nEmpirically, we demonstrate that PointFlow achieves state-of-the-art\nperformance in point cloud generation. We additionally show that our model can\nfaithfully reconstruct point clouds and learn useful representations in an\nunsupervised manner. The code will be available at\nhttps://github.com/stevenygd/PointFlow.\n",
+      "bm25_score": 17.435219197214835,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_20524",
+      "title": "FlowNet3D: Learning Scene Flow in 3D Point Clouds",
+      "abstract": "  Many applications in robotics and human-computer interaction can benefit from\nunderstanding 3D motion of points in a dynamic environment, widely noted as\nscene flow. While most previous methods focus on stereo and RGB-D images as\ninput, few try to estimate scene flow directly from point clouds. In this work,\nwe propose a novel deep neural network named $FlowNet3D$ that learns scene flow\nfrom point clouds in an end-to-end fashion. Our network simultaneously learns\ndeep hierarchical features of point clouds and flow embeddings that represent\npoint motions, supported by two newly proposed learning layers for point sets.\nWe evaluate the network on both challenging synthetic data from FlyingThings3D\nand real Lidar scans from KITTI. Trained on synthetic data only, our network\nsuccessfully generalizes to real scans, outperforming various baselines and\nshowing competitive results to the prior art. We also demonstrate two\napplications of our scene flow output (scan registration and motion\nsegmentation) to show its potential wide use cases.\n",
+      "bm25_score": 17.390341849562247,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_116477",
+      "title": "Continual learning on 3D point clouds with random compressed rehearsal",
+      "abstract": "Contemporary deep neural networks offer state-of-the-art results when applied\nto visual reasoning, e.g., in the context of 3D point cloud data. Point clouds\nare important datatype for precise modeling of three-dimensional environments,\nbut effective processing of this type of data proves to be challenging. In the\nworld of large, heavily-parameterized network architectures and\ncontinuously-streamed data, there is an increasing need for machine learning\nmodels that can be trained on additional data. Unfortunately, currently\navailable models cannot fully leverage training on additional data without\nlosing their past knowledge. Combating this phenomenon, called catastrophic\nforgetting, is one of the main objectives of continual learning. Continual\nlearning for deep neural networks has been an active field of research,\nprimarily in 2D computer vision, natural language processing, reinforcement\nlearning, and robotics. However, in 3D computer vision, there are hardly any\ncontinual learning solutions specifically designed to take advantage of point\ncloud structure. This work proposes a novel neural network architecture capable\nof continual learning on 3D point cloud data. We utilize point cloud structure\nproperties for preserving a heavily compressed set of past data. By using\nrehearsal and reconstruction as regularization methods of the learning process,\nour approach achieves a significant decrease of catastrophic forgetting\ncompared to the existing solutions on several most popular point cloud datasets\nconsidering two continual learning settings: when a task is known beforehand,\nand in the challenging scenario of when task information is unknown to the\nmodel.",
+      "bm25_score": 17.174199334845984,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_108969",
+      "title": "Continual learning on 3D point clouds with random compressed rehearsal",
+      "abstract": "  Contemporary deep neural networks offer state-of-the-art results when applied\nto visual reasoning, e.g., in the context of 3D point cloud data. Point clouds\nare important datatype for precise modeling of three-dimensional environments,\nbut effective processing of this type of data proves to be challenging. In the\nworld of large, heavily-parameterized network architectures and\ncontinuously-streamed data, there is an increasing need for machine learning\nmodels that can be trained on additional data. Unfortunately, currently\navailable models cannot fully leverage training on additional data without\nlosing their past knowledge. Combating this phenomenon, called catastrophic\nforgetting, is one of the main objectives of continual learning. Continual\nlearning for deep neural networks has been an active field of research,\nprimarily in 2D computer vision, natural language processing, reinforcement\nlearning, and robotics. However, in 3D computer vision, there are hardly any\ncontinual learning solutions specifically designed to take advantage of point\ncloud structure. This work proposes a novel neural network architecture capable\nof continual learning on 3D point cloud data. We utilize point cloud structure\nproperties for preserving a heavily compressed set of past data. By using\nrehearsal and reconstruction as regularization methods of the learning process,\nour approach achieves a significant decrease of catastrophic forgetting\ncompared to the existing solutions on several most popular point cloud datasets\nconsidering two continual learning settings: when a task is known beforehand,\nand in the challenging scenario of when task information is unknown to the\nmodel.\n",
+      "bm25_score": 17.174199334845984,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_67269",
+      "title": "Learning Occupancy Function from Point Clouds for Surface Reconstruction",
+      "abstract": "  Implicit function based surface reconstruction has been studied for a long\ntime to recover 3D shapes from point clouds sampled from surfaces. Recently,\nSigned Distance Functions (SDFs) and Occupany Functions are adopted in\nlearning-based shape reconstruction methods as implicit 3D shape\nrepresentation. This paper proposes a novel method for learning occupancy\nfunctions from sparse point clouds and achieves better performance on\nchallenging surface reconstruction tasks. Unlike the previous methods, which\npredict point occupancy with fully-connected multi-layer networks, we adapt the\npoint cloud deep learning architecture, Point Convolution Neural Network\n(PCNN), to build our learning model. Specifically, we create a sampling\noperator and insert it into PCNN to continuously sample the feature space at\nthe points where occupancy states need to be predicted. This method natively\nobtains point cloud data's geometric nature, and it's invariant to point\npermutation. Our occupancy function learning can be easily fit into procedures\nof point cloud up-sampling and surface reconstruction. Our experiments show\nstate-of-the-art performance for reconstructing With ShapeNet dataset and\ndemonstrate this method's well-generalization by testing it with McGill 3D\ndataset \\cite{siddiqi2008retrieving}. Moreover, we find the learned occupancy\nfunction is relatively more rotation invariant than previous shape learning\nmethods.\n",
+      "bm25_score": 17.173118023700567,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_26569",
+      "title": "Multiview Based 3D Scene Understanding On Partial Point Sets",
+      "abstract": "  Deep learning within the context of point clouds has gained much research\ninterest in recent years mostly due to the promising results that have been\nachieved on a number of challenging benchmarks, such as 3D shape recognition\nand scene semantic segmentation. In many realistic settings however, snapshots\nof the environment are often taken from a single view, which only contains a\npartial set of the scene due to the field of view restriction of commodity\ncameras. 3D scene semantic understanding on partial point clouds is considered\nas a challenging task. In this work, we propose a processing approach for 3D\npoint cloud data based on a multiview representation of the existing 360{\\deg}\npoint clouds. By fusing the original 360{\\deg} point clouds and their\ncorresponding 3D multiview representations as input data, a neural network is\nable to recognize partial point sets while improving the general performance on\ncomplete point sets, resulting in an overall increase of 31.9% and 4.3% in\nsegmentation accuracy for partial and complete scene semantic understanding,\nrespectively. This method can also be applied in a wider 3D recognition context\nsuch as 3D part segmentation.\n",
+      "bm25_score": 17.1538992658394,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_87698",
+      "title": "Surrogate Model-Based Explainability Methods for Point Cloud NNs",
+      "abstract": "  In the field of autonomous driving and robotics, point clouds are showing\ntheir excellent real-time performance as raw data from most of the mainstream\n3D sensors. Therefore, point cloud neural networks have become a popular\nresearch direction in recent years. So far, however, there has been little\ndiscussion about the explainability of deep neural networks for point clouds.\nIn this paper, we propose a point cloud-applicable explainability approach\nbased on local surrogate model-based method to show which components contribute\nto the classification. Moreover, we propose quantitative fidelity validations\nfor generated explanations that enhance the persuasive power of explainability\nand compare the plausibility of different existing point cloud-applicable\nexplainability methods. Our new explainability approach provides a fairly\naccurate, more semantically coherent and widely applicable explanation for\npoint cloud classification tasks. Our code is available at\nhttps://github.com/Explain3D/LIME-3D\n",
+      "bm25_score": 17.090935645707965,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_99078",
+      "title": "Representation Topology Divergence: A Method for Comparing Neural\n  Network Representations",
+      "abstract": "  Comparison of data representations is a complex multi-aspect problem that has\nnot enjoyed a complete solution yet. We propose a method for comparing two data\nrepresentations. We introduce the Representation Topology Divergence (RTD),\nmeasuring the dissimilarity in multi-scale topology between two point clouds of\nequal size with a one-to-one correspondence between points. The data point\nclouds are allowed to lie in different ambient spaces. The RTD is one of the\nfew TDA-based practical methods applicable to real machine learning datasets.\nExperiments show that the proposed RTD agrees with the intuitive assessment of\ndata representation similarity and is sensitive to its topological structure.\nWe apply RTD to gain insights on neural networks representations in computer\nvision and NLP domains for various problems: training dynamics analysis, data\ndistribution shift, transfer learning, ensemble learning, disentanglement\nassessment.\n",
+      "bm25_score": 17.084459449881887,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_36763",
+      "title": "Tranquil Clouds: Neural Networks for Learning Temporally Coherent\n  Features in Point Clouds",
+      "abstract": "  Point clouds, as a form of Lagrangian representation, allow for powerful and\nflexible applications in a large number of computational disciplines. We\npropose a novel deep-learning method to learn stable and temporally coherent\nfeature spaces for points clouds that change over time. We identify a set of\ninherent problems with these approaches: without knowledge of the time\ndimension, the inferred solutions can exhibit strong flickering, and easy\nsolutions to suppress this flickering can result in undesirable local minima\nthat manifest themselves as halo structures. We propose a novel temporal loss\nfunction that takes into account higher time derivatives of the point\npositions, and encourages mingling, i.e., to prevent the aforementioned halos.\nWe combine these techniques in a super-resolution method with a truncation\napproach to flexibly adapt the size of the generated positions. We show that\nour method works for large, deforming point sets from different sources to\ndemonstrate the flexibility of our approach.\n",
+      "bm25_score": 17.083117084128443,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_96828",
+      "title": "ZZ-Net: A Universal Rotation Equivariant Architecture for 2D Point\n  Clouds",
+      "abstract": "  In this paper, we are concerned with rotation equivariance on 2D point cloud\ndata. We describe a particular set of functions able to approximate any\ncontinuous rotation equivariant and permutation invariant function. Based on\nthis result, we propose a novel neural network architecture for processing 2D\npoint clouds and we prove its universality for approximating functions\nexhibiting these symmetries.\n  We also show how to extend the architecture to accept a set of 2D-2D\ncorrespondences as indata, while maintaining similar equivariance properties.\nExperiments are presented on the estimation of essential matrices in stereo\nvision.\n",
+      "bm25_score": 16.998262829280478,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_21611",
+      "title": "Multiresolution Tree Networks for 3D Point Cloud Processing",
+      "abstract": "  We present multiresolution tree-structured networks to process point clouds\nfor 3D shape understanding and generation tasks. Our network represents a 3D\nshape as a set of locality-preserving 1D ordered list of points at multiple\nresolutions. This allows efficient feed-forward processing through 1D\nconvolutions, coarse-to-fine analysis through a multi-grid architecture, and it\nleads to faster convergence and small memory footprint during training. The\nproposed tree-structured encoders can be used to classify shapes and outperform\nexisting point-based architectures on shape classification benchmarks, while\ntree-structured decoders can be used for generating point clouds directly and\nthey outperform existing approaches for image-to-shape inference tasks learned\nusing the ShapeNet dataset. Our model also allows unsupervised learning of\npoint-cloud based shapes by using a variational autoencoder, leading to\nhigher-quality generated shapes.\n",
+      "bm25_score": 16.976785197357284,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_69",
+      "title": "Graph kernels between point clouds",
+      "abstract": "  Point clouds are sets of points in two or three dimensions. Most kernel\nmethods for learning on sets of points have not yet dealt with the specific\ngeometrical invariances and practical constraints associated with point clouds\nin computer vision and graphics. In this paper, we present extensions of graph\nkernels for point clouds, which allow to use kernel methods for such ob jects\nas shapes, line drawings, or any three-dimensional point clouds. In order to\ndesign rich and numerically efficient kernels with as few free parameters as\npossible, we use kernels between covariance matrices and their factorizations\non graphical models. We derive polynomial time dynamic programming recursions\nand present applications to recognition of handwritten digits and Chinese\ncharacters from few training examples.\n",
+      "bm25_score": 16.897516321110356,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_80947",
+      "title": "Orienting Point Clouds with Dipole Propagation",
+      "abstract": "  Establishing a consistent normal orientation for point clouds is a\nnotoriously difficult problem in geometry processing, requiring attention to\nboth local and global shape characteristics. The normal direction of a point is\na function of the local surface neighborhood; yet, point clouds do not disclose\nthe full underlying surface structure. Even assuming known geodesic proximity,\ncalculating a consistent normal orientation requires the global context. In\nthis work, we introduce a novel approach for establishing a globally consistent\nnormal orientation for point clouds. Our solution separates the local and\nglobal components into two different sub-problems. In the local phase, we train\na neural network to learn a coherent normal direction per patch (i.e.,\nconsistently oriented normals within a single patch). In the global phase, we\npropagate the orientation across all coherent patches using a dipole\npropagation. Our dipole propagation decides to orient each patch using the\nelectric field defined by all previously orientated patches. This gives rise to\na global propagation that is stable, as well as being robust to nearby\nsurfaces, holes, sharp features and noise.\n",
+      "bm25_score": 16.87621213388403,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_56803",
+      "title": "Optimal Transport Graph Neural Networks",
+      "abstract": "  Current graph neural network (GNN) architectures naively average or sum node\nembeddings into an aggregated graph representation -- potentially losing\nstructural or semantic information. We here introduce OT-GNN, a model that\ncomputes graph embeddings using parametric prototypes that highlight key facets\nof different graph aspects. Towards this goal, we successfully combine optimal\ntransport (OT) with parametric graph models. Graph representations are obtained\nfrom Wasserstein distances between the set of GNN node embeddings and\n``prototype'' point clouds as free parameters. We theoretically prove that,\nunlike traditional sum aggregation, our function class on point clouds\nsatisfies a fundamental universal approximation theorem. Empirically, we\naddress an inherent collapse optimization issue by proposing a noise\ncontrastive regularizer to steer the model towards truly exploiting the OT\ngeometry. Finally, we outperform popular methods on several molecular property\nprediction tasks, while exhibiting smoother graph representations.\n",
+      "bm25_score": 16.818616802405423,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_67210",
+      "title": "Representing Point Clouds with Generative Conditional Invertible Flow\n  Networks",
+      "abstract": "  In this paper, we propose a simple yet effective method to represent point\nclouds as sets of samples drawn from a cloud-specific probability distribution.\nThis interpretation matches intrinsic characteristics of point clouds: the\nnumber of points and their ordering within a cloud is not important as all\npoints are drawn from the proximity of the object boundary. We postulate to\nrepresent each cloud as a parameterized probability distribution defined by a\ngenerative neural network. Once trained, such a model provides a natural\nframework for point cloud manipulation operations, such as aligning a new cloud\ninto a default spatial orientation. To exploit similarities between same-class\nobjects and to improve model performance, we turn to weight sharing: networks\nthat model densities of points belonging to objects in the same family share\nall parameters with the exception of a small, object-specific embedding vector.\nWe show that these embedding vectors capture semantic relationships between\nobjects. Our method leverages generative invertible flow networks to learn\nembeddings as well as to generate point clouds. Thanks to this formulation and\ncontrary to similar approaches, we are able to train our model in an end-to-end\nfashion. As a result, our model offers competitive or superior quantitative\nresults on benchmark datasets, while enabling unprecedented capabilities to\nperform cloud manipulation tasks, such as point cloud registration and\nregeneration, by a generative network.\n",
+      "bm25_score": 16.812484034092773,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_10527",
+      "title": "Vote3Deep: Fast Object Detection in 3D Point Clouds Using Efficient\n  Convolutional Neural Networks",
+      "abstract": "  This paper proposes a computationally efficient approach to detecting objects\nnatively in 3D point clouds using convolutional neural networks (CNNs). In\nparticular, this is achieved by leveraging a feature-centric voting scheme to\nimplement novel convolutional layers which explicitly exploit the sparsity\nencountered in the input. To this end, we examine the trade-off between\naccuracy and speed for different architectures and additionally propose to use\nan L1 penalty on the filter activations to further encourage sparsity in the\nintermediate representations. To the best of our knowledge, this is the first\nwork to propose sparse convolutional layers and L1 regularisation for efficient\nlarge-scale processing of 3D data. We demonstrate the efficacy of our approach\non the KITTI object detection benchmark and show that Vote3Deep models with as\nfew as three layers outperform the previous state of the art in both laser and\nlaser-vision based approaches by margins of up to 40% while remaining highly\ncompetitive in terms of processing time.\n",
+      "bm25_score": 16.7558297261238,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_83007",
+      "title": "DeepCompress: Efficient Point Cloud Geometry Compression",
+      "abstract": "  Point clouds are a basic data type that is increasingly of interest as 3D\ncontent becomes more ubiquitous. Applications using point clouds include\nvirtual, augmented, and mixed reality and autonomous driving. We propose a more\nefficient deep learning-based encoder architecture for point clouds compression\nthat incorporates principles from established 3D object detection and image\ncompression architectures. Through an ablation study, we show that\nincorporating the learned activation function from Computational Efficient\nNeural Image Compression (CENIC) and designing more parameter-efficient\nconvolutional blocks yields dramatic gains in efficiency and performance. Our\nproposed architecture incorporates Generalized Divisive Normalization\nactivations and propose a spatially separable InceptionV4-inspired block. We\nthen evaluate rate-distortion curves on the standard JPEG Pleno 8i Voxelized\nFull Bodies dataset to evaluate our model's performance. Our proposed\nmodifications outperform the baseline approaches by a small margin in terms of\nBjontegard delta rate and PSNR values, yet reduces necessary encoder\nconvolution operations by 8 percent and reduces total encoder parameters by 20\npercent. Our proposed architecture, when considered on its own, has a small\npenalty of 0.02 percent in Chamfer's Distance and 0.32 percent increased bit\nrate in Point to Plane Distance for the same peak signal-to-noise ratio.\n",
+      "bm25_score": 16.428546148063305,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_44922",
+      "title": "Geometric Back-projection Network for Point Cloud Classification",
+      "abstract": "  As the basic task of point cloud analysis, classification is fundamental but\nalways challenging. To address some unsolved problems of existing methods, we\npropose a network that captures geometric features of point clouds for better\nrepresentations. To achieve this, on the one hand, we enrich the geometric\ninformation of points in low-level 3D space explicitly. On the other hand, we\napply CNN-based structures in high-level feature spaces to learn local\ngeometric context implicitly. Specifically, we leverage an idea of\nerror-correcting feedback structure to capture the local features of point\nclouds comprehensively. Furthermore, an attention module based on channel\naffinity assists the feature map to avoid possible redundancy by emphasizing\nits distinct channels. The performance on both synthetic and real-world point\nclouds datasets demonstrate the superiority and applicability of our network.\nComparing with other state-of-the-art methods, our approach balances accuracy\nand efficiency.\n",
+      "bm25_score": 16.404118608150974,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_71094",
+      "title": "ODFNet: Using orientation distribution functions to characterize 3D\n  point clouds",
+      "abstract": "  Learning new representations of 3D point clouds is an active research area in\n3D vision, as the order-invariant point cloud structure still presents\nchallenges to the design of neural network architectures. Recent works explored\nlearning either global or local features or both for point clouds, however none\nof the earlier methods focused on capturing contextual shape information by\nanalysing local orientation distribution of points. In this paper, we leverage\non point orientation distributions around a point in order to obtain an\nexpressive local neighborhood representation for point clouds. We achieve this\nby dividing the spherical neighborhood of a given point into predefined cone\nvolumes, and statistics inside each volume are used as point features. In this\nway, a local patch can be represented by not only the selected point's nearest\nneighbors, but also considering a point density distribution defined along\nmultiple orientations around the point. We are then able to construct an\norientation distribution function (ODF) neural network that involves an\nODFBlock which relies on mlp (multi-layer perceptron) layers. The new ODFNet\nmodel achieves state-of the-art accuracy for object classification on\nModelNet40 and ScanObjectNN datasets, and segmentation on ShapeNet S3DIS\ndatasets.\n",
+      "bm25_score": 16.382755131955772,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_89870",
+      "title": "An Efficient Deep Learning Approach Using Improved Generative\n  Adversarial Networks for Incomplete Information Completion of Self-driving",
+      "abstract": "  Autonomous driving is the key technology of intelligent logistics in\nIndustrial Internet of Things (IIoT). In autonomous driving, the appearance of\nincomplete point clouds losing geometric and semantic information is inevitable\nowing to limitations of occlusion, sensor resolution, and viewing angle when\nthe Light Detection And Ranging (LiDAR) is applied. The emergence of incomplete\npoint clouds, especially incomplete vehicle point clouds, would lead to the\nreduction of the accuracy of autonomous driving vehicles in object detection,\ntraffic alert, and collision avoidance. Existing point cloud completion\nnetworks, such as Point Fractal Network (PF-Net), focus on the accuracy of\npoint cloud completion, without considering the efficiency of inference\nprocess, which makes it difficult for them to be deployed for vehicle point\ncloud repair in autonomous driving. To address the above problem, in this\npaper, we propose an efficient deep learning approach to repair incomplete\nvehicle point cloud accurately and efficiently in autonomous driving. In the\nproposed method, an efficient downsampling algorithm combining incremental\nsampling and one-time sampling is presented to improves the inference speed of\nthe PF-Net based on Generative Adversarial Network (GAN). To evaluate the\nperformance of the proposed method, a real dataset is used, and an autonomous\ndriving scene is created, where three incomplete vehicle point clouds with 5\ndifferent sizes are set for three autonomous driving situations. The improved\nPF-Net can achieve the speedups of over 19x with almost the same accuracy when\ncompared to the original PF-Net. Experimental results demonstrate that the\nimproved PF-Net can be applied to efficiently complete vehicle point clouds in\nautonomous driving.\n",
+      "bm25_score": 16.254488642162862,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_88924",
+      "title": "PoinTr: Diverse Point Cloud Completion with Geometry-Aware Transformers",
+      "abstract": "  Point clouds captured in real-world applications are often incomplete due to\nthe limited sensor resolution, single viewpoint, and occlusion. Therefore,\nrecovering the complete point clouds from partial ones becomes an indispensable\ntask in many practical applications. In this paper, we present a new method\nthat reformulates point cloud completion as a set-to-set translation problem\nand design a new model, called PoinTr that adopts a transformer encoder-decoder\narchitecture for point cloud completion. By representing the point cloud as a\nset of unordered groups of points with position embeddings, we convert the\npoint cloud to a sequence of point proxies and employ the transformers for\npoint cloud generation. To facilitate transformers to better leverage the\ninductive bias about 3D geometric structures of point clouds, we further devise\na geometry-aware block that models the local geometric relationships\nexplicitly. The migration of transformers enables our model to better learn\nstructural knowledge and preserve detailed information for point cloud\ncompletion. Furthermore, we propose two more challenging benchmarks with more\ndiverse incomplete point clouds that can better reflect the real-world\nscenarios to promote future research. Experimental results show that our method\noutperforms state-of-the-art methods by a large margin on both the new\nbenchmarks and the existing ones. Code is available at\nhttps://github.com/yuxumin/PoinTr\n",
+      "bm25_score": 16.164185618714725,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_99959",
+      "title": "Incompleteness of graph convolutional neural networks for points clouds\n  in three dimensions",
+      "abstract": "  Graph neural networks (GNN) are very popular methods in machine learning and\nhave been applied very successfully to the prediction of the properties of\nmolecules and materials. First-order GNNs are well known to be incomplete,\ni.e., there exist graphs that are distinct but appear identical when seen\nthrough the lens of the GNN. More complicated schemes have thus been designed\nto increase their resolving power. Applications to molecules (and more\ngenerally, point clouds), however, add a geometric dimension to the problem.\nThe most straightforward and prevalent approach to construct graph\nrepresentation for molecules regards atoms as vertices in a graph and draws a\nbond between each pair of atoms within a chosen cutoff. Bonds can be decorated\nwith the distance between atoms, and the resulting \"distance graph NNs\" (dGNN)\nhave empirically demonstrated excellent resolving power and are widely used in\nchemical ML, with all known indistinguishable graphs being resolved in the\nfully-connected limit. Here we show that even for the restricted case of\nfully-connected graphs induced by 3D atom clouds dGNNs are not complete. We\nconstruct pairs of distinct point clouds that generate graphs that, for any\ncutoff radius, are equivalent based on a first-order Weisfeiler-Lehman test.\nThis class of degenerate structures includes chemically-plausible\nconfigurations, setting an ultimate limit to the expressive power of some of\nthe well-established GNN architectures for atomistic machine learning. Models\nthat explicitly use angular or directional information in the description of\natomic environments can resolve these degeneracies.\n",
+      "bm25_score": 16.04757471065666,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_16666",
+      "title": "LocNet: Global localization in 3D point clouds for mobile vehicles",
+      "abstract": "  Global localization in 3D point clouds is a challenging problem of estimating\nthe pose of vehicles without any prior knowledge. In this paper, a solution to\nthis problem is presented by achieving place recognition and metric pose\nestimation in the global prior map. Specifically, we present a semi-handcrafted\nrepresentation learning method for LiDAR point clouds using siamese LocNets,\nwhich states the place recognition problem to a similarity modeling problem.\nWith the final learned representations by LocNet, a global localization\nframework with range-only observations is proposed. To demonstrate the\nperformance and effectiveness of our global localization system, KITTI dataset\nis employed for comparison with other algorithms, and also on our long-time\nmulti-session datasets for evaluation. The result shows that our system can\nachieve high accuracy.\n",
+      "bm25_score": 16.02906700917186,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_55649",
+      "title": "ShapeAdv: Generating Shape-Aware Adversarial 3D Point Clouds",
+      "abstract": "  We introduce ShapeAdv, a novel framework to study shape-aware adversarial\nperturbations that reflect the underlying shape variations (e.g., geometric\ndeformations and structural differences) in the 3D point cloud space. We\ndevelop shape-aware adversarial 3D point cloud attacks by leveraging the\nlearned latent space of a point cloud auto-encoder where the adversarial noise\nis applied in the latent space. Specifically, we propose three different\nvariants including an exemplar-based one by guiding the shape deformation with\nauxiliary data, such that the generated point cloud resembles the shape\nmorphing between objects in the same category. Different from prior works, the\nresulting adversarial 3D point clouds reflect the shape variations in the 3D\npoint cloud space while still being close to the original one. In addition,\nexperimental evaluations on the ModelNet40 benchmark demonstrate that our\nadversaries are more difficult to defend with existing point cloud defense\nmethods and exhibit a higher attack transferability across classifiers. Our\nshape-aware adversarial attacks are orthogonal to existing point cloud based\nattacks and shed light on the vulnerability of 3D deep neural networks.\n",
+      "bm25_score": 15.99299761157738,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_38315",
+      "title": "Adversarial shape perturbations on 3D point clouds",
+      "abstract": "  The importance of training robust neural network grows as 3D data is\nincreasingly utilized in deep learning for vision tasks in robotics, drone\ncontrol, and autonomous driving. One commonly used 3D data type is 3D point\nclouds, which describe shape information. We examine the problem of creating\nrobust models from the perspective of the attacker, which is necessary in\nunderstanding how 3D neural networks can be exploited. We explore two\ncategories of attacks: distributional attacks that involve imperceptible\nperturbations to the distribution of points, and shape attacks that involve\ndeforming the shape represented by a point cloud. We explore three possible\nshape attacks for attacking 3D point cloud classification and show that some of\nthem are able to be effective even against preprocessing steps, like the\npreviously proposed point-removal defenses.\n",
+      "bm25_score": 15.939755400502886,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_58511",
+      "title": "Unsupervised Learning of Global Registration of Temporal Sequence of\n  Point Clouds",
+      "abstract": "  Global registration of point clouds aims to find an optimal alignment of a\nsequence of 2D or 3D point sets. In this paper, we present a novel method that\ntakes advantage of current deep learning techniques for unsupervised learning\nof global registration from a temporal sequence of point clouds. Our key\nnovelty is that we introduce a deep Spatio-Temporal REPresentation (STREP)\nfeature, which describes the geometric essence of both temporal and spatial\nrelationship of the sequence of point clouds acquired with sensors in an\nunknown environment. In contrast to the previous practice that treats each time\nstep (pair-wise registration) individually, our unsupervised model starts with\noptimizing a sequence of latent STREP feature, which is then decoded to a\ntemporally and spatially continuous sequence of geometric transformations to\nglobally align multiple point clouds. We have evaluated our proposed approach\nover both simulated 2D and real 3D datasets and the experimental results\ndemonstrate that our method can beat other techniques by taking into account\nthe temporal information in deep feature learning.\n",
+      "bm25_score": 15.93157544091971,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_62205",
+      "title": "LPMNet: Latent Part Modification and Generation for 3D Point Clouds",
+      "abstract": "  In this paper, we focus on latent modification and generation of 3D point\ncloud object models with respect to their semantic parts. Different to the\nexisting methods which use separate networks for part generation and assembly,\nwe propose a single end-to-end Autoencoder model that can handle generation and\nmodification of both semantic parts, and global shapes. The proposed method\nsupports part exchange between 3D point cloud models and composition by\ndifferent parts to form new models by directly editing latent representations.\nThis holistic approach does not need part-based training to learn part\nrepresentations and does not introduce any extra loss besides the standard\nreconstruction loss. The experiments demonstrate the robustness of the proposed\nmethod with different object categories and varying number of points. The\nmethod can generate new models by integration of generative models such as GANs\nand VAEs and can work with unannotated point clouds by integration of a\nsegmentation module.\n",
+      "bm25_score": 15.923782412425254,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_40584",
+      "title": "Rethinking Task and Metrics of Instance Segmentation on 3D Point Clouds",
+      "abstract": "  Instance segmentation on 3D point clouds is one of the most extensively\nresearched areas toward the realization of autonomous cars and robots. Certain\nexisting studies have split input point clouds into small regions such as 1m x\n1m; one reason for this is that models in the studies cannot consume a large\nnumber of points because of the large space complexity. However, because such\nsmall regions occasionally include a very small number of instances belonging\nto the same class, an evaluation using existing metrics such as mAP is largely\naffected by the category recognition performance. To address these problems, we\npropose a new method with space complexity O(Np) such that large regions can be\nconsumed, as well as novel metrics for tasks that are independent of the\ncategories or size of the inputs. Our method learns a mapping from input point\nclouds to an embedding space, where the embeddings form clusters for each\ninstance and distinguish instances using these clusters during testing. Our\nmethod achieves state-of-the-art performance using both existing and the\nproposed metrics. Moreover, we show that our new metric can evaluate the\nperformance of a task without being affected by any other condition.\n",
+      "bm25_score": 15.849767138893924,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_27369",
+      "title": "3D Point Capsule Networks",
+      "abstract": "  In this paper, we propose 3D point-capsule networks, an auto-encoder designed\nto process sparse 3D point clouds while preserving spatial arrangements of the\ninput data. 3D capsule networks arise as a direct consequence of our novel\nunified 3D auto-encoder formulation. Their dynamic routing scheme and the\npeculiar 2D latent space deployed by our approach bring in improvements for\nseveral common point cloud-related tasks, such as object classification, object\nreconstruction and part segmentation as substantiated by our extensive\nevaluations. Moreover, it enables new applications such as part interpolation\nand replacement.\n",
+      "bm25_score": 15.817153548410266,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_89224",
+      "title": "CSG-Stump: A Learning Friendly CSG-Like Representation for Interpretable\n  Shape Parsing",
+      "abstract": "  Generating an interpretable and compact representation of 3D shapes from\npoint clouds is an important and challenging problem. This paper presents\nCSG-Stump Net, an unsupervised end-to-end network for learning shapes from\npoint clouds and discovering the underlying constituent modeling primitives and\noperations as well. At the core is a three-level structure called {\\em\nCSG-Stump}, consisting of a complement layer at the bottom, an intersection\nlayer in the middle, and a union layer at the top. CSG-Stump is proven to be\nequivalent to CSG in terms of representation, therefore inheriting the\ninterpretable, compact and editable nature of CSG while freeing from CSG's\ncomplex tree structures. Particularly, the CSG-Stump has a simple and regular\nstructure, allowing neural networks to give outputs of a constant\ndimensionality, which makes itself deep-learning friendly. Due to these\ncharacteristics of CSG-Stump, CSG-Stump Net achieves superior results compared\nto previous CSG-based methods and generates much more appealing shapes, as\nconfirmed by extensive experiments. Project page:\nhttps://kimren227.github.io/projects/CSGStump/\n",
+      "bm25_score": 15.738749415571696,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_65764",
+      "title": "On the Universality of Rotation Equivariant Point Cloud Networks",
+      "abstract": "  Learning functions on point clouds has applications in many fields, including\ncomputer vision, computer graphics, physics, and chemistry. Recently, there has\nbeen a growing interest in neural architectures that are invariant or\nequivariant to all three shape-preserving transformations of point clouds:\ntranslation, rotation, and permutation.\n  In this paper, we present a first study of the approximation power of these\narchitectures. We first derive two sufficient conditions for an equivariant\narchitecture to have the universal approximation property, based on a novel\ncharacterization of the space of equivariant polynomials. We then use these\nconditions to show that two recently suggested models are universal, and for\ndevising two other novel universal architectures.\n",
+      "bm25_score": 15.708216278823327,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_22085",
+      "title": "Structured Point Cloud Data Analysis via Regularized Tensor Regression\n  for Process Modeling and Optimization",
+      "abstract": "  Advanced 3D metrology technologies such as Coordinate Measuring Machine (CMM)\nand laser 3D scanners have facilitated the collection of massive point cloud\ndata, beneficial for process monitoring, control and optimization. However, due\nto their high dimensionality and structure complexity, modeling and analysis of\npoint clouds are still a challenge. In this paper, we utilize multilinear\nalgebra techniques and propose a set of tensor regression approaches to model\nthe variational patterns of point clouds and to link them to process variables.\nThe performance of the proposed methods is evaluated through simulations and a\nreal case study of turning process optimization.\n",
+      "bm25_score": 15.66827583287581,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_91086",
+      "title": "Multi-resolution deep learning pipeline for dense large scale point\n  clouds",
+      "abstract": "  Recent development of 3D sensors allows the acquisition of extremely dense 3D\npoint clouds of large-scale scenes. The main challenge of processing such large\npoint clouds remains in the size of the data, which induce expensive\ncomputational and memory cost. In this context, the full resolution cloud is\nparticularly hard to process, and details it brings are rarely exploited.\nAlthough fine-grained details are important for detection of small objects,\nthey can alter the local geometry of large structural parts and mislead deep\nlearning networks. In this paper, we introduce a new generic deep learning\npipeline to exploit the full precision of large scale point clouds, but only\nfor objects that require details. The core idea of our approach is to split up\nthe process into multiple sub-networks which operate on different resolutions\nand with each their specific classes to retrieve. Thus, the pipeline allows\neach class to benefit either from noise and memory cost reduction of a\nsub-sampling or from fine-grained details.\n",
+      "bm25_score": 15.611642862049433,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_58115",
+      "title": "SE(3)-Transformers: 3D Roto-Translation Equivariant Attention Networks",
+      "abstract": "  We introduce the SE(3)-Transformer, a variant of the self-attention module\nfor 3D point clouds and graphs, which is equivariant under continuous 3D\nroto-translations. Equivariance is important to ensure stable and predictable\nperformance in the presence of nuisance transformations of the data input. A\npositive corollary of equivariance is increased weight-tying within the model.\nThe SE(3)-Transformer leverages the benefits of self-attention to operate on\nlarge point clouds and graphs with varying number of points, while guaranteeing\nSE(3)-equivariance for robustness. We evaluate our model on a toy N-body\nparticle simulation dataset, showcasing the robustness of the predictions under\nrotations of the input. We further achieve competitive performance on two\nreal-world datasets, ScanObjectNN and QM9. In all cases, our model outperforms\na strong, non-equivariant attention baseline and an equivariant model without\nattention.\n",
+      "bm25_score": 15.550131882281162,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_17982",
+      "title": "Tensor field networks: Rotation- and translation-equivariant neural\n  networks for 3D point clouds",
+      "abstract": "  We introduce tensor field neural networks, which are locally equivariant to\n3D rotations, translations, and permutations of points at every layer. 3D\nrotation equivariance removes the need for data augmentation to identify\nfeatures in arbitrary orientations. Our network uses filters built from\nspherical harmonics; due to the mathematical consequences of this filter\nchoice, each layer accepts as input (and guarantees as output) scalars,\nvectors, and higher-order tensors, in the geometric sense of these terms. We\ndemonstrate the capabilities of tensor field networks with tasks in geometry,\nphysics, and chemistry.\n",
+      "bm25_score": 15.517030959593557,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_52033",
+      "title": "PointGMM: a Neural GMM Network for Point Clouds",
+      "abstract": "  Point clouds are a popular representation for 3D shapes. However, they encode\na particular sampling without accounting for shape priors or non-local\ninformation. We advocate for the use of a hierarchical Gaussian mixture model\n(hGMM), which is a compact, adaptive and lightweight representation that\nprobabilistically defines the underlying 3D surface. We present PointGMM, a\nneural network that learns to generate hGMMs which are characteristic of the\nshape class, and also coincide with the input point cloud. PointGMM is trained\nover a collection of shapes to learn a class-specific prior. The hierarchical\nrepresentation has two main advantages: (i) coarse-to-fine learning, which\navoids converging to poor local-minima; and (ii) (an unsupervised) consistent\npartitioning of the input shape. We show that as a generative model, PointGMM\nlearns a meaningful latent space which enables generating consistent\ninterpolations between existing shapes, as well as synthesizing novel shapes.\nWe also present a novel framework for rigid registration using PointGMM, that\nlearns to disentangle orientation from structure of an input shape.\n",
+      "bm25_score": 15.468556732688722,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_57955",
+      "title": "Wireless 3D Point Cloud Delivery Using Deep Graph Neural Networks",
+      "abstract": "  In typical point cloud delivery, a sender uses octree-based digital video\ncompression to send three-dimensional (3D) points and color attributes over\nband-limited links. However, the digital-based schemes have an issue called the\ncliff effect, where the 3D reconstruction quality will be a step function in\nterms of wireless channel quality. To prevent the cliff effect subject to\nchannel quality fluctuation, we have proposed soft point cloud delivery called\nHoloCast. Although the HoloCast realizes graceful quality improvement according\nto wireless channel quality, it requires large communication overheads. In this\npaper, we propose a novel scheme for soft point cloud delivery to\nsimultaneously realize better quality and lower communication overheads. The\nproposed scheme introduces an end-to-end deep learning framework based on graph\nneural network (GNN) to reconstruct high-quality point clouds from its\ndistorted observation under wireless fading channels. We demonstrate that the\nproposed GNN-based scheme can reconstruct clean 3D point cloud with low\noverheads by removing fading and noise effects.\n",
+      "bm25_score": 15.462349758418437,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_50120",
+      "title": "Defense-PointNet: Protecting PointNet Against Adversarial Attacks",
+      "abstract": "  Despite remarkable performance across a broad range of tasks, neural networks\nhave been shown to be vulnerable to adversarial attacks. Many works focus on\nadversarial attacks and defenses on 2D images, but few focus on 3D point\nclouds. In this paper, our goal is to enhance the adversarial robustness of\nPointNet, which is one of the most widely used models for 3D point clouds. We\napply the fast gradient sign attack method (FGSM) on 3D point clouds and find\nthat FGSM can be used to generate not only adversarial images but also\nadversarial point clouds. To minimize the vulnerability of PointNet to\nadversarial attacks, we propose Defense-PointNet. We compare our model with two\nbaseline approaches and show that Defense-PointNet significantly improves the\nrobustness of the network against adversarial samples.\n",
+      "bm25_score": 15.457684125707864,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_66287",
+      "title": "A Progressive Conditional Generative Adversarial Network for Generating\n  Dense and Colored 3D Point Clouds",
+      "abstract": "  In this paper, we introduce a novel conditional generative adversarial\nnetwork that creates dense 3D point clouds, with color, for assorted classes of\nobjects in an unsupervised manner. To overcome the difficulty of capturing\nintricate details at high resolutions, we propose a point transformer that\nprogressively grows the network through the use of graph convolutions. The\nnetwork is composed of a leaf output layer and an initial set of branches.\nEvery training iteration evolves a point vector into a point cloud of\nincreasing resolution. After a fixed number of iterations, the number of\nbranches is increased by replicating the last branch. Experimental results show\nthat our network is capable of learning and mimicking a 3D data distribution,\nand produces colored point clouds with fine details at multiple resolutions.\n",
+      "bm25_score": 15.435392148507205,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_68227",
+      "title": "Scene Flow from Point Clouds with or without Learning",
+      "abstract": "  Scene flow is the three-dimensional (3D) motion field of a scene. It provides\ninformation about the spatial arrangement and rate of change of objects in\ndynamic environments. Current learning-based approaches seek to estimate the\nscene flow directly from point clouds and have achieved state-of-the-art\nperformance. However, supervised learning methods are inherently domain\nspecific and require a large amount of labeled data. Annotation of scene flow\non real-world point clouds is expensive and challenging, and the lack of such\ndatasets has recently sparked interest in self-supervised learning methods. How\nto accurately and robustly learn scene flow representations without labeled\nreal-world data is still an open problem. Here we present a simple and\ninterpretable objective function to recover the scene flow from point clouds.\nWe use the graph Laplacian of a point cloud to regularize the scene flow to be\n\"as-rigid-as-possible\". Our proposed objective function can be used with or\nwithout learning---as a self-supervisory signal to learn scene flow\nrepresentations, or as a non-learning-based method in which the scene flow is\noptimized during runtime. Our approach outperforms related works in many\ndatasets. We also show the immediate applications of our proposed method for\ntwo applications: motion segmentation and point cloud densification.\n",
+      "bm25_score": 15.414031573254555,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_51412",
+      "title": "Dynamic Point Cloud Denoising via Manifold-to-Manifold Distance",
+      "abstract": "  3D dynamic point clouds provide a natural discrete representation of\nreal-world objects or scenes in motion, with a wide range of applications in\nimmersive telepresence, autonomous driving, surveillance, \\etc. Nevertheless,\ndynamic point clouds are often perturbed by noise due to hardware, software or\nother causes. While a plethora of methods have been proposed for static point\ncloud denoising, few efforts are made for the denoising of dynamic point\nclouds, which is quite challenging due to the irregular sampling patterns both\nspatially and temporally. In this paper, we represent dynamic point clouds\nnaturally on spatial-temporal graphs, and exploit the temporal consistency with\nrespect to the underlying surface (manifold). In particular, we define a\nmanifold-to-manifold distance and its discrete counterpart on graphs to measure\nthe variation-based intrinsic distance between surface patches in the temporal\ndomain, provided that graph operators are discrete counterparts of functionals\non Riemannian manifolds. Then, we construct the spatial-temporal graph\nconnectivity between corresponding surface patches based on the temporal\ndistance and between points in adjacent patches in the spatial domain.\nLeveraging the initial graph representation, we formulate dynamic point cloud\ndenoising as the joint optimization of the desired point cloud and underlying\ngraph representation, regularized by both spatial smoothness and temporal\nconsistency. We reformulate the optimization and present an efficient\nalgorithm. Experimental results show that the proposed method significantly\noutperforms independent denoising of each frame from state-of-the-art static\npoint cloud denoising approaches, on both Gaussian noise and simulated LiDAR\nnoise.\n",
+      "bm25_score": 15.315311208843582,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_73756",
+      "title": "Machine Learning in LiDAR 3D point clouds",
+      "abstract": "  LiDAR point clouds contain measurements of complicated natural scenes and can\nbe used to update digital elevation models, glacial monitoring, detecting\nfaults and measuring uplift detecting, forest inventory, detect shoreline and\nbeach volume changes, landslide risk analysis, habitat mapping, and urban\ndevelopment, among others. A very important application is the classification\nof the 3D cloud into elementary classes. For example, it can be used to\ndifferentiate between vegetation, man-made structures, and water. Our goal is\nto present a preliminary comparison study for the classification of 3D point\ncloud LiDAR data that includes several types of feature engineering. In\nparticular, we demonstrate that providing context by augmenting each point in\nthe LiDAR point cloud with information about its neighboring points can improve\nthe performance of downstream learning algorithms. We also experiment with\nseveral dimension reduction strategies, ranging from Principal Component\nAnalysis (PCA) to neural network-based auto-encoders, and demonstrate how they\naffect classification performance in LiDAR point clouds. For instance, we\nobserve that combining feature engineering with a dimension reduction a method\nsuch as PCA, there is an improvement in the accuracy of the classification with\nrespect to doing a straightforward classification with the raw data.\n",
+      "bm25_score": 15.309490729142134,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_46522",
+      "title": "Quaternion Equivariant Capsule Networks for 3D Point Clouds",
+      "abstract": "  We present a 3D capsule module for processing point clouds that is\nequivariant to 3D rotations and translations, as well as invariant to\npermutations of the input points. The operator receives a sparse set of local\nreference frames, computed from an input point cloud and establishes end-to-end\ntransformation equivariance through a novel dynamic routing procedure on\nquaternions. Further, we theoretically connect dynamic routing between capsules\nto the well-known Weiszfeld algorithm, a scheme for solving \\emph{iterative\nre-weighted least squares} (IRLS) problems with provable convergence\nproperties. It is shown that such group dynamic routing can be interpreted as\nrobust IRLS rotation averaging on capsule votes, where information is routed\nbased on the final inlier scores. Based on our operator, we build a capsule\nnetwork that disentangles geometry from pose, paving the way for more\ninformative descriptors and a structured latent space. Our architecture allows\njoint object classification and orientation estimation without explicit\nsupervision of rotations. We validate our algorithm empirically on common\nbenchmark datasets.\n",
+      "bm25_score": 15.29357788047426,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_12972",
+      "title": "Semantic3D.net: A new Large-scale Point Cloud Classification Benchmark",
+      "abstract": "  This paper presents a new 3D point cloud classification benchmark data set\nwith over four billion manually labelled points, meant as input for data-hungry\n(deep) learning methods. We also discuss first submissions to the benchmark\nthat use deep convolutional neural networks (CNNs) as a work horse, which\nalready show remarkable performance improvements over state-of-the-art. CNNs\nhave become the de-facto standard for many tasks in computer vision and machine\nlearning like semantic segmentation or object detection in images, but have no\nyet led to a true breakthrough for 3D point cloud labelling tasks due to lack\nof training data. With the massive data set presented in this paper, we aim at\nclosing this data gap to help unleash the full potential of deep learning\nmethods for 3D labelling tasks. Our semantic3D.net data set consists of dense\npoint clouds acquired with static terrestrial laser scanners. It contains 8\nsemantic classes and covers a wide range of urban outdoor scenes: churches,\nstreets, railroad tracks, squares, villages, soccer fields and castles. We\ndescribe our labelling interface and show that our data set provides more dense\nand complete point clouds with much higher overall number of labelled points\ncompared to those already available to the research community. We further\nprovide baseline method descriptions and comparison between methods submitted\nto our online system. We hope semantic3D.net will pave the way for deep\nlearning methods in 3D point cloud labelling to learn richer, more general 3D\nrepresentations, and first submissions after only a few months indicate that\nthis might indeed be the case.\n",
+      "bm25_score": 15.269992066177593,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_27726",
+      "title": "Extending Adversarial Attacks and Defenses to Deep 3D Point Cloud\n  Classifiers",
+      "abstract": "  3D object classification and segmentation using deep neural networks has been\nextremely successful. As the problem of identifying 3D objects has many\nsafety-critical applications, the neural networks have to be robust against\nadversarial changes to the input data set. There is a growing body of research\non generating human-imperceptible adversarial attacks and defenses against them\nin the 2D image classification domain. However, 3D objects have various\ndifferences with 2D images, and this specific domain has not been rigorously\nstudied so far.\n  We present a preliminary evaluation of adversarial attacks on deep 3D point\ncloud classifiers, namely PointNet and PointNet++, by evaluating both white-box\nand black-box adversarial attacks that were proposed for 2D images and\nextending those attacks to reduce the perceptibility of the perturbations in 3D\nspace. We also show the high effectiveness of simple defenses against those\nattacks by proposing new defenses that exploit the unique structure of 3D point\nclouds. Finally, we attempt to explain the effectiveness of the defenses\nthrough the intrinsic structures of both the point clouds and the neural\nnetwork architectures. Overall, we find that networks that process 3D point\ncloud data are weak to adversarial attacks, but they are also more easily\ndefensible compared to 2D image classifiers. Our investigation will provide the\ngroundwork for future studies on improving the robustness of deep neural\nnetworks that handle 3D data.\n",
+      "bm25_score": 15.252384920147513,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_90613",
+      "title": "Lifting 2D Object Locations to 3D by Discounting LiDAR Outliers across\n  Objects and Views",
+      "abstract": "  We present a system for automatic converting of 2D mask object predictions\nand raw LiDAR point clouds into full 3D bounding boxes of objects. Because the\nLiDAR point clouds are partial, directly fitting bounding boxes to the point\nclouds is meaningless. Instead, we suggest that obtaining good results requires\nsharing information between \\emph{all} objects in the dataset jointly, over\nmultiple frames. We then make three improvements to the baseline. First, we\naddress ambiguities in predicting the object rotations via direct optimization\nin this space while still backpropagating rotation prediction through the\nmodel. Second, we explicitly model outliers and task the network with learning\ntheir typical patterns, thus better discounting them. Third, we enforce\ntemporal consistency when video data is available. With these contributions,\nour method significantly outperforms previous work despite the fact that those\nmethods use significantly more complex pipelines, 3D models and additional\nhuman-annotated external sources of prior information.\n",
+      "bm25_score": 15.228487093238261,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_52100",
+      "title": "Label-Efficient Learning on Point Clouds using Approximate Convex\n  Decompositions",
+      "abstract": "  The problems of shape classification and part segmentation from 3D point\nclouds have garnered increasing attention in the last few years. Both of these\nproblems, however, suffer from relatively small training sets, creating the\nneed for statistically efficient methods to learn 3D shape representations. In\nthis paper, we investigate the use of Approximate Convex Decompositions (ACD)\nas a self-supervisory signal for label-efficient learning of point cloud\nrepresentations. We show that using ACD to approximate ground truth\nsegmentation provides excellent self-supervision for learning 3D point cloud\nrepresentations that are highly effective on downstream tasks. We report\nimprovements over the state-of-the-art for unsupervised representation learning\non the ModelNet40 shape classification dataset and significant gains in\nfew-shot part segmentation on the ShapeNetPart dataset.Code available at\nhttps://github.com/matheusgadelha/PointCloudLearningACD\n",
+      "bm25_score": 15.213803898351099,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_95931",
+      "title": "LVAC: Learned Volumetric Attribute Compression for Point Clouds using\n  Coordinate Based Networks",
+      "abstract": "  We consider the attributes of a point cloud as samples of a vector-valued\nvolumetric function at discrete positions. To compress the attributes given the\npositions, we compress the parameters of the volumetric function. We model the\nvolumetric function by tiling space into blocks, and representing the function\nover each block by shifts of a coordinate-based, or implicit, neural network.\nInputs to the network include both spatial coordinates and a latent vector per\nblock. We represent the latent vectors using coefficients of the\nregion-adaptive hierarchical transform (RAHT) used in the MPEG geometry-based\npoint cloud codec G-PCC. The coefficients, which are highly compressible, are\nrate-distortion optimized by back-propagation through a rate-distortion\nLagrangian loss in an auto-decoder configuration. The result outperforms RAHT\nby 2--4 dB. This is the first work to compress volumetric functions represented\nby local coordinate-based neural networks. As such, we expect it to be\napplicable beyond point clouds, for example to compression of high-resolution\nneural radiance fields.\n",
+      "bm25_score": 15.205300922067206,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_99311",
+      "title": "NeuralMLS: Geometry-Aware Control Point Deformation",
+      "abstract": "  We introduce NeuralMLS, a space-based deformation technique, guided by a set\nof displaced control points. We leverage the power of neural networks to inject\nthe underlying shape geometry into the deformation parameters. The goal of our\ntechnique is to enable a realistic and intuitive shape deformation. Our method\nis built upon moving least-squares (MLS), since it minimizes a weighted sum of\nthe given control point displacements. Traditionally, the influence of each\ncontrol point on every point in space (i.e., the weighting function) is defined\nusing inverse distance heuristics. In this work, we opt to learn the weighting\nfunction, by training a neural network on the control points from a single\ninput shape, and exploit the innate smoothness of neural networks. Our\ngeometry-aware control point deformation is agnostic to the surface\nrepresentation and quality; it can be applied to point clouds or meshes,\nincluding non-manifold and disconnected surface soups. We show that our\ntechnique facilitates intuitive piecewise smooth deformations, which are well\nsuited for manufactured objects. We show the advantages of our approach\ncompared to existing surface and space-based deformation techniques, both\nquantitatively and qualitatively.\n",
+      "bm25_score": 15.177209278103511,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_64929",
+      "title": "Multi-Frame to Single-Frame: Knowledge Distillation for 3D Object\n  Detection",
+      "abstract": "  A common dilemma in 3D object detection for autonomous driving is that\nhigh-quality, dense point clouds are only available during training, but not\ntesting. We use knowledge distillation to bridge the gap between a model\ntrained on high-quality inputs at training time and another tested on\nlow-quality inputs at inference time. In particular, we design a two-stage\ntraining pipeline for point cloud object detection. First, we train an object\ndetection model on dense point clouds, which are generated from multiple frames\nusing extra information only available at training time. Then, we train the\nmodel's identical counterpart on sparse single-frame point clouds with\nconsistency regularization on features from both models. We show that this\nprocedure improves performance on low-quality data during testing, without\nadditional overhead.\n",
+      "bm25_score": 15.169991325256234,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_117400",
+      "title": "Automatic Segmentation of Aircraft Dents in Point Clouds",
+      "abstract": "Dents on the aircraft skin are frequent and may easily go undetected during\nairworthiness checks, as their inspection process is tedious and extremely\nsubject to human factors and environmental conditions. Nowadays, 3D scanning\ntechnologies are being proposed for more reliable, human-independent\nmeasurements, yet the process of inspection and reporting remains laborious and\ntime consuming because data acquisition and validation are still carried out by\nthe engineer. For full automation of dent inspection, the acquired point cloud\ndata must be analysed via a reliable segmentation algorithm, releasing humans\nfrom the search and evaluation of damage. This paper reports on two\ndevelopments towards automated dent inspection. The first is a method to\ngenerate a synthetic dataset of dented surfaces to train a fully convolutional\nneural network. The training of machine learning algorithms needs a substantial\nvolume of dent data, which is not readily available. Dents are thus simulated\nin random positions and shapes, within criteria and definitions of a Boeing 737\nstructural repair manual. The noise distribution from the scanning apparatus is\nthen added to reflect the complete process of 3D point acquisition on the\ntraining. The second proposition is a surface fitting strategy to convert 3D\npoint clouds to 2.5D. This allows higher resolution point clouds to be\nprocessed with a small amount of memory compared with state-of-the-art methods\ninvolving 3D sampling approaches. Simulations with available ground truth data\nshow that the proposed technique reaches an intersection-over-union of over\n80%. Experiments over dent samples prove an effective detection of dents with a\nspeed of over 500 000 points per second.",
+      "bm25_score": 15.139932607478574,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_108062",
+      "title": "Automatic Segmentation of Aircraft Dents in Point Clouds",
+      "abstract": "  Dents on the aircraft skin are frequent and may easily go undetected during\nairworthiness checks, as their inspection process is tedious and extremely\nsubject to human factors and environmental conditions. Nowadays, 3D scanning\ntechnologies are being proposed for more reliable, human-independent\nmeasurements, yet the process of inspection and reporting remains laborious and\ntime consuming because data acquisition and validation are still carried out by\nthe engineer. For full automation of dent inspection, the acquired point cloud\ndata must be analysed via a reliable segmentation algorithm, releasing humans\nfrom the search and evaluation of damage. This paper reports on two\ndevelopments towards automated dent inspection. The first is a method to\ngenerate a synthetic dataset of dented surfaces to train a fully convolutional\nneural network. The training of machine learning algorithms needs a substantial\nvolume of dent data, which is not readily available. Dents are thus simulated\nin random positions and shapes, within criteria and definitions of a Boeing 737\nstructural repair manual. The noise distribution from the scanning apparatus is\nthen added to reflect the complete process of 3D point acquisition on the\ntraining. The second proposition is a surface fitting strategy to convert 3D\npoint clouds to 2.5D. This allows higher resolution point clouds to be\nprocessed with a small amount of memory compared with state-of-the-art methods\ninvolving 3D sampling approaches. Simulations with available ground truth data\nshow that the proposed technique reaches an intersection-over-union of over\n80%. Experiments over dent samples prove an effective detection of dents with a\nspeed of over 500 000 points per second.\n",
+      "bm25_score": 15.139932607478574,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_16455",
+      "title": "Large-scale Point Cloud Semantic Segmentation with Superpoint Graphs",
+      "abstract": "  We propose a novel deep learning-based framework to tackle the challenge of\nsemantic segmentation of large-scale point clouds of millions of points. We\nargue that the organization of 3D point clouds can be efficiently captured by a\nstructure called superpoint graph (SPG), derived from a partition of the\nscanned scene into geometrically homogeneous elements. SPGs offer a compact yet\nrich representation of contextual relationships between object parts, which is\nthen exploited by a graph convolutional network. Our framework sets a new state\nof the art for segmenting outdoor LiDAR scans (+11.9 and +8.8 mIoU points for\nboth Semantic3D test sets), as well as indoor scans (+12.4 mIoU points for the\nS3DIS dataset).\n",
+      "bm25_score": 15.089338305333257,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_26940",
+      "title": "PointPillars: Fast Encoders for Object Detection from Point Clouds",
+      "abstract": "  Object detection in point clouds is an important aspect of many robotics\napplications such as autonomous driving. In this paper we consider the problem\nof encoding a point cloud into a format appropriate for a downstream detection\npipeline. Recent literature suggests two types of encoders; fixed encoders tend\nto be fast but sacrifice accuracy, while encoders that are learned from data\nare more accurate, but slower. In this work we propose PointPillars, a novel\nencoder which utilizes PointNets to learn a representation of point clouds\norganized in vertical columns (pillars). While the encoded features can be used\nwith any standard 2D convolutional detection architecture, we further propose a\nlean downstream network. Extensive experimentation shows that PointPillars\noutperforms previous encoders with respect to both speed and accuracy by a\nlarge margin. Despite only using lidar, our full detection pipeline\nsignificantly outperforms the state of the art, even among fusion methods, with\nrespect to both the 3D and bird's eye view KITTI benchmarks. This detection\nperformance is achieved while running at 62 Hz: a 2 - 4 fold runtime\nimprovement. A faster version of our method matches the state of the art at 105\nHz. These benchmarks suggest that PointPillars is an appropriate encoding for\nobject detection in point clouds.\n",
+      "bm25_score": 15.081719641368304,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_88323",
+      "title": "LatticeNet: Fast Spatio-Temporal Point Cloud Segmentation Using\n  Permutohedral Lattices",
+      "abstract": "  Deep convolutional neural networks (CNNs) have shown outstanding performance\nin the task of semantically segmenting images. Applying the same methods on 3D\ndata still poses challenges due to the heavy memory requirements and the lack\nof structured data. Here, we propose LatticeNet, a novel approach for 3D\nsemantic segmentation, which takes raw point clouds as input. A PointNet\ndescribes the local geometry which we embed into a sparse permutohedral\nlattice. The lattice allows for fast convolutions while keeping a low memory\nfootprint. Further, we introduce DeformSlice, a novel learned data-dependent\ninterpolation for projecting lattice features back onto the point cloud. We\npresent results of 3D segmentation on multiple datasets where our method\nachieves state-of-the-art performance. We also extend and evaluate our network\nfor instance and dynamic object segmentation.\n",
+      "bm25_score": 15.056753972033654,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_103378",
+      "title": "ANTLER: Bayesian Nonlinear Tensor Learning and Modeler for Unstructured,\n  Varying-Size Point Cloud Data",
+      "abstract": "  Unstructured point clouds with varying sizes are increasingly acquired in a\nvariety of environments through laser triangulation or Light Detection and\nRanging (LiDAR). Predicting a scalar response based on unstructured point\nclouds is a common problem that arises in a wide variety of applications. The\ncurrent literature relies on several pre-processing steps such as structured\nsubsampling and feature extraction to analyze the point cloud data. Those\ntechniques lead to quantization artifacts and do not consider the relationship\nbetween the regression response and the point cloud during pre-processing.\nTherefore, we propose a general and holistic \"Bayesian Nonlinear Tensor\nLearning and Modeler\" (ANTLER) to model the relationship of unstructured,\nvarying-size point cloud data with a scalar or multivariate response. The\nproposed ANTLER simultaneously optimizes a nonlinear tensor dimensionality\nreduction and a nonlinear regression model with a 3D point cloud input and a\nscalar or multivariate response. ANTLER has the ability to consider the complex\ndata representation, high-dimensionality,and inconsistent size of the 3D point\ncloud data.\n",
+      "bm25_score": 14.962124325868533,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_44588",
+      "title": "SAL: Sign Agnostic Learning of Shapes from Raw Data",
+      "abstract": "  Recently, neural networks have been used as implicit representations for\nsurface reconstruction, modelling, learning, and generation. So far, training\nneural networks to be implicit representations of surfaces required training\ndata sampled from a ground-truth signed implicit functions such as signed\ndistance or occupancy functions, which are notoriously hard to compute.\n  In this paper we introduce Sign Agnostic Learning (SAL), a deep learning\napproach for learning implicit shape representations directly from raw,\nunsigned geometric data, such as point clouds and triangle soups.\n  We have tested SAL on the challenging problem of surface reconstruction from\nan un-oriented point cloud, as well as end-to-end human shape space learning\ndirectly from raw scans dataset, and achieved state of the art reconstructions\ncompared to current approaches. We believe SAL opens the door to many geometric\ndeep learning applications with real-world data, alleviating the usual\npainstaking, often manual pre-process.\n",
+      "bm25_score": 14.887727035526336,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_39593",
+      "title": "Joint Learning of Graph Representation and Node Features in Graph\n  Convolutional Neural Networks",
+      "abstract": "  Graph Convolutional Neural Networks (GCNNs) extend classical CNNs to graph\ndata domain, such as brain networks, social networks and 3D point clouds. It is\ncritical to identify an appropriate graph for the subsequent graph convolution.\nExisting methods manually construct or learn one fixed graph for all the layers\nof a GCNN. In order to adapt to the underlying structure of node features in\ndifferent layers, we propose dynamic learning of graphs and node features\njointly in GCNNs. In particular, we cast the graph optimization problem as\ndistance metric learning to capture pairwise similarities of features in each\nlayer. We deploy the Mahalanobis distance metric and further decompose the\nmetric matrix into a low-dimensional matrix, which converts graph learning to\nthe optimization of a low-dimensional matrix for efficient implementation.\nExtensive experiments on point clouds and citation network datasets demonstrate\nthe superiority of the proposed method in terms of both accuracies and\nrobustness.\n",
+      "bm25_score": 14.86517260357573,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_44637",
+      "title": "Nearest Neighbor Sampling of Point Sets using Random Rays",
+      "abstract": "  We propose a new framework for the sampling, compression, and analysis of\ndistributions of point sets and other geometric objects embedded in Euclidean\nspaces. A set of randomly selected rays are projected onto their closest points\nin the data set, forming the ray signature. From the signature, statistical\ninformation about the data set, as well as certain geometrical information, can\nbe extracted, independent of the ray set. We present promising results from\n\"RayNN\", a neural network for the classification of point clouds based on ray\nsignatures.\n",
+      "bm25_score": 14.84910213258322,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_66262",
+      "title": "Efficient Long-Range Convolutions for Point Clouds",
+      "abstract": "  The efficient treatment of long-range interactions for point clouds is a\nchallenging problem in many scientific machine learning applications. To\nextract global information, one usually needs a large window size, a large\nnumber of layers, and/or a large number of channels. This can often\nsignificantly increase the computational cost. In this work, we present a novel\nneural network layer that directly incorporates long-range information for a\npoint cloud. This layer, dubbed the long-range convolutional (LRC)-layer,\nleverages the convolutional theorem coupled with the non-uniform Fourier\ntransform. In a nutshell, the LRC-layer mollifies the point cloud to an\nadequately sized regular grid, computes its Fourier transform, multiplies the\nresult by a set of trainable Fourier multipliers, computes the inverse Fourier\ntransform, and finally interpolates the result back to the point cloud. The\nresulting global all-to-all convolution operation can be performed in\nnearly-linear time asymptotically with respect to the number of input points.\nThe LRC-layer is a particularly powerful tool when combined with local\nconvolution as together they offer efficient and seamless treatment of both\nshort and long range interactions. We showcase this framework by introducing a\nneural network architecture that combines LRC-layers with short-range\nconvolutional layers to accurately learn the energy and force associated with a\n$N$-body potential. We also exploit the induced two-level decomposition and\npropose an efficient strategy to train the combined architecture with a reduced\nnumber of samples.\n",
+      "bm25_score": 14.822237217095324,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_24327",
+      "title": "Point Cloud GAN",
+      "abstract": "  Generative Adversarial Networks (GAN) can achieve promising performance on\nlearning complex data distributions on different types of data. In this paper,\nwe first show a straightforward extension of existing GAN algorithm is not\napplicable to point clouds, because the constraint required for discriminators\nis undefined for set data. We propose a two fold modification to GAN algorithm\nfor learning to generate point clouds (PC-GAN). First, we combine ideas from\nhierarchical Bayesian modeling and implicit generative models by learning a\nhierarchical and interpretable sampling process. A key component of our method\nis that we train a posterior inference network for the hidden variables.\nSecond, instead of using only state-of-the-art Wasserstein GAN objective, we\npropose a sandwiching objective, which results in a tighter Wasserstein\ndistance estimate than the commonly used dual form. Thereby, PC-GAN defines a\ngeneric framework that can incorporate many existing GAN algorithms. We\nvalidate our claims on ModelNet40 benchmark dataset. Using the distance between\ngenerated point clouds and true meshes as metric, we find that PC-GAN trained\nby the sandwiching objective achieves better results on test data than the\nexisting methods. Moreover, as a byproduct, PC- GAN learns versatile latent\nrepresentations of point clouds, which can achieve competitive performance with\nother unsupervised learning algorithms on object recognition task. Lastly, we\nalso provide studies on generating unseen classes of objects and transforming\nimage to point cloud, which demonstrates the compelling generalization\ncapability and potentials of PC-GAN.\n",
+      "bm25_score": 14.789688315002497,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_80092",
+      "title": "Variational Relational Point Completion Network",
+      "abstract": "  Real-scanned point clouds are often incomplete due to viewpoint, occlusion,\nand noise. Existing point cloud completion methods tend to generate global\nshape skeletons and hence lack fine local details. Furthermore, they mostly\nlearn a deterministic partial-to-complete mapping, but overlook structural\nrelations in man-made objects. To tackle these challenges, this paper proposes\na variational framework, Variational Relational point Completion network\n(VRCNet) with two appealing properties: 1) Probabilistic Modeling. In\nparticular, we propose a dual-path architecture to enable principled\nprobabilistic modeling across partial and complete clouds. One path consumes\ncomplete point clouds for reconstruction by learning a point VAE. The other\npath generates complete shapes for partial point clouds, whose embedded\ndistribution is guided by distribution obtained from the reconstruction path\nduring training. 2) Relational Enhancement. Specifically, we carefully design\npoint self-attention kernel and point selective kernel module to exploit\nrelational point features, which refines local shape details conditioned on the\ncoarse completion. In addition, we contribute a multi-view partial point cloud\ndataset (MVP dataset) containing over 100,000 high-quality scans, which renders\npartial 3D shapes from 26 uniformly distributed camera poses for each 3D CAD\nmodel. Extensive experiments demonstrate that VRCNet outperforms\nstate-of-theart methods on all standard point cloud completion benchmarks.\nNotably, VRCNet shows great generalizability and robustness on real-world point\ncloud scans.\n",
+      "bm25_score": 14.780798635054861,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_56554",
+      "title": "GRNet: Gridding Residual Network for Dense Point Cloud Completion",
+      "abstract": "  Estimating the complete 3D point cloud from an incomplete one is a key\nproblem in many vision and robotics applications. Mainstream methods (e.g., PCN\nand TopNet) use Multi-layer Perceptrons (MLPs) to directly process point\nclouds, which may cause the loss of details because the structural and context\nof point clouds are not fully considered. To solve this problem, we introduce\n3D grids as intermediate representations to regularize unordered point clouds.\nWe therefore propose a novel Gridding Residual Network (GRNet) for point cloud\ncompletion. In particular, we devise two novel differentiable layers, named\nGridding and Gridding Reverse, to convert between point clouds and 3D grids\nwithout losing structural information. We also present the differentiable Cubic\nFeature Sampling layer to extract features of neighboring points, which\npreserves context information. In addition, we design a new loss function,\nnamely Gridding Loss, to calculate the L1 distance between the 3D grids of the\npredicted and ground truth point clouds, which is helpful to recover details.\nExperimental results indicate that the proposed GRNet performs favorably\nagainst state-of-the-art methods on the ShapeNet, Completion3D, and KITTI\nbenchmarks.\n",
+      "bm25_score": 14.766140194815792,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_98658",
+      "title": "Revisiting Transformation Invariant Geometric Deep Learning: Are Initial\n  Representations All You Need?",
+      "abstract": "  Geometric deep learning, i.e., designing neural networks to handle the\nubiquitous geometric data such as point clouds and graphs, have achieved great\nsuccesses in the last decade. One critical inductive bias is that the model can\nmaintain invariance towards various transformations such as translation,\nrotation, and scaling. The existing graph neural network (GNN) approaches can\nonly maintain permutation-invariance, failing to guarantee invariance with\nrespect to other transformations. Besides GNNs, other works design\nsophisticated transformation-invariant layers, which are computationally\nexpensive and difficult to be extended. To solve this problem, we revisit why\nthe existing neural networks cannot maintain transformation invariance when\nhandling geometric data. Our findings show that transformation-invariant and\ndistance-preserving initial representations are sufficient to achieve\ntransformation invariance rather than needing sophisticated neural layer\ndesigns. Motivated by these findings, we propose Transformation Invariant\nNeural Networks (TinvNN), a straightforward and general framework for geometric\ndata. Specifically, we realize transformation-invariant and distance-preserving\ninitial point representations by modifying multi-dimensional scaling before\nfeeding the representations into neural networks. We prove that TinvNN can\nstrictly guarantee transformation invariance, being general and flexible enough\nto be combined with the existing neural networks. Extensive experimental\nresults on point cloud analysis and combinatorial optimization demonstrate the\neffectiveness and general applicability of our proposed method. Based on the\nexperimental results, we advocate that TinvNN should be considered a new\nstarting point and an essential baseline for further studies of\ntransformation-invariant geometric deep learning.\n",
+      "bm25_score": 14.75340545895116,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_39957",
+      "title": "A machine vision meta-algorithm for automated recognition of underwater\n  objects using sidescan sonar imagery",
+      "abstract": "  This paper details a new method to recognize and detect underwater objects in\nreal-time sidescan sonar data imagery streams, with case-studies of\napplications for underwater archeology, and ghost fishing gear retrieval. We\nfirst synthesize images from sidescan data, apply geometric and radiometric\ncorrections, then use 2D feature detection algorithms to identify point clouds\nof descriptive visual microfeatures such as corners and edges in the sonar\nimages. We then apply a clustering algorithm on the feature point clouds to\ngroup feature sets into regions of interest, reject false positives, yielding a\ngeoreferenced inventory of objects.\n",
+      "bm25_score": 14.734515271376084,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_40977",
+      "title": "Fluid Flow Mass Transport for Generative Networks",
+      "abstract": "  Generative Adversarial Networks have been shown to be powerful in generating\ncontent. To this end, they have been studied intensively in the last few years.\nNonetheless, training these networks requires solving a saddle point problem\nthat is difficult to solve and slowly converging. Motivated from techniques in\nthe registration of point clouds and by the fluid flow formulation of mass\ntransport, we investigate a new formulation that is based on strict\nminimization, without the need for the maximization. The formulation views the\nproblem as a matching problem rather than an adversarial one and thus allows us\nto quickly converge and obtain meaningful metrics in the optimization path.\n",
+      "bm25_score": 14.730697189280193,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_27408",
+      "title": "3D Convolution on RGB-D Point Clouds for Accurate Model-free Object Pose\n  Estimation",
+      "abstract": "  The conventional pose estimation of a 3D object usually requires the\nknowledge of the 3D model of the object. Even with the recent development in\nconvolutional neural networks (CNNs), a 3D model is often necessary in the\nfinal estimation. In this paper, we propose a two-stage pipeline that takes in\nraw colored point cloud data and estimates an object's translation and rotation\nby running 3D convolutions on voxels. The pipeline is simple yet highly\naccurate: translation error is reduced to the voxel resolution (around 1 cm)\nand rotation error is around 5 degrees. The pipeline is also put to actual\nrobotic grasping tests where it achieves above 90% success rate for test\nobjects. Another innovation is that a motion capture system is used to\nautomatically label the point cloud samples which makes it possible to rapidly\ncollect a large amount of highly accurate real data for training the neural\nnetworks.\n",
+      "bm25_score": 14.709651175129398,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_37205",
+      "title": "Speeding Up Iterative Closest Point Using Stochastic Gradient Descent",
+      "abstract": "  Sensors producing 3D point clouds such as 3D laser scanners and RGB-D cameras\nare widely used in robotics, be it for autonomous driving or manipulation.\nAligning point clouds produced by these sensors is a vital component in such\napplications to perform tasks such as model registration, pose estimation, and\nSLAM. Iterative closest point (ICP) is the most widely used method for this\ntask, due to its simplicity and efficiency. In this paper we propose a novel\nmethod which solves the optimisation problem posed by ICP using stochastic\ngradient descent (SGD). Using SGD allows us to improve the convergence speed of\nICP without sacrificing solution quality. Experiments using Kinect as well as\nVelodyne data show that, our proposed method is faster than existing methods,\nwhile obtaining solutions comparable to standard ICP. An additional benefit is\nrobustness to parameters when processing data from different sensors.\n",
+      "bm25_score": 14.671912435404318,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_15140",
+      "title": "Learning Compact Geometric Features",
+      "abstract": "  We present an approach to learning features that represent the local geometry\naround a point in an unstructured point cloud. Such features play a central\nrole in geometric registration, which supports diverse applications in robotics\nand 3D vision. Current state-of-the-art local features for unstructured point\nclouds have been manually crafted and none combines the desirable properties of\nprecision, compactness, and robustness. We show that features with these\nproperties can be learned from data, by optimizing deep networks that map\nhigh-dimensional histograms into low-dimensional Euclidean spaces. The\npresented approach yields a family of features, parameterized by dimension,\nthat are both more compact and more accurate than existing descriptors.\n",
+      "bm25_score": 14.542481215485019,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_85469",
+      "title": "Steerable 3D Spherical Neurons",
+      "abstract": "  Emerging from low-level vision theory, steerable filters found their\ncounterpart in prior work on steerable convolutional neural networks\nequivariant to rigid transformations. In our work, we propose a steerable\nfeed-forward learning-based approach that consists of neurons with spherical\ndecision surfaces and operates on point clouds. Such spherical neurons are\nobtained by conformal embedding of Euclidean space and have recently been\nrevisited in the context of learning representations of point sets. Focusing on\n3D geometry, we exploit the isometry property of spherical neurons and derive a\n3D steerability constraint. After training spherical neurons to classify point\nclouds in a canonical orientation, we use a tetrahedron basis to quadruplicate\nthe neurons and construct rotation-equivariant spherical filter banks. We then\napply the derived constraint to interpolate the filter bank outputs and, thus,\nobtain a rotation-invariant network. Finally, we use a synthetic point set and\nreal-world 3D skeleton data to verify our theoretical findings. The code is\navailable at https://github.com/pavlo-melnyk/steerable-3d-neurons.\n",
+      "bm25_score": 14.510184120245217,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_45057",
+      "title": "AdvPC: Transferable Adversarial Perturbations on 3D Point Clouds",
+      "abstract": "  Deep neural networks are vulnerable to adversarial attacks, in which\nimperceptible perturbations to their input lead to erroneous network\npredictions. This phenomenon has been extensively studied in the image domain,\nand has only recently been extended to 3D point clouds. In this work, we\npresent novel data-driven adversarial attacks against 3D point cloud networks.\nWe aim to address the following problems in current 3D point cloud adversarial\nattacks: they do not transfer well between different networks, and they are\neasy to defend against via simple statistical methods. To this extent, we\ndevelop a new point cloud attack (dubbed AdvPC) that exploits the input data\ndistribution by adding an adversarial loss, after Auto-Encoder reconstruction,\nto the objective it optimizes. AdvPC leads to perturbations that are resilient\nagainst current defenses, while remaining highly transferable compared to\nstate-of-the-art attacks. We test AdvPC using four popular point cloud\nnetworks: PointNet, PointNet++ (MSG and SSG), and DGCNN. Our proposed attack\nincreases the attack success rate by up to 40% for those transferred to unseen\nnetworks (transferability), while maintaining a high success rate on the\nattacked network. AdvPC also increases the ability to break defenses by up to\n38% as compared to other baselines on the ModelNet40 dataset.\n",
+      "bm25_score": 14.499942136220252,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_88207",
+      "title": "3DRIMR: 3D Reconstruction and Imaging via mmWave Radar based on Deep\n  Learning",
+      "abstract": "  mmWave radar has been shown as an effective sensing technique in low\nvisibility, smoke, dusty, and dense fog environment. However tapping the\npotential of radar sensing to reconstruct 3D object shapes remains a great\nchallenge, due to the characteristics of radar data such as sparsity, low\nresolution, specularity, high noise, and multi-path induced shadow reflections\nand artifacts. In this paper we propose 3D Reconstruction and Imaging via\nmmWave Radar (3DRIMR), a deep learning based architecture that reconstructs 3D\nshape of an object in dense detailed point cloud format, based on sparse raw\nmmWave radar intensity data. The architecture consists of two back-to-back\nconditional GAN deep neural networks: the first generator network generates 2D\ndepth images based on raw radar intensity data, and the second generator\nnetwork outputs 3D point clouds based on the results of the first generator.\nThe architecture exploits both convolutional neural network's convolutional\noperation (that extracts local structure neighborhood information) and the\nefficiency and detailed geometry capture capability of point clouds (other than\ncostly voxelization of 3D space or distance fields). Our experiments have\ndemonstrated 3DRIMR's effectiveness in reconstructing 3D objects, and its\nperformance improvement over standard techniques.\n",
+      "bm25_score": 14.452257446886822,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_107280",
+      "title": "TorchSparse: Efficient Point Cloud Inference Engine",
+      "abstract": "  Deep learning on point clouds has received increased attention thanks to its\nwide applications in AR/VR and autonomous driving. These applications require\nlow latency and high accuracy to provide real-time user experience and ensure\nuser safety. Unlike conventional dense workloads, the sparse and irregular\nnature of point clouds poses severe challenges to running sparse CNNs\nefficiently on the general-purpose hardware. Furthermore, existing sparse\nacceleration techniques for 2D images do not translate to 3D point clouds. In\nthis paper, we introduce TorchSparse, a high-performance point cloud inference\nengine that accelerates the sparse convolution computation on GPUs. TorchSparse\ndirectly optimizes the two bottlenecks of sparse convolution: irregular\ncomputation and data movement. It applies adaptive matrix multiplication\ngrouping to trade computation for better regularity, achieving 1.4-1.5x speedup\nfor matrix multiplication. It also optimizes the data movement by adopting\nvectorized, quantized and fused locality-aware memory access, reducing the\nmemory movement cost by 2.7x. Evaluated on seven representative models across\nthree benchmark datasets, TorchSparse achieves 1.6x and 1.5x measured\nend-to-end speedup over the state-of-the-art MinkowskiEngine and SpConv,\nrespectively.\n",
+      "bm25_score": 14.417689863159588,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_96817",
+      "title": "NeeDrop: Self-supervised Shape Representation from Sparse Point Clouds\n  using Needle Dropping",
+      "abstract": "  There has been recently a growing interest for implicit shape\nrepresentations. Contrary to explicit representations, they have no resolution\nlimitations and they easily deal with a wide variety of surface topologies. To\nlearn these implicit representations, current approaches rely on a certain\nlevel of shape supervision (e.g., inside/outside information or\ndistance-to-shape knowledge), or at least require a dense point cloud (to\napproximate well enough the distance-to-shape). In contrast, we introduce\nNeeDrop, a self-supervised method for learning shape representations from\npossibly extremely sparse point clouds. Like in Buffon's needle problem, we\n\"drop\" (sample) needles on the point cloud and consider that, statistically,\nclose to the surface, the needle end points lie on opposite sides of the\nsurface. No shape knowledge is required and the point cloud can be highly\nsparse, e.g., as lidar point clouds acquired by vehicles. Previous\nself-supervised shape representation approaches fail to produce good-quality\nresults on this kind of data. We obtain quantitative results on par with\nexisting supervised approaches on shape reconstruction datasets and show\npromising qualitative results on hard autonomous driving datasets such as\nKITTI.\n",
+      "bm25_score": 14.405915487342057,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_60698",
+      "title": "Complete & Label: A Domain Adaptation Approach to Semantic Segmentation\n  of LiDAR Point Clouds",
+      "abstract": "  We study an unsupervised domain adaptation problem for the semantic labeling\nof 3D point clouds, with a particular focus on domain discrepancies induced by\ndifferent LiDAR sensors. Based on the observation that sparse 3D point clouds\nare sampled from 3D surfaces, we take a Complete and Label approach to recover\nthe underlying surfaces before passing them to a segmentation network.\nSpecifically, we design a Sparse Voxel Completion Network (SVCN) to complete\nthe 3D surfaces of a sparse point cloud. Unlike semantic labels, to obtain\ntraining pairs for SVCN requires no manual labeling. We also introduce local\nadversarial learning to model the surface prior. The recovered 3D surfaces\nserve as a canonical domain, from which semantic labels can transfer across\ndifferent LiDAR sensors. Experiments and ablation studies with our new\nbenchmark for cross-domain semantic labeling of LiDAR data show that the\nproposed approach provides 8.2-36.6% better performance than previous domain\nadaptation methods.\n",
+      "bm25_score": 14.399769563025203,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_35164",
+      "title": "HPLFlowNet: Hierarchical Permutohedral Lattice FlowNet for Scene Flow\n  Estimation on Large-scale Point Clouds",
+      "abstract": "  We present a novel deep neural network architecture for end-to-end scene flow\nestimation that directly operates on large-scale 3D point clouds. Inspired by\nBilateral Convolutional Layers (BCL), we propose novel DownBCL, UpBCL, and\nCorrBCL operations that restore structural information from unstructured point\nclouds, and fuse information from two consecutive point clouds. Operating on\ndiscrete and sparse permutohedral lattice points, our architectural design is\nparsimonious in computational cost. Our model can efficiently process a pair of\npoint cloud frames at once with a maximum of 86K points per frame. Our approach\nachieves state-of-the-art performance on the FlyingThings3D and KITTI Scene\nFlow 2015 datasets. Moreover, trained on synthetic data, our approach shows\ngreat generalization ability on real-world data and on different point\ndensities without fine-tuning.\n",
+      "bm25_score": 14.395255225104757,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_85871",
+      "title": "Lossless Coding of Point Cloud Geometry using a Deep Generative Model",
+      "abstract": "  This paper proposes a lossless point cloud (PC) geometry compression method\nthat uses neural networks to estimate the probability distribution of voxel\noccupancy. First, to take into account the PC sparsity, our method adaptively\npartitions a point cloud into multiple voxel block sizes. This partitioning is\nsignalled via an octree. Second, we employ a deep auto-regressive generative\nmodel to estimate the occupancy probability of each voxel given the previously\nencoded ones. We then employ the estimated probabilities to code efficiently a\nblock using a context-based arithmetic coder. Our context has variable size and\ncan expand beyond the current block to learn more accurate probabilities. We\nalso consider using data augmentation techniques to increase the generalization\ncapability of the learned probability models, in particular in the presence of\nnoise and lower-density point clouds. Experimental evaluation, performed on a\nvariety of point clouds from four different datasets and with diverse\ncharacteristics, demonstrates that our method reduces significantly (by up to\n30%) the rate for lossless coding compared to the state-of-the-art MPEG codec.\n",
+      "bm25_score": 14.369399695644173,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_31871",
+      "title": "LBS Autoencoder: Self-supervised Fitting of Articulated Meshes to Point\n  Clouds",
+      "abstract": "  We present LBS-AE; a self-supervised autoencoding algorithm for fitting\narticulated mesh models to point clouds. As input, we take a sequence of point\nclouds to be registered as well as an artist-rigged mesh, i.e. a template mesh\nequipped with a linear-blend skinning (LBS) deformation space parameterized by\na skeleton hierarchy. As output, we learn an LBS-based autoencoder that\nproduces registered meshes from the input point clouds. To bridge the gap\nbetween the artist-defined geometry and the captured point clouds, our\nautoencoder models pose-dependent deviations from the template geometry. During\ntraining, instead of using explicit correspondences, such as key points or pose\nsupervision, our method leverages LBS deformations to bootstrap the learning\nprocess. To avoid poor local minima from erroneous point-to-point\ncorrespondences, we utilize a structured Chamfer distance based on\npart-segmentations, which are learned concurrently using self-supervision. We\ndemonstrate qualitative results on real captured hands, and report quantitative\nevaluations on the FAUST benchmark for body registration. Our method achieves\nperformance that is superior to other unsupervised approaches and comparable to\nmethods using supervised examples.\n",
+      "bm25_score": 14.30206840770363,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_62616",
+      "title": "A Functional Perspective on Learning Symmetric Functions with Neural\n  Networks",
+      "abstract": "  Symmetric functions, which take as input an unordered, fixed-size set, are\nknown to be universally representable by neural networks that enforce\npermutation invariance. These architectures only give guarantees for fixed\ninput sizes, yet in many practical applications, including point clouds and\nparticle physics, a relevant notion of generalization should include varying\nthe input size. In this work we treat symmetric functions (of any size) as\nfunctions over probability measures, and study the learning and representation\nof neural networks defined on measures. By focusing on shallow architectures,\nwe establish approximation and generalization bounds under different choices of\nregularization (such as RKHS and variation norms), that capture a hierarchy of\nfunctional spaces with increasing degree of non-linear learning. The resulting\nmodels can be learned efficiently and enjoy generalization guarantees that\nextend across input sizes, as we verify empirically.\n",
+      "bm25_score": 14.290286483916592,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_90407",
+      "title": "Tesla-Rapture: A Lightweight Gesture Recognition System from mmWave\n  Radar Point Clouds",
+      "abstract": "  We present Tesla-Rapture, a gesture recognition interface for point clouds\ngenerated by mmWave Radars. State of the art gesture recognition models are\neither too resource consuming or not sufficiently accurate for integration into\nreal-life scenarios using wearable or constrained equipment such as IoT devices\n(e.g. Raspberry PI), XR hardware (e.g. HoloLens), or smart-phones. To tackle\nthis issue, we developed Tesla, a Message Passing Neural Network (MPNN) graph\nconvolution approach for mmWave radar point clouds. The model outperforms the\nstate of the art on two datasets in terms of accuracy while reducing the\ncomputational complexity and, hence, the execution time. In particular, the\napproach, is able to predict a gesture almost 8 times faster than the most\naccurate competitor. Our performance evaluation in different scenarios\n(environments, angles, distances) shows that Tesla generalizes well and\nimproves the accuracy up to 20% in challenging scenarios like a through-wall\nsetting and sensing at extreme angles. Utilizing Tesla, we develop\nTesla-Rapture, a real-time implementation using a mmWave Radar on a Raspberry\nPI 4 and evaluate its accuracy and time-complexity. We also publish the source\ncode, the trained models, and the implementation of the model for embedded\ndevices.\n",
+      "bm25_score": 14.193682037781258,
+      "rank": 100
+    }
+  ]
+}

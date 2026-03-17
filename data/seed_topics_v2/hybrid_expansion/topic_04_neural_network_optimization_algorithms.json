@@ -1,0 +1,868 @@
+{
+  "topic": "neural network optimization algorithms",
+  "method": "hybrid_expansion",
+  "papers": [
+    {
+      "id": "arxiv_21851",
+      "title": "Convergence guarantees for RMSProp and ADAM in non-convex optimization\n  and an empirical comparison to Nesterov acceleration",
+      "abstract": "  RMSProp and ADAM continue to be extremely popular algorithms for training\nneural nets but their theoretical convergence properties have remained unclear.\nFurther, recent work has seemed to suggest that these algorithms have worse\ngeneralization properties when compared to carefully tuned stochastic gradient\ndescent or its momentum variants. In this work, we make progress towards a\ndeeper understanding of ADAM and RMSProp in two ways. First, we provide proofs\nthat these adaptive gradient algorithms are guaranteed to reach criticality for\nsmooth non-convex objectives, and we give bounds on the running time.\n  Next we design experiments to empirically study the convergence and\ngeneralization properties of RMSProp and ADAM against Nesterov's Accelerated\nGradient method on a variety of common autoencoder setups and on VGG-9 with\nCIFAR-10. Through these experiments we demonstrate the interesting sensitivity\nthat ADAM has to its momentum parameter $\\beta_1$. We show that at very high\nvalues of the momentum parameter ($\\beta_1 = 0.99$) ADAM outperforms a\ncarefully tuned NAG on most of our experiments, in terms of getting lower\ntraining and test losses. On the other hand, NAG can sometimes do better when\nADAM's $\\beta_1$ is set to the most commonly used value: $\\beta_1 = 0.9$,\nindicating the importance of tuning the hyperparameters of ADAM to get better\ngeneralization performance.\n  We also report experiments on different autoencoders to demonstrate that NAG\nhas better abilities in terms of reducing the gradient norms, and it also\nproduces iterates which exhibit an increasing trend for the minimum eigenvalue\nof the Hessian of the loss function at the iterates.\n",
+      "similarity": 0.04346443428620696,
+      "distance": 22.00731658935547,
+      "rank": 1,
+      "hybrid_score": 0.03200204813108039
+    },
+    {
+      "id": "arxiv_13970",
+      "title": "Variants of RMSProp and Adagrad with Logarithmic Regret Bounds",
+      "abstract": "  Adaptive gradient methods have become recently very popular, in particular as\nthey have been shown to be useful in the training of deep neural networks. In\nthis paper we have analyzed RMSProp, originally proposed for the training of\ndeep neural networks, in the context of online convex optimization and show\n$\\sqrt{T}$-type regret bounds. Moreover, we propose two variants SC-Adagrad and\nSC-RMSProp for which we show logarithmic regret bounds for strongly convex\nfunctions. Finally, we demonstrate in the experiments that these new variants\noutperform other adaptive gradient techniques or stochastic gradient descent in\nthe optimization of strongly convex functions as well as in training of deep\nneural networks.\n",
+      "similarity": 0.03807542374493835,
+      "distance": 25.263660430908203,
+      "rank": 2,
+      "hybrid_score": 0.027912386121341344
+    },
+    {
+      "id": "arxiv_17369",
+      "title": "A New Backpropagation Algorithm without Gradient Descent",
+      "abstract": "  The backpropagation algorithm, which had been originally introduced in the\n1970s, is the workhorse of learning in neural networks. This backpropagation\nalgorithm makes use of the famous machine learning algorithm known as Gradient\nDescent, which is a first-order iterative optimization algorithm for finding\nthe minimum of a function. To find a local minimum of a function using gradient\ndescent, one takes steps proportional to the negative of the gradient (or of\nthe approximate gradient) of the function at the current point. In this paper,\nwe develop an alternative to the backpropagation without the use of the\nGradient Descent Algorithm, but instead we are going to devise a new algorithm\nto find the error in the weights and biases of an artificial neuron using\nMoore-Penrose Pseudo Inverse. The numerical studies and the experiments\nperformed on various datasets are used to verify the working of this\nalternative algorithm.\n",
+      "similarity": 0.047809245952603475,
+      "distance": 19.91645622253418,
+      "rank": 3,
+      "hybrid_score": 0.027263007840342125
+    },
+    {
+      "id": "arxiv_66170",
+      "title": "Reparametrizing gradient descent",
+      "abstract": "  In this work, we propose an optimization algorithm which we call norm-adapted\ngradient descent. This algorithm is similar to other gradient-based\noptimization algorithms like Adam or Adagrad in that it adapts the learning\nrate of stochastic gradient descent at each iteration. However, rather than\nusing statistical properties of observed gradients, norm-adapted gradient\ndescent relies on a first-order estimate of the effect of a standard gradient\ndescent update step, much like the Newton-Raphson method in many dimensions.\nOur algorithm can also be compared to quasi-Newton methods, but we seek roots\nrather than stationary points. Seeking roots can be justified by the fact that\nfor models with sufficient capacity measured by nonnegative loss functions,\nroots coincide with global optima. This work presents several experiments where\nwe have used our algorithm; in these results, it appears norm-adapted descent\nis particularly strong in regression settings but is also capable of training\nclassifiers.\n",
+      "similarity": 0.03749260750141056,
+      "distance": 25.671924591064453,
+      "rank": 4,
+      "hybrid_score": 0.02690100430416069
+    },
+    {
+      "id": "arxiv_15117",
+      "title": "Normalized Direction-preserving Adam",
+      "abstract": "  Adaptive optimization algorithms, such as Adam and RMSprop, have shown better\noptimization performance than stochastic gradient descent (SGD) in some\nscenarios. However, recent studies show that they often lead to worse\ngeneralization performance than SGD, especially for training deep neural\nnetworks (DNNs). In this work, we identify the reasons that Adam generalizes\nworse than SGD, and develop a variant of Adam to eliminate the generalization\ngap. The proposed method, normalized direction-preserving Adam (ND-Adam),\nenables more precise control of the direction and step size for updating weight\nvectors, leading to significantly improved generalization performance.\nFollowing a similar rationale, we further improve the generalization\nperformance in classification tasks by regularizing the softmax logits. By\nbridging the gap between SGD and Adam, we also hope to shed light on why\ncertain optimization algorithms generalize better than others.\n",
+      "similarity": 0.03867134234524821,
+      "distance": 24.85894203186035,
+      "rank": 5,
+      "hybrid_score": 0.026856524873828405
+    },
+    {
+      "id": "arxiv_50316",
+      "title": "Conjugate-gradient-based Adam for stochastic optimization and its\n  application to deep learning",
+      "abstract": "  This paper proposes a conjugate-gradient-based Adam algorithm blending Adam\nwith nonlinear conjugate gradient methods and shows its convergence analysis.\nNumerical experiments on text classification and image classification show that\nthe proposed algorithm can train deep neural network models in fewer epochs\nthan the existing adaptive stochastic optimization algorithms can.\n",
+      "similarity": 0.03936083389520589,
+      "distance": 24.40596580505371,
+      "rank": 6,
+      "hybrid_score": 0.0264808362369338
+    },
+    {
+      "id": "arxiv_30096",
+      "title": "Gradient Descent based Optimization Algorithms for Deep Learning Models\n  Training",
+      "abstract": "  In this paper, we aim at providing an introduction to the gradient descent\nbased optimization algorithms for learning deep neural network models. Deep\nlearning models involving multiple nonlinear projection layers are very\nchallenging to train. Nowadays, most of the deep learning model training still\nrelies on the back propagation algorithm actually. In back propagation, the\nmodel variables will be updated iteratively until convergence with gradient\ndescent based optimization algorithms. Besides the conventional vanilla\ngradient descent algorithm, many gradient descent variants have also been\nproposed in recent years to improve the learning performance, including\nMomentum, Adagrad, Adam, Gadam, etc., which will all be introduced in this\npaper respectively.\n",
+      "similarity": 0.04060325913085042,
+      "distance": 23.628564834594727,
+      "rank": 7,
+      "hybrid_score": 0.026200135226504394
+    },
+    {
+      "id": "arxiv_109405",
+      "title": "On the SDEs and Scaling Rules for Adaptive Gradient Algorithms",
+      "abstract": "  Approximating Stochastic Gradient Descent (SGD) as a Stochastic Differential\nEquation (SDE) has allowed researchers to enjoy the benefits of studying a\ncontinuous optimization trajectory while carefully preserving the stochasticity\nof SGD. Analogous study of adaptive gradient methods, such as RMSprop and Adam,\nhas been challenging because there were no rigorously proven SDE approximations\nfor these methods. This paper derives the SDE approximations for RMSprop and\nAdam, giving theoretical guarantees of their correctness as well as\nexperimental validation of their applicability to common large-scaling vision\nand language settings. A key practical result is the derivation of a\n$\\textit{square root scaling rule}$ to adjust the optimization hyperparameters\nof RMSprop and Adam when changing batch size, and its empirical validation in\ndeep learning settings.\n",
+      "similarity": 0.03573290666416583,
+      "distance": 26.985408782958984,
+      "rank": 8,
+      "hybrid_score": 0.026008827238335436
+    },
+    {
+      "id": "arxiv_21891",
+      "title": "Bayesian filtering unifies adaptive and non-adaptive neural network\n  optimization methods",
+      "abstract": "  We formulate the problem of neural network optimization as Bayesian\nfiltering, where the observations are the backpropagated gradients. While\nneural network optimization has previously been studied using natural gradient\nmethods which are closely related to Bayesian inference, they were unable to\nrecover standard optimizers such as Adam and RMSprop with a root-mean-square\ngradient normalizer, instead getting a mean-square normalizer. To recover the\nroot-mean-square normalizer, we find it necessary to account for the temporal\ndynamics of all the other parameters as they are geing optimized. The resulting\noptimizer, AdaBayes, adaptively transitions between SGD-like and Adam-like\nbehaviour, automatically recovers AdamW, a state of the art variant of Adam\nwith decoupled weight decay, and has generalisation performance competitive\nwith SGD.\n",
+      "similarity": 0.03847516277098256,
+      "distance": 24.990793228149414,
+      "rank": 9,
+      "hybrid_score": 0.0259915611814346
+    },
+    {
+      "id": "arxiv_116063",
+      "title": "On the SDEs and Scaling Rules for Adaptive Gradient Algorithms",
+      "abstract": "Approximating Stochastic Gradient Descent (SGD) as a Stochastic Differential\nEquation (SDE) has allowed researchers to enjoy the benefits of studying a\ncontinuous optimization trajectory while carefully preserving the stochasticity\nof SGD. Analogous study of adaptive gradient methods, such as RMSprop and Adam,\nhas been challenging because there were no rigorously proven SDE approximations\nfor these methods. This paper derives the SDE approximations for RMSprop and\nAdam, giving theoretical guarantees of their correctness as well as\nexperimental validation of their applicability to common large-scaling vision\nand language settings. A key practical result is the derivation of a\n$\\textit{square root scaling rule}$ to adjust the optimization hyperparameters\nof RMSprop and Adam when changing batch size, and its empirical validation in\ndeep learning settings.",
+      "similarity": 0.03573290666416583,
+      "distance": 26.985408782958984,
+      "rank": 10,
+      "hybrid_score": 0.025837770122142185
+    },
+    {
+      "id": "arxiv_13927",
+      "title": "Proximal Backpropagation",
+      "abstract": "  We propose proximal backpropagation (ProxProp) as a novel algorithm that\ntakes implicit instead of explicit gradient steps to update the network\nparameters during neural network training. Our algorithm is motivated by the\nstep size limitation of explicit gradient descent, which poses an impediment\nfor optimization. ProxProp is developed from a general point of view on the\nbackpropagation algorithm, currently the most common technique to train neural\nnetworks via stochastic gradient descent and variants thereof. Specifically, we\nshow that backpropagation of a prediction error is equivalent to sequential\ngradient descent steps on a quadratic penalty energy, which comprises the\nnetwork activations as variables of the optimization. We further analyze\ntheoretical properties of ProxProp and in particular prove that the algorithm\nyields a descent direction in parameter space and can therefore be combined\nwith a wide variety of convergent algorithms. Finally, we devise an efficient\nnumerical implementation that integrates well with popular deep learning\nframeworks. We conclude by demonstrating promising numerical results and show\nthat ProxProp can be effectively combined with common first order optimizers\nsuch as Adam.\n",
+      "similarity": 0.03659309956859217,
+      "distance": 26.327556610107422,
+      "rank": 11,
+      "hybrid_score": 0.02519288301054952
+    },
+    {
+      "id": "arxiv_83965",
+      "title": "Convergence and Alignment of Gradient Descent with Random\n  Backpropagation Weights",
+      "abstract": "  Stochastic gradient descent with backpropagation is the workhorse of\nartificial neural networks. It has long been recognized that backpropagation\nfails to be a biologically plausible algorithm. Fundamentally, it is a\nnon-local procedure -- updating one neuron's synaptic weights requires\nknowledge of synaptic weights or receptive fields of downstream neurons. This\nlimits the use of artificial neural networks as a tool for understanding the\nbiological principles of information processing in the brain. Lillicrap et al.\n(2016) propose a more biologically plausible \"feedback alignment\" algorithm\nthat uses random and fixed backpropagation weights, and show promising\nsimulations. In this paper we study the mathematical properties of the feedback\nalignment procedure by analyzing convergence and alignment for two-layer\nnetworks under squared error loss. In the overparameterized setting, we prove\nthat the error converges to zero exponentially fast, and also that\nregularization is necessary in order for the parameters to become aligned with\nthe random backpropagation weights. Simulations are given that are consistent\nwith this analysis and suggest further generalizations. These results\ncontribute to our understanding of how biologically plausible algorithms might\ncarry out weight learning in a manner different from Hebbian learning, with\nperformance that is comparable with the full non-local backpropagation\nalgorithm.\n",
+      "similarity": 0.04205159366595304,
+      "distance": 22.780311584472656,
+      "rank": 12,
+      "hybrid_score": 0.0236985236985237
+    },
+    {
+      "id": "arxiv_25984",
+      "title": "A Sufficient Condition for Convergences of Adam and RMSProp",
+      "abstract": "  Adam and RMSProp are two of the most influential adaptive stochastic\nalgorithms for training deep neural networks, which have been pointed out to be\ndivergent even in the convex setting via a few simple counterexamples. Many\nattempts, such as decreasing an adaptive learning rate, adopting a big batch\nsize, incorporating a temporal decorrelation technique, seeking an analogous\nsurrogate, etc., have been tried to promote Adam/RMSProp-type algorithms to\nconverge. In contrast with existing approaches, we introduce an alternative\neasy-to-check sufficient condition, which merely depends on the parameters of\nthe base learning rate and combinations of historical second-order moments, to\nguarantee the global convergence of generic Adam/RMSProp for solving\nlarge-scale non-convex stochastic optimization. Moreover, we show that the\nconvergences of several variants of Adam, such as AdamNC, AdaEMA, etc., can be\ndirectly implied via the proposed sufficient condition in the non-convex\nsetting. In addition, we illustrate that Adam is essentially a specifically\nweighted AdaGrad with exponential moving average momentum, which provides a\nnovel perspective for understanding Adam and RMSProp. This observation coupled\nwith this sufficient condition gives much deeper interpretations on their\ndivergences. At last, we validate the sufficient condition by applying Adam and\nRMSProp to tackle a certain counterexample and train deep neural networks.\nNumerical results are exactly in accord with our theoretical analysis.\n",
+      "similarity": 0.042330779783429064,
+      "distance": 22.623472213745117,
+      "rank": 13,
+      "hybrid_score": 0.023376937984496124
+    },
+    {
+      "id": "arxiv_84125",
+      "title": "A decreasing scaling transition scheme from Adam to SGD",
+      "abstract": "  Adaptive gradient algorithm (AdaGrad) and its variants, such as RMSProp,\nAdam, AMSGrad, etc, have been widely used in deep learning. Although these\nalgorithms are faster in the early phase of training, their generalization\nperformance is often not as good as stochastic gradient descent (SGD). Hence, a\ntrade-off method of transforming Adam to SGD after a certain iteration to gain\nthe merits of both algorithms is theoretically and practically significant. To\nthat end, we propose a decreasing scaling transition scheme to achieve a smooth\nand stable transition from Adam to SGD, which is called DSTAdam. The\nconvergence of the proposed DSTAdam is also proved in an online convex setting.\nFinally, the effectiveness of the DSTAdam is verified on the CIFAR-10/100\ndatasets. Our implementation is available at:\nhttps://github.com/kunzeng/DSTAdam.\n",
+      "similarity": 0.03845640961920755,
+      "distance": 25.003467559814453,
+      "rank": 14,
+      "hybrid_score": 0.02233220666344761
+    },
+    {
+      "id": "arxiv_89234",
+      "title": "Understanding the Generalization of Adam in Learning Neural Networks\n  with Proper Regularization",
+      "abstract": "  Adaptive gradient methods such as Adam have gained increasing popularity in\ndeep learning optimization. However, it has been observed that compared with\n(stochastic) gradient descent, Adam can converge to a different solution with a\nsignificantly worse test error in many deep learning applications such as image\nclassification, even with a fine-tuned regularization. In this paper, we\nprovide a theoretical explanation for this phenomenon: we show that in the\nnonconvex setting of learning over-parameterized two-layer convolutional neural\nnetworks starting from the same random initialization, for a class of data\ndistributions (inspired from image data), Adam and gradient descent (GD) can\nconverge to different global solutions of the training objective with provably\ndifferent generalization errors, even with weight decay regularization. In\ncontrast, we show that if the training objective is convex, and the weight\ndecay regularization is employed, any optimization algorithms including Adam\nand GD will converge to the same solution if the training is successful. This\nsuggests that the inferior generalization performance of Adam is fundamentally\ntied to the nonconvex landscape of deep learning optimization.\n",
+      "similarity": 0.03796987528750545,
+      "distance": 25.336668014526367,
+      "rank": 15,
+      "hybrid_score": 0.02227361246348588
+    },
+    {
+      "id": "arxiv_13495",
+      "title": "The Marginal Value of Adaptive Gradient Methods in Machine Learning",
+      "abstract": "  Adaptive optimization methods, which perform local optimization with a metric\nconstructed from the history of iterates, are becoming increasingly popular for\ntraining deep neural networks. Examples include AdaGrad, RMSProp, and Adam. We\nshow that for simple overparameterized problems, adaptive methods often find\ndrastically different solutions than gradient descent (GD) or stochastic\ngradient descent (SGD). We construct an illustrative binary classification\nproblem where the data is linearly separable, GD and SGD achieve zero test\nerror, and AdaGrad, Adam, and RMSProp attain test errors arbitrarily close to\nhalf. We additionally study the empirical generalization capability of adaptive\nmethods on several state-of-the-art deep learning models. We observe that the\nsolutions found by adaptive methods generalize worse (often significantly\nworse) than SGD, even when these solutions have better training performance.\nThese results suggest that practitioners should reconsider the use of adaptive\nmethods to train neural networks.\n",
+      "similarity": 0.035588968484137264,
+      "distance": 27.098594665527344,
+      "rank": 16,
+      "hybrid_score": 0.021994824747118325
+    },
+    {
+      "id": "arxiv_102512",
+      "title": "Gradients without Backpropagation",
+      "abstract": "  Using backpropagation to compute gradients of objective functions for\noptimization has remained a mainstay of machine learning. Backpropagation, or\nreverse-mode differentiation, is a special case within the general family of\nautomatic differentiation algorithms that also includes the forward mode. We\npresent a method to compute gradients based solely on the directional\nderivative that one can compute exactly and efficiently via the forward mode.\nWe call this formulation the forward gradient, an unbiased estimate of the\ngradient that can be evaluated in a single forward run of the function,\nentirely eliminating the need for backpropagation in gradient descent. We\ndemonstrate forward gradient descent in a range of problems, showing\nsubstantial savings in computation and enabling training up to twice as fast in\nsome cases.\n",
+      "similarity": 0.04089066476655521,
+      "distance": 23.455459594726562,
+      "rank": 17,
+      "hybrid_score": 0.02177468820282151
+    },
+    {
+      "id": "arxiv_33376",
+      "title": "Blockwise Adaptivity: Faster Training and Better Generalization in Deep\n  Learning",
+      "abstract": "  Stochastic methods with coordinate-wise adaptive stepsize (such as RMSprop\nand Adam) have been widely used in training deep neural networks. Despite their\nfast convergence, they can generalize worse than stochastic gradient descent.\nIn this paper, by revisiting the design of Adagrad, we propose to split the\nnetwork parameters into blocks, and use a blockwise adaptive stepsize.\nIntuitively, blockwise adaptivity is less aggressive than adaptivity to\nindividual coordinates, and can have a better balance between adaptivity and\ngeneralization. We show theoretically that the proposed blockwise adaptive\ngradient descent has comparable convergence rate as its counterpart with\ncoordinate-wise adaptive stepsize, but is faster up to some constant. We also\nstudy its uniform stability and show that blockwise adaptivity can lead to\nlower generalization error than coordinate-wise adaptivity. Experimental\nresults show that blockwise adaptive gradient descent converges faster and\nimproves generalization performance over Nesterov's accelerated gradient and\nAdam.\n",
+      "similarity": 0.03502773554636902,
+      "distance": 27.548805236816406,
+      "rank": 18,
+      "hybrid_score": 0.01974050046339203
+    },
+    {
+      "id": "arxiv_93916",
+      "title": "Accelerated Almost-Sure Convergence Rates for Nonconvex Stochastic\n  Gradient Descent using Stochastic Learning Rates",
+      "abstract": "  Large-scale optimization problems require algorithms both effective and\nefficient. One such popular and proven algorithm is Stochastic Gradient Descent\nwhich uses first-order gradient information to solve these problems. This paper\nstudies almost-sure convergence rates of the Stochastic Gradient Descent method\nwhen instead of deterministic, its learning rate becomes stochastic. In\nparticular, its learning rate is equipped with a multiplicative stochasticity,\nproducing a stochastic learning rate scheme. Theoretical results show\naccelerated almost-sure convergence rates of Stochastic Gradient Descent in a\nnonconvex setting when using an appropriate stochastic learning rate, compared\nto a deterministic-learning-rate scheme. The theoretical results are verified\nempirically.\n",
+      "similarity": 0.03440722018211109,
+      "distance": 28.06366729736328,
+      "rank": 19,
+      "hybrid_score": 0.018315018315018312
+    },
+    {
+      "id": "arxiv_25953",
+      "title": "Stochastic Gradient Descent Optimizes Over-parameterized Deep ReLU\n  Networks",
+      "abstract": "  We study the problem of training deep neural networks with Rectified Linear\nUnit (ReLU) activation function using gradient descent and stochastic gradient\ndescent. In particular, we study the binary classification problem and show\nthat for a broad family of loss functions, with proper random weight\ninitialization, both gradient descent and stochastic gradient descent can find\nthe global minima of the training loss for an over-parameterized deep ReLU\nnetwork, under mild assumption on the training data. The key idea of our proof\nis that Gaussian random initialization followed by (stochastic) gradient\ndescent produces a sequence of iterates that stay inside a small perturbation\nregion centering around the initial weights, in which the empirical loss\nfunction of deep ReLU networks enjoys nice local curvature properties that\nensure the global convergence of (stochastic) gradient descent. Our theoretical\nresults shed light on understanding the optimization for deep learning, and\npave the way for studying the optimization dynamics of training modern deep\nneural networks.\n",
+      "similarity": 0.03523073873353246,
+      "distance": 27.38430404663086,
+      "rank": 20,
+      "hybrid_score": 0.01823109140182311
+    },
+    {
+      "id": "arxiv_15640",
+      "title": "Stochastic Backward Euler: An Implicit Gradient Descent Algorithm for\n  $k$-means Clustering",
+      "abstract": "  In this paper, we propose an implicit gradient descent algorithm for the\nclassic $k$-means problem. The implicit gradient step or backward Euler is\nsolved via stochastic fixed-point iteration, in which we randomly sample a\nmini-batch gradient in every iteration. It is the average of the fixed-point\ntrajectory that is carried over to the next gradient step. We draw connections\nbetween the proposed stochastic backward Euler and the recent entropy\nstochastic gradient descent (Entropy-SGD) for improving the training of deep\nneural networks. Numerical experiments on various synthetic and real datasets\nshow that the proposed algorithm provides better clustering results compared to\n$k$-means algorithms in the sense that it decreased the objective function (the\ncluster) and is much more robust to initialization.\n",
+      "similarity": 0.035789653324595626,
+      "distance": 26.941036224365234,
+      "rank": 21,
+      "hybrid_score": 0.01761642156862745
+    },
+    {
+      "id": "arxiv_27116",
+      "title": "XOR_p A maximally intertwined p-classes problem used as a benchmark with\n  built-in truth for neural networks gradient descent optimization",
+      "abstract": "  A natural p-classes generalization of the eXclusive OR problem, the\nsubtraction modulo p, where p is prime, is presented and solved using a single\nfully connected hidden layer with p-neurons. Although the problem is very\nsimple, the landscape is intricate and challenging and represents an\ninteresting benchmark for gradient descent optimization algorithms. Testing 9\noptimizers and 9 activation functions up to p = 191, the method converging most\noften and the fastest to a perfect classification is the Adam optimizer\ncombined with the ELU activation function.\n",
+      "similarity": 0.035245804271797826,
+      "distance": 27.37217140197754,
+      "rank": 22,
+      "hybrid_score": 0.01703639263447876
+    },
+    {
+      "id": "arxiv_56784",
+      "title": "The Golden Ratio of Learning and Momentum",
+      "abstract": "  Gradient descent has been a central training principle for artificial neural\nnetworks from the early beginnings to today's deep learning networks. The most\ncommon implementation is the backpropagation algorithm for training\nfeed-forward neural networks in a supervised fashion. Backpropagation involves\ncomputing the gradient of a loss function, with respect to the weights of the\nnetwork, to update the weights and thus minimize loss. Although the mean square\nerror is often used as a loss function, the general stochastic gradient descent\nprinciple does not immediately connect with a specific loss function. Another\ndrawback of backpropagation has been the search for optimal values of two\nimportant training parameters, learning rate and momentum weight, which are\ndetermined empirically in most systems. The learning rate specifies the step\nsize towards a minimum of the loss function when following the gradient, while\nthe momentum weight considers previous weight changes when updating current\nweights. Using both parameters in conjunction with each other is generally\naccepted as a means to improving training, although their specific values do\nnot follow immediately from standard backpropagation theory. This paper\nproposes a new information-theoretical loss function motivated by neural signal\nprocessing in a synapse. The new loss function implies a specific learning rate\nand momentum weight, leading to empirical parameters often used in practice.\nThe proposed framework also provides a more formal explanation of the momentum\nterm and its smoothing effect on the training process. All results taken\ntogether show that loss, learning rate, and momentum are closely connected. To\nsupport these theoretical findings, experiments for handwritten digit\nrecognition show the practical usefulness of the proposed loss function and\ntraining parameters.\n",
+      "similarity": 0.043325175486264536,
+      "distance": 22.081268310546875,
+      "rank": 23,
+      "hybrid_score": 0.015873015873015872
+    },
+    {
+      "id": "arxiv_53437",
+      "title": "AdaX: Adaptive Gradient Descent with Exponential Long Term Memory",
+      "abstract": "  Although adaptive optimization algorithms such as Adam show fast convergence\nin many machine learning tasks, this paper identifies a problem of Adam by\nanalyzing its performance in a simple non-convex synthetic problem, showing\nthat Adam's fast convergence would possibly lead the algorithm to local\nminimums. To address this problem, we improve Adam by proposing a novel\nadaptive gradient descent algorithm named AdaX. Unlike Adam that ignores the\npast gradients, AdaX exponentially accumulates the long-term gradient\ninformation in the past during training, to adaptively tune the learning rate.\nWe thoroughly prove the convergence of AdaX in both the convex and non-convex\nsettings. Extensive experiments show that AdaX outperforms Adam in various\ntasks of computer vision and natural language processing and can catch up with\nStochastic Gradient Descent.\n",
+      "bm25_score": 39.99179915349448,
+      "rank": 24,
+      "hybrid_score": 0.015625
+    },
+    {
+      "id": "arxiv_75860",
+      "title": "A proof of convergence for gradient descent in the training of\n  artificial neural networks for constant target functions",
+      "abstract": "  Gradient descent optimization algorithms are the standard ingredients that\nare used to train artificial neural networks (ANNs). Even though a huge number\nof numerical simulations indicate that gradient descent optimization methods do\nindeed convergence in the training of ANNs, until today there is no rigorous\ntheoretical analysis which proves (or disproves) this conjecture. In\nparticular, even in the case of the most basic variant of gradient descent\noptimization algorithms, the plain vanilla gradient descent method, it remains\nan open problem to prove or disprove the conjecture that gradient descent\nconverges in the training of ANNs. In this article we solve this problem in the\nspecial situation where the target function under consideration is a constant\nfunction. More specifically, in the case of constant target functions we prove\nin the training of rectified fully-connected feedforward ANNs with one-hidden\nlayer that the risk function of the gradient descent method does indeed\nconverge to zero. Our mathematical analysis strongly exploits the property that\nthe rectifier function is the activation function used in the considered ANNs.\nA key contribution of this work is to explicitly specify a Lyapunov function\nfor the gradient flow system of the ANN parameters. This Lyapunov function is\nthe central tool in our convergence proof of the gradient descent method.\n",
+      "similarity": 0.03551786407219769,
+      "distance": 27.15484619140625,
+      "rank": 25,
+      "hybrid_score": 0.015574650912996778
+    },
+    {
+      "id": "arxiv_65049",
+      "title": "Faster Biological Gradient Descent Learning",
+      "abstract": "  Back-propagation is a popular machine learning algorithm that uses gradient\ndescent in training neural networks for supervised learning, but can be very\nslow. A number of algorithms have been developed to speed up convergence and\nimprove robustness of the learning. However, they are complicated to implement\nbiologically as they require information from previous updates. Inspired by\nsynaptic competition in biology, we have come up with a simple and local\ngradient descent optimization algorithm that can reduce training time, with no\ndemand on past details. Our algorithm, named dynamic learning rate (DLR), works\nsimilarly to the traditional gradient descent used in back-propagation, except\nthat instead of having a uniform learning rate across all synapses, the\nlearning rate depends on the current neuronal connection weights. Our algorithm\nis found to speed up learning, particularly for small networks.\n",
+      "similarity": 0.04214817686271792,
+      "distance": 22.725818634033203,
+      "rank": 26,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_69523",
+      "title": "ZORB: A Derivative-Free Backpropagation Algorithm for Neural Networks",
+      "abstract": "  Gradient descent and backpropagation have enabled neural networks to achieve\nremarkable results in many real-world applications. Despite ongoing success,\ntraining a neural network with gradient descent can be a slow and strenuous\naffair. We present a simple yet faster training algorithm called Zeroth-Order\nRelaxed Backpropagation (ZORB). Instead of calculating gradients, ZORB uses the\npseudoinverse of targets to backpropagate information. ZORB is designed to\nreduce the time required to train deep neural networks without penalizing\nperformance. To illustrate the speed up, we trained a feed-forward neural\nnetwork with 11 layers on MNIST and observed that ZORB converged 300 times\nfaster than Adam while achieving a comparable error rate, without any\nhyperparameter tuning. We also broaden the scope of ZORB to convolutional\nneural networks, and apply it to subsamples of the CIFAR-10 dataset.\nExperiments on standard classification and regression benchmarks demonstrate\nZORB's advantage over traditional backpropagation with Gradient Descent.\n",
+      "bm25_score": 39.34085661851741,
+      "rank": 27,
+      "hybrid_score": 0.015384615384615385
+    },
+    {
+      "id": "arxiv_71313",
+      "title": "The Implicit Bias for Adaptive Optimization Algorithms on Homogeneous\n  Neural Networks",
+      "abstract": "  Despite their overwhelming capacity to overfit, deep neural networks trained\nby specific optimization algorithms tend to generalize well to unseen data.\nRecently, researchers explained it by investigating the implicit regularization\neffect of optimization algorithms. A remarkable progress is the work (Lyu&Li,\n2019), which proves gradient descent (GD) maximizes the margin of homogeneous\ndeep neural networks. Except GD, adaptive algorithms such as AdaGrad, RMSProp\nand Adam are popular owing to their rapid training process. However,\ntheoretical guarantee for the generalization of adaptive optimization\nalgorithms is still lacking. In this paper, we study the implicit\nregularization of adaptive optimization algorithms when they are optimizing the\nlogistic loss on homogeneous deep neural networks. We prove that adaptive\nalgorithms that adopt exponential moving average strategy in conditioner (such\nas Adam and RMSProp) can maximize the margin of the neural network, while\nAdaGrad that directly sums historical squared gradients in conditioner can not.\nIt indicates superiority on generalization of exponential moving average\nstrategy in the design of the conditioner. Technically, we provide a unified\nframework to analyze convergent direction of adaptive optimization algorithms\nby constructing novel adaptive gradient flow and surrogate margin. Our\nexperiments can well support the theoretical findings on convergent direction\nof adaptive optimization algorithms.\n",
+      "bm25_score": 38.583250788460276,
+      "rank": 28,
+      "hybrid_score": 0.015151515151515152
+    },
+    {
+      "id": "arxiv_49666",
+      "title": "Stochastic Runge-Kutta methods and adaptive SGD-G2 stochastic gradient\n  descent",
+      "abstract": "  The minimization of the loss function is of paramount importance in deep\nneural networks. On the other hand, many popular optimization algorithms have\nbeen shown to correspond to some evolution equation of gradient flow type.\nInspired by the numerical schemes used for general evolution equations we\nintroduce a second order stochastic Runge Kutta method and show that it yields\na consistent procedure for the minimization of the loss function. In addition\nit can be coupled, in an adaptive framework, with a Stochastic Gradient Descent\n(SGD) to adjust automatically the learning rate of the SGD, without the need of\nany additional information on the Hessian of the loss functional. The adaptive\nSGD, called SGD-G2, is successfully tested on standard datasets.\n",
+      "similarity": 0.035102918918368815,
+      "distance": 27.487659454345703,
+      "rank": 29,
+      "hybrid_score": 0.014929514929514928
+    },
+    {
+      "id": "arxiv_33443",
+      "title": "Memorized Sparse Backpropagation",
+      "abstract": "  Neural network learning is usually time-consuming since backpropagation needs\nto compute full gradients and backpropagate them across multiple layers.\nDespite its success of existing works in accelerating propagation through\nsparseness, the relevant theoretical characteristics remain under-researched\nand empirical studies found that they suffer from the loss of information\ncontained in unpropagated gradients. To tackle these problems, this paper\npresents a unified sparse backpropagation framework and provides a detailed\nanalysis of its theoretical characteristics. Analysis reveals that when applied\nto a multilayer perceptron, our framework essentially performs gradient descent\nusing an estimated gradient similar enough to the true gradient, resulting in\nconvergence in probability under certain conditions. Furthermore, a simple yet\neffective algorithm named memorized sparse backpropagation (MSBP) is proposed\nto remedy the problem of information loss by storing unpropagated gradients in\nmemory for learning in the next steps. Experimental results demonstrate that\nthe proposed MSBP is effective to alleviate the information loss in traditional\nsparse backpropagation while achieving comparable acceleration.\n",
+      "similarity": 0.03994668370934972,
+      "distance": 24.033367156982422,
+      "rank": 30,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_78402",
+      "title": "Exploiting Adam-like Optimization Algorithms to Improve the Performance\n  of Convolutional Neural Networks",
+      "abstract": "  Stochastic gradient descent (SGD) is the main approach for training deep\nnetworks: it moves towards the optimum of the cost function by iteratively\nupdating the parameters of a model in the direction of the gradient of the loss\nevaluated on a minibatch. Several variants of SGD have been proposed to make\nadaptive step sizes for each parameter (adaptive gradient) and take into\naccount the previous updates (momentum). Among several alternative of SGD the\nmost popular are AdaGrad, AdaDelta, RMSProp and Adam which scale coordinates of\nthe gradient by square roots of some form of averaging of the squared\ncoordinates in the past gradients and automatically adjust the learning rate on\na parameter basis. In this work, we compare Adam based variants based on the\ndifference between the present and the past gradients, the step size is\nadjusted for each parameter. We run several tests benchmarking proposed methods\nusing medical image data. The experiments are performed using ResNet50\narchitecture neural network. Moreover, we have tested ensemble of networks and\nthe fusion with ResNet50 trained with stochastic gradient descent. To combine\nthe set of ResNet50 the simple sum rule has been applied. Proposed ensemble\nobtains very high performance, it obtains accuracy comparable or better than\nactual state of the art. To improve reproducibility and research efficiency the\nMATLAB source code used for this research is available at GitHub:\nhttps://github.com/LorisNanni.\n",
+      "bm25_score": 37.46697515305235,
+      "rank": 31,
+      "hybrid_score": 0.014492753623188406
+    },
+    {
+      "id": "arxiv_63146",
+      "title": "Solving Stochastic Compositional Optimization is Nearly as Easy as\n  Solving Stochastic Optimization",
+      "abstract": "  Stochastic compositional optimization generalizes classic (non-compositional)\nstochastic optimization to the minimization of compositions of functions. Each\ncomposition may introduce an additional expectation. The series of expectations\nmay be nested. Stochastic compositional optimization is gaining popularity in\napplications such as reinforcement learning and meta learning. This paper\npresents a new Stochastically Corrected Stochastic Compositional gradient\nmethod (SCSC). SCSC runs in a single-time scale with a single loop, uses a\nfixed batch size, and guarantees to converge at the same rate as the stochastic\ngradient descent (SGD) method for non-compositional stochastic optimization.\nThis is achieved by making a careful improvement to a popular stochastic\ncompositional gradient method. It is easy to apply SGD-improvement techniques\nto accelerate SCSC. This helps SCSC achieve state-of-the-art performance for\nstochastic compositional optimization. In particular, we apply Adam to SCSC,\nand the exhibited rate of convergence matches that of the original Adam on\nnon-compositional stochastic optimization. We test SCSC using the portfolio\nmanagement and model-agnostic meta-learning tasks.\n",
+      "bm25_score": 36.89455340031317,
+      "rank": 32,
+      "hybrid_score": 0.014285714285714285
+    },
+    {
+      "id": "arxiv_70359",
+      "title": "A biologically plausible neural network for local supervision in\n  cortical microcircuits",
+      "abstract": "  The backpropagation algorithm is an invaluable tool for training artificial\nneural networks; however, because of a weight sharing requirement, it does not\nprovide a plausible model of brain function. Here, in the context of a\ntwo-layer network, we derive an algorithm for training a neural network which\navoids this problem by not requiring explicit error computation and\nbackpropagation. Furthermore, our algorithm maps onto a neural network that\nbears a remarkable resemblance to the connectivity structure and learning rules\nof the cortex. We find that our algorithm empirically performs comparably to\nbackprop on a number of datasets.\n",
+      "similarity": 0.03886449331860852,
+      "distance": 24.730426788330078,
+      "rank": 33,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_72529",
+      "title": "CADA: Communication-Adaptive Distributed Adam",
+      "abstract": "  Stochastic gradient descent (SGD) has taken the stage as the primary\nworkhorse for large-scale machine learning. It is often used with its adaptive\nvariants such as AdaGrad, Adam, and AMSGrad. This paper proposes an adaptive\nstochastic gradient descent method for distributed machine learning, which can\nbe viewed as the communication-adaptive counterpart of the celebrated Adam\nmethod - justifying its name CADA. The key components of CADA are a set of new\nrules tailored for adaptive stochastic gradients that can be implemented to\nsave communication upload. The new algorithms adaptively reuse the stale Adam\ngradients, thus saving communication, and still have convergence rates\ncomparable to original Adam. In numerical experiments, CADA achieves impressive\nempirical performance in terms of total communication round reduction.\n",
+      "bm25_score": 36.7236264615164,
+      "rank": 34,
+      "hybrid_score": 0.014084507042253521
+    },
+    {
+      "id": "arxiv_19389",
+      "title": "Decoupled Parallel Backpropagation with Convergence Guarantee",
+      "abstract": "  Backpropagation algorithm is indispensable for the training of feedforward\nneural networks. It requires propagating error gradients sequentially from the\noutput layer all the way back to the input layer. The backward locking in\nbackpropagation algorithm constrains us from updating network layers in\nparallel and fully leveraging the computing resources. Recently, several\nalgorithms have been proposed for breaking the backward locking. However, their\nperformances degrade seriously when networks are deep. In this paper, we\npropose decoupled parallel backpropagation algorithm for deep learning\noptimization with convergence guarantee. Firstly, we decouple the\nbackpropagation algorithm using delayed gradients, and show that the backward\nlocking is removed when we split the networks into multiple modules. Then, we\nutilize decoupled parallel backpropagation in two stochastic methods and prove\nthat our method guarantees convergence to critical points for the non-convex\nproblem. Finally, we perform experiments for training deep convolutional neural\nnetworks on benchmark datasets. The experimental results not only confirm our\ntheoretical analysis, but also demonstrate that the proposed method can achieve\nsignificant speedup without loss of accuracy.\n",
+      "similarity": 0.03869402642221145,
+      "distance": 24.843782424926758,
+      "rank": 35,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_16883",
+      "title": "Improving Generalization Performance by Switching from Adam to SGD",
+      "abstract": "  Despite superior training outcomes, adaptive optimization methods such as\nAdam, Adagrad or RMSprop have been found to generalize poorly compared to\nStochastic gradient descent (SGD). These methods tend to perform well in the\ninitial portion of training but are outperformed by SGD at later stages of\ntraining. We investigate a hybrid strategy that begins training with an\nadaptive method and switches to SGD when appropriate. Concretely, we propose\nSWATS, a simple strategy which switches from Adam to SGD when a triggering\ncondition is satisfied. The condition we propose relates to the projection of\nAdam steps on the gradient subspace. By design, the monitoring process for this\ncondition adds very little overhead and does not increase the number of\nhyperparameters in the optimizer. We report experiments on several standard\nbenchmarks such as: ResNet, SENet, DenseNet and PyramidNet for the CIFAR-10 and\nCIFAR-100 data sets, ResNet on the tiny-ImageNet data set and language modeling\nwith recurrent networks on the PTB and WT2 data sets. The results show that our\nstrategy is capable of closing the generalization gap between SGD and Adam on a\nmajority of the tasks.\n",
+      "bm25_score": 36.57109299778944,
+      "rank": 36,
+      "hybrid_score": 0.013888888888888888
+    },
+    {
+      "id": "arxiv_54680",
+      "title": "A Hybrid Method for Training Convolutional Neural Networks",
+      "abstract": "  Artificial Intelligence algorithms have been steadily increasing in\npopularity and usage. Deep Learning, allows neural networks to be trained using\nhuge datasets and also removes the need for human extracted features, as it\nautomates the feature learning process. In the hearth of training deep neural\nnetworks, such as Convolutional Neural Networks, we find backpropagation, that\nby computing the gradient of the loss function with respect to the weights of\nthe network for a given input, it allows the weights of the network to be\nadjusted to better perform in the given task. In this paper, we propose a\nhybrid method that uses both backpropagation and evolutionary strategies to\ntrain Convolutional Neural Networks, where the evolutionary strategies are used\nto help to avoid local minimas and fine-tune the weights, so that the network\nachieves higher accuracy results. We show that the proposed hybrid method is\ncapable of improving upon regular training in the task of image classification\nin CIFAR-10, where a VGG16 model was used and the final test results increased\n0.61%, in average, when compared to using only backpropagation.\n",
+      "similarity": 0.03851774619229075,
+      "distance": 24.962059020996094,
+      "rank": 37,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_49907",
+      "title": "Scheduled Restart Momentum for Accelerated Stochastic Gradient Descent",
+      "abstract": "  Stochastic gradient descent (SGD) with constant momentum and its variants\nsuch as Adam are the optimization algorithms of choice for training deep neural\nnetworks (DNNs). Since DNN training is incredibly computationally expensive,\nthere is great interest in speeding up the convergence. Nesterov accelerated\ngradient (NAG) improves the convergence rate of gradient descent (GD) for\nconvex optimization using a specially designed momentum; however, it\naccumulates error when an inexact gradient is used (such as in SGD), slowing\nconvergence at best and diverging at worst. In this paper, we propose Scheduled\nRestart SGD (SRSGD), a new NAG-style scheme for training DNNs. SRSGD replaces\nthe constant momentum in SGD by the increasing momentum in NAG but stabilizes\nthe iterations by resetting the momentum to zero according to a schedule. Using\na variety of models and benchmarks for image classification, we demonstrate\nthat, in training DNNs, SRSGD significantly improves convergence and\ngeneralization; for instance in training ResNet200 for ImageNet classification,\nSRSGD achieves an error rate of 20.93% vs. the benchmark of 22.13%. These\nimprovements become more significant as the network grows deeper. Furthermore,\non both CIFAR and ImageNet, SRSGD reaches similar or even better error rates\nwith significantly fewer training epochs compared to the SGD baseline.\n",
+      "bm25_score": 36.49725672006271,
+      "rank": 38,
+      "hybrid_score": 0.013513513513513514
+    },
+    {
+      "id": "arxiv_64181",
+      "title": "A Qualitative Study of the Dynamic Behavior for Adaptive Gradient\n  Algorithms",
+      "abstract": "  The dynamic behavior of RMSprop and Adam algorithms is studied through a\ncombination of careful numerical experiments and theoretical explanations.\nThree types of qualitative features are observed in the training loss curve:\nfast initial convergence, oscillations, and large spikes in the late phase. The\nsign gradient descent (signGD) flow, which is the limit of Adam when taking the\nlearning rate to 0 while keeping the momentum parameters fixed, is used to\nexplain the fast initial convergence. For the late phase of Adam, three\ndifferent types of qualitative patterns are observed depending on the choice of\nthe hyper-parameters: oscillations, spikes, and divergence. In particular, Adam\nconverges much smoother and even faster when the values of the two momentum\nfactors are close to each other. This observation is particularly important for\nscientific computing tasks, for which the training process usually proceeds\ninto the high precision regime.\n",
+      "bm25_score": 36.235531223430286,
+      "rank": 39,
+      "hybrid_score": 0.013333333333333334
+    },
+    {
+      "id": "arxiv_62999",
+      "title": "Optimization of Graph Neural Networks with Natural Gradient Descent",
+      "abstract": "  In this work, we propose to employ information-geometric tools to optimize a\ngraph neural network architecture such as the graph convolutional networks.\nMore specifically, we develop optimization algorithms for the graph-based\nsemi-supervised learning by employing the natural gradient information in the\noptimization process. This allows us to efficiently exploit the geometry of the\nunderlying statistical model or parameter space for optimization and inference.\nTo the best of our knowledge, this is the first work that has utilized the\nnatural gradient for the optimization of graph neural networks that can be\nextended to other semi-supervised problems. Efficient computations algorithms\nare developed and extensive numerical studies are conducted to demonstrate the\nsuperior performance of our algorithms over existing algorithms such as ADAM\nand SGD.\n",
+      "bm25_score": 35.20789931020445,
+      "rank": 40,
+      "hybrid_score": 0.012987012987012988
+    },
+    {
+      "id": "arxiv_524",
+      "title": "An optimized recursive learning algorithm for three-layer feedforward\n  neural networks for mimo nonlinear system identifications",
+      "abstract": "  Back-propagation with gradient method is the most popular learning algorithm\nfor feed-forward neural networks. However, it is critical to determine a proper\nfixed learning rate for the algorithm. In this paper, an optimized recursive\nalgorithm is presented for online learning based on matrix operation and\noptimization methods analytically, which can avoid the trouble to select a\nproper learning rate for the gradient method. The proof of weak convergence of\nthe proposed algorithm also is given. Although this approach is proposed for\nthree-layer, feed-forward neural networks, it could be extended to multiple\nlayer feed-forward neural networks. The effectiveness of the proposed\nalgorithms applied to the identification of behavior of a two-input and\ntwo-output non-linear dynamic system is demonstrated by simulation experiments.\n",
+      "similarity": 0.03799161150945366,
+      "distance": 25.32159996032715,
+      "rank": 41,
+      "hybrid_score": 0.01282051282051282
+    },
+    {
+      "id": "arxiv_9508",
+      "title": "Adaptive Learning Rate via Covariance Matrix Based Preconditioning for\n  Deep Neural Networks",
+      "abstract": "  Adaptive learning rate algorithms such as RMSProp are widely used for\ntraining deep neural networks. RMSProp offers efficient training since it uses\nfirst order gradients to approximate Hessian-based preconditioning. However,\nsince the first order gradients include noise caused by stochastic\noptimization, the approximation may be inaccurate. In this paper, we propose a\nnovel adaptive learning rate algorithm called SDProp. Its key idea is effective\nhandling of the noise by preconditioning based on covariance matrix. For\nvarious neural networks, our approach is more efficient and effective than\nRMSProp and its variant.\n",
+      "similarity": 0.03770783476412537,
+      "distance": 25.51968765258789,
+      "rank": 42,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_117497",
+      "title": "Gradient Descent, Stochastic Optimization, and Other Tales",
+      "abstract": "The goal of this paper is to debunk and dispel the magic behind black-box\noptimizers and stochastic optimizers. It aims to build a solid foundation on\nhow and why the techniques work. This manuscript crystallizes this knowledge by\nderiving from simple intuitions, the mathematics behind the strategies. This\ntutorial doesn't shy away from addressing both the formal and informal aspects\nof gradient descent and stochastic optimization methods. By doing so, it hopes\nto provide readers with a deeper understanding of these techniques as well as\nthe when, the how and the why of applying these algorithms.\n  Gradient descent is one of the most popular algorithms to perform\noptimization and by far the most common way to optimize machine learning tasks.\nIts stochastic version receives attention in recent years, and this is\nparticularly true for optimizing deep neural networks. In deep neural networks,\nthe gradient followed by a single sample or a batch of samples is employed to\nsave computational resources and escape from saddle points. In 1951, Robbins\nand Monro published \\textit{A stochastic approximation method}, one of the\nfirst modern treatments on stochastic optimization that estimates local\ngradients with a new batch of samples. And now, stochastic optimization has\nbecome a core technology in machine learning, largely due to the development of\nthe back propagation algorithm in fitting a neural network. The sole aim of\nthis article is to give a self-contained introduction to concepts and\nmathematical tools in gradient descent and stochastic optimization.",
+      "bm25_score": 34.709856117573395,
+      "rank": 43,
+      "hybrid_score": 0.0125
+    },
+    {
+      "id": "arxiv_48647",
+      "title": "Semi-Implicit Back Propagation",
+      "abstract": "  Neural network has attracted great attention for a long time and many\nresearchers are devoted to improve the effectiveness of neural network training\nalgorithms. Though stochastic gradient descent (SGD) and other explicit\ngradient-based methods are widely adopted, there are still many challenges such\nas gradient vanishing and small step sizes, which leads to slow convergence and\ninstability of SGD algorithms. Motivated by error back propagation (BP) and\nproximal methods, we propose a semi-implicit back propagation method for neural\nnetwork training. Similar to BP, the difference on the neurons are propagated\nin a backward fashion and the parameters are updated with proximal mapping. The\nimplicit update for both hidden neurons and parameters allows to choose large\nstep size in the training algorithm. Finally, we also show that any fixed point\nof convergent sequences produced by this algorithm is a stationary point of the\nobjective loss function. The experiments on both MNIST and CIFAR-10 demonstrate\nthat the proposed semi-implicit BP algorithm leads to better performance in\nterms of both loss decreasing and training/validation accuracy, compared to SGD\nand a similar algorithm ProxBP.\n",
+      "similarity": 0.03765495948641568,
+      "distance": 25.556926727294922,
+      "rank": 44,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_107952",
+      "title": "Gradient Descent, Stochastic Optimization, and Other Tales",
+      "abstract": "  The goal of this paper is to debunk and dispel the magic behind black-box\noptimizers and stochastic optimizers. It aims to build a solid foundation on\nhow and why the techniques work. This manuscript crystallizes this knowledge by\nderiving from simple intuitions, the mathematics behind the strategies. This\ntutorial doesn't shy away from addressing both the formal and informal aspects\nof gradient descent and stochastic optimization methods. By doing so, it hopes\nto provide readers with a deeper understanding of these techniques as well as\nthe when, the how and the why of applying these algorithms.\n  Gradient descent is one of the most popular algorithms to perform\noptimization and by far the most common way to optimize machine learning tasks.\nIts stochastic version receives attention in recent years, and this is\nparticularly true for optimizing deep neural networks. In deep neural networks,\nthe gradient followed by a single sample or a batch of samples is employed to\nsave computational resources and escape from saddle points. In 1951, Robbins\nand Monro published \\textit{A stochastic approximation method}, one of the\nfirst modern treatments on stochastic optimization that estimates local\ngradients with a new batch of samples. And now, stochastic optimization has\nbecome a core technology in machine learning, largely due to the development of\nthe back propagation algorithm in fitting a neural network. The sole aim of\nthis article is to give a self-contained introduction to concepts and\nmathematical tools in gradient descent and stochastic optimization.\n",
+      "bm25_score": 34.709856117573395,
+      "rank": 45,
+      "hybrid_score": 0.012345679012345678
+    },
+    {
+      "id": "arxiv_31802",
+      "title": "On the Convergence of Adam and Beyond",
+      "abstract": "  Several recently proposed stochastic optimization methods that have been\nsuccessfully used in training deep networks such as RMSProp, Adam, Adadelta,\nNadam are based on using gradient updates scaled by square roots of exponential\nmoving averages of squared past gradients. In many applications, e.g. learning\nwith large output spaces, it has been empirically observed that these\nalgorithms fail to converge to an optimal solution (or a critical point in\nnonconvex settings). We show that one cause for such failures is the\nexponential moving average used in the algorithms. We provide an explicit\nexample of a simple convex optimization setting where Adam does not converge to\nthe optimal solution, and describe the precise problems with the previous\nanalysis of Adam algorithm. Our analysis suggests that the convergence issues\ncan be fixed by endowing such algorithms with `long-term memory' of past\ngradients, and propose new variants of the Adam algorithm which not only fix\nthe convergence issues but often also lead to improved empirical performance.\n",
+      "similarity": 0.03749120263060831,
+      "distance": 25.672924041748047,
+      "rank": 46,
+      "hybrid_score": 0.012048192771084338
+    },
+    {
+      "id": "arxiv_18102",
+      "title": "Train Feedfoward Neural Network with Layer-wise Adaptive Rate via\n  Approximating Back-matching Propagation",
+      "abstract": "  Stochastic gradient descent (SGD) has achieved great success in training deep\nneural network, where the gradient is computed through back-propagation.\nHowever, the back-propagated values of different layers vary dramatically. This\ninconsistence of gradient magnitude across different layers renders\noptimization of deep neural network with a single learning rate problematic. We\nintroduce the back-matching propagation which computes the backward values on\nthe layer's parameter and the input by matching backward values on the layer's\noutput. This leads to solving a bunch of least-squares problems, which requires\nhigh computational cost. We then reduce the back-matching propagation with\napproximations and propose an algorithm that turns to be the regular SGD with a\nlayer-wise adaptive learning rate strategy. This allows an easy implementation\nof our algorithm in current machine learning frameworks equipped with\nauto-differentiation. We apply our algorithm in training modern deep neural\nnetworks and achieve favorable results over SGD.\n",
+      "similarity": 0.03714324436202166,
+      "distance": 25.92279624938965,
+      "rank": 47,
+      "hybrid_score": 0.011904761904761904
+    },
+    {
+      "id": "arxiv_88617",
+      "title": "Continual Backprop: Stochastic Gradient Descent with Persistent\n  Randomness",
+      "abstract": "  The Backprop algorithm for learning in neural networks utilizes two\nmechanisms: first, stochastic gradient descent and second, initialization with\nsmall random weights, where the latter is essential to the effectiveness of the\nformer. We show that in continual learning setups, Backprop performs well\ninitially, but over time its performance degrades. Stochastic gradient descent\nalone is insufficient to learn continually; the initial randomness enables only\ninitial learning but not continual learning. To the best of our knowledge, ours\nis the first result showing this degradation in Backprop's ability to learn. To\naddress this degradation in Backprop's plasticity, we propose an algorithm that\ncontinually injects random features alongside gradient descent using a new\ngenerate-and-test process. We call this the \\textit{Continual Backprop}\nalgorithm. We show that, unlike Backprop, Continual Backprop is able to\ncontinually adapt in both supervised and reinforcement learning (RL) problems.\nContinual Backprop has the same computational complexity as Backprop and can be\nseen as a natural extension of Backprop for continual learning.\n",
+      "similarity": 0.036976597784569395,
+      "distance": 26.044132232666016,
+      "rank": 48,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_38990",
+      "title": "Partitioned integrators for thermodynamic parameterization of neural\n  networks",
+      "abstract": "  Traditionally, neural networks are parameterized using optimization\nprocedures such as stochastic gradient descent, RMSProp and ADAM. These\nprocedures tend to drive the parameters of the network toward a local minimum.\nIn this article, we employ alternative \"sampling\" algorithms (referred to here\nas \"thermodynamic parameterization methods\") which rely on discretized\nstochastic differential equations for a defined target distribution on\nparameter space. We show that the thermodynamic perspective already improves\nneural network training. Moreover, by partitioning the parameters based on\nnatural layer structure we obtain schemes with very rapid convergence for data\nsets with complicated loss landscapes.\n  We describe easy-to-implement hybrid partitioned numerical algorithms, based\non discretized stochastic differential equations, which are adapted to\nfeed-forward neural networks, including a multi-layer Langevin algorithm,\nAdLaLa (combining the adaptive Langevin and Langevin algorithms) and LOL\n(combining Langevin and Overdamped Langevin); we examine the convergence of\nthese methods using numerical studies and compare their performance among\nthemselves and in relation to standard alternatives such as stochastic gradient\ndescent and ADAM. We present evidence that thermodynamic parameterization\nmethods can be (i) faster, (ii) more accurate, and (iii) more robust than\nstandard algorithms used within machine learning frameworks.\n",
+      "bm25_score": 34.20474848058649,
+      "rank": 49,
+      "hybrid_score": 0.011764705882352941
+    },
+    {
+      "id": "arxiv_5126",
+      "title": "A non-linear learning & classification algorithm that achieves full\n  training accuracy with stellar classification accuracy",
+      "abstract": "  A fast Non-linear and non-iterative learning and classification algorithm is\nsynthesized and validated. This algorithm named the \"Reverse Ripple\nEffect(R.R.E)\", achieves 100% learning accuracy but is computationally\nexpensive upon classification. The R.R.E is a (deterministic) algorithm that\nsuper imposes Gaussian weighted functions on training points. In this work, the\nR.R.E algorithm is compared against known learning and classification\ntechniques/algorithms such as: the Perceptron Criterion algorithm, Linear\nSupport Vector machines, the Linear Fisher Discriminant and a simple Neural\nNetwork. The classification accuracy of the R.R.E algorithm is evaluated using\nsimulations conducted in MATLAB. The R.R.E algorithm's behaviour is analyzed\nunder linearly and non-linearly separable data sets. For the comparison with\nthe Neural Network, the classical XOR problem is considered.\n",
+      "similarity": 0.03684395717514014,
+      "distance": 26.14149284362793,
+      "rank": 50,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_13105",
+      "title": "Scalable Planning with Tensorflow for Hybrid Nonlinear Domains",
+      "abstract": "  Given recent deep learning results that demonstrate the ability to\neffectively optimize high-dimensional non-convex functions with gradient\ndescent optimization on GPUs, we ask in this paper whether symbolic gradient\noptimization tools such as Tensorflow can be effective for planning in hybrid\n(mixed discrete and continuous) nonlinear domains with high dimensional state\nand action spaces? To this end, we demonstrate that hybrid planning with\nTensorflow and RMSProp gradient descent is competitive with mixed integer\nlinear program (MILP) based optimization on piecewise linear planning domains\n(where we can compute optimal solutions) and substantially outperforms\nstate-of-the-art interior point methods for nonlinear planning domains.\nFurthermore, we remark that Tensorflow is highly scalable, converging to a\nstrong plan on a large-scale concurrent domain with a total of 576,000\ncontinuous action parameters distributed over a horizon of 96 time steps and\n100 parallel instances in only 4 minutes. We provide a number of insights that\nclarify such strong performance including observations that despite long\nhorizons, RMSProp avoids both the vanishing and exploding gradient problems.\nTogether these results suggest a new frontier for highly scalable planning in\nnonlinear hybrid domains by leveraging GPUs and the power of recent advances in\ngradient descent with highly optimized toolkits like Tensorflow.\n",
+      "bm25_score": 34.1693608276905,
+      "rank": 51,
+      "hybrid_score": 0.011627906976744186
+    },
+    {
+      "id": "arxiv_44121",
+      "title": "Convergence Analysis of a Momentum Algorithm with Adaptive Step Size for\n  Non Convex Optimization",
+      "abstract": "  Although ADAM is a very popular algorithm for optimizing the weights of\nneural networks, it has been recently shown that it can diverge even in simple\nconvex optimization examples. Several variants of ADAM have been proposed to\ncircumvent this convergence issue. In this work, we study the ADAM algorithm\nfor smooth nonconvex optimization under a boundedness assumption on the\nadaptive learning rate. The bound on the adaptive step size depends on the\nLipschitz constant of the gradient of the objective function and provides safe\ntheoretical adaptive step sizes. Under this boundedness assumption, we show a\nnovel first order convergence rate result in both deterministic and stochastic\ncontexts. Furthermore, we establish convergence rates of the function value\nsequence using the Kurdyka-Lojasiewicz property.\n",
+      "similarity": 0.03642543210597035,
+      "distance": 26.453346252441406,
+      "rank": 52,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_21228",
+      "title": "A Tight Convergence Analysis for Stochastic Gradient Descent with\n  Delayed Updates",
+      "abstract": "  We provide tight finite-time convergence bounds for gradient descent and\nstochastic gradient descent on quadratic functions, when the gradients are\ndelayed and reflect iterates from $\\tau$ rounds ago. First, we show that\nwithout stochastic noise, delays strongly affect the attainable optimization\nerror: In fact, the error can be as bad as non-delayed gradient descent ran on\nonly $1/\\tau$ of the gradients. In sharp contrast, we quantify how stochastic\nnoise makes the effect of delays negligible, improving on previous work which\nonly showed this phenomenon asymptotically or for much smaller delays. Also, in\nthe context of distributed optimization, the results indicate that the\nperformance of gradient descent with delays is competitive with synchronous\napproaches such as mini-batching. Our results are based on a novel technique\nfor analyzing convergence of optimization algorithms using generating\nfunctions.\n",
+      "bm25_score": 33.985189507491356,
+      "rank": 53,
+      "hybrid_score": 0.011363636363636364
+    },
+    {
+      "id": "arxiv_38546",
+      "title": "BGADAM: Boosting based Genetic-Evolutionary ADAM for Neural Network\n  Optimization",
+      "abstract": "  For various optimization methods, gradient descent-based algorithms can\nachieve outstanding performance and have been widely used in various tasks.\nAmong those commonly used algorithms, ADAM owns many advantages such as fast\nconvergence with both the momentum term and the adaptive learning rate.\nHowever, since the loss functions of most deep neural networks are non-convex,\nADAM also shares the drawback of getting stuck in local optima easily. To\nresolve such a problem, the idea of combining genetic algorithm with base\nlearners is introduced to rediscover the best solutions. Nonetheless, from our\nanalysis, the idea of combining genetic algorithm with a batch of base learners\nstill has its shortcomings. The effectiveness of genetic algorithm can hardly\nbe guaranteed if the unit models converge to close or the same solutions. To\nresolve this problem and further maximize the advantages of genetic algorithm\nwith base learners, we propose to implement the boosting strategy for input\nmodel training, which can subsequently improve the effectiveness of genetic\nalgorithm. In this paper, we introduce a novel optimization algorithm, namely\nBoosting based Genetic ADAM (BGADAM). With both theoretic analysis and\nempirical experiments, we will show that adding the boosting strategy into the\nBGADAM model can help models jump out the local optima and converge to better\nsolutions.\n",
+      "similarity": 0.03639452568823012,
+      "distance": 26.476659774780273,
+      "rank": 54,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_65551",
+      "title": "Expectigrad: Fast Stochastic Optimization with Robust Convergence\n  Properties",
+      "abstract": "  Many popular adaptive gradient methods such as Adam and RMSProp rely on an\nexponential moving average (EMA) to normalize their stepsizes. While the EMA\nmakes these methods highly responsive to new gradient information, recent\nresearch has shown that it also causes divergence on at least one convex\noptimization problem. We propose a novel method called Expectigrad, which\nadjusts stepsizes according to a per-component unweighted mean of all\nhistorical gradients and computes a bias-corrected momentum term jointly\nbetween the numerator and denominator. We prove that Expectigrad cannot diverge\non every instance of the optimization problem known to cause Adam to diverge.\nWe also establish a regret bound in the general stochastic nonconvex setting\nthat suggests Expectigrad is less susceptible to gradient variance than\nexisting methods are. Testing Expectigrad on several high-dimensional machine\nlearning tasks, we find it often performs favorably to state-of-the-art methods\nwith little hyperparameter tuning.\n",
+      "bm25_score": 33.955966670710325,
+      "rank": 55,
+      "hybrid_score": 0.011235955056179775
+    },
+    {
+      "id": "arxiv_102118",
+      "title": "Reverse Back Propagation to Make Full Use of Derivative",
+      "abstract": "  The development of the back-propagation algorithm represents a landmark in\nneural networks. We provide an approach that conducts the back-propagation\nagain to reverse the traditional back-propagation process to optimize the input\nloss at the input end of a neural network for better effects without extra\ncosts during the inference time. Then we further analyzed its principles and\nadvantages and disadvantages, reformulated the weight initialization strategy\nfor our method. And experiments on MNIST, CIFAR10, and CIFAR100 convinced our\napproaches could adapt to a larger range of learning rate and learn better than\nvanilla back-propagation.\n",
+      "similarity": 0.03635837599512788,
+      "distance": 26.503978729248047,
+      "rank": 56,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_90020",
+      "title": "Tom: Leveraging trend of the observed gradients for faster convergence",
+      "abstract": "  The success of deep learning can be attributed to various factors such as\nincrease in computational power, large datasets, deep convolutional neural\nnetworks, optimizers etc. Particularly, the choice of optimizer affects the\ngeneralization, convergence rate, and training stability. Stochastic Gradient\nDescent (SGD) is a first order iterative optimizer that updates the gradient\nuniformly for all parameters. This uniform update may not be suitable across\nthe entire training phase. A rudimentary solution for this is to employ a\nfine-tuned learning rate scheduler which decreases learning rate as a function\nof iteration. To eliminate the dependency of learning rate schedulers, adaptive\ngradient optimizers such as AdaGrad, AdaDelta, RMSProp, Adam employ a\nparameter-wise scaling term for learning rate which is a function of the\ngradient itself. We propose Tom (Trend over Momentum) optimizer, which is a\nnovel variant of Adam that takes into account of the trend which is observed\nfor the gradients in the loss landscape traversed by the neural network. In the\nproposed Tom optimizer, an additional smoothing equation is introduced to\naddress the trend observed during the process of optimization. The smoothing\nparameter introduced for the trend requires no tuning and can be used with\ndefault values. Experimental results for classification datasets such as\nCIFAR-10, CIFAR-100 and CINIC-10 image datasets show that Tom outperforms\nAdagrad, Adadelta, RMSProp and Adam in terms of both accuracy and has a faster\nconvergence. The source code is publicly made available at\nhttps://github.com/AnirudhMaiya/Tom\n",
+      "bm25_score": 33.83285347688141,
+      "rank": 57,
+      "hybrid_score": 0.011111111111111112
+    },
+    {
+      "id": "arxiv_86911",
+      "title": "SA-GD: Improved Gradient Descent Learning Strategy with Simulated\n  Annealing",
+      "abstract": "  Gradient descent algorithm is the most utilized method when optimizing\nmachine learning issues. However, there exists many local minimums and saddle\npoints in the loss function, especially for high dimensional non-convex\noptimization problems like deep learning. Gradient descent may make loss\nfunction trapped in these local intervals which impedes further optimization,\nresulting in poor generalization ability. This paper proposes the SA-GD\nalgorithm which introduces the thought of simulated annealing algorithm to\ngradient descent. SA-GD method offers model the ability of mounting hills in\nprobability, tending to enable the model to jump out of these local areas and\nconverge to a optimal state finally. We took CNN models as an example and\ntested the basic CNN models on various benchmark datasets. Compared to the\nbaseline models with traditional gradient descent algorithm, models with SA-GD\nalgorithm possess better generalization ability without sacrificing the\nefficiency and stability of model convergence. In addition, SA-GD can be\nutilized as an effective ensemble learning approach which improves the final\nperformance significantly.\n",
+      "similarity": 0.03625556811970711,
+      "distance": 26.58197021484375,
+      "rank": 58,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_20543",
+      "title": "Accelerated Randomized Coordinate Descent Algorithms for Stochastic\n  Optimization and Online Learning",
+      "abstract": "  We propose accelerated randomized coordinate descent algorithms for\nstochastic optimization and online learning. Our algorithms have significantly\nless per-iteration complexity than the known accelerated gradient algorithms.\nThe proposed algorithms for online learning have better regret performance than\nthe known randomized online coordinate descent algorithms. Furthermore, the\nproposed algorithms for stochastic optimization exhibit as good convergence\nrates as the best known randomized coordinate descent algorithms. We also show\nsimulation results to demonstrate performance of the proposed algorithms.\n",
+      "bm25_score": 33.613921326510905,
+      "rank": 59,
+      "hybrid_score": 0.01098901098901099
+    },
+    {
+      "id": "arxiv_52759",
+      "title": "Backprojection for Training Feedforward Neural Networks in the Input and\n  Feature Spaces",
+      "abstract": "  After the tremendous development of neural networks trained by\nbackpropagation, it is a good time to develop other algorithms for training\nneural networks to gain more insights into networks. In this paper, we propose\na new algorithm for training feedforward neural networks which is fairly faster\nthan backpropagation. This method is based on projection and reconstruction\nwhere, at every layer, the projected data and reconstructed labels are forced\nto be similar and the weights are tuned accordingly layer by layer. The\nproposed algorithm can be used for both input and feature spaces, named as\nbackprojection and kernel backprojection, respectively. This algorithm gives an\ninsight to networks with a projection-based perspective. The experiments on\nsynthetic datasets show the effectiveness of the proposed method.\n",
+      "similarity": 0.03624529424310206,
+      "distance": 26.58978843688965,
+      "rank": 60,
+      "hybrid_score": 0.010869565217391304
+    },
+    {
+      "id": "arxiv_8371",
+      "title": "A Kronecker-factored approximate Fisher matrix for convolution layers",
+      "abstract": "  Second-order optimization methods such as natural gradient descent have the\npotential to speed up training of neural networks by correcting for the\ncurvature of the loss function. Unfortunately, the exact natural gradient is\nimpractical to compute for large models, and most approximations either require\nan expensive iterative procedure or make crude approximations to the curvature.\nWe present Kronecker Factors for Convolution (KFC), a tractable approximation\nto the Fisher matrix for convolutional networks based on a structured\nprobabilistic model for the distribution over backpropagated derivatives.\nSimilarly to the recently proposed Kronecker-Factored Approximate Curvature\n(K-FAC), each block of the approximate Fisher matrix decomposes as the\nKronecker product of small matrices, allowing for efficient inversion. KFC\ncaptures important curvature information while still yielding comparably\nefficient updates to stochastic gradient descent (SGD). We show that the\nupdates are invariant to commonly used reparameterizations, such as centering\nof the activations. In our experiments, approximate natural gradient descent\nwith KFC was able to train convolutional networks several times faster than\ncarefully tuned SGD. Furthermore, it was able to train the networks in 10-20\ntimes fewer iterations than SGD, suggesting its potential applicability in a\ndistributed setting.\n",
+      "similarity": 0.03615639422502343,
+      "distance": 26.657625198364258,
+      "rank": 61,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_11101",
+      "title": "Neural Taylor Approximations: Convergence and Exploration in Rectifier\n  Networks",
+      "abstract": "  Modern convolutional networks, incorporating rectifiers and max-pooling, are\nneither smooth nor convex; standard guarantees therefore do not apply.\nNevertheless, methods from convex optimization such as gradient descent and\nAdam are widely used as building blocks for deep learning algorithms. This\npaper provides the first convergence guarantee applicable to modern convnets,\nwhich furthermore matches a lower bound for convex nonsmooth functions. The key\ntechnical tool is the neural Taylor approximation -- a straightforward\napplication of Taylor expansions to neural networks -- and the associated\nTaylor loss. Experiments on a range of optimizers, layers, and tasks provide\nevidence that the analysis accurately captures the dynamics of neural\noptimization. The second half of the paper applies the Taylor approximation to\nisolate the main difficulty in training rectifier nets -- that gradients are\nshattered -- and investigates the hypothesis that, by exploring the space of\nactivation configurations more thoroughly, adaptive optimizers such as RMSProp\nand Adam are able to converge to better solutions.\n",
+      "bm25_score": 33.295450145387036,
+      "rank": 62,
+      "hybrid_score": 0.010752688172043012
+    },
+    {
+      "id": "arxiv_111761",
+      "title": "A comparative study of back propagation and its alternatives on\n  multilayer perceptrons",
+      "abstract": "  The de facto algorithm for training the back pass of a feedforward neural\nnetwork is backpropagation (BP). The use of almost-everywhere differentiable\nactivation functions made it efficient and effective to propagate the gradient\nbackwards through layers of deep neural networks. However, in recent years,\nthere has been much research in alternatives to backpropagation. This analysis\nhas largely focused on reaching state-of-the-art accuracy in multilayer\nperceptrons (MLPs) and convolutional neural networks (CNNs). In this paper, we\nanalyze the stability and similarity of predictions and neurons in MLPs and\npropose a new variation of one of the algorithms.\n",
+      "similarity": 0.03611353036815842,
+      "distance": 26.690452575683594,
+      "rank": 63,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_23846",
+      "title": "Riemannian Adaptive Optimization Methods",
+      "abstract": "  Several first order stochastic optimization methods commonly used in the\nEuclidean domain such as stochastic gradient descent (SGD), accelerated\ngradient descent or variance reduced methods have already been adapted to\ncertain Riemannian settings. However, some of the most popular of these\noptimization tools - namely Adam , Adagrad and the more recent Amsgrad - remain\nto be generalized to Riemannian manifolds. We discuss the difficulty of\ngeneralizing such adaptive schemes to the most agnostic Riemannian setting, and\nthen provide algorithms and convergence proofs for geodesically convex\nobjectives in the particular case of a product of Riemannian manifolds, in\nwhich adaptivity is implemented across manifolds in the cartesian product. Our\ngeneralization is tight in the sense that choosing the Euclidean space as\nRiemannian manifold yields the same algorithms and regret bounds as those that\nwere already known for the standard algorithms. Experimentally, we show faster\nconvergence and to a lower train loss value for Riemannian adaptive methods\nover their corresponding baselines on the realistic task of embedding the\nWordNet taxonomy in the Poincare ball.\n",
+      "bm25_score": 33.19992379152602,
+      "rank": 64,
+      "hybrid_score": 0.010638297872340425
+    },
+    {
+      "id": "arxiv_114892",
+      "title": "A comparative study of back propagation and its alternatives on multilayer perceptrons",
+      "abstract": "The de facto algorithm for training the back pass of a feedforward neural\nnetwork is backpropagation (BP). The use of almost-everywhere differentiable\nactivation functions made it efficient and effective to propagate the gradient\nbackwards through layers of deep neural networks. However, in recent years,\nthere has been much research in alternatives to backpropagation. This analysis\nhas largely focused on reaching state-of-the-art accuracy in multilayer\nperceptrons (MLPs) and convolutional neural networks (CNNs). In this paper, we\nanalyze the stability and similarity of predictions and neurons in MLPs and\npropose a new variation of one of the algorithms.",
+      "similarity": 0.03611353036815842,
+      "distance": 26.690452575683594,
+      "rank": 65,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_85459",
+      "title": "Proxy Convexity: A Unified Framework for the Analysis of Neural Networks\n  Trained by Gradient Descent",
+      "abstract": "  Although the optimization objectives for learning neural networks are highly\nnon-convex, gradient-based methods have been wildly successful at learning\nneural networks in practice. This juxtaposition has led to a number of recent\nstudies on provable guarantees for neural networks trained by gradient descent.\nUnfortunately, the techniques in these works are often highly specific to the\nproblem studied in each setting, relying on different assumptions on the\ndistribution, optimization parameters, and network architectures, making it\ndifficult to generalize across different settings. In this work, we propose a\nunified non-convex optimization framework for the analysis of neural network\ntraining. We introduce the notions of proxy convexity and proxy\nPolyak-Lojasiewicz (PL) inequalities, which are satisfied if the original\nobjective function induces a proxy objective function that is implicitly\nminimized when using gradient methods. We show that stochastic gradient descent\n(SGD) on objectives satisfying proxy convexity or the proxy PL inequality leads\nto efficient guarantees for proxy objective functions. We further show that\nmany existing guarantees for neural networks trained by gradient descent can be\nunified through proxy convexity and proxy PL inequalities.\n",
+      "bm25_score": 33.198872792304634,
+      "rank": 66,
+      "hybrid_score": 0.010526315789473684
+    },
+    {
+      "id": "arxiv_96531",
+      "title": "Random-reshuffled SARAH does not need a full gradient computations",
+      "abstract": "  The StochAstic Recursive grAdient algoritHm (SARAH) algorithm is a variance\nreduced variant of the Stochastic Gradient Descent (SGD) algorithm that needs a\ngradient of the objective function from time to time. In this paper, we remove\nthe necessity of a full gradient computation. This is achieved by using a\nrandomized reshuffling strategy and aggregating stochastic gradients obtained\nin each epoch. The aggregated stochastic gradients serve as an estimate of a\nfull gradient in the SARAH algorithm. We provide a theoretical analysis of the\nproposed approach and conclude the paper with numerical experiments that\ndemonstrate the efficiency of this approach.\n",
+      "similarity": 0.03609563144738809,
+      "distance": 26.70418357849121,
+      "rank": 67,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_63177",
+      "title": "Stochastic Markov Gradient Descent and Training Low-Bit Neural Networks",
+      "abstract": "  The massive size of modern neural networks has motivated substantial recent\ninterest in neural network quantization. We introduce Stochastic Markov\nGradient Descent (SMGD), a discrete optimization method applicable to training\nquantized neural networks. The SMGD algorithm is designed for settings where\nmemory is highly constrained during training. We provide theoretical guarantees\nof algorithm performance as well as encouraging numerical results.\n",
+      "bm25_score": 33.16411787065936,
+      "rank": 68,
+      "hybrid_score": 0.010416666666666666
+    },
+    {
+      "id": "arxiv_35683",
+      "title": "Adaptive Learning Rate Clipping Stabilizes Learning",
+      "abstract": "  Artificial neural network training with stochastic gradient descent can be\ndestabilized by \"bad batches\" with high losses. This is often problematic for\ntraining with small batch sizes, high order loss functions or unstably high\nlearning rates. To stabilize learning, we have developed adaptive learning rate\nclipping (ALRC) to limit backpropagated losses to a number of standard\ndeviations above their running means. ALRC is designed to complement existing\nlearning algorithms: Our algorithm is computationally inexpensive, can be\napplied to any loss function or batch size, is robust to hyperparameter choices\nand does not affect backpropagated gradient distributions. Experiments with\nCIFAR-10 supersampling show that ALCR decreases errors for unstable mean\nquartic error training while stable mean squared error training is unaffected.\nWe also show that ALRC decreases unstable mean squared errors for partial\nscanning transmission electron micrograph completion. Our source code is\npublicly available at https://github.com/Jeffrey-Ede/ALRC\n",
+      "similarity": 0.03601119277940857,
+      "distance": 26.76914405822754,
+      "rank": 69,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_32403",
+      "title": "A Latent Variational Framework for Stochastic Optimization",
+      "abstract": "  This paper provides a unifying theoretical framework for stochastic\noptimization algorithms by means of a latent stochastic variational problem.\nUsing techniques from stochastic control, the solution to the variational\nproblem is shown to be equivalent to that of a Forward Backward Stochastic\nDifferential Equation (FBSDE). By solving these equations, we recover a variety\nof existing adaptive stochastic gradient descent methods. This framework\nestablishes a direct connection between stochastic optimization algorithms and\na secondary Bayesian inference problem on gradients, where a prior measure on\nnoisy gradient observations determines the resulting algorithm.\n",
+      "bm25_score": 33.153509393035975,
+      "rank": 70,
+      "hybrid_score": 0.010309278350515464
+    },
+    {
+      "id": "arxiv_5434",
+      "title": "Kickback cuts Backprop's red-tape: Biologically plausible credit\n  assignment in neural networks",
+      "abstract": "  Error backpropagation is an extremely effective algorithm for assigning\ncredit in artificial neural networks. However, weight updates under Backprop\ndepend on lengthy recursive computations and require separate output and error\nmessages -- features not shared by biological neurons, that are perhaps\nunnecessary. In this paper, we revisit Backprop and the credit assignment\nproblem. We first decompose Backprop into a collection of interacting learning\nalgorithms; provide regret bounds on the performance of these sub-algorithms;\nand factorize Backprop's error signals. Using these results, we derive a new\ncredit assignment algorithm for nonparametric regression, Kickback, that is\nsignificantly simpler than Backprop. Finally, we provide a sufficient condition\nfor Kickback to follow error gradients, and show that Kickback matches\nBackprop's performance on real-world regression benchmarks.\n",
+      "similarity": 0.036009409502223595,
+      "distance": 26.770519256591797,
+      "rank": 71,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_33943",
+      "title": "VecHGrad for Solving Accurately Complex Tensor Decomposition",
+      "abstract": "  Tensor decomposition, a collection of factorization techniques for\nmultidimensional arrays, are among the most general and powerful tools for\nscientific analysis. However, because of their increasing size, today's data\nsets require more complex tensor decomposition involving factorization with\nmultiple matrices and diagonal tensors such as DEDICOM or PARATUCK2.\nTraditional tensor resolution algorithms such as Stochastic Gradient Descent\n(SGD), Non-linear Conjugate Gradient descent (NCG) or Alternating Least Square\n(ALS), cannot be easily applied to complex tensor decomposition or often lead\nto poor accuracy at convergence. We propose a new resolution algorithm, called\nVecHGrad, for accurate and efficient stochastic resolution over all existing\ntensor decomposition, specifically designed for complex decomposition. VecHGrad\nrelies on gradient, Hessian-vector product and adaptive line search to ensure\nthe convergence during optimization. Our experiments on five real-world data\nsets with the state-of-the-art deep learning gradient optimization models show\nthat VecHGrad is capable of converging considerably faster because of its\nsuperior theoretical convergence rate per step. Therefore, VecHGrad targets as\nwell deep learning optimizer algorithms. The experiments are performed for\nvarious tensor decomposition including CP, DEDICOM and PARATUCK2. Although it\ninvolves a slightly more complex update rule, VecHGrad's runtime is similar in\npractice to that of gradient methods such as SGD, Adam or RMSProp.\n",
+      "bm25_score": 33.09029142202101,
+      "rank": 72,
+      "hybrid_score": 0.01020408163265306
+    },
+    {
+      "id": "arxiv_77250",
+      "title": "Analytically Tractable Inference in Deep Neural Networks",
+      "abstract": "  Since its inception, deep learning has been overwhelmingly reliant on\nbackpropagation and gradient-based optimization algorithms in order to learn\nweight and bias parameter values. Tractable Approximate Gaussian Inference\n(TAGI) algorithm was shown to be a viable and scalable alternative to\nbackpropagation for shallow fully-connected neural networks. In this paper, we\nare demonstrating how TAGI matches or exceeds the performance of\nbackpropagation, for training classic deep neural network architectures.\nAlthough TAGI's computational efficiency is still below that of deterministic\napproaches relying on backpropagation, it outperforms them on classification\ntasks and matches their performance for information maximizing generative\nadversarial networks while using smaller architectures trained with fewer\nepochs.\n",
+      "similarity": 0.03600547999054208,
+      "distance": 26.773550033569336,
+      "rank": 73,
+      "hybrid_score": 0.010101010101010102
+    },
+    {
+      "id": "arxiv_36999",
+      "title": "Iterative temporal differencing with random synaptic feedback weights\n  support error backpropagation for deep learning",
+      "abstract": "  This work shows that a differentiable activation function is not necessary\nany more for error backpropagation. The derivative of the activation function\ncan be replaced by an iterative temporal differencing using fixed random\nfeedback alignment. Using fixed random synaptic feedback alignment with an\niterative temporal differencing is transforming the traditional error\nbackpropagation into a more biologically plausible approach for learning deep\nneural network architectures. This can be a big step toward the integration of\nSTDP-based error backpropagation in deep learning.\n",
+      "similarity": 0.035910311618638696,
+      "distance": 26.84715461730957,
+      "rank": 74,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_18694",
+      "title": "A Proximal Block Coordinate Descent Algorithm for Deep Neural Network\n  Training",
+      "abstract": "  Training deep neural networks (DNNs) efficiently is a challenge due to the\nassociated highly nonconvex optimization. The backpropagation (backprop)\nalgorithm has long been the most widely used algorithm for gradient computation\nof parameters of DNNs and is used along with gradient descent-type algorithms\nfor this optimization task. Recent work have shown the efficiency of block\ncoordinate descent (BCD) type methods empirically for training DNNs. In view of\nthis, we propose a novel algorithm based on the BCD method for training DNNs\nand provide its global convergence results built upon the powerful framework of\nthe Kurdyka-Lojasiewicz (KL) property. Numerical experiments on standard\ndatasets demonstrate its competitive efficiency against standard optimizers\nwith backprop.\n",
+      "bm25_score": 32.925475759239745,
+      "rank": 75,
+      "hybrid_score": 0.01
+    },
+    {
+      "id": "arxiv_5704",
+      "title": "Disjunctive Normal Networks",
+      "abstract": "  Artificial neural networks are powerful pattern classifiers; however, they\nhave been surpassed in accuracy by methods such as support vector machines and\nrandom forests that are also easier to use and faster to train.\nBackpropagation, which is used to train artificial neural networks, suffers\nfrom the herd effect problem which leads to long training times and limit\nclassification accuracy. We use the disjunctive normal form and approximate the\nboolean conjunction operations with products to construct a novel network\narchitecture. The proposed model can be trained by minimizing an error function\nand it allows an effective and intuitive initialization which solves the\nherd-effect problem associated with backpropagation. This leads to state-of-the\nart classification accuracy and fast training times. In addition, our model can\nbe jointly optimized with convolutional features in an unified structure\nleading to state-of-the-art results on computer vision problems with fast\nconvergence rates. A GPU implementation of LDNN with optional convolutional\nfeatures is also available\n",
+      "similarity": 0.035884369059916155,
+      "distance": 26.867286682128906,
+      "rank": 76,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_36626",
+      "title": "Which Algorithmic Choices Matter at Which Batch Sizes? Insights From a\n  Noisy Quadratic Model",
+      "abstract": "  Increasing the batch size is a popular way to speed up neural network\ntraining, but beyond some critical batch size, larger batch sizes yield\ndiminishing returns. In this work, we study how the critical batch size changes\nbased on properties of the optimization algorithm, including acceleration and\npreconditioning, through two different lenses: large scale experiments, and\nanalysis of a simple noisy quadratic model (NQM). We experimentally demonstrate\nthat optimization algorithms that employ preconditioning, specifically Adam and\nK-FAC, result in much larger critical batch sizes than stochastic gradient\ndescent with momentum. We also demonstrate that the NQM captures many of the\nessential features of real neural network training, despite being drastically\nsimpler to work with. The NQM predicts our results with preconditioned\noptimizers, previous results with accelerated gradient descent, and other\nresults around optimal learning rates and large batch training, making it a\nuseful tool to generate testable predictions about neural network optimization.\n",
+      "bm25_score": 32.8271715900702,
+      "rank": 77,
+      "hybrid_score": 0.009900990099009901
+    },
+    {
+      "id": "arxiv_101311",
+      "title": "PSO-PINN: Physics-Informed Neural Networks Trained with Particle Swarm\n  Optimization",
+      "abstract": "  Physics-informed neural networks (PINNs) have recently emerged as a promising\napplication of deep learning in a wide range of engineering and scientific\nproblems based on partial differential equation models. However, evidence shows\nthat PINN training by gradient descent displays pathologies and stiffness in\ngradient flow dynamics. In this paper, we propose the use of a hybrid particle\nswarm optimization and gradient descent approach to train PINNs. The resulting\nPSO-PINN algorithm not only mitigates the undesired behaviors of PINNs trained\nwith standard gradient descent, but also presents an ensemble approach to PINN\nthat affords the possibility of robust predictions with quantified uncertainty.\nExperimental results using the Poisson, advection, and Burgers equations show\nthat PSO-PINN consistently outperforms a baseline PINN trained with Adam\ngradient descent.\n",
+      "bm25_score": 32.75916765440994,
+      "rank": 78,
+      "hybrid_score": 0.00980392156862745
+    },
+    {
+      "id": "arxiv_58417",
+      "title": "MaxVA: Fast Adaptation of Step Sizes by Maximizing Observed Variance of\n  Gradients",
+      "abstract": "  Adaptive gradient methods such as RMSProp and Adam use exponential moving\nestimate of the squared gradient to compute adaptive step sizes, achieving\nbetter convergence than SGD in face of noisy objectives. However, Adam can have\nundesirable convergence behaviors due to unstable or extreme adaptive learning\nrates. Methods such as AMSGrad and AdaBound have been proposed to stabilize the\nadaptive learning rates of Adam in the later stage of training, but they do not\noutperform Adam in some practical tasks such as training Transformers\n\\cite{transformer}. In this paper, we propose an adaptive learning rate\nprinciple, in which the running mean of squared gradient in Adam is replaced by\na weighted mean, with weights chosen to maximize the estimated variance of each\ncoordinate. This results in a faster adaptation to the local gradient variance,\nwhich leads to more desirable empirical convergence behaviors than Adam. We\nprove the proposed algorithm converges under mild assumptions for nonconvex\nstochastic optimization problems, and demonstrate the improved efficacy of our\nadaptive averaging approach on machine translation, natural language\nunderstanding and large-batch pretraining of BERT. The code is available at\nhttps://github.com/zhuchen03/MaxVA.\n",
+      "bm25_score": 32.72799561704702,
+      "rank": 79,
+      "hybrid_score": 0.009708737864077669
+    },
+    {
+      "id": "arxiv_92110",
+      "title": "CBP: Backpropagation with constraint on weight precision using a\n  pseudo-Lagrange multiplier method",
+      "abstract": "  Backward propagation of errors (backpropagation) is a method to minimize\nobjective functions (e.g., loss functions) of deep neural networks by\nidentifying optimal sets of weights and biases. Imposing constraints on weight\nprecision is often required to alleviate prohibitive workloads on hardware.\nDespite the remarkable success of backpropagation, the algorithm itself is not\ncapable of considering such constraints unless additional algorithms are\napplied simultaneously. To address this issue, we propose the constrained\nbackpropagation (CBP) algorithm based on a pseudo-Lagrange multiplier method to\nobtain the optimal set of weights that satisfy a given set of constraints. The\ndefining characteristic of the proposed CBP algorithm is the utilization of a\nLagrangian function (loss function plus constraint function) as its objective\nfunction. We considered various types of constraints--binary, ternary, one-bit\nshift, and two-bit shift weight constraints. As a post-training method, CBP\napplied to AlexNet, ResNet-18, ResNet-50, and GoogLeNet on ImageNet, which were\npre-trained using the conventional backpropagation. For all cases, the proposed\nalgorithm outperforms the state-of-the-art methods on ImageNet, e.g., 66.6%,\n74.4%, and 64.0% top-1 accuracy for ResNet-18, ResNet-50, and GoogLeNet with\nbinary weights, respectively. This highlights CBP as a learning algorithm to\naddress diverse constraints with the minimal performance loss by employing\nappropriate constraint functions.\n",
+      "similarity": 0.03572182668555795,
+      "distance": 26.994089126586914,
+      "rank": 80,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_101357",
+      "title": "Backpropagation Neural Tree",
+      "abstract": "  We propose a novel algorithm called Backpropagation Neural Tree (BNeuralT),\nwhich is a stochastic computational dendritic tree. BNeuralT takes random\nrepeated inputs through its leaves and imposes dendritic nonlinearities through\nits internal connections like a biological dendritic tree would do. Considering\nthe dendritic-tree like plausible biological properties, BNeuralT is a single\nneuron neural tree model with its internal sub-trees resembling dendritic\nnonlinearities. BNeuralT algorithm produces an ad hoc neural tree which is\ntrained using a stochastic gradient descent optimizer like gradient descent\n(GD), momentum GD, Nesterov accelerated GD, Adagrad, RMSprop, or Adam. BNeuralT\ntraining has two phases, each computed in a depth-first search manner: the\nforward pass computes neural tree's output in a post-order traversal, while the\nerror backpropagation during the backward pass is performed recursively in a\npre-order traversal. A BNeuralT model can be considered a minimal subset of a\nneural network (NN), meaning it is a \"thinned\" NN whose complexity is lower\nthan an ordinary NN. Our algorithm produces high-performing and parsimonious\nmodels balancing the complexity with descriptive ability on a wide variety of\nmachine learning problems: classification, regression, and pattern recognition.\n",
+      "bm25_score": 32.573402295393855,
+      "rank": 81,
+      "hybrid_score": 0.009523809523809525
+    },
+    {
+      "id": "arxiv_32579",
+      "title": "Improving Discrete Latent Representations With Differentiable\n  Approximation Bridges",
+      "abstract": "  Modern neural network training relies on piece-wise (sub-)differentiable\nfunctions in order to use backpropagation to update model parameters. In this\nwork, we introduce a novel method to allow simple non-differentiable functions\nat intermediary layers of deep neural networks. We do so by training with a\ndifferentiable approximation bridge (DAB) neural network which approximates the\nnon-differentiable forward function and provides gradient updates during\nbackpropagation. We present strong empirical results (performing over 600\nexperiments) in four different domains: unsupervised (image) representation\nlearning, variational (image) density estimation, image classification, and\nsequence sorting to demonstrate that our proposed method improves state of the\nart performance. We demonstrate that training with DAB aided discrete\nnon-differentiable functions improves image reconstruction quality and\nposterior linear separability by 10% against the Gumbel-Softmax relaxed\nestimator [37, 26] as well as providing a 9% improvement in the test\nvariational lower bound in comparison to the state of the art RELAX [16]\ndiscrete estimator. We also observe an accuracy improvement of 77% in neural\nsequence sorting and a 25% improvement against the straight-through estimator\n[5] in an image classification setting. The DAB network is not used for\ninference and expands the class of functions that are usable in neural\nnetworks.\n",
+      "similarity": 0.0357140302676352,
+      "distance": 27.000200271606445,
+      "rank": 82,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_12095",
+      "title": "Training Deep Neural Networks via Optimization Over Graphs",
+      "abstract": "  In this work, we propose to train a deep neural network by distributed\noptimization over a graph. Two nonlinear functions are considered: the\nrectified linear unit (ReLU) and a linear unit with both lower and upper\ncutoffs (DCutLU). The problem reformulation over a graph is realized by\nexplicitly representing ReLU or DCutLU using a set of slack variables. We then\napply the alternating direction method of multipliers (ADMM) to update the\nweights of the network layerwise by solving subproblems of the reformulated\nproblem. Empirical results suggest that the ADMM-based method is less sensitive\nto overfitting than the stochastic gradient descent (SGD) and Adam methods.\n",
+      "bm25_score": 32.415470729590915,
+      "rank": 83,
+      "hybrid_score": 0.009433962264150943
+    },
+    {
+      "id": "arxiv_20776",
+      "title": "When Will Gradient Methods Converge to Max-margin Classifier under ReLU\n  Models?",
+      "abstract": "  We study the implicit bias of gradient descent methods in solving a binary\nclassification problem over a linearly separable dataset. The classifier is\ndescribed by a nonlinear ReLU model and the objective function adopts the\nexponential loss function. We first characterize the landscape of the loss\nfunction and show that there can exist spurious asymptotic local minima besides\nasymptotic global minima. We then show that gradient descent (GD) can converge\nto either a global or a local max-margin direction, or may diverge from the\ndesired max-margin direction in a general context. For stochastic gradient\ndescent (SGD), we show that it converges in expectation to either the global or\nthe local max-margin direction if SGD converges. We further explore the\nimplicit bias of these algorithms in learning a multi-neuron network under\ncertain stationary conditions, and show that the learned classifier maximizes\nthe margins of each sample pattern partition under the ReLU activation.\n",
+      "similarity": 0.03570056245845025,
+      "distance": 27.01076316833496,
+      "rank": 84,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_23832",
+      "title": "Optimal Adaptive and Accelerated Stochastic Gradient Descent",
+      "abstract": "  Stochastic gradient descent (\\textsc{Sgd}) methods are the most powerful\noptimization tools in training machine learning and deep learning models.\nMoreover, acceleration (a.k.a. momentum) methods and diagonal scaling (a.k.a.\nadaptive gradient) methods are the two main techniques to improve the slow\nconvergence of \\textsc{Sgd}. While empirical studies have demonstrated\npotential advantages of combining these two techniques, it remains unknown\nwhether these methods can achieve the optimal rate of convergence for\nstochastic optimization. In this paper, we present a new class of adaptive and\naccelerated stochastic gradient descent methods and show that they exhibit the\noptimal sampling and iteration complexity for stochastic optimization. More\nspecifically, we show that diagonal scaling, initially designed to improve\nvanilla stochastic gradient, can be incorporated into accelerated stochastic\ngradient descent to achieve the optimal rate of convergence for smooth\nstochastic optimization. We also show that momentum, apart from being known to\nspeed up the convergence rate of deterministic optimization, also provides us\nnew ways of designing non-uniform and aggressive moving average schemes in\nstochastic optimization. Finally, we present some heuristics that help to\nimplement adaptive accelerated stochastic gradient descent methods and to\nfurther improve their practical performance for machine learning and deep\nlearning.\n",
+      "bm25_score": 32.280904051077314,
+      "rank": 85,
+      "hybrid_score": 0.009345794392523364
+    },
+    {
+      "id": "arxiv_9842",
+      "title": "Alternating Back-Propagation for Generator Network",
+      "abstract": "  This paper proposes an alternating back-propagation algorithm for learning\nthe generator network model. The model is a non-linear generalization of factor\nanalysis. In this model, the mapping from the continuous latent factors to the\nobserved signal is parametrized by a convolutional neural network. The\nalternating back-propagation algorithm iterates the following two steps: (1)\nInferential back-propagation, which infers the latent factors by Langevin\ndynamics or gradient descent. (2) Learning back-propagation, which updates the\nparameters given the inferred latent factors by gradient descent. The gradient\ncomputations in both steps are powered by back-propagation, and they share most\nof their code in common. We show that the alternating back-propagation\nalgorithm can learn realistic generator models of natural images, video\nsequences, and sounds. Moreover, it can also be used to learn from incomplete\nor indirect training data.\n",
+      "similarity": 0.03566357709035826,
+      "distance": 27.039812088012695,
+      "rank": 86,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_72189",
+      "title": "Stochastic Gradient Variance Reduction by Solving a Filtering Problem",
+      "abstract": "  Deep neural networks (DNN) are typically optimized using stochastic gradient\ndescent (SGD). However, the estimation of the gradient using stochastic samples\ntends to be noisy and unreliable, resulting in large gradient variance and bad\nconvergence. In this paper, we propose \\textbf{Filter Gradient Decent}~(FGD),\nan efficient stochastic optimization algorithm that makes the consistent\nestimation of the local gradient by solving an adaptive filtering problem with\ndifferent design of filters. Our method reduces variance in stochastic gradient\ndescent by incorporating the historical states to enhance the current\nestimation. It is able to correct noisy gradient direction as well as to\naccelerate the convergence of learning. We demonstrate the effectiveness of the\nproposed Filter Gradient Descent on numerical optimization and training neural\nnetworks, where it achieves superior and robust performance compared with\ntraditional momentum-based methods. To the best of our knowledge, we are the\nfirst to provide a practical solution that integrates filtering into gradient\nestimation by making the analogy between gradient estimation and filtering\nproblems in signal processing. (The code is provided in\nhttps://github.com/Adamdad/Filter-Gradient-Decent)\n",
+      "bm25_score": 32.238727148512346,
+      "rank": 87,
+      "hybrid_score": 0.009259259259259259
+    },
+    {
+      "id": "arxiv_37147",
+      "title": "Lookahead Optimizer: k steps forward, 1 step back",
+      "abstract": "  The vast majority of successful deep neural networks are trained using\nvariants of stochastic gradient descent (SGD) algorithms. Recent attempts to\nimprove SGD can be broadly categorized into two approaches: (1) adaptive\nlearning rate schemes, such as AdaGrad and Adam, and (2) accelerated schemes,\nsuch as heavy-ball and Nesterov momentum. In this paper, we propose a new\noptimization algorithm, Lookahead, that is orthogonal to these previous\napproaches and iteratively updates two sets of weights. Intuitively, the\nalgorithm chooses a search direction by looking ahead at the sequence of fast\nweights generated by another optimizer. We show that Lookahead improves the\nlearning stability and lowers the variance of its inner optimizer with\nnegligible computation and memory cost. We empirically demonstrate Lookahead\ncan significantly improve the performance of SGD and Adam, even with their\ndefault hyperparameter settings on ImageNet, CIFAR-10/100, neural machine\ntranslation, and Penn Treebank.\n",
+      "similarity": 0.03557697808080916,
+      "distance": 27.108064651489258,
+      "rank": 88,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_10191",
+      "title": "SGDR: Stochastic Gradient Descent with Warm Restarts",
+      "abstract": "  Restart techniques are common in gradient-free optimization to deal with\nmultimodal functions. Partial warm restarts are also gaining popularity in\ngradient-based optimization to improve the rate of convergence in accelerated\ngradient schemes to deal with ill-conditioned functions. In this paper, we\npropose a simple warm restart technique for stochastic gradient descent to\nimprove its anytime performance when training deep neural networks. We\nempirically study its performance on the CIFAR-10 and CIFAR-100 datasets, where\nwe demonstrate new state-of-the-art results at 3.14% and 16.21%, respectively.\nWe also demonstrate its advantages on a dataset of EEG recordings and on a\ndownsampled version of the ImageNet dataset. Our source code is available at\nhttps://github.com/loshchil/SGDR\n",
+      "bm25_score": 32.08612393023363,
+      "rank": 89,
+      "hybrid_score": 0.00909090909090909
+    },
+    {
+      "id": "arxiv_35243",
+      "title": "Gradient Descent Maximizes the Margin of Homogeneous Neural Networks",
+      "abstract": "  In this paper, we study the implicit regularization of the gradient descent\nalgorithm in homogeneous neural networks, including fully-connected and\nconvolutional neural networks with ReLU or LeakyReLU activations. In\nparticular, we study the gradient descent or gradient flow (i.e., gradient\ndescent with infinitesimal step size) optimizing the logistic loss or\ncross-entropy loss of any homogeneous model (possibly non-smooth), and show\nthat if the training loss decreases below a certain threshold, then we can\ndefine a smoothed version of the normalized margin which increases over time.\nWe also formulate a natural constrained optimization problem related to margin\nmaximization, and prove that both the normalized margin and its smoothed\nversion converge to the objective value at a KKT point of the optimization\nproblem. Our results generalize the previous results for logistic regression\nwith one-layer or multi-layer linear networks, and provide more quantitative\nconvergence results with weaker assumptions than previous results for\nhomogeneous smooth neural networks. We conduct several experiments to justify\nour theoretical finding on MNIST and CIFAR-10 datasets. Finally, as margin is\nclosely related to robustness, we discuss potential benefits of training longer\nfor improving the robustness of the model.\n",
+      "similarity": 0.03556201168519974,
+      "distance": 27.11989402770996,
+      "rank": 90,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_52157",
+      "title": "Second-Order Guarantees in Centralized, Federated and Decentralized\n  Nonconvex Optimization",
+      "abstract": "  Rapid advances in data collection and processing capabilities have allowed\nfor the use of increasingly complex models that give rise to nonconvex\noptimization problems. These formulations, however, can be arbitrarily\ndifficult to solve in general, in the sense that even simply verifying that a\ngiven point is a local minimum can be NP-hard [1]. Still, some relatively\nsimple algorithms have been shown to lead to surprisingly good empirical\nresults in many contexts of interest. Perhaps the most prominent example is the\nsuccess of the backpropagation algorithm for training neural networks. Several\nrecent works have pursued rigorous analytical justification for this phenomenon\nby studying the structure of the nonconvex optimization problems and\nestablishing that simple algorithms, such as gradient descent and its\nvariations, perform well in converging towards local minima and avoiding\nsaddle-points. A key insight in these analyses is that gradient perturbations\nplay a critical role in allowing local descent algorithms to efficiently\ndistinguish desirable from undesirable stationary points and escape from the\nlatter. In this article, we cover recent results on second-order guarantees for\nstochastic first-order optimization algorithms in centralized, federated, and\ndecentralized architectures.\n",
+      "bm25_score": 31.99331976415541,
+      "rank": 91,
+      "hybrid_score": 0.009009009009009009
+    },
+    {
+      "id": "arxiv_8638",
+      "title": "Practical Riemannian Neural Networks",
+      "abstract": "  We provide the first experimental results on non-synthetic datasets for the\nquasi-diagonal Riemannian gradient descents for neural networks introduced in\n[Ollivier, 2015]. These include the MNIST, SVHN, and FACE datasets as well as a\npreviously unpublished electroencephalogram dataset. The quasi-diagonal\nRiemannian algorithms consistently beat simple stochastic gradient gradient\ndescents by a varying margin. The computational overhead with respect to simple\nbackpropagation is around a factor $2$. Perhaps more interestingly, these\nmethods also reach their final performance quickly, thus requiring fewer\ntraining epochs and a smaller total computation time.\n  We also present an implementation guide to these Riemannian gradient descents\nfor neural networks, showing how the quasi-diagonal versions can be implemented\nwith minimal effort on top of existing routines which compute gradients.\n",
+      "similarity": 0.03554262864058435,
+      "distance": 27.135229110717773,
+      "rank": 92,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_33689",
+      "title": "Stochastic Gradient Methods with Layer-wise Adaptive Moments for\n  Training of Deep Networks",
+      "abstract": "  We propose NovoGrad, an adaptive stochastic gradient descent method with\nlayer-wise gradient normalization and decoupled weight decay. In our\nexperiments on neural networks for image classification, speech recognition,\nmachine translation, and language modeling, it performs on par or better than\nwell tuned SGD with momentum and Adam or AdamW. Additionally, NovoGrad (1) is\nrobust to the choice of learning rate and weight initialization, (2) works well\nin a large batch setting, and (3) has two times smaller memory footprint than\nAdam.\n",
+      "bm25_score": 31.99256403422141,
+      "rank": 93,
+      "hybrid_score": 0.008928571428571428
+    },
+    {
+      "id": "arxiv_19788",
+      "title": "Efficient Exploration of Gradient Space for Online Learning to Rank",
+      "abstract": "  Online learning to rank (OL2R) optimizes the utility of returned search\nresults based on implicit feedback gathered directly from users. To improve the\nestimates, OL2R algorithms examine one or more exploratory gradient directions\nand update the current ranker if a proposed one is preferred by users via an\ninterleaved test. In this paper, we accelerate the online learning process by\nefficient exploration in the gradient space. Our algorithm, named as Null Space\nGradient Descent, reduces the exploration space to only the \\emph{null space}\nof recent poorly performing gradients. This prevents the algorithm from\nrepeatedly exploring directions that have been discouraged by the most recent\ninteractions with users. To improve sensitivity of the resulting interleaved\ntest, we selectively construct candidate rankers to maximize the chance that\nthey can be differentiated by candidate ranking documents in the current query;\nand we use historically difficult queries to identify the best ranker when tie\noccurs in comparing the rankers. Extensive experimental comparisons with the\nstate-of-the-art OL2R algorithms on several public benchmarks confirmed the\neffectiveness of our proposal algorithm, especially in its fast learning\nconvergence and promising ranking quality at an early stage.\n",
+      "similarity": 0.03553065980515497,
+      "distance": 27.14470672607422,
+      "rank": 94,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_93311",
+      "title": "Training Deep Neural Networks with Adaptive Momentum Inspired by the\n  Quadratic Optimization",
+      "abstract": "  Heavy ball momentum is crucial in accelerating (stochastic) gradient-based\noptimization algorithms for machine learning. Existing heavy ball momentum is\nusually weighted by a uniform hyperparameter, which relies on excessive tuning.\nMoreover, the calibrated fixed hyperparameter may not lead to optimal\nperformance. In this paper, to eliminate the effort for tuning the\nmomentum-related hyperparameter, we propose a new adaptive momentum inspired by\nthe optimal choice of the heavy ball momentum for quadratic optimization. Our\nproposed adaptive heavy ball momentum can improve stochastic gradient descent\n(SGD) and Adam. SGD and Adam with the newly designed adaptive momentum are more\nrobust to large learning rates, converge faster, and generalize better than the\nbaselines. We verify the efficiency of SGD and Adam with the new adaptive\nmomentum on extensive machine learning benchmarks, including image\nclassification, language modeling, and machine translation. Finally, we provide\nconvergence guarantees for SGD and Adam with the proposed adaptive momentum.\n",
+      "bm25_score": 31.89980739442782,
+      "rank": 95,
+      "hybrid_score": 0.008849557522123894
+    },
+    {
+      "id": "arxiv_75834",
+      "title": "Symplectic Adjoint Method for Exact Gradient of Neural ODE with Minimal\n  Memory",
+      "abstract": "  A neural network model of a differential equation, namely neural ODE, has\nenabled the learning of continuous-time dynamical systems and probabilistic\ndistributions with high accuracy. The neural ODE uses the same network\nrepeatedly during a numerical integration. The memory consumption of the\nbackpropagation algorithm is proportional to the number of uses times the\nnetwork size. This is true even if a checkpointing scheme divides the\ncomputation graph into sub-graphs. Otherwise, the adjoint method obtains a\ngradient by a numerical integration backward in time. Although this method\nconsumes memory only for a single network use, it requires high computational\ncost to suppress numerical errors. This study proposes the symplectic adjoint\nmethod, which is an adjoint method solved by a symplectic integrator. The\nsymplectic adjoint method obtains the exact gradient (up to rounding error)\nwith memory proportional to the number of uses plus the network size. The\nexperimental results demonstrate that the symplectic adjoint method consumes\nmuch less memory than the naive backpropagation algorithm and checkpointing\nschemes, performs faster than the adjoint method, and is more robust to\nrounding errors.\n",
+      "similarity": 0.03550606579790958,
+      "distance": 27.164201736450195,
+      "rank": 96,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_75847",
+      "title": "Local Convergence of Adaptive Gradient Descent Optimizers",
+      "abstract": "  Adaptive Moment Estimation (ADAM) is a very popular training algorithm for\ndeep neural networks and belongs to the family of adaptive gradient descent\noptimizers. However to the best of the authors knowledge no complete\nconvergence analysis exists for ADAM. The contribution of this paper is a\nmethod for the local convergence analysis in batch mode for a deterministic\nfixed training set, which gives necessary conditions for the hyperparameters of\nthe ADAM algorithm. Due to the local nature of the arguments the objective\nfunction can be non-convex but must be at least twice continuously\ndifferentiable. Then we apply this procedure to other adaptive gradient descent\nalgorithms and show for most of them local convergence with hyperparameter\nbounds.\n",
+      "bm25_score": 31.885499922347943,
+      "rank": 97,
+      "hybrid_score": 0.008695652173913044
+    },
+    {
+      "id": "arxiv_41794",
+      "title": "On Higher-order Moments in Adam",
+      "abstract": "  In this paper, we investigate the popular deep learning optimization routine,\nAdam, from the perspective of statistical moments. While Adam is an adaptive\nlower-order moment based (of the stochastic gradient) method, we propose an\nextension namely, HAdam, which uses higher order moments of the stochastic\ngradient. Our analysis and experiments reveal that certain higher-order moments\nof the stochastic gradient are able to achieve better performance compared to\nthe vanilla Adam algorithm. We also provide some analysis of HAdam related to\nodd and even moments to explain some intriguing and seemingly non-intuitive\nempirical results.\n",
+      "similarity": 0.035479246398956776,
+      "distance": 27.18549156188965,
+      "rank": 98,
+      "hybrid_score": 0.008620689655172414
+    },
+    {
+      "id": "arxiv_36611",
+      "title": "SVGD: A Virtual Gradients Descent Method for Stochastic Optimization",
+      "abstract": "  Inspired by dynamic programming, we propose Stochastic Virtual Gradient\nDescent (SVGD) algorithm where the Virtual Gradient is defined by computational\ngraph and automatic differentiation. The method is computationally efficient\nand has little memory requirements. We also analyze the theoretical convergence\nproperties and implementation of the algorithm. Experimental results on\nmultiple datasets and network models show that SVGD has advantages over other\nstochastic optimization methods.\n",
+      "bm25_score": 31.87504679565162,
+      "rank": 99,
+      "hybrid_score": 0.008620689655172414
+    },
+    {
+      "id": "arxiv_7096",
+      "title": "End-to-end Learning of LDA by Mirror-Descent Back Propagation over a\n  Deep Architecture",
+      "abstract": "  We develop a fully discriminative learning approach for supervised Latent\nDirichlet Allocation (LDA) model using Back Propagation (i.e., BP-sLDA), which\nmaximizes the posterior probability of the prediction variable given the input\ndocument. Different from traditional variational learning or Gibbs sampling\napproaches, the proposed learning method applies (i) the mirror descent\nalgorithm for maximum a posterior inference and (ii) back propagation over a\ndeep architecture together with stochastic gradient/mirror descent for model\nparameter estimation, leading to scalable and end-to-end discriminative\nlearning of the model. As a byproduct, we also apply this technique to develop\na new learning method for the traditional unsupervised LDA model (i.e.,\nBP-LDA). Experimental results on three real-world regression and classification\ntasks show that the proposed methods significantly outperform the previous\nsupervised topic models, neural networks, and is on par with deep neural\nnetworks.\n",
+      "similarity": 0.03545408573904357,
+      "distance": 27.205493927001953,
+      "rank": 100,
+      "hybrid_score": 0.008547008547008548
+    }
+  ]
+}

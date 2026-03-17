@@ -1,0 +1,706 @@
+{
+  "topic": "deep q-learning and value-based methods",
+  "method": "bm25",
+  "papers": [
+    {
+      "id": "arxiv_91005",
+      "title": "Estimation Error Correction in Deep Reinforcement Learning for\n  Deterministic Actor-Critic Methods",
+      "abstract": "  In value-based deep reinforcement learning methods, approximation of value\nfunctions induces overestimation bias and leads to suboptimal policies. We show\nthat in deep actor-critic methods that aim to overcome the overestimation bias,\nif the reinforcement signals received by the agent have a high variance, a\nsignificant underestimation bias arises. To minimize the underestimation, we\nintroduce a parameter-free, novel deep Q-learning variant. Our Q-value update\nrule combines the notions behind Clipped Double Q-learning and Maxmin\nQ-learning by computing the critic objective through the nested combination of\nmaximum and minimum operators to bound the approximate value estimates. We\nevaluate our modification on the suite of several OpenAI Gym continuous control\ntasks, improving the state-of-the-art in every environment tested.\n",
+      "bm25_score": 21.897623128803566,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_40554",
+      "title": "CAQL: Continuous Action Q-Learning",
+      "abstract": "  Value-based reinforcement learning (RL) methods like Q-learning have shown\nsuccess in a variety of domains. One challenge in applying Q-learning to\ncontinuous-action RL problems, however, is the continuous action maximization\n(max-Q) required for optimal Bellman backup. In this work, we develop CAQL, a\n(class of) algorithm(s) for continuous-action Q-learning that can use several\nplug-and-play optimizers for the max-Q problem. Leveraging recent optimization\nresults for deep neural networks, we show that max-Q can be solved optimally\nusing mixed-integer programming (MIP). When the Q-function representation has\nsufficient power, MIP-based optimization gives rise to better policies and is\nmore robust than approximate methods (e.g., gradient ascent, cross-entropy\nsearch). We further develop several techniques to accelerate inference in CAQL,\nwhich despite their approximate nature, perform well. We compare CAQL with\nstate-of-the-art RL algorithms on benchmark continuous-control problems that\nhave different degrees of action constraints and show that CAQL outperforms\npolicy-based methods in heavily constrained environments, often dramatically.\n",
+      "bm25_score": 20.68000057553915,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_46388",
+      "title": "Learning an Interpretable Traffic Signal Control Policy",
+      "abstract": "  Signalized intersections are managed by controllers that assign right of way\n(green, yellow, and red lights) to non-conflicting directions. Optimizing the\nactuation policy of such controllers is expected to alleviate traffic\ncongestion and its adverse impact. Given such a safety-critical domain, the\naffiliated actuation policy is required to be interpretable in a way that can\nbe understood and regulated by a human. This paper presents and analyzes\nseveral on-line optimization techniques for tuning interpretable control\nfunctions. Although these techniques are defined in a general way, this paper\nassumes a specific class of interpretable control functions (polynomial\nfunctions) for analysis purposes. We show that such an interpretable policy\nfunction can be as effective as a deep neural network for approximating an\noptimized signal actuation policy. We present empirical evidence that supports\nthe use of value-based reinforcement learning for on-line training of the\ncontrol function. Specifically, we present and study three variants of the Deep\nQ-learning algorithm that allow the training of an interpretable policy\nfunction. Our Deep Regulatable Hardmax Q-learning variant is shown to be\nparticularly effective in optimizing our interpretable actuation policy,\nresulting in up to 19.4% reduced vehicles delay compared to commonly deployed\nactuated signal controllers.\n",
+      "bm25_score": 15.568719634520187,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_61843",
+      "title": "QPLEX: Duplex Dueling Multi-Agent Q-Learning",
+      "abstract": "  We explore value-based multi-agent reinforcement learning (MARL) in the\npopular paradigm of centralized training with decentralized execution (CTDE).\nCTDE has an important concept, Individual-Global-Max (IGM) principle, which\nrequires the consistency between joint and local action selections to support\nefficient local decision-making. However, in order to achieve scalability,\nexisting MARL methods either limit representation expressiveness of their value\nfunction classes or relax the IGM consistency, which may suffer from\ninstability risk or may not perform well in complex domains. This paper\npresents a novel MARL approach, called duPLEX dueling multi-agent Q-learning\n(QPLEX), which takes a duplex dueling network architecture to factorize the\njoint value function. This duplex dueling structure encodes the IGM principle\ninto the neural network architecture and thus enables efficient value function\nlearning. Theoretical analysis shows that QPLEX achieves a complete IGM\nfunction class. Empirical experiments on StarCraft II micromanagement tasks\ndemonstrate that QPLEX significantly outperforms state-of-the-art baselines in\nboth online and offline data collection settings, and also reveal that QPLEX\nachieves high sample efficiency and can benefit from offline datasets without\nadditional online exploration.\n",
+      "bm25_score": 15.518528771709587,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_102224",
+      "title": "Convex Programs and Lyapunov Functions for Reinforcement Learning: A\n  Unified Perspective on the Analysis of Value-Based Methods",
+      "abstract": "  Value-based methods play a fundamental role in Markov decision processes\n(MDPs) and reinforcement learning (RL). In this paper, we present a unified\ncontrol-theoretic framework for analyzing valued-based methods such as value\ncomputation (VC), value iteration (VI), and temporal difference (TD) learning\n(with linear function approximation). Built upon an intrinsic connection\nbetween value-based methods and dynamic systems, we can directly use existing\nconvex testing conditions in control theory to derive various convergence\nresults for the aforementioned value-based methods. These testing conditions\nare convex programs in form of either linear programming (LP) or semidefinite\nprogramming (SDP), and can be solved to construct Lyapunov functions in a\nstraightforward manner. Our analysis reveals some intriguing connections\nbetween feedback control systems and RL algorithms. It is our hope that such\nconnections can inspire more work at the intersection of system/control theory\nand RL.\n",
+      "bm25_score": 15.18328179587704,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_40530",
+      "title": "Harnessing Structures for Value-Based Planning and Reinforcement\n  Learning",
+      "abstract": "  Value-based methods constitute a fundamental methodology in planning and deep\nreinforcement learning (RL). In this paper, we propose to exploit the\nunderlying structures of the state-action value function, i.e., Q function, for\nboth planning and deep RL. In particular, if the underlying system dynamics\nlead to some global structures of the Q function, one should be capable of\ninferring the function better by leveraging such structures. Specifically, we\ninvestigate the low-rank structure, which widely exists for big data matrices.\nWe verify empirically the existence of low-rank Q functions in the context of\ncontrol and deep RL tasks. As our key contribution, by leveraging Matrix\nEstimation (ME) techniques, we propose a general framework to exploit the\nunderlying low-rank structure in Q functions. This leads to a more efficient\nplanning procedure for classical control, and additionally, a simple scheme\nthat can be applied to any value-based RL techniques to consistently achieve\nbetter performance on \"low-rank\" tasks. Extensive experiments on control tasks\nand Atari games confirm the efficacy of our approach. Code is available at\nhttps://github.com/YyzHarry/SV-RL.\n",
+      "bm25_score": 14.71855036191998,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_91158",
+      "title": "Parameter-free Reduction of the Estimation Bias in Deep Reinforcement\n  Learning for Deterministic Policy Gradients",
+      "abstract": "  Approximation of the value functions in value-based deep reinforcement\nlearning induces overestimation bias, resulting in suboptimal policies. We show\nthat when the reinforcement signals received by the agents have a high\nvariance, deep actor-critic approaches that overcome the overestimation bias\nlead to a substantial underestimation bias. We first address the detrimental\nissues in the existing approaches that aim to overcome such underestimation\nerror. Then, through extensive statistical analysis, we introduce a novel,\nparameter-free Deep Q-learning variant to reduce this underestimation bias in\ndeterministic policy gradients. By sampling the weights of a linear combination\nof two approximate critics from a highly shrunk estimation bias interval, our\nQ-value update rule is not affected by the variance of the rewards received by\nthe agents throughout learning. We test the performance of the introduced\nimprovement on a set of MuJoCo and Box2D continuous control tasks and\ndemonstrate that it considerably outperforms the existing approaches and\nimproves the state-of-the-art by a significant margin.\n",
+      "bm25_score": 14.539236825888718,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_34013",
+      "title": "Reinforcement Learning for Slate-based Recommender Systems: A Tractable\n  Decomposition and Practical Methodology",
+      "abstract": "  Most practical recommender systems focus on estimating immediate user\nengagement without considering the long-term effects of recommendations on user\nbehavior. Reinforcement learning (RL) methods offer the potential to optimize\nrecommendations for long-term user engagement. However, since users are often\npresented with slates of multiple items - which may have interacting effects on\nuser choice - methods are required to deal with the combinatorics of the RL\naction space. In this work, we address the challenge of making slate-based\nrecommendations to optimize long-term value using RL. Our contributions are\nthree-fold. (i) We develop SLATEQ, a decomposition of value-based\ntemporal-difference and Q-learning that renders RL tractable with slates. Under\nmild assumptions on user choice behavior, we show that the long-term value\n(LTV) of a slate can be decomposed into a tractable function of its component\nitem-wise LTVs. (ii) We outline a methodology that leverages existing myopic\nlearning-based recommenders to quickly develop a recommender that handles LTV.\n(iii) We demonstrate our methods in simulation, and validate the scalability of\ndecomposed TD-learning using SLATEQ in live experiments on YouTube.\n",
+      "bm25_score": 14.003980425630504,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_41882",
+      "title": "MAVEN: Multi-Agent Variational Exploration",
+      "abstract": "  Centralised training with decentralised execution is an important setting for\ncooperative deep multi-agent reinforcement learning due to communication\nconstraints during execution and computational tractability in training. In\nthis paper, we analyse value-based methods that are known to have superior\nperformance in complex environments [43]. We specifically focus on QMIX [40],\nthe current state-of-the-art in this domain. We show that the representational\nconstraints on the joint action-values introduced by QMIX and similar methods\nlead to provably poor exploration and suboptimality. Furthermore, we propose a\nnovel approach called MAVEN that hybridises value and policy-based methods by\nintroducing a latent space for hierarchical control. The value-based agents\ncondition their behaviour on the shared latent variable controlled by a\nhierarchical policy. This allows MAVEN to achieve committed, temporally\nextended exploration, which is key to solving complex multi-agent tasks. Our\nexperimental results show that MAVEN achieves significant performance\nimprovements on the challenging SMAC domain [43].\n",
+      "bm25_score": 13.851560299354924,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_80503",
+      "title": "Semi-On-Policy Training for Sample Efficient Multi-Agent Policy\n  Gradients",
+      "abstract": "  Policy gradient methods are an attractive approach to multi-agent\nreinforcement learning problems due to their convergence properties and\nrobustness in partially observable scenarios. However, there is a significant\nperformance gap between state-of-the-art policy gradient and value-based\nmethods on the popular StarCraft Multi-Agent Challenge (SMAC) benchmark. In\nthis paper, we introduce semi-on-policy (SOP) training as an effective and\ncomputationally efficient way to address the sample inefficiency of on-policy\npolicy gradient methods. We enhance two state-of-the-art policy gradient\nalgorithms with SOP training, demonstrating significant performance\nimprovements. Furthermore, we show that our methods perform as well or better\nthan state-of-the-art value-based methods on a variety of SMAC tasks.\n",
+      "bm25_score": 13.643287846488542,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_29655",
+      "title": "Diagnosing Bottlenecks in Deep Q-learning Algorithms",
+      "abstract": "  Q-learning methods represent a commonly used class of algorithms in\nreinforcement learning: they are generally efficient and simple, and can be\ncombined readily with function approximators for deep reinforcement learning\n(RL). However, the behavior of Q-learning methods with function approximation\nis poorly understood, both theoretically and empirically. In this work, we aim\nto experimentally investigate potential issues in Q-learning, by means of a\n\"unit testing\" framework where we can utilize oracles to disentangle sources of\nerror. Specifically, we investigate questions related to function\napproximation, sampling error and nonstationarity, and where available, verify\nif trends found in oracle settings hold true with modern deep RL methods. We\nfind that large neural network architectures have many benefits with regards to\nlearning stability; offer several practical compensations for overfitting; and\ndevelop a novel sampling method based on explicitly compensating for function\napproximation error that yields fair improvement on high-dimensional continuous\ncontrol domains.\n",
+      "bm25_score": 13.452949437050865,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_74403",
+      "title": "A Lyapunov Theory for Finite-Sample Guarantees of Asynchronous\n  Q-Learning and TD-Learning Variants",
+      "abstract": "  This paper develops an unified framework to study finite-sample convergence\nguarantees of a large class of value-based asynchronous reinforcement learning\n(RL) algorithms. We do this by first reformulating the RL algorithms as\n\\textit{Markovian Stochastic Approximation} (SA) algorithms to solve\nfixed-point equations. We then develop a Lyapunov analysis and derive\nmean-square error bounds on the convergence of the Markovian SA. Based on this\nresult, we establish finite-sample mean-square convergence bounds for\nasynchronous RL algorithms such as $Q$-learning, $n$-step TD, TD$(\\lambda)$,\nand off-policy TD algorithms including V-trace. As a by-product, by analyzing\nthe convergence bounds of $n$-step TD and TD$(\\lambda)$, we provide theoretical\ninsights into the bias-variance trade-off, i.e., efficiency of bootstrapping in\nRL. This was first posed as an open problem in (Sutton, 1999).\n",
+      "bm25_score": 13.42089898174098,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_112257",
+      "title": "Learning to Cooperate via Policy Search",
+      "abstract": "  Cooperative games are those in which both agents share the same payoff\nstructure. Value-based reinforcement-learning algorithms, such as variants of\nQ-learning, have been applied to learning cooperative games, but they only\napply when the game state is completely observable to both agents. Policy\nsearch methods are a reasonable alternative to value-based methods for\npartially observable environments. In this paper, we provide a gradient-based\ndistributed policy-search method for cooperative games and compare the notion\nof local optimum to that of Nash equilibrium. We demonstrate the effectiveness\nof this method experimentally in a small, partially observable simulated soccer\ndomain.\n",
+      "bm25_score": 13.414883076492128,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_45628",
+      "title": "A Finite-Time Analysis of Q-Learning with Neural Network Function\n  Approximation",
+      "abstract": "  Q-learning with neural network function approximation (neural Q-learning for\nshort) is among the most prevalent deep reinforcement learning algorithms.\nDespite its empirical success, the non-asymptotic convergence rate of neural\nQ-learning remains virtually unknown. In this paper, we present a finite-time\nanalysis of a neural Q-learning algorithm, where the data are generated from a\nMarkov decision process and the action-value function is approximated by a deep\nReLU neural network. We prove that neural Q-learning finds the optimal policy\nwith $O(1/\\sqrt{T})$ convergence rate if the neural function approximator is\nsufficiently overparameterized, where $T$ is the number of iterations. To our\nbest knowledge, our result is the first finite-time analysis of neural\nQ-learning under non-i.i.d. data assumption.\n",
+      "bm25_score": 13.387186064102496,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_51139",
+      "title": "A General Framework for Learning Mean-Field Games",
+      "abstract": "  This paper presents a general mean-field game (GMFG) framework for\nsimultaneous learning and decision-making in stochastic games with a large\npopulation. It first establishes the existence of a unique Nash Equilibrium to\nthis GMFG, and demonstrates that naively combining reinforcement learning with\nthe fixed-point approach in classical MFGs yields unstable algorithms. It then\nproposes value-based and policy-based reinforcement learning algorithms (GMF-V\nand GMF-P, respectively) with smoothed policies, with analysis of their\nconvergence properties and computational complexities. Experiments on an\nequilibrium product pricing problem demonstrate that GMF-V-Q and GMF-P-TRPO,\ntwo specific instantiations of GMF-V and GMF-P, respectively, with Q-learning\nand TRPO, are both efficient and robust in the GMFG setting. Moreover, their\nperformance is superior in convergence speed, accuracy, and stability when\ncompared with existing algorithms for multi-agent reinforcement learning in the\n$N$-player setting.\n",
+      "bm25_score": 13.239510922940418,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_53024",
+      "title": "A Demonstration of Issues with Value-Based Multiobjective Reinforcement\n  Learning Under Stochastic State Transitions",
+      "abstract": "  We report a previously unidentified issue with model-free, value-based\napproaches to multiobjective reinforcement learning in the context of\nenvironments with stochastic state transitions. An example multiobjective\nMarkov Decision Process (MOMDP) is used to demonstrate that under such\nconditions these approaches may be unable to discover the policy which\nmaximises the Scalarised Expected Return, and in fact may converge to a\nPareto-dominated solution. We discuss several alternative methods which may be\nmore suitable for maximising SER in MOMDPs with stochastic transitions.\n",
+      "bm25_score": 13.118277737543556,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_38312",
+      "title": "Performing Deep Recurrent Double Q-Learning for Atari Games",
+      "abstract": "  Currently, many applications in Machine Learning are based on define new\nmodels to extract more information about data, In this case Deep Reinforcement\nLearning with the most common application in video games like Atari, Mario, and\nothers causes an impact in how to computers can learning by himself with only\ninformation called rewards obtained from any action. There is a lot of\nalgorithms modeled and implemented based on Deep Recurrent Q-Learning proposed\nby DeepMind used in AlphaZero and Go. In this document, We proposed Deep\nRecurrent Double Q-Learning that is an implementation of Deep Reinforcement\nLearning using Double Q-Learning algorithms and Recurrent Networks like LSTM\nand DRQN.\n",
+      "bm25_score": 13.04383186131592,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_40704",
+      "title": "Composite Q-learning: Multi-scale Q-function Decomposition and Separable\n  Optimization",
+      "abstract": "  In the past few years, off-policy reinforcement learning methods have shown\npromising results in their application for robot control. Deep Q-learning,\nhowever, still suffers from poor data-efficiency and is susceptible to\nstochasticity in the environment or reward functions which is limiting with\nregard to real-world applications. We alleviate these problems by proposing two\nnovel off-policy Temporal-Difference formulations: (1) Truncated Q-functions\nwhich represent the return for the first n steps of a target-policy rollout\nw.r.t. the full action-value and (2) Shifted Q-functions, acting as the\nfarsighted return after this truncated rollout. This decomposition allows us to\noptimize both parts with their individual learning rates, achieving significant\nlearning speedup. We prove that the combination of these short- and long-term\npredictions is a representation of the full return, leading to the Composite\nQ-learning algorithm. We show the efficacy of Composite Q-learning in the\ntabular case and compare Deep Composite Q-learning with TD3 and TD3(Delta),\nwhich we introduce as an off-policy variant of TD(Delta). Moreover, we show\nthat Composite TD3 outperforms TD3 as well as state-of-the-art compositional\nQ-learning approaches significantly in terms of data-efficiency in multiple\nsimulated robot tasks and that Composite Q-learning is robust to stochastic\nenvironments and reward functions.\n",
+      "bm25_score": 12.99460626454664,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_41671",
+      "title": "On the Reduction of Variance and Overestimation of Deep Q-Learning",
+      "abstract": "  The breakthrough of deep Q-Learning on different types of environments\nrevolutionized the algorithmic design of Reinforcement Learning to introduce\nmore stable and robust algorithms, to that end many extensions to deep\nQ-Learning algorithm have been proposed to reduce the variance of the target\nvalues and the overestimation phenomena. In this paper, we examine new\nmethodology to solve these issues, we propose using Dropout techniques on deep\nQ-Learning algorithm as a way to reduce variance and overestimation. We further\npresent experiments on some of the benchmark environments that demonstrate\nsignificant improvement of the stability of the performance and a reduction in\nvariance and overestimation.\n",
+      "bm25_score": 12.960771984060575,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_63202",
+      "title": "Inverse Policy Evaluation for Value-based Sequential Decision-making",
+      "abstract": "  Value-based methods for reinforcement learning lack generally applicable ways\nto derive behavior from a value function. Many approaches involve approximate\nvalue iteration (e.g., $Q$-learning), and acting greedily with respect to the\nestimates with an arbitrary degree of entropy to ensure that the state-space is\nsufficiently explored. Behavior based on explicit greedification assumes that\nthe values reflect those of \\textit{some} policy, over which the greedy policy\nwill be an improvement. However, value-iteration can produce value functions\nthat do not correspond to \\textit{any} policy. This is especially relevant in\nthe function-approximation regime, when the true value function can't be\nperfectly represented. In this work, we explore the use of \\textit{inverse\npolicy evaluation}, the process of solving for a likely policy given a value\nfunction, for deriving behavior from a value function. We provide theoretical\nand empirical results to show that inverse policy evaluation, combined with an\napproximate value iteration algorithm, is a feasible method for value-based\ncontrol.\n",
+      "bm25_score": 12.906328012176502,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_58959",
+      "title": "Q-Learning with Differential Entropy of Q-Tables",
+      "abstract": "  It is well-known that information loss can occur in the classic and simple\nQ-learning algorithm. Entropy-based policy search methods were introduced to\nreplace Q-learning and to design algorithms that are more robust against\ninformation loss. We conjecture that the reduction in performance during\nprolonged training sessions of Q-learning is caused by a loss of information,\nwhich is non-transparent when only examining the cumulative reward without\nchanging the Q-learning algorithm itself. We introduce Differential Entropy of\nQ-tables (DE-QT) as an external information loss detector to the Q-learning\nalgorithm. The behaviour of DE-QT over training episodes is analyzed to find an\nappropriate stopping criterion during training. The results reveal that DE-QT\ncan detect the most appropriate stopping point, where a balance between a high\nsuccess rate and a high efficiency is met for classic Q-Learning algorithm.\n",
+      "bm25_score": 12.741864881648482,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_85582",
+      "title": "Expert Q-learning: Deep Reinforcement Learning with Coarse State Values\n  from Offline Expert Examples",
+      "abstract": "  In this article, we propose a novel algorithm for deep reinforcement learning\nnamed Expert Q-learning. Expert Q-learning is inspired by Dueling Q-learning\nand aims at incorporating semi-supervised learning into reinforcement learning\nthrough splitting Q-values into state values and action advantages. We require\nthat an offline expert assesses the value of a state in a coarse manner using\nthree discrete values. An expert network is designed in addition to the\nQ-network, which updates each time following the regular offline minibatch\nupdate whenever the expert example buffer is not empty. Using the board game\nOthello, we compare our algorithm with the baseline Q-learning algorithm, which\nis a combination of Double Q-learning and Dueling Q-learning. Our results show\nthat Expert Q-learning is indeed useful and more resistant to the\noverestimation bias. The baseline Q-learning algorithm exhibits unstable and\nsuboptimal behavior in non-deterministic settings, whereas Expert Q-learning\ndemonstrates more robust performance with higher scores, illustrating that our\nalgorithm is indeed suitable to integrate state values from expert examples\ninto Q-learning.\n",
+      "bm25_score": 12.731322581076997,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_18561",
+      "title": "Composable Deep Reinforcement Learning for Robotic Manipulation",
+      "abstract": "  Model-free deep reinforcement learning has been shown to exhibit good\nperformance in domains ranging from video games to simulated robotic\nmanipulation and locomotion. However, model-free methods are known to perform\npoorly when the interaction time with the environment is limited, as is the\ncase for most real-world robotic tasks. In this paper, we study how maximum\nentropy policies trained using soft Q-learning can be applied to real-world\nrobotic manipulation. The application of this method to real-world manipulation\nis facilitated by two important features of soft Q-learning. First, soft\nQ-learning can learn multimodal exploration strategies by learning policies\nrepresented by expressive energy-based models. Second, we show that policies\nlearned with soft Q-learning can be composed to create new policies, and that\nthe optimality of the resulting policy can be bounded in terms of the\ndivergence between the composed policies. This compositionality provides an\nespecially valuable tool for real-world manipulation, where constructing new\npolicies by composing existing skills can provide a large gain in efficiency\nover training from scratch. Our experimental evaluation demonstrates that soft\nQ-learning is substantially more sample efficient than prior model-free deep\nreinforcement learning methods, and that compositionality can be performed for\nboth simulated and real-world tasks.\n",
+      "bm25_score": 12.72471797085484,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_49757",
+      "title": "Periodic Q-Learning",
+      "abstract": "  The use of target networks is a common practice in deep reinforcement\nlearning for stabilizing the training; however, theoretical understanding of\nthis technique is still limited. In this paper, we study the so-called periodic\nQ-learning algorithm (PQ-learning for short), which resembles the technique\nused in deep Q-learning for solving infinite-horizon discounted Markov decision\nprocesses (DMDP) in the tabular setting. PQ-learning maintains two separate\nQ-value estimates - the online estimate and target estimate. The online\nestimate follows the standard Q-learning update, while the target estimate is\nupdated periodically. In contrast to the standard Q-learning, PQ-learning\nenjoys a simple finite time analysis and achieves better sample complexity for\nfinding an epsilon-optimal policy. Our result provides a preliminary\njustification of the effectiveness of utilizing target estimates or networks in\nQ-learning algorithms.\n",
+      "bm25_score": 12.695120229617219,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_89421",
+      "title": "A Policy Efficient Reduction Approach to Convex Constrained Deep\n  Reinforcement Learning",
+      "abstract": "  Although well-established in general reinforcement learning (RL), value-based\nmethods are rarely explored in constrained RL (CRL) for their incapability of\nfinding policies that can randomize among multiple actions. To apply\nvalue-based methods to CRL, a recent groundbreaking line of game-theoretic\napproaches uses the mixed policy that randomizes among a set of carefully\ngenerated policies to converge to the desired constraint-satisfying policy.\nHowever, these approaches require storing a large set of policies, which is not\npolicy efficient, and may incur prohibitive memory costs in constrained deep\nRL. To address this problem, we propose an alternative approach. Our approach\nfirst reformulates the CRL to an equivalent distance optimization problem. With\na specially designed linear optimization oracle, we derive a meta-algorithm\nthat solves it using any off-the-shelf RL algorithm and any conditional\ngradient (CG) type algorithm as subroutines. We then propose a new variant of\nthe CG-type algorithm, which generalizes the minimum norm point (MNP) method.\nThe proposed method matches the convergence rate of the existing game-theoretic\napproaches and achieves the worst-case optimal policy efficiency. The\nexperiments on a navigation task show that our method reduces the memory costs\nby an order of magnitude, and meanwhile achieves better performance,\ndemonstrating both its effectiveness and efficiency.\n",
+      "bm25_score": 12.669603286086101,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_59054",
+      "title": "Offline Contextual Bandits with Overparameterized Models",
+      "abstract": "  Recent results in supervised learning suggest that while overparameterized\nmodels have the capacity to overfit, they in fact generalize quite well. We ask\nwhether the same phenomenon occurs for offline contextual bandits. Our results\nare mixed. Value-based algorithms benefit from the same generalization behavior\nas overparameterized supervised learning, but policy-based algorithms do not.\nWe show that this discrepancy is due to the \\emph{action-stability} of their\nobjectives. An objective is action-stable if there exists a prediction\n(action-value vector or action distribution) which is optimal no matter which\naction is observed. While value-based objectives are action-stable,\npolicy-based objectives are unstable. We formally prove upper bounds on the\nregret of overparameterized value-based learning and lower bounds on the regret\nfor policy-based algorithms. In our experiments with large neural networks,\nthis gap between action-stable value-based objectives and unstable policy-based\nobjectives leads to significant performance differences.\n",
+      "bm25_score": 12.65661753105345,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_84996",
+      "title": "Analytically Tractable Bayesian Deep Q-Learning",
+      "abstract": "  Reinforcement learning (RL) has gained increasing interest since the\ndemonstration it was able to reach human performance on video game benchmarks\nusing deep Q-learning (DQN). The current consensus for training neural networks\non such complex environments is to rely on gradient-based optimization.\nAlthough alternative Bayesian deep learning methods exist, most of them still\nrely on gradient-based optimization, and they typically do not scale on\nbenchmarks such as the Atari game environment. Moreover none of these\napproaches allow performing the analytical inference for the weights and biases\ndefining the neural network. In this paper, we present how we can adapt the\ntemporal difference Q-learning framework to make it compatible with the\ntractable approximate Gaussian inference (TAGI), which allows learning the\nparameters of a neural network using a closed-form analytical method.\nThroughout the experiments with on- and off-policy reinforcement learning\napproaches, we demonstrate that TAGI can reach a performance comparable to\nbackpropagation-trained networks while using fewer hyperparameters, and without\nrelying on gradient-based optimization.\n",
+      "bm25_score": 12.620163585160386,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_61209",
+      "title": "Off-Policy Multi-Agent Decomposed Policy Gradients",
+      "abstract": "  Multi-agent policy gradient (MAPG) methods recently witness vigorous\nprogress. However, there is a significant performance discrepancy between MAPG\nmethods and state-of-the-art multi-agent value-based approaches. In this paper,\nwe investigate causes that hinder the performance of MAPG algorithms and\npresent a multi-agent decomposed policy gradient method (DOP). This method\nintroduces the idea of value function decomposition into the multi-agent\nactor-critic framework. Based on this idea, DOP supports efficient off-policy\nlearning and addresses the issue of centralized-decentralized mismatch and\ncredit assignment in both discrete and continuous action spaces. We formally\nshow that DOP critics have sufficient representational capability to guarantee\nconvergence. In addition, empirical evaluations on the StarCraft II\nmicromanagement benchmark and multi-agent particle environments demonstrate\nthat DOP significantly outperforms both state-of-the-art value-based and\npolicy-based multi-agent reinforcement learning algorithms. Demonstrative\nvideos are available at https://sites.google.com/view/dop-mapg/.\n",
+      "bm25_score": 12.515417651010987,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_41191",
+      "title": "Is a Good Representation Sufficient for Sample Efficient Reinforcement\n  Learning?",
+      "abstract": "  Modern deep learning methods provide effective means to learn good\nrepresentations. However, is a good representation itself sufficient for sample\nefficient reinforcement learning? This question has largely been studied only\nwith respect to (worst-case) approximation error, in the more classical\napproximate dynamic programming literature. With regards to the statistical\nviewpoint, this question is largely unexplored, and the extant body of\nliterature mainly focuses on conditions which permit sample efficient\nreinforcement learning with little understanding of what are necessary\nconditions for efficient reinforcement learning.\n  This work shows that, from the statistical viewpoint, the situation is far\nsubtler than suggested by the more traditional approximation viewpoint, where\nthe requirements on the representation that suffice for sample efficient RL are\neven more stringent. Our main results provide sharp thresholds for\nreinforcement learning methods, showing that there are hard limitations on what\nconstitutes good function approximation (in terms of the dimensionality of the\nrepresentation), where we focus on natural representational conditions relevant\nto value-based, model-based, and policy-based learning. These lower bounds\nhighlight that having a good (value-based, model-based, or policy-based)\nrepresentation in and of itself is insufficient for efficient reinforcement\nlearning, unless the quality of this approximation passes certain hard\nthresholds. Furthermore, our lower bounds also imply exponential separations on\nthe sample complexity between 1) value-based learning with perfect\nrepresentation and value-based learning with a good-but-not-perfect\nrepresentation, 2) value-based learning and policy-based learning, 3)\npolicy-based learning and supervised learning and 4) reinforcement learning and\nimitation learning.\n",
+      "bm25_score": 12.420875444330083,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_51541",
+      "title": "Deep Reinforcement Learning with Weighted Q-Learning",
+      "abstract": "  Reinforcement learning algorithms based on Q-learning are driving Deep\nReinforcement Learning (DRL) research towards solving complex problems and\nachieving super-human performance on many of them. Nevertheless, Q-Learning is\nknown to be positively biased since it learns by using the maximum over noisy\nestimates of expected values. Systematic overestimation of the action values\ncoupled with the inherently high variance of DRL methods can lead to\nincrementally accumulate errors, causing learning algorithms to diverge.\nIdeally, we would like DRL agents to take into account their own uncertainty\nabout the optimality of each action, and be able to exploit it to make more\ninformed estimations of the expected return. In this regard, Weighted\nQ-Learning (WQL) effectively reduces bias and shows remarkable results in\nstochastic environments. WQL uses a weighted sum of the estimated action\nvalues, where the weights correspond to the probability of each action value\nbeing the maximum; however, the computation of these probabilities is only\npractical in the tabular setting. In this work, we provide methodological\nadvances to benefit from the WQL properties in DRL, by using neural networks\ntrained with Dropout as an effective approximation of deep Gaussian processes.\nIn particular, we adopt the Concrete Dropout variant to obtain calibrated\nestimates of epistemic uncertainty in DRL. The estimator, then, is obtained by\ntaking several stochastic forward passes through the action-value network and\ncomputing the weights in a Monte Carlo fashion. Such weights are Bayesian\nestimates of the probability of each action value corresponding to the maximum\nw.r.t. a posterior probability distribution estimated by Dropout. We show how\nour novel Deep Weighted Q-Learning algorithm reduces the bias w.r.t. relevant\nbaselines and provides empirical evidence of its advantages on representative\nbenchmarks.\n",
+      "bm25_score": 12.414998596069644,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_17824",
+      "title": "A Deep Q-Learning Agent for the L-Game with Variable Batch Training",
+      "abstract": "  We employ the Deep Q-Learning algorithm with Experience Replay to train an\nagent capable of achieving a high-level of play in the L-Game while\nself-learning from low-dimensional states. We also employ variable batch size\nfor training in order to mitigate the loss of the rare reward signal and\nsignificantly accelerate training. Despite the large action space due to the\nnumber of possible moves, the low-dimensional state space and the rarity of\nrewards, which only come at the end of a game, DQL is successful in training an\nagent capable of strong play without the use of any search methods or domain\nknowledge.\n",
+      "bm25_score": 12.3466536586718,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_78169",
+      "title": "Cautiously Optimistic Policy Optimization and Exploration with Linear\n  Function Approximation",
+      "abstract": "  Policy optimization methods are popular reinforcement learning algorithms,\nbecause their incremental and on-policy nature makes them more stable than the\nvalue-based counterparts. However, the same properties also make them slow to\nconverge and sample inefficient, as the on-policy requirement precludes data\nreuse and the incremental updates couple large iteration complexity into the\nsample complexity. These characteristics have been observed in experiments as\nwell as in theory in the recent work of~\\citet{agarwal2020pc}, which provides a\npolicy optimization method PCPG that can robustly find near optimal polices for\napproximately linear Markov decision processes but suffers from an extremely\npoor sample complexity compared with value-based techniques.\n  In this paper, we propose a new algorithm, COPOE, that overcomes the sample\ncomplexity issue of PCPG while retaining its robustness to model\nmisspecification. Compared with PCPG, COPOE makes several important algorithmic\nenhancements, such as enabling data reuse, and uses more refined analysis\ntechniques, which we expect to be more broadly applicable to designing new\nreinforcement learning algorithms. The result is an improvement in sample\ncomplexity from $\\widetilde{O}(1/\\epsilon^{11})$ for PCPG to\n$\\widetilde{O}(1/\\epsilon^3)$ for PCPG, nearly bridging the gap with\nvalue-based techniques.\n",
+      "bm25_score": 12.295631258015643,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_21860",
+      "title": "Discrete linear-complexity reinforcement learning in continuous action\n  spaces for Q-learning algorithms",
+      "abstract": "  In this article, we sketch an algorithm that extends the Q-learning\nalgorithms to the continuous action space domain. Our method is based on the\ndiscretization of the action space. Despite the commonly used discretization\nmethods, our method does not increase the discretized problem dimensionality\nexponentially. We will show that our proposed method is linear in complexity\nwhen the discretization is employed. The variant of the Q-learning algorithm\npresented in this work, labeled as Finite Step Q-Learning (FSQ), can be\ndeployed to both shallow and deep neural network architectures.\n",
+      "bm25_score": 12.183303137877484,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_51517",
+      "title": "TF-Coder: Program Synthesis for Tensor Manipulations",
+      "abstract": "  The success and popularity of deep learning is on the rise, partially due to\npowerful deep learning frameworks such as TensorFlow and PyTorch that make it\neasier to develop deep learning models. However, these libraries also come with\nsteep learning curves, since programming in these frameworks is quite different\nfrom traditional imperative programming with explicit loops and conditionals.\nIn this work, we present a tool called TF-Coder for programming by example in\nTensorFlow. TF-Coder uses a bottom-up weighted enumerative search, with\nvalue-based pruning of equivalent expressions and flexible type- and\nvalue-based filtering to ensure that expressions adhere to various requirements\nimposed by the TensorFlow library. We train models to predict TensorFlow\noperations from features of the input and output tensors and natural language\ndescriptions of tasks, to prioritize relevant operations during search.\nTF-Coder solves 63 of 70 real-world tasks within 5 minutes, sometimes finding\nsimpler solutions in less time compared to experienced human programmers.\n",
+      "bm25_score": 12.1617411414109,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_61284",
+      "title": "Variance Reduction for Deep Q-Learning using Stochastic Recursive\n  Gradient",
+      "abstract": "  Deep Q-learning algorithms often suffer from poor gradient estimations with\nan excessive variance, resulting in unstable training and poor sampling\nefficiency. Stochastic variance-reduced gradient methods such as SVRG have been\napplied to reduce the estimation variance (Zhao et al. 2019). However, due to\nthe online instance generation nature of reinforcement learning, directly\napplying SVRG to deep Q-learning is facing the problem of the inaccurate\nestimation of the anchor points, which dramatically limits the potentials of\nSVRG. To address this issue and inspired by the recursive gradient variance\nreduction algorithm SARAH (Nguyen et al. 2017), this paper proposes to\nintroduce the recursive framework for updating the stochastic gradient\nestimates in deep Q-learning, achieving a novel algorithm called SRG-DQN.\nUnlike the SVRG-based algorithms, SRG-DQN designs a recursive update of the\nstochastic gradient estimate. The parameter update is along an accumulated\ndirection using the past stochastic gradient information, and therefore can get\nrid of the estimation of the full gradients as the anchors. Additionally,\nSRG-DQN involves the Adam process for further accelerating the training\nprocess. Theoretical analysis and the experimental results on well-known\nreinforcement learning tasks demonstrate the efficiency and effectiveness of\nthe proposed SRG-DQN algorithm.\n",
+      "bm25_score": 12.154178094883958,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_70517",
+      "title": "Self-correcting Q-Learning",
+      "abstract": "  The Q-learning algorithm is known to be affected by the maximization bias,\ni.e. the systematic overestimation of action values, an important issue that\nhas recently received renewed attention. Double Q-learning has been proposed as\nan efficient algorithm to mitigate this bias. However, this comes at the price\nof an underestimation of action values, in addition to increased memory\nrequirements and a slower convergence. In this paper, we introduce a new way to\naddress the maximization bias in the form of a \"self-correcting algorithm\" for\napproximating the maximum of an expected value. Our method balances the\noverestimation of the single estimator used in conventional Q-learning and the\nunderestimation of the double estimator used in Double Q-learning. Applying\nthis strategy to Q-learning results in Self-correcting Q-learning. We show\ntheoretically that this new algorithm enjoys the same convergence guarantees as\nQ-learning while being more accurate. Empirically, it performs better than\nDouble Q-learning in domains with rewards of high variance, and it even attains\nfaster convergence than Q-learning in domains with rewards of zero or low\nvariance. These advantages transfer to a Deep Q Network implementation that we\ncall Self-correcting DQN and which outperforms regular DQN and Double DQN on\nseveral tasks in the Atari 2600 domain.\n",
+      "bm25_score": 12.142867639767033,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_87807",
+      "title": "Maximum Entropy Dueling Network Architecture in Atari Domain",
+      "abstract": "  In recent years, there have been many deep structures for Reinforcement\nLearning, mainly for value function estimation and representations. These\nmethods achieved great success in Atari 2600 domain. In this paper, we propose\nan improved architecture based upon Dueling Networks, in this architecture,\nthere are two separate estimators, one approximate the state value function and\nthe other, state advantage function. This improvement based on Maximum Entropy,\nshows better policy evaluation compared to the original network and other\nvalue-based architectures in Atari domain.\n",
+      "bm25_score": 12.13946407298387,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_56076",
+      "title": "Towards Understanding Cooperative Multi-Agent Q-Learning with Value\n  Factorization",
+      "abstract": "  Value factorization is a popular and promising approach to scaling up\nmulti-agent reinforcement learning in cooperative settings, which balances the\nlearning scalability and the representational capacity of value functions.\nHowever, the theoretical understanding of such methods is limited. In this\npaper, we formalize a multi-agent fitted Q-iteration framework for analyzing\nfactorized multi-agent Q-learning. Based on this framework, we investigate\nlinear value factorization and reveal that multi-agent Q-learning with this\nsimple decomposition implicitly realizes a powerful counterfactual credit\nassignment, but may not converge in some settings. Through further analysis, we\nfind that on-policy training or richer joint value function classes can improve\nits local or global convergence properties, respectively. Finally, to support\nour theoretical implications in practical realization, we conduct an empirical\nanalysis of state-of-the-art deep multi-agent Q-learning algorithms on didactic\nexamples and a broad set of StarCraft II unit micromanagement tasks.\n",
+      "bm25_score": 12.101533654578532,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_30168",
+      "title": "Deep Recurrent Q-Learning vs Deep Q-Learning on a simple Partially\n  Observable Markov Decision Process with Minecraft",
+      "abstract": "  Deep Q-Learning has been successfully applied to a wide variety of tasks in\nthe past several years. However, the architecture of the vanilla Deep Q-Network\nis not suited to deal with partially observable environments such as 3D video\ngames. For this, recurrent layers have been added to the Deep Q-Network in\norder to allow it to handle past dependencies. We here use Minecraft for its\ncustomization advantages and design two very simple missions that can be frames\nas Partially Observable Markov Decision Process. We compare on these missions\nthe Deep Q-Network and the Deep Recurrent Q-Network in order to see if the\nlatter, which is trickier and longer to train, is always the best architecture\nwhen the agent has to deal with partial observability.\n",
+      "bm25_score": 12.07408715562303,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_50203",
+      "title": "ConQUR: Mitigating Delusional Bias in Deep Q-learning",
+      "abstract": "  Delusional bias is a fundamental source of error in approximate Q-learning.\nTo date, the only techniques that explicitly address delusion require\ncomprehensive search using tabular value estimates. In this paper, we develop\nefficient methods to mitigate delusional bias by training Q-approximators with\nlabels that are \"consistent\" with the underlying greedy policy class. We\nintroduce a simple penalization scheme that encourages Q-labels used across\ntraining batches to remain (jointly) consistent with the expressible policy\nclass. We also propose a search framework that allows multiple Q-approximators\nto be generated and tracked, thus mitigating the effect of premature (implicit)\npolicy commitments. Experimental results demonstrate that these methods can\nimprove the performance of Q-learning in a variety of Atari games, sometimes\ndramatically.\n",
+      "bm25_score": 12.06168547864188,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_57286",
+      "title": "Decorrelated Double Q-learning",
+      "abstract": "  Q-learning with value function approximation may have the poor performance\nbecause of overestimation bias and imprecise estimate. Specifically,\noverestimation bias is from the maximum operator over noise estimate, which is\nexaggerated using the estimate of a subsequent state. Inspired by the recent\nadvance of deep reinforcement learning and Double Q-learning, we introduce the\ndecorrelated double Q-learning (D2Q). Specifically, we introduce the\ndecorrelated regularization item to reduce the correlation between value\nfunction approximators, which can lead to less biased estimation and low\nvariance. The experimental results on a suite of MuJoCo continuous control\ntasks demonstrate that our decorrelated double Q-learning can effectively\nimprove the performance.\n",
+      "bm25_score": 12.049915950920395,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_7299",
+      "title": "Deep Reinforcement Learning with Double Q-learning",
+      "abstract": "  The popular Q-learning algorithm is known to overestimate action values under\ncertain conditions. It was not previously known whether, in practice, such\noverestimations are common, whether they harm performance, and whether they can\ngenerally be prevented. In this paper, we answer all these questions\naffirmatively. In particular, we first show that the recent DQN algorithm,\nwhich combines Q-learning with a deep neural network, suffers from substantial\noverestimations in some games in the Atari 2600 domain. We then show that the\nidea behind the Double Q-learning algorithm, which was introduced in a tabular\nsetting, can be generalized to work with large-scale function approximation. We\npropose a specific adaptation to the DQN algorithm and show that the resulting\nalgorithm not only reduces the observed overestimations, as hypothesized, but\nthat this also leads to much better performance on several games.\n",
+      "bm25_score": 11.991932763044936,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_28332",
+      "title": "Making Deep Q-learning methods robust to time discretization",
+      "abstract": "  Despite remarkable successes, Deep Reinforcement Learning (DRL) is not robust\nto hyperparameterization, implementation details, or small environment changes\n(Henderson et al. 2017, Zhang et al. 2018). Overcoming such sensitivity is key\nto making DRL applicable to real world problems. In this paper, we identify\nsensitivity to time discretization in near continuous-time environments as a\ncritical factor; this covers, e.g., changing the number of frames per second,\nor the action frequency of the controller. Empirically, we find that\nQ-learning-based approaches such as Deep Q- learning (Mnih et al., 2015) and\nDeep Deterministic Policy Gradient (Lillicrap et al., 2015) collapse with small\ntime steps. Formally, we prove that Q-learning does not exist in continuous\ntime. We detail a principled way to build an off-policy RL algorithm that\nyields similar performances over a wide range of time discretizations, and\nconfirm this robustness empirically.\n",
+      "bm25_score": 11.957569247841079,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_56976",
+      "title": "Fitted Q-Learning for Relational Domains",
+      "abstract": "  We consider the problem of Approximate Dynamic Programming in relational\ndomains. Inspired by the success of fitted Q-learning methods in propositional\nsettings, we develop the first relational fitted Q-learning algorithms by\nrepresenting the value function and Bellman residuals. When we fit the\nQ-functions, we show how the two steps of Bellman operator; application and\nprojection steps can be performed using a gradient-boosting technique. Our\nproposed framework performs reasonably well on standard domains without using\ndomain models and using fewer training trajectories.\n",
+      "bm25_score": 11.943966398602958,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_30551",
+      "title": "Towards Characterizing Divergence in Deep Q-Learning",
+      "abstract": "  Deep Q-Learning (DQL), a family of temporal difference algorithms for\ncontrol, employs three techniques collectively known as the `deadly triad' in\nreinforcement learning: bootstrapping, off-policy learning, and function\napproximation. Prior work has demonstrated that together these can lead to\ndivergence in Q-learning algorithms, but the conditions under which divergence\noccurs are not well-understood. In this note, we give a simple analysis based\non a linear approximation to the Q-value updates, which we believe provides\ninsight into divergence under the deadly triad. The central point in our\nanalysis is to consider when the leading order approximation to the deep-Q\nupdate is or is not a contraction in the sup norm. Based on this analysis, we\ndevelop an algorithm which permits stable deep Q-learning for continuous\ncontrol without any of the tricks conventionally used (such as target networks,\nadaptive gradient optimizers, or using multiple Q functions). We demonstrate\nthat our algorithm performs above or near state-of-the-art on standard MuJoCo\nbenchmarks from the OpenAI Gym.\n",
+      "bm25_score": 11.906430321023423,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_90769",
+      "title": "Greedy UnMixing for Q-Learning in Multi-Agent Reinforcement Learning",
+      "abstract": "  This paper introduces Greedy UnMix (GUM) for cooperative multi-agent\nreinforcement learning (MARL). Greedy UnMix aims to avoid scenarios where MARL\nmethods fail due to overestimation of values as part of the large joint\nstate-action space. It aims to address this through a conservative Q-learning\napproach through restricting the state-marginal in the dataset to avoid\nunobserved joint state action spaces, whilst concurrently attempting to unmix\nor simplify the problem space under the centralized training with decentralized\nexecution paradigm. We demonstrate the adherence to Q-function lower bounds in\nthe Q-learning for MARL scenarios, and demonstrate superior performance to\nexisting Q-learning MARL approaches as well as more general MARL algorithms\nover a set of benchmark MARL tasks, despite its relative simplicity compared\nwith state-of-the-art approaches.\n",
+      "bm25_score": 11.744551123875143,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_18080",
+      "title": "Addressing Function Approximation Error in Actor-Critic Methods",
+      "abstract": "  In value-based reinforcement learning methods such as deep Q-learning,\nfunction approximation errors are known to lead to overestimated value\nestimates and suboptimal policies. We show that this problem persists in an\nactor-critic setting and propose novel mechanisms to minimize its effects on\nboth the actor and the critic. Our algorithm builds on Double Q-learning, by\ntaking the minimum value between a pair of critics to limit overestimation. We\ndraw the connection between target networks and overestimation bias, and\nsuggest delaying policy updates to reduce per-update error and further improve\nperformance. We evaluate our method on the suite of OpenAI gym tasks,\noutperforming the state of the art in every environment tested.\n",
+      "bm25_score": 11.72608395980158,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_37901",
+      "title": "Batch Recurrent Q-Learning for Backchannel Generation Towards Engaging\n  Agents",
+      "abstract": "  The ability to generate appropriate verbal and non-verbal backchannels by an\nagent during human-robot interaction greatly enhances the interaction\nexperience. Backchannels are particularly important in applications like\ntutoring and counseling, which require constant attention and engagement of the\nuser. We present here a method for training a robot for backchannel generation\nduring a human-robot interaction within the reinforcement learning (RL)\nframework, with the goal of maintaining high engagement level. Since online\nlearning by interaction with a human is highly time-consuming and impractical,\nwe take advantage of the recorded human-to-human dataset and approach our\nproblem as a batch reinforcement learning problem. The dataset is utilized as a\nbatch data acquired by some behavior policy. We perform experiments with laughs\nas a backchannel and train an agent with value-based techniques. In particular,\nwe demonstrate the effectiveness of recurrent layers in the approximate value\nfunction for this problem, that boosts the performance in partially observable\nenvironments. With off-policy policy evaluation, it is shown that the RL agents\nare expected to produce more engagement than an agent trained from imitation\nlearning.\n",
+      "bm25_score": 11.721591973854192,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_33149",
+      "title": "Stochastic Variance Reduction for Deep Q-learning",
+      "abstract": "  Recent advances in deep reinforcement learning have achieved human-level\nperformance on a variety of real-world applications. However, the current\nalgorithms still suffer from poor gradient estimation with excessive variance,\nresulting in unstable training and poor sample efficiency. In our paper, we\nproposed an innovative optimization strategy by utilizing stochastic variance\nreduced gradient (SVRG) techniques. With extensive experiments on Atari domain,\nour method outperforms the deep q-learning baselines on 18 out of 20 games.\n",
+      "bm25_score": 11.716429361952919,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_24733",
+      "title": "Learning Negotiating Behavior Between Cars in Intersections using Deep\n  Q-Learning",
+      "abstract": "  This paper concerns automated vehicles negotiating with other vehicles,\ntypically human driven, in crossings with the goal to find a decision algorithm\nby learning typical behaviors of other vehicles. The vehicle observes distance\nand speed of vehicles on the intersecting road and use a policy that adapts its\nspeed along its pre-defined trajectory to pass the crossing efficiently. Deep\nQ-learning is used on simulated traffic with different predefined driver\nbehaviors and intentions. The results show a policy that is able to cross the\nintersection avoiding collision with other vehicles 98% of the time, while at\nthe same time not being too passive. Moreover, inferring information over time\nis important to distinguish between different intentions and is shown by\ncomparing the collision rate between a Deep Recurrent Q-Network at 0.85% and a\nDeep Q-learning at 1.75%.\n",
+      "bm25_score": 11.708027297965106,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_46983",
+      "title": "EEG-based Drowsiness Estimation for Driving Safety using Deep Q-Learning",
+      "abstract": "  Fatigue is the most vital factor of road fatalities and one manifestation of\nfatigue during driving is drowsiness. In this paper, we propose using deep\nQ-learning to analyze an electroencephalogram (EEG) dataset captured during a\nsimulated endurance driving test. By measuring the correlation between\ndrowsiness and driving performance, this experiment represents an important\nbrain-computer interface (BCI) paradigm especially from an application\nperspective. We adapt the terminologies in the driving test to fit the\nreinforcement learning framework, thus formulate the drowsiness estimation\nproblem as an optimization of a Q-learning task. By referring to the latest\ndeep Q-Learning technologies and attending to the characteristics of EEG data,\nwe tailor a deep Q-network for action proposition that can indirectly estimate\ndrowsiness. Our results show that the trained model can trace the variations of\nmind state in a satisfactory way against the testing EEG data, which\ndemonstrates the feasibility and practicability of this new computation\nparadigm. We also show that our method outperforms the supervised learning\ncounterpart and is superior for real applications. To the best of our\nknowledge, we are the first to introduce the deep reinforcement learning method\nto this BCI scenario, and our method can be potentially generalized to other\nBCI cases.\n",
+      "bm25_score": 11.703537065332778,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_80601",
+      "title": "Adapting to Reward Progressivity via Spectral Reinforcement Learning",
+      "abstract": "  In this paper we consider reinforcement learning tasks with progressive\nrewards; that is, tasks where the rewards tend to increase in magnitude over\ntime. We hypothesise that this property may be problematic for value-based deep\nreinforcement learning agents, particularly if the agent must first succeed in\nrelatively unrewarding regions of the task in order to reach more rewarding\nregions. To address this issue, we propose Spectral DQN, which decomposes the\nreward into frequencies such that the high frequencies only activate when large\nrewards are found. This allows the training loss to be balanced so that it\ngives more even weighting across small and large reward regions. In two domains\nwith extreme reward progressivity, where standard value-based methods struggle\nsignificantly, Spectral DQN is able to make much farther progress. Moreover,\nwhen evaluated on a set of six standard Atari games that do not overtly favour\nthe approach, Spectral DQN remains more than competitive: While it\nunderperforms one of the benchmarks in a single game, it comfortably surpasses\nthe benchmarks in three games. These results demonstrate that the approach is\nnot overfit to its target problem, and suggest that Spectral DQN may have\nadvantages beyond addressing reward progressivity.\n",
+      "bm25_score": 11.693910467487964,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_93195",
+      "title": "Online Target Q-learning with Reverse Experience Replay: Efficiently\n  finding the Optimal Policy for Linear MDPs",
+      "abstract": "  Q-learning is a popular Reinforcement Learning (RL) algorithm which is widely\nused in practice with function approximation (Mnih et al., 2015). In contrast,\nexisting theoretical results are pessimistic about Q-learning. For example,\n(Baird, 1995) shows that Q-learning does not converge even with linear function\napproximation for linear MDPs. Furthermore, even for tabular MDPs with\nsynchronous updates, Q-learning was shown to have sub-optimal sample complexity\n(Li et al., 2021;Azar et al., 2013). The goal of this work is to bridge the gap\nbetween practical success of Q-learning and the relatively pessimistic\ntheoretical results. The starting point of our work is the observation that in\npractice, Q-learning is used with two important modifications: (i) training\nwith two networks, called online network and target network simultaneously\n(online target learning, or OTL) , and (ii) experience replay (ER) (Mnih et\nal., 2015). While they have been observed to play a significant role in the\npractical success of Q-learning, a thorough theoretical understanding of how\nthese two modifications improve the convergence behavior of Q-learning has been\nmissing in literature. By carefully combining Q-learning with OTL and reverse\nexperience replay (RER) (a form of experience replay), we present novel methods\nQ-Rex and Q-RexDaRe (Q-Rex + data reuse). We show that Q-Rex efficiently finds\nthe optimal policy for linear MDPs (or more generally for MDPs with zero\ninherent Bellman error with linear approximation (ZIBEL)) and provide\nnon-asymptotic bounds on sample complexity -- the first such result for a\nQ-learning method for this class of MDPs under standard assumptions.\nFurthermore, we demonstrate that Q-RexDaRe in fact achieves near optimal sample\ncomplexity in the tabular setting, improving upon the existing results for\nvanilla Q-learning.\n",
+      "bm25_score": 11.689536181329775,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_34620",
+      "title": "Deep Q-Learning for Directed Acyclic Graph Generation",
+      "abstract": "  We present a method to generate directed acyclic graphs (DAGs) using deep\nreinforcement learning, specifically deep Q-learning. Generating graphs with\nspecified structures is an important and challenging task in various\napplication fields, however most current graph generation methods produce\ngraphs with undirected edges. We demonstrate that this method is capable of\ngenerating DAGs with topology and node types satisfying specified criteria in\nhighly sparse reward environments.\n",
+      "bm25_score": 11.675694248744884,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_67242",
+      "title": "Deep Surrogate Q-Learning for Autonomous Driving",
+      "abstract": "  Challenging problems of deep reinforcement learning systems with regard to\nthe application on real systems are their adaptivity to changing environments\nand their efficiency w.r.t. computational resources and data. In the\napplication of learning lane-change behavior for autonomous driving, agents\nhave to deal with a varying number of surrounding vehicles. Furthermore, the\nnumber of required transitions imposes a bottleneck, since test drivers cannot\nperform an arbitrary amount of lane changes in the real world. In the\noff-policy setting, additional information on solving the task can be gained by\nobserving actions from others. While in the classical RL setup this knowledge\nremains unused, we use other drivers as surrogates to learn the agent's value\nfunction more efficiently. We propose Surrogate Q-learning that deals with the\naforementioned problems and reduces the required driving time drastically. We\nfurther propose an efficient implementation based on a permutation-equivariant\ndeep neural network architecture of the Q-function to estimate action-values\nfor a variable number of vehicles in sensor range. We show that the\narchitecture leads to a novel replay sampling technique we call Scene-centric\nExperience Replay and evaluate the performance of Surrogate Q-learning and\nScene-centric Experience Replay in the open traffic simulator SUMO.\nAdditionally, we show that our methods enhance real-world applicability of RL\nsystems by learning policies on the real highD dataset.\n",
+      "bm25_score": 11.603427875508274,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_99336",
+      "title": "Sales Time Series Analytics Using Deep Q-Learning",
+      "abstract": "  The article describes the use of deep Q-learning models in the problems of\nsales time series analytics. In contrast to supervised machine learning which\nis a kind of passive learning using historical data, Q-learning is a kind of\nactive learning with goal to maximize a reward by optimal sequence of actions.\nModel free Q-learning approach for optimal pricing strategies and supply-demand\nproblems was considered in the work. The main idea of the study is to show that\nusing deep Q-learning approach in time series analytics, the sequence of\nactions can be optimized by maximizing the reward function when the environment\nfor learning agent interaction can be modeled using the parametric model and in\nthe case of using the model which is based on the historical data. In the\npricing optimizing case study environment was modeled using sales dependence on\nextras price and randomly simulated demand. In the pricing optimizing case\nstudy, the environment was modeled using sales dependence on extra price and\nrandomly simulated demand. In the supply-demand case study, it was proposed to\nuse historical demand time series for environment modeling, agent states were\nrepresented by promo actions, previous demand values and weekly seasonality\nfeatures. Obtained results show that using deep Q-learning, we can optimize the\ndecision making process for price optimization and supply-demand problems.\nEnvironment modeling using parametric models and historical data can be used\nfor the cold start of learning agent. On the next steps, after the cold start,\nthe trained agent can be used in real business environment.\n",
+      "bm25_score": 11.589078482567409,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_32515",
+      "title": "Accelerated Target Updates for Q-learning",
+      "abstract": "  This paper studies accelerations in Q-learning algorithms. We propose an\naccelerated target update scheme by incorporating the historical iterates of Q\nfunctions. The idea is conceptually inspired by the momentum-based accelerated\nmethods in the optimization theory. Conditions under which the proposed\naccelerated algorithms converge are established. The algorithms are validated\nusing commonly adopted testing problems in reinforcement learning, including\nthe FrozenLake grid world game, two discrete-time LQR problems from the\nDeepmind Control Suite, and the Atari 2600 games. Simulation results show that\nthe proposed accelerated algorithms can improve the convergence performance\ncompared with the vanilla Q-learning algorithm.\n",
+      "bm25_score": 11.580423897352688,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_75129",
+      "title": "Modeling the Interaction between Agents in Cooperative Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  Value-based methods of multi-agent reinforcement learning (MARL), especially\nthe value decomposition methods, have been demonstrated on a range of\nchallenging cooperative tasks. However, current methods pay little attention to\nthe interaction between agents, which is essential to teamwork in games or real\nlife. This limits the efficiency of value-based MARL algorithms in the two\naspects: collaborative exploration and value function estimation. In this\npaper, we propose a novel cooperative MARL algorithm named as interactive\nactor-critic~(IAC), which models the interaction of agents from the\nperspectives of policy and value function. On the policy side, a multi-agent\njoint stochastic policy is introduced by adopting a collaborative exploration\nmodule, which is trained by maximizing the entropy-regularized expected return.\nOn the value side, we use the shared attention mechanism to estimate the value\nfunction of each agent, which takes the impact of the teammates into\nconsideration. At the implementation level, we extend the value decomposition\nmethods to continuous control tasks and evaluate IAC on benchmark tasks\nincluding classic control and multi-agent particle environments. Experimental\nresults indicate that our method outperforms the state-of-the-art approaches\nand achieves better performance in terms of cooperation.\n",
+      "bm25_score": 11.559131467573414,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_103574",
+      "title": "Improving the Diversity of Bootstrapped DQN via Noisy Priors",
+      "abstract": "  Q-learning is one of the most well-known Reinforcement Learning algorithms.\nThere have been tremendous efforts to develop this algorithm using neural\nnetworks. Bootstrapped Deep Q-Learning Network is amongst one of them. It\nutilizes multiple neural network heads to introduce diversity into Q-learning.\nDiversity can sometimes be viewed as the amount of reasonable moves an agent\ncan take at a given state, analogous to the definition of the exploration ratio\nin RL. Thus, the performance of Bootstrapped Deep Q-Learning Network is deeply\nconnected with the level of diversity within the algorithm. In the original\nresearch, it was pointed out that a random prior could improve the performance\nof the model. In this article, we further explore the possibility of treating\npriors as a special type of noise and sample priors from a Gaussian\ndistribution to introduce more diversity into this algorithm. We conduct our\nexperiment on the Atari benchmark and compare our algorithm to both the\noriginal and other related algorithms. The results show that our modification\nof the Bootstrapped Deep Q-Learning algorithm achieves significantly higher\nevaluation scores across different types of Atari games. Thus, we conclude that\nnoisy priors can improve Bootstrapped Deep Q-Learning's performance by ensuring\nthe integrity of diversities.\n",
+      "bm25_score": 11.548534624807223,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_59151",
+      "title": "Concept and the implementation of a tool to convert industry 4.0\n  environments modeled as FSM to an OpenAI Gym wrapper",
+      "abstract": "  Industry 4.0 systems have a high demand for optimization in their tasks,\nwhether to minimize cost, maximize production, or even synchronize their\nactuators to finish or speed up the manufacture of a product. Those challenges\nmake industrial environments a suitable scenario to apply all modern\nreinforcement learning (RL) concepts. The main difficulty, however, is the lack\nof that industrial environments. In this way, this work presents the concept\nand the implementation of a tool that allows us to convert any dynamic system\nmodeled as an FSM to the open-source Gym wrapper. After that, it is possible to\nemploy any RL methods to optimize any desired task. In the first tests of the\nproposed tool, we show traditional Q-learning and Deep Q-learning methods\nrunning over two simple environments.\n",
+      "bm25_score": 11.536608122709724,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_77071",
+      "title": "Correlated Deep Q-learning based Microgrid Energy Management",
+      "abstract": "  Microgrid (MG) energy management is an important part of MG operation.\nVarious entities are generally involved in the energy management of an MG,\ne.g., energy storage system (ESS), renewable energy resources (RER) and the\nload of users, and it is crucial to coordinate these entities. Considering the\nsignificant potential of machine learning techniques, this paper proposes a\ncorrelated deep Q-learning (CDQN) based technique for the MG energy management.\nEach electrical entity is modeled as an agent which has a neural network to\npredict its own Q-values, after which the correlated Q-equilibrium is used to\ncoordinate the operation among agents. In this paper, the Long Short Term\nMemory networks (LSTM) based deep Q-learning algorithm is introduced and the\ncorrelated equilibrium is proposed to coordinate agents. The simulation result\nshows 40.9% and 9.62% higher profit for ESS agent and photovoltaic (PV) agent,\nrespectively.\n",
+      "bm25_score": 11.469297176419975,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_88197",
+      "title": "An Elementary Proof that Q-learning Converges Almost Surely",
+      "abstract": "  Watkins' and Dayan's Q-learning is a model-free reinforcement learning\nalgorithm that iteratively refines an estimate for the optimal action-value\nfunction of an MDP by stochastically \"visiting\" many state-ation pairs [Watkins\nand Dayan, 1992]. Variants of the algorithm lie at the heart of numerous recent\nstate-of-the-art achievements in reinforcement learning, including the\nsuperhuman Atari-playing deep Q-network [Mnih et al., 2015]. The goal of this\npaper is to reproduce a precise and (nearly) self-contained proof that\nQ-learning converges. Much of the available literature leverages powerful\ntheory to obtain highly generalizable results in this vein. However, this\napproach requires the reader to be familiar with and make many deep connections\nto different research areas. A student seeking to deepen their understand of\nQ-learning risks becoming caught in a vicious cycle of \"RL-learning Hell\". For\nthis reason, we give a complete proof from start to finish using only one\nexternal result from the field of stochastic approximation, despite the fact\nthat this minimal dependence on other results comes at the expense of some\n\"shininess\".\n",
+      "bm25_score": 11.467088464333518,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_67876",
+      "title": "Implicit Under-Parameterization Inhibits Data-Efficient Deep\n  Reinforcement Learning",
+      "abstract": "  We identify an implicit under-parameterization phenomenon in value-based deep\nRL methods that use bootstrapping: when value functions, approximated using\ndeep neural networks, are trained with gradient descent using iterated\nregression onto target values generated by previous instances of the value\nnetwork, more gradient updates decrease the expressivity of the current value\nnetwork. We characterize this loss of expressivity via a drop in the rank of\nthe learned value network features, and show that this typically corresponds to\na performance drop. We demonstrate this phenomenon on Atari and Gym benchmarks,\nin both offline and online RL settings. We formally analyze this phenomenon and\nshow that it results from a pathological interaction between bootstrapping and\ngradient-based optimization. We further show that mitigating implicit\nunder-parameterization by controlling rank collapse can improve performance.\n",
+      "bm25_score": 11.41591359891289,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_96900",
+      "title": "Solving reward-collecting problems with UAVs: a comparison of online\n  optimization and Q-learning",
+      "abstract": "  Uncrewed autonomous vehicles (UAVs) have made significant contributions to\nreconnaissance and surveillance missions in past US military campaigns. As the\nprevalence of UAVs increases, there has also been improvements in counter-UAV\ntechnology that makes it difficult for them to successfully obtain valuable\nintelligence within an area of interest. Hence, it has become important that\nmodern UAVs can accomplish their missions while maximizing their chances of\nsurvival. In this work, we specifically study the problem of identifying a\nshort path from a designated start to a goal, while collecting all rewards and\navoiding adversaries that move randomly on the grid. We also provide a possible\napplication of the framework in a military setting, that of autonomous casualty\nevacuation. We present a comparison of three methods to solve this problem:\nnamely we implement a Deep Q-Learning model, an $\\varepsilon$-greedy tabular\nQ-Learning model, and an online optimization framework. Our computational\nexperiments, designed using simple grid-world environments with random\nadversaries showcase how these approaches work and compare them in terms of\nperformance, accuracy, and computational time.\n",
+      "bm25_score": 11.398250870806358,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_91531",
+      "title": "On the Estimation Bias in Double Q-Learning",
+      "abstract": "  Double Q-learning is a classical method for reducing overestimation bias,\nwhich is caused by taking maximum estimated values in the Bellman operation.\nIts variants in the deep Q-learning paradigm have shown great promise in\nproducing reliable value prediction and improving learning performance.\nHowever, as shown by prior work, double Q-learning is not fully unbiased and\nsuffers from underestimation bias. In this paper, we show that such\nunderestimation bias may lead to multiple non-optimal fixed points under an\napproximate Bellman operator. To address the concerns of converging to\nnon-optimal stationary solutions, we propose a simple but effective approach as\na partial fix for the underestimation bias in double Q-learning. This approach\nleverages an approximate dynamic programming to bound the target value. We\nextensively evaluate our proposed method in the Atari benchmark tasks and\ndemonstrate its significant improvement over baseline algorithms.\n",
+      "bm25_score": 11.386082678933331,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_23586",
+      "title": "Target Transfer Q-Learning and Its Convergence Analysis",
+      "abstract": "  Q-learning is one of the most popular methods in Reinforcement Learning (RL).\nTransfer Learning aims to utilize the learned knowledge from source tasks to\nhelp new tasks to improve the sample complexity of the new tasks. Considering\nthat data collection in RL is both more time and cost consuming and Q-learning\nconverges slowly comparing to supervised learning, different kinds of transfer\nRL algorithms are designed. However, most of them are heuristic with no\ntheoretical guarantee of the convergence rate. Therefore, it is important for\nus to clearly understand when and how will transfer learning help RL method and\nprovide the theoretical guarantee for the improvement of the sample complexity.\nIn this paper, we propose to transfer the Q-function learned in the source task\nto the target of the Q-learning in the new task when certain safe conditions\nare satisfied. We call this new transfer Q-learning method target transfer\nQ-Learning. The safe conditions are necessary to avoid the harm to the new\ntasks and thus ensure the convergence of the algorithm. We study the\nconvergence rate of the target transfer Q-learning. We prove that if the two\ntasks are similar with respect to the MDPs, the optimal Q-functions in the\nsource and new RL tasks are similar which means the error of the transferred\ntarget Q-function in new MDP is small. Also, the convergence rate analysis\nshows that the target transfer Q-Learning will converge faster than Q-learning\nif the error of the transferred target Q-function is smaller than the current\nQ-function in the new task. Based on our theoretical results, we design the\nsafe condition as the Bellman error of the transferred target Q-function is\nless than the current Q-function. Our experiments are consistent with our\ntheoretical founding and verified the effectiveness of our proposed target\ntransfer Q-learning method.\n",
+      "bm25_score": 11.309396340720722,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_28208",
+      "title": "Combinational Q-Learning for Dou Di Zhu",
+      "abstract": "  Deep reinforcement learning (DRL) has gained a lot of attention in recent\nyears, and has been proven to be able to play Atari games and Go at or above\nhuman levels. However, those games are assumed to have a small fixed number of\nactions and could be trained with a simple CNN network. In this paper, we study\na special class of Asian popular card games called Dou Di Zhu, in which two\nadversarial groups of agents must consider numerous card combinations at each\ntime step, leading to huge number of actions. We propose a novel method to\nhandle combinatorial actions, which we call combinational Q-learning (CQL). We\nemploy a two-stage network to reduce action space and also leverage\norder-invariant max-pooling operations to extract relationships between\nprimitive actions. Results show that our method prevails over state-of-the art\nmethods like naive Q-learning and A3C. We develop an easy-to-use card game\nenvironments and train all agents adversarially from sractch, with only\nknowledge of game rules and verify that our agents are comparative to humans.\nOur code to reproduce all reported results will be available online.\n",
+      "bm25_score": 11.305823284919997,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_16205",
+      "title": "BBQ-Networks: Efficient Exploration in Deep Reinforcement Learning for\n  Task-Oriented Dialogue Systems",
+      "abstract": "  We present a new algorithm that significantly improves the efficiency of\nexploration for deep Q-learning agents in dialogue systems. Our agents explore\nvia Thompson sampling, drawing Monte Carlo samples from a Bayes-by-Backprop\nneural network. Our algorithm learns much faster than common exploration\nstrategies such as \\epsilon-greedy, Boltzmann, bootstrapping, and\nintrinsic-reward-based ones. Additionally, we show that spiking the replay\nbuffer with experiences from just a few successful episodes can make Q-learning\nfeasible when it might otherwise fail.\n",
+      "bm25_score": 11.25734845378963,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_10233",
+      "title": "BBQ-Networks: Efficient Exploration in Deep Reinforcement Learning for\n  Task-Oriented Dialogue Systems",
+      "abstract": "  We present a new algorithm that significantly improves the efficiency of\nexploration for deep Q-learning agents in dialogue systems. Our agents explore\nvia Thompson sampling, drawing Monte Carlo samples from a Bayes-by-Backprop\nneural network. Our algorithm learns much faster than common exploration\nstrategies such as $\\epsilon$-greedy, Boltzmann, bootstrapping, and\nintrinsic-reward-based ones. Additionally, we show that spiking the replay\nbuffer with experiences from just a few successful episodes can make Q-learning\nfeasible when it might otherwise fail.\n",
+      "bm25_score": 11.25734845378963,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_34522",
+      "title": "Off-Policy Evaluation via Off-Policy Classification",
+      "abstract": "  In this work, we consider the problem of model selection for deep\nreinforcement learning (RL) in real-world environments. Typically, the\nperformance of deep RL algorithms is evaluated via on-policy interactions with\nthe target environment. However, comparing models in a real-world environment\nfor the purposes of early stopping or hyperparameter tuning is costly and often\npractically infeasible. This leads us to examine off-policy policy evaluation\n(OPE) in such settings. We focus on OPE for value-based methods, which are of\nparticular interest in deep RL, with applications like robotics, where\noff-policy algorithms based on Q-function estimation can often attain better\nsample complexity than direct policy optimization. Existing OPE metrics either\nrely on a model of the environment, or the use of importance sampling (IS) to\ncorrect for the data being off-policy. However, for high-dimensional\nobservations, such as images, models of the environment can be difficult to fit\nand value-based methods can make IS hard to use or even ill-conditioned,\nespecially when dealing with continuous action spaces. In this paper, we focus\non the specific case of MDPs with continuous action spaces and sparse binary\nrewards, which is representative of many important real-world applications. We\npropose an alternative metric that relies on neither models nor IS, by framing\nOPE as a positive-unlabeled (PU) classification problem with the Q-function as\nthe decision function. We experimentally show that this metric outperforms\nbaselines on a number of tasks. Most importantly, it can reliably predict the\nrelative performance of different policies in a number of generalization\nscenarios, including the transfer to the real-world of policies trained in\nsimulation for an image-based robotic manipulation task.\n",
+      "bm25_score": 11.25044173443673,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_18595",
+      "title": "Natural Gradient Deep Q-learning",
+      "abstract": "  We present a novel algorithm to train a deep Q-learning agent using\nnatural-gradient techniques. We compare the original deep Q-network (DQN)\nalgorithm to its natural-gradient counterpart, which we refer to as NGDQN, on a\ncollection of classic control domains. Without employing target networks, NGDQN\nsignificantly outperforms DQN without target networks, and performs no worse\nthan DQN with target networks, suggesting that NGDQN stabilizes training and\ncan help reduce the need for additional hyperparameter tuning. We also find\nthat NGDQN is less sensitive to hyperparameter optimization relative to DQN.\nTogether these results suggest that natural-gradient techniques can improve\nvalue-function optimization in deep reinforcement learning.\n",
+      "bm25_score": 11.245723287229525,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_60127",
+      "title": "The Mean-Squared Error of Double Q-Learning",
+      "abstract": "  In this paper, we establish a theoretical comparison between the asymptotic\nmean-squared error of Double Q-learning and Q-learning. Our result builds upon\nan analysis for linear stochastic approximation based on Lyapunov equations and\napplies to both tabular setting and with linear function approximation,\nprovided that the optimal policy is unique and the algorithms converge. We show\nthat the asymptotic mean-squared error of Double Q-learning is exactly equal to\nthat of Q-learning if Double Q-learning uses twice the learning rate of\nQ-learning and outputs the average of its two estimators. We also present some\npractical implications of this theoretical observation using simulations.\n",
+      "bm25_score": 11.238913743776207,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_45325",
+      "title": "A Unified Switching System Perspective and O.D.E. Analysis of Q-Learning\n  Algorithms",
+      "abstract": "  In this paper, we introduce a unified framework for analyzing a large family\nof Q-learning algorithms, based on switching system perspectives and ODE-based\nstochastic approximation. We show that the nonlinear ODE models associated with\nthese Q-learning algorithms can be formulated as switched linear systems, and\nanalyze their asymptotic stability by leveraging existing switching system\ntheories. Our approach provides the first O.D.E. analysis of the asymptotic\nconvergence of various Q-learning algorithms, including asynchronous Q-learning\nand averaging Q-learning. We also extend the approach to analyze Q-learning\nwith linear function approximation and derive a new sufficient condition for\nits convergence.\n",
+      "bm25_score": 11.228738611648465,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_42058",
+      "title": "Reverse Experience Replay",
+      "abstract": "  This paper describes an improvement in Deep Q-learning called Reverse\nExperience Replay (also RER) that solves the problem of sparse rewards and\nhelps to deal with reward maximizing tasks by sampling transitions successively\nin reverse order. On tasks with enough experience for training and enough\nExperience Replay memory capacity, Deep Q-learning Network with Reverse\nExperience Replay shows competitive results against both Double DQN, with a\nstandard Experience Replay, and vanilla DQN. Also, RER achieves significantly\nincreased results in tasks with a lack of experience and Replay memory\ncapacity.\n",
+      "bm25_score": 11.17656273542885,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_53002",
+      "title": "Thinking While Moving: Deep Reinforcement Learning with Concurrent\n  Control",
+      "abstract": "  We study reinforcement learning in settings where sampling an action from the\npolicy must be done concurrently with the time evolution of the controlled\nsystem, such as when a robot must decide on the next action while still\nperforming the previous action. Much like a person or an animal, the robot must\nthink and move at the same time, deciding on its next action before the\nprevious one has completed. In order to develop an algorithmic framework for\nsuch concurrent control problems, we start with a continuous-time formulation\nof the Bellman equations, and then discretize them in a way that is aware of\nsystem delays. We instantiate this new class of approximate dynamic programming\nmethods via a simple architectural extension to existing value-based deep\nreinforcement learning algorithms. We evaluate our methods on simulated\nbenchmark tasks and a large-scale robotic grasping task where the robot must\n\"think while moving\".\n",
+      "bm25_score": 11.127286021852138,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_76524",
+      "title": "Ensemble Bootstrapping for Q-Learning",
+      "abstract": "  Q-learning (QL), a common reinforcement learning algorithm, suffers from\nover-estimation bias due to the maximization term in the optimal Bellman\noperator. This bias may lead to sub-optimal behavior. Double-Q-learning tackles\nthis issue by utilizing two estimators, yet results in an under-estimation\nbias. Similar to over-estimation in Q-learning, in certain scenarios, the\nunder-estimation bias may degrade performance. In this work, we introduce a new\nbias-reduced algorithm called Ensemble Bootstrapped Q-Learning (EBQL), a\nnatural extension of Double-Q-learning to ensembles. We analyze our method both\ntheoretically and empirically. Theoretically, we prove that EBQL-like updates\nyield lower MSE when estimating the maximal mean of a set of independent random\nvariables. Empirically, we show that there exist domains where both over and\nunder-estimation result in sub-optimal performance. Finally, We demonstrate the\nsuperior performance of a deep RL variant of EBQL over other deep QL algorithms\nfor a suite of ATARI games.\n",
+      "bm25_score": 11.121292993369467,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_17521",
+      "title": "Learning Robust Options",
+      "abstract": "  Robust reinforcement learning aims to produce policies that have strong\nguarantees even in the face of environments/transition models whose parameters\nhave strong uncertainty. Existing work uses value-based methods and the usual\nprimitive action setting. In this paper, we propose robust methods for learning\ntemporally abstract actions, in the framework of options. We present a Robust\nOptions Policy Iteration (ROPI) algorithm with convergence guarantees, which\nlearns options that are robust to model uncertainty. We utilize ROPI to learn\nrobust options with the Robust Options Deep Q Network (RO-DQN) that solves\nmultiple tasks and mitigates model misspecification due to model uncertainty.\nWe present experimental results which suggest that policy iteration with linear\nfeatures may have an inherent form of robustness when using coarse feature\nrepresentations. In addition, we present experimental results which demonstrate\nthat robustness helps policy iteration implemented on top of deep neural\nnetworks to generalize over a much broader range of dynamics than non-robust\npolicy iteration.\n",
+      "bm25_score": 11.068986735986979,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_60537",
+      "title": "Analysis of Q-learning with Adaptation and Momentum Restart for Gradient\n  Descent",
+      "abstract": "  Existing convergence analyses of Q-learning mostly focus on the vanilla\nstochastic gradient descent (SGD) type of updates. Despite the Adaptive Moment\nEstimation (Adam) has been commonly used for practical Q-learning algorithms,\nthere has not been any convergence guarantee provided for Q-learning with such\ntype of updates. In this paper, we first characterize the convergence rate for\nQ-AMSGrad, which is the Q-learning algorithm with AMSGrad update (a commonly\nadopted alternative of Adam for theoretical analysis). To further improve the\nperformance, we propose to incorporate the momentum restart scheme to\nQ-AMSGrad, resulting in the so-called Q-AMSGradR algorithm. The convergence\nrate of Q-AMSGradR is also established. Our experiments on a linear quadratic\nregulator problem show that the two proposed Q-learning algorithms outperform\nthe vanilla Q-learning with SGD updates. The two algorithms also exhibit\nsignificantly better performance than the DQN learning method over a batch of\nAtari 2600 games.\n",
+      "bm25_score": 11.033359058104217,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_42544",
+      "title": "Deep Q-Learning for Same-Day Delivery with Vehicles and Drones",
+      "abstract": "  In this paper, we consider same-day delivery with vehicles and drones.\nCustomers make delivery requests over the course of the day, and the dispatcher\ndynamically dispatches vehicles and drones to deliver the goods to customers\nbefore their delivery deadline. Vehicles can deliver multiple packages in one\nroute but travel relatively slowly due to the urban traffic. Drones travel\nfaster, but they have limited capacity and require charging or battery swaps.\nTo exploit the different strengths of the fleets, we propose a deep Q-learning\napproach. Our method learns the value of assigning a new customer to either\ndrones or vehicles as well as the option to not offer service at all. In a\nsystematic computational analysis, we show the superiority of our policy\ncompared to benchmark policies and the effectiveness of our deep Q-learning\napproach. We also show that our policy can maintain effectiveness when the\nfleet size changes moderately. Experiments on data drawn from varied\nspatial/temporal distributions demonstrate that our trained policies can cope\nwith changes in the input data.\n",
+      "bm25_score": 10.96873695330395,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_88473",
+      "title": "DQ-GAT: Towards Safe and Efficient Autonomous Driving with Deep\n  Q-Learning and Graph Attention Networks",
+      "abstract": "  Autonomous driving in multi-agent and dynamic traffic scenarios is\nchallenging, where the behaviors of other road agents are uncertain and hard to\nmodel explicitly, and the ego-vehicle should apply complicated negotiation\nskills with them to achieve both safe and efficient driving in various\nsettings, such as giving way, merging and taking turns. Traditional planning\nmethods are largely rule-based and scale poorly in these complex dynamic\nscenarios, often leading to reactive or even overly conservative behaviors.\nTherefore, they require tedious human efforts to maintain workability.\nRecently, deep learning-based methods have shown promising results with better\ngeneralization capability but less hand engineering effort. However, they are\neither implemented with supervised imitation learning (IL) that suffers from\nthe dataset bias and distribution mismatch problems, or trained with deep\nreinforcement learning (DRL) but focus on one specific traffic scenario. In\nthis work, we propose DQ-GAT to achieve scalable and proactive autonomous\ndriving, where graph attention-based networks are used to implicitly model\ninteractions, and asynchronous deep Q-learning is employed to train the network\nend-to-end in an unsupervised manner. Extensive experiments through a\nhigh-fidelity driving simulation show that our method can better trade-off\nsafety and efficiency in both seen and unseen scenarios, achieving higher goal\nsuccess rates than the baselines (at most 4.7$\\times$) with comparable task\ncompletion time. Demonstration videos are available at\nhttps://caipeide.github.io/dq-gat/.\n",
+      "bm25_score": 10.952124080221637,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_85912",
+      "title": "Gap-Dependent Bounds for Two-Player Markov Games",
+      "abstract": "  As one of the most popular methods in the field of reinforcement learning,\nQ-learning has received increasing attention. Recently, there have been more\ntheoretical works on the regret bound of algorithms that belong to the\nQ-learning class in different settings. In this paper, we analyze the\ncumulative regret when conducting Nash Q-learning algorithm on 2-player\nturn-based stochastic Markov games (2-TBSG), and propose the very first gap\ndependent logarithmic upper bounds in the episodic tabular setting. This bound\nmatches the theoretical lower bound only up to a logarithmic term. Furthermore,\nwe extend the conclusion to the discounted game setting with infinite horizon\nand propose a similar gap dependent logarithmic regret bound. Also, under the\nlinear MDP assumption, we obtain another logarithmic regret for 2-TBSG, in both\ncentralized and independent settings.\n",
+      "bm25_score": 10.939963920272596,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_67886",
+      "title": "Learning Time Reduction Using Warm Start Methods for a Reinforcement\n  Learning Based Supervisory Control in Hybrid Electric Vehicle Applications",
+      "abstract": "  Reinforcement Learning (RL) is widely utilized in the field of robotics, and\nas such, it is gradually being implemented in the Hybrid Electric Vehicle (HEV)\nsupervisory control. Even though RL exhibits excellent performance in terms of\nfuel consumption minimization in simulation, the large learning iteration\nnumber needs a long learning time, making it hardly applicable in real-world\nvehicles. In addition, the fuel consumption of initial learning phases is much\nworse than baseline controls. This study aims to reduce the learning iterations\nof Q-learning in HEV application and improve fuel consumption in initial\nlearning phases utilizing warm start methods. Different from previous studies,\nwhich initiated Q-learning with zero or random Q values, this study initiates\nthe Q-learning with different supervisory controls (i.e., Equivalent\nConsumption Minimization Strategy control and heuristic control), and detailed\nanalysis is given. The results show that the proposed warm start Q-learning\nrequires 68.8% fewer iterations than cold start Q-learning. The trained\nQ-learning is validated in two different driving cycles, and the results show\n10-16% MPG improvement when compared to Equivalent Consumption Minimization\nStrategy control. Furthermore, real-time feasibility is analyzed, and the\nguidance of vehicle implementation is provided. The results of this study can\nbe used to facilitate the deployment of RL in vehicle supervisory control\napplications.\n",
+      "bm25_score": 10.938684903455671,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_61623",
+      "title": "Momentum Q-learning with Finite-Sample Convergence Guarantee",
+      "abstract": "  Existing studies indicate that momentum ideas in conventional optimization\ncan be used to improve the performance of Q-learning algorithms. However, the\nfinite-sample analysis for momentum-based Q-learning algorithms is only\navailable for the tabular case without function approximations. This paper\nanalyzes a class of momentum-based Q-learning algorithms with finite-sample\nguarantee. Specifically, we propose the MomentumQ algorithm, which integrates\nthe Nesterov's and Polyak's momentum schemes, and generalizes the existing\nmomentum-based Q-learning algorithms. For the infinite state-action space case,\nwe establish the convergence guarantee for MomentumQ with linear function\napproximations and Markovian sampling. In particular, we characterize the\nfinite-sample convergence rate which is provably faster than the vanilla\nQ-learning. This is the first finite-sample analysis for momentum-based\nQ-learning algorithms with function approximations. For the tabular case under\nsynchronous sampling, we also obtain a finite-sample convergence rate that is\nslightly better than the SpeedyQ \\citep{azar2011speedy} when choosing a special\nfamily of step sizes. Finally, we demonstrate through various experiments that\nthe proposed MomentumQ outperforms other momentum-based Q-learning algorithms.\n",
+      "bm25_score": 10.93107245472155,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_56796",
+      "title": "Conservative Q-Learning for Offline Reinforcement Learning",
+      "abstract": "  Effectively leveraging large, previously collected datasets in reinforcement\nlearning (RL) is a key challenge for large-scale real-world applications.\nOffline RL algorithms promise to learn effective policies from\npreviously-collected, static datasets without further interaction. However, in\npractice, offline RL presents a major challenge, and standard off-policy RL\nmethods can fail due to overestimation of values induced by the distributional\nshift between the dataset and the learned policy, especially when training on\ncomplex and multi-modal data distributions. In this paper, we propose\nconservative Q-learning (CQL), which aims to address these limitations by\nlearning a conservative Q-function such that the expected value of a policy\nunder this Q-function lower-bounds its true value. We theoretically show that\nCQL produces a lower bound on the value of the current policy and that it can\nbe incorporated into a policy learning procedure with theoretical improvement\nguarantees. In practice, CQL augments the standard Bellman error objective with\na simple Q-value regularizer which is straightforward to implement on top of\nexisting deep Q-learning and actor-critic implementations. On both discrete and\ncontinuous control domains, we show that CQL substantially outperforms existing\noffline RL methods, often learning policies that attain 2-5 times higher final\nreturn, especially when learning from complex and multi-modal data\ndistributions.\n",
+      "bm25_score": 10.929403461393719,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_31962",
+      "title": "Target-Based Temporal Difference Learning",
+      "abstract": "  The use of target networks has been a popular and key component of recent\ndeep Q-learning algorithms for reinforcement learning, yet little is known from\nthe theory side. In this work, we introduce a new family of target-based\ntemporal difference (TD) learning algorithms and provide theoretical analysis\non their convergences. In contrast to the standard TD-learning, target-based TD\nalgorithms maintain two separate learning parameters-the target variable and\nonline variable. Particularly, we introduce three members in the family, called\nthe averaging TD, double TD, and periodic TD, where the target variable is\nupdated through an averaging, symmetric, or periodic fashion, mirroring those\ntechniques used in deep Q-learning practice.\n  We establish asymptotic convergence analyses for both averaging TD and double\nTD and a finite sample analysis for periodic TD. In addition, we also provide\nsome simulation results showing potentially superior convergence of these\ntarget-based TD algorithms compared to the standard TD-learning. While this\nwork focuses on linear function approximation and policy evaluation setting, we\nconsider this as a meaningful step towards the theoretical understanding of\ndeep Q-learning variants with target networks.\n",
+      "bm25_score": 10.908479261597758,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_67822",
+      "title": "Hamilton-Jacobi Deep Q-Learning for Deterministic Continuous-Time\n  Systems with Lipschitz Continuous Controls",
+      "abstract": "  In this paper, we propose Q-learning algorithms for continuous-time\ndeterministic optimal control problems with Lipschitz continuous controls. Our\nmethod is based on a new class of Hamilton-Jacobi-Bellman (HJB) equations\nderived from applying the dynamic programming principle to continuous-time\nQ-functions. A novel semi-discrete version of the HJB equation is proposed to\ndesign a Q-learning algorithm that uses data collected in discrete time without\ndiscretizing or approximating the system dynamics. We identify the condition\nunder which the Q-function estimated by this algorithm converges to the optimal\nQ-function. For practical implementation, we propose the Hamilton-Jacobi DQN,\nwhich extends the idea of deep Q-networks (DQN) to our continuous control\nsetting. This approach does not require actor networks or numerical solutions\nto optimization problems for greedy actions since the HJB equation provides a\nsimple characterization of optimal controls via ordinary differential\nequations. We empirically demonstrate the performance of our method through\nbenchmark tasks and high-dimensional linear-quadratic problems.\n",
+      "bm25_score": 10.891333649142258,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_61951",
+      "title": "Deep Inverse Q-learning with Constraints",
+      "abstract": "  Popular Maximum Entropy Inverse Reinforcement Learning approaches require the\ncomputation of expected state visitation frequencies for the optimal policy\nunder an estimate of the reward function. This usually requires intermediate\nvalue estimation in the inner loop of the algorithm, slowing down convergence\nconsiderably. In this work, we introduce a novel class of algorithms that only\nneeds to solve the MDP underlying the demonstrated behavior once to recover the\nexpert policy. This is possible through a formulation that exploits a\nprobabilistic behavior assumption for the demonstrations within the structure\nof Q-learning. We propose Inverse Action-value Iteration which is able to fully\nrecover an underlying reward of an external agent in closed-form analytically.\nWe further provide an accompanying class of sampling-based variants which do\nnot depend on a model of the environment. We show how to extend this class of\nalgorithms to continuous state-spaces via function approximation and how to\nestimate a corresponding action-value function, leading to a policy as close as\npossible to the policy of the external agent, while optionally satisfying a\nlist of predefined hard constraints. We evaluate the resulting algorithms\ncalled Inverse Action-value Iteration, Inverse Q-learning and Deep Inverse\nQ-learning on the Objectworld benchmark, showing a speedup of up to several\norders of magnitude compared to (Deep) Max-Entropy algorithms. We further apply\nDeep Constrained Inverse Q-learning on the task of learning autonomous\nlane-changes in the open-source simulator SUMO achieving competent driving\nafter training on data corresponding to 30 minutes of demonstrations.\n",
+      "bm25_score": 10.853964646438033,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_82881",
+      "title": "An Entropy Regularization Free Mechanism for Policy-based Reinforcement\n  Learning",
+      "abstract": "  Policy-based reinforcement learning methods suffer from the policy collapse\nproblem. We find valued-based reinforcement learning methods with\n{\\epsilon}-greedy mechanism are capable of enjoying three characteristics,\nClosed-form Diversity, Objective-invariant Exploration and Adaptive Trade-off,\nwhich help value-based methods avoid the policy collapse problem. However,\nthere does not exist a parallel mechanism for policy-based methods that\nachieves all three characteristics. In this paper, we propose an entropy\nregularization free mechanism that is designed for policy-based methods, which\nachieves Closed-form Diversity, Objective-invariant Exploration and Adaptive\nTrade-off. Our experiments show that our mechanism is super sample-efficient\nfor policy-based methods and boosts a policy-based baseline to a new\nState-Of-The-Art on Arcade Learning Environment.\n",
+      "bm25_score": 10.85330220862141,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_94326",
+      "title": "Temporal-Difference Value Estimation via Uncertainty-Guided Soft Updates",
+      "abstract": "  Temporal-Difference (TD) learning methods, such as Q-Learning, have proven\neffective at learning a policy to perform control tasks. One issue with methods\nlike Q-Learning is that the value update introduces bias when predicting the TD\ntarget of a unfamiliar state. Estimation noise becomes a bias after the max\noperator in the policy improvement step, and carries over to value estimations\nof other states, causing Q-Learning to overestimate the Q value. Algorithms\nlike Soft Q-Learning (SQL) introduce the notion of a soft-greedy policy, which\nreduces the estimation bias via soft updates in early stages of training.\nHowever, the inverse temperature $\\beta$ that controls the softness of an\nupdate is usually set by a hand-designed heuristic, which can be inaccurate at\ncapturing the uncertainty in the target estimate. Under the belief that $\\beta$\nis closely related to the (state dependent) model uncertainty, Entropy\nRegularized Q-Learning (EQL) further introduces a principled scheduling of\n$\\beta$ by maintaining a collection of the model parameters that characterizes\nmodel uncertainty. In this paper, we present Unbiased Soft Q-Learning (UQL),\nwhich extends the work of EQL from two action, finite state spaces to\nmulti-action, infinite state space Markov Decision Processes. We also provide a\nprincipled numerical scheduling of $\\beta$, extended from SQL and using model\nuncertainty, during the optimization process. We show the theoretical\nguarantees and the effectiveness of this update method in experiments on\nseveral discrete control environments.\n",
+      "bm25_score": 10.80130527475901,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_117071",
+      "title": "Simultaneous Double Q-learning with Conservative Advantage Learning for Actor-Critic Methods",
+      "abstract": "Actor-critic Reinforcement Learning (RL) algorithms have achieved impressive\nperformance in continuous control tasks. However, they still suffer two\nnontrivial obstacles, i.e., low sample efficiency and overestimation bias. To\nthis end, we propose Simultaneous Double Q-learning with Conservative Advantage\nLearning (SDQ-CAL). Our SDQ-CAL boosts the Double Q-learning for off-policy\nactor-critic RL based on a modification of the Bellman optimality operator with\nAdvantage Learning. Specifically, SDQ-CAL improves sample efficiency by\nmodifying the reward to facilitate the distinction from experience between the\noptimal actions and the others. Besides, it mitigates the overestimation issue\nby updating a pair of critics simultaneously upon double estimators. Extensive\nexperiments reveal that our algorithm realizes less biased value estimation and\nachieves state-of-the-art performance in a range of continuous control\nbenchmark tasks. We release the source code of our method at:\n\\url{https://github.com/LQNew/SDQ-CAL}.",
+      "bm25_score": 10.793083254351217,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_108390",
+      "title": "Simultaneous Double Q-learning with Conservative Advantage Learning for\n  Actor-Critic Methods",
+      "abstract": "  Actor-critic Reinforcement Learning (RL) algorithms have achieved impressive\nperformance in continuous control tasks. However, they still suffer two\nnontrivial obstacles, i.e., low sample efficiency and overestimation bias. To\nthis end, we propose Simultaneous Double Q-learning with Conservative Advantage\nLearning (SDQ-CAL). Our SDQ-CAL boosts the Double Q-learning for off-policy\nactor-critic RL based on a modification of the Bellman optimality operator with\nAdvantage Learning. Specifically, SDQ-CAL improves sample efficiency by\nmodifying the reward to facilitate the distinction from experience between the\noptimal actions and the others. Besides, it mitigates the overestimation issue\nby updating a pair of critics simultaneously upon double estimators. Extensive\nexperiments reveal that our algorithm realizes less biased value estimation and\nachieves state-of-the-art performance in a range of continuous control\nbenchmark tasks. We release the source code of our method at:\n\\url{https://github.com/LQNew/SDQ-CAL}.\n",
+      "bm25_score": 10.793083254351217,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_9819",
+      "title": "Is the Bellman residual a bad proxy?",
+      "abstract": "  This paper aims at theoretically and empirically comparing two standard\noptimization criteria for Reinforcement Learning: i) maximization of the mean\nvalue and ii) minimization of the Bellman residual. For that purpose, we place\nourselves in the framework of policy search algorithms, that are usually\ndesigned to maximize the mean value, and derive a method that minimizes the\nresidual $\\|T_* v_\\pi - v_\\pi\\|_{1,\\nu}$ over policies. A theoretical analysis\nshows how good this proxy is to policy optimization, and notably that it is\nbetter than its value-based counterpart. We also propose experiments on\nrandomly generated generic Markov decision processes, specifically designed for\nstudying the influence of the involved concentrability coefficient. They show\nthat the Bellman residual is generally a bad proxy to policy optimization and\nthat directly maximizing the mean value is much better, despite the current\nlack of deep theoretical analysis. This might seem obvious, as directly\naddressing the problem of interest is usually better, but given the prevalence\nof (projected) Bellman residual minimization in value-based reinforcement\nlearning, we believe that this question is worth to be considered.\n",
+      "bm25_score": 10.777219407900837,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_18832",
+      "title": "QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent\n  Reinforcement Learning",
+      "abstract": "  In many real-world settings, a team of agents must coordinate their behaviour\nwhile acting in a decentralised way. At the same time, it is often possible to\ntrain the agents in a centralised fashion in a simulated or laboratory setting,\nwhere global state information is available and communication constraints are\nlifted. Learning joint action-values conditioned on extra state information is\nan attractive way to exploit centralised learning, but the best strategy for\nthen extracting decentralised policies is unclear. Our solution is QMIX, a\nnovel value-based method that can train decentralised policies in a centralised\nend-to-end fashion. QMIX employs a network that estimates joint action-values\nas a complex non-linear combination of per-agent values that condition only on\nlocal observations. We structurally enforce that the joint-action value is\nmonotonic in the per-agent values, which allows tractable maximisation of the\njoint action-value in off-policy learning, and guarantees consistency between\nthe centralised and decentralised policies. We evaluate QMIX on a challenging\nset of StarCraft II micromanagement tasks, and show that QMIX significantly\noutperforms existing value-based multi-agent reinforcement learning methods.\n",
+      "bm25_score": 10.754573691289805,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_23331",
+      "title": "Towards Better Interpretability in Deep Q-Networks",
+      "abstract": "  Deep reinforcement learning techniques have demonstrated superior performance\nin a wide variety of environments. As improvements in training algorithms\ncontinue at a brisk pace, theoretical or empirical studies on understanding\nwhat these networks seem to learn, are far behind. In this paper we propose an\ninterpretable neural network architecture for Q-learning which provides a\nglobal explanation of the model's behavior using key-value memories, attention\nand reconstructible embeddings. With a directed exploration strategy, our model\ncan reach training rewards comparable to the state-of-the-art deep Q-learning\nmodels. However, results suggest that the features extracted by the neural\nnetwork are extremely shallow and subsequent testing using out-of-sample\nexamples shows that the agent can easily overfit to trajectories seen during\ntraining.\n",
+      "bm25_score": 10.736714025190636,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_82425",
+      "title": "Pattern Transfer Learning for Reinforcement Learning in Order\n  Dispatching",
+      "abstract": "  Order dispatch is one of the central problems to ride-sharing platforms.\nRecently, value-based reinforcement learning algorithms have shown promising\nperformance on this problem. However, in real-world applications, the\nnon-stationarity of the demand-supply system poses challenges to re-utilizing\ndata generated in different time periods to learn the value function. In this\nwork, motivated by the fact that the relative relationship between the values\nof some states is largely stable across various environments, we propose a\npattern transfer learning framework for value-based reinforcement learning in\nthe order dispatch problem. Our method efficiently captures the value patterns\nby incorporating a concordance penalty. The superior performance of the\nproposed method is supported by experiments.\n",
+      "bm25_score": 10.697003865455228,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_63142",
+      "title": "Ensuring Monotonic Policy Improvement in Entropy-regularized Value-based\n  Reinforcement Learning",
+      "abstract": "  This paper aims to establish an entropy-regularized value-based reinforcement\nlearning method that can ensure the monotonic improvement of policies at each\npolicy update. Unlike previously proposed lower-bounds on policy improvement in\ngeneral infinite-horizon MDPs, we derive an entropy-regularization aware lower\nbound. Since our bound only requires the expected policy advantage function to\nbe estimated, it is scalable to large-scale (continuous) state-space problems.\nWe propose a novel reinforcement learning algorithm that exploits this\nlower-bound as a criterion for adjusting the degree of a policy update for\nalleviating policy oscillation. We demonstrate the effectiveness of our\napproach in both discrete-state maze and continuous-state inverted pendulum\ntasks using a linear function approximator for value estimation.\n",
+      "bm25_score": 10.679827255113226,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_49360",
+      "title": "Listwise Learning to Rank with Deep Q-Networks",
+      "abstract": "  Learning to Rank is the problem involved with ranking a sequence of documents\nbased on their relevance to a given query. Deep Q-Learning has been shown to be\na useful method for training an agent in sequential decision making. In this\npaper, we show that DeepQRank, our deep q-learning to rank agent, demonstrates\nperformance that can be considered state-of-the-art. Though less\ncomputationally efficient than a supervised learning approach such as linear\nregression, our agent has fewer limitations in terms of which format of data it\ncan use for training and evaluation. We run our algorithm against Microsoft's\nLETOR listwise dataset and achieve an NDCG@1 (ranking accuracy in the range\n[0,1]) of 0.5075, narrowly beating out the leading supervised learning model,\nSVMRank (0.4958).\n",
+      "bm25_score": 10.614778946529684,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_80351",
+      "title": "RP-DQN: An application of Q-Learning to Vehicle Routing Problems",
+      "abstract": "  In this paper we present a new approach to tackle complex routing problems\nwith an improved state representation that utilizes the model complexity better\nthan previous methods. We enable this by training from temporal differences.\nSpecifically Q-Learning is employed. We show that our approach achieves\nstate-of-the-art performance for autoregressive policies that sequentially\ninsert nodes to construct solutions on the CVRP. Additionally, we are the first\nto tackle the MDVRP with machine learning methods and demonstrate that this\nproblem type greatly benefits from our approach over other ML methods.\n",
+      "bm25_score": 10.59223214600447,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_59101",
+      "title": "Lookahead-Bounded Q-Learning",
+      "abstract": "  We introduce the lookahead-bounded Q-learning (LBQL) algorithm, a new,\nprovably convergent variant of Q-learning that seeks to improve the performance\nof standard Q-learning in stochastic environments through the use of\n``lookahead'' upper and lower bounds. To do this, LBQL employs previously\ncollected experience and each iteration's state-action values as dual feasible\npenalties to construct a sequence of sampled information relaxation problems.\nThe solutions to these problems provide estimated upper and lower bounds on the\noptimal value, which we track via stochastic approximation. These quantities\nare then used to constrain the iterates to stay within the bounds at every\niteration. Numerical experiments on benchmark problems show that LBQL exhibits\nfaster convergence and more robustness to hyperparameters when compared to\nstandard Q-learning and several related techniques. Our approach is\nparticularly appealing in problems that require expensive simulations or\nreal-world interactions.\n",
+      "bm25_score": 10.545733648112558,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_63153",
+      "title": "Deep Q-Learning: Theoretical Insights from an Asymptotic Analysis",
+      "abstract": "  Deep Q-Learning is an important reinforcement learning algorithm, which\ninvolves training a deep neural network, called Deep Q-Network (DQN), to\napproximate the well-known Q-function. Although wildly successful under\nlaboratory conditions, serious gaps between theory and practice as well as a\nlack of formal guarantees prevent its use in the real world. Adopting a\ndynamical systems perspective, we provide a theoretical analysis of a popular\nversion of Deep Q-Learning under realistic and verifiable assumptions. More\nspecifically, we prove an important result on the convergence of the algorithm,\ncharacterizing the asymptotic behavior of the learning process. Our result\nsheds light on hitherto unexplained properties of the algorithm and helps\nunderstand empirical observations, such as performance inconsistencies even\nafter training. Unlike previous theories, our analysis accommodates state\nMarkov processes with multiple stationary distributions. In spite of the focus\non Deep Q-Learning, we believe that our theory may be applied to understand\nother deep learning algorithms\n",
+      "bm25_score": 10.52987919536157,
+      "rank": 100
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "topic": "large language model training and inference",
+  "method": "dense",
+  "papers": [
+    {
+      "id": "arxiv_84583",
+      "title": "RefBERT: Compressing BERT by Referencing to Pre-computed Representations",
+      "abstract": "  Recently developed large pre-trained language models, e.g., BERT, have\nachieved remarkable performance in many downstream natural language processing\napplications. These pre-trained language models often contain hundreds of\nmillions of parameters and suffer from high computation and latency in\nreal-world applications. It is desirable to reduce the computation overhead of\nthe models for fast training and inference while keeping the model performance\nin downstream applications. Several lines of work utilize knowledge\ndistillation to compress the teacher model to a smaller student model. However,\nthey usually discard the teacher's knowledge when in inference. Differently, in\nthis paper, we propose RefBERT to leverage the knowledge learned from the\nteacher, i.e., facilitating the pre-computed BERT representation on the\nreference sample and compressing BERT into a smaller student model. To\nguarantee our proposal, we provide theoretical justification on the loss\nfunction and the usage of reference samples. Significantly, the theoretical\nresult shows that including the pre-computed teacher's representations on the\nreference samples indeed increases the mutual information in learning the\nstudent model. Finally, we conduct the empirical evaluation and show that our\nRefBERT can beat the vanilla TinyBERT over 8.1\\% and achieves more than 94\\% of\nthe performance of $\\BERTBASE$ on the GLUE benchmark. Meanwhile, RefBERT is\n7.4x smaller and 9.5x faster on inference than BERT$_{\\rm BASE}$.\n",
+      "similarity": 0.04280798387580746,
+      "distance": 22.36012840270996,
+      "rank": 1
+    },
+    {
+      "id": "arxiv_72517",
+      "title": "Directed Beam Search: Plug-and-Play Lexically Constrained Language\n  Generation",
+      "abstract": "  Large pre-trained language models are capable of generating realistic text.\nHowever, controlling these models so that the generated text satisfies lexical\nconstraints, i.e., contains specific words, is a challenging problem. Given\nthat state-of-the-art language models are too large to be trained from scratch\nin a manageable time, it is desirable to control these models without\nre-training them. Methods capable of doing this are called plug-and-play.\nRecent plug-and-play methods have been successful in constraining small\nbidirectional language models as well as forward models in tasks with a\nrestricted search space, e.g., machine translation. However, controlling large\ntransformer-based models to meet lexical constraints without re-training them\nremains a challenge. In this work, we propose Directed Beam Search (DBS), a\nplug-and-play method for lexically constrained language generation. Our method\ncan be applied to any language model, is easy to implement and can be used for\ngeneral language generation. In our experiments we use DBS to control GPT-2. We\ndemonstrate its performance on keyword-to-phrase generation and we obtain\ncomparable results as a state-of-the-art non-plug-and-play model for lexically\nconstrained story generation.\n",
+      "similarity": 0.04253736181024592,
+      "distance": 22.508745193481445,
+      "rank": 2
+    },
+    {
+      "id": "arxiv_39563",
+      "title": "MultiFiT: Efficient Multi-lingual Language Model Fine-tuning",
+      "abstract": "  Pretrained language models are promising particularly for low-resource\nlanguages as they only require unlabelled data. However, training existing\nmodels requires huge amounts of compute, while pretrained cross-lingual models\noften underperform on low-resource languages. We propose Multi-lingual language\nmodel Fine-Tuning (MultiFiT) to enable practitioners to train and fine-tune\nlanguage models efficiently in their own language. In addition, we propose a\nzero-shot method using an existing pretrained cross-lingual model. We evaluate\nour methods on two widely used cross-lingual classification datasets where they\noutperform models pretrained on orders of magnitude more data and compute. We\nrelease all models and code.\n",
+      "similarity": 0.04241712775347504,
+      "distance": 22.575382232666016,
+      "rank": 3
+    },
+    {
+      "id": "arxiv_93086",
+      "title": "Cross-Lingual Fine-Grained Entity Typing",
+      "abstract": "  The growth of cross-lingual pre-trained models has enabled NLP tools to\nrapidly generalize to new languages. While these models have been applied to\ntasks involving entities, their ability to explicitly predict typological\nfeatures of these entities across languages has not been established. In this\npaper, we present a unified cross-lingual fine-grained entity typing model\ncapable of handling over 100 languages and analyze this model's ability to\ngeneralize to languages and entities unseen during training. We train this\nmodel on cross-lingual training data collected from Wikipedia hyperlinks in\nmultiple languages (training languages). During inference, our model takes an\nentity mention and context in a particular language (test language, possibly\nnot in the training languages) and predicts fine-grained types for that entity.\nGeneralizing to new languages and unseen entities are the fundamental\nchallenges of this entity typing setup, so we focus our evaluation on these\nsettings and compare against simple yet powerful string match baselines.\nExperimental results show that our approach outperforms the baselines on unseen\nlanguages such as Japanese, Tamil, Arabic, Serbian, and Persian. In addition,\nour approach substantially improves performance on unseen entities (even in\nunseen languages) over the baselines, and human evaluation shows a strong\nability to predict relevant types in these settings.\n",
+      "similarity": 0.04163185685745896,
+      "distance": 23.02006721496582,
+      "rank": 4
+    },
+    {
+      "id": "arxiv_75081",
+      "title": "Customizing Contextualized Language Models forLegal Document Reviews",
+      "abstract": "  Inspired by the inductive transfer learning on computer vision, many efforts\nhave been made to train contextualized language models that boost the\nperformance of natural language processing tasks. These models are mostly\ntrained on large general-domain corpora such as news, books, or\nWikipedia.Although these pre-trained generic language models well perceive the\nsemantic and syntactic essence of a language structure, exploiting them in a\nreal-world domain-specific scenario still needs some practical considerations\nto be taken into account such as token distribution shifts, inference time,\nmemory, and their simultaneous proficiency in multiple tasks. In this paper, we\nfocus on the legal domain and present how different language model strained on\ngeneral-domain corpora can be best customized for multiple legal document\nreviewing tasks. We compare their efficiencies with respect to task\nperformances and present practical considerations.\n",
+      "similarity": 0.041602069438878946,
+      "distance": 23.03726577758789,
+      "rank": 5
+    },
+    {
+      "id": "arxiv_104702",
+      "title": "Memorizing Transformers",
+      "abstract": "  Language models typically need to be trained or finetuned in order to acquire\nnew knowledge, which involves updating their weights. We instead envision\nlanguage models that can simply read and memorize new data at inference time,\nthus acquiring new knowledge immediately. In this work, we extend language\nmodels with the ability to memorize the internal representations of past\ninputs. We demonstrate that an approximate kNN lookup into a non-differentiable\nmemory of recent (key, value) pairs improves language modeling across various\nbenchmarks and tasks, including generic webtext (C4), math papers (arXiv),\nbooks (PG-19), code (Github), as well as formal theorems (Isabelle). We show\nthat the performance steadily improves when we increase the size of memory up\nto 262K tokens. On benchmarks including code and mathematics, we find that the\nmodel is capable of making use of newly defined functions and theorems during\ntest time.\n",
+      "similarity": 0.041578476590972226,
+      "distance": 23.050905227661133,
+      "rank": 6
+    },
+    {
+      "id": "arxiv_97154",
+      "title": "Probing Linguistic Information For Logical Inference In Pre-trained\n  Language Models",
+      "abstract": "  Progress in pre-trained language models has led to a surge of impressive\nresults on downstream tasks for natural language understanding. Recent work on\nprobing pre-trained language models uncovered a wide range of linguistic\nproperties encoded in their contextualized representations. However, it is\nunclear whether they encode semantic knowledge that is crucial to symbolic\ninference methods. We propose a methodology for probing linguistic information\nfor logical inference in pre-trained language model representations. Our\nprobing datasets cover a list of linguistic phenomena required by major\nsymbolic inference systems. We find that (i) pre-trained language models do\nencode several types of linguistic information for inference, but there are\nalso some types of information that are weakly encoded, (ii) language models\ncan effectively learn missing linguistic information through fine-tuning.\nOverall, our findings provide insights into which aspects of linguistic\ninformation for logical inference do language models and their pre-training\nprocedures capture. Moreover, we have demonstrated language models' potential\nas semantic and background knowledge bases for supporting symbolic inference\nmethods.\n",
+      "similarity": 0.041455155928088565,
+      "distance": 23.122451782226562,
+      "rank": 7
+    },
+    {
+      "id": "arxiv_81520",
+      "title": "Analysing The Impact Of Linguistic Features On Cross-Lingual Transfer",
+      "abstract": "  There is an increasing amount of evidence that in cases with little or no\ndata in a target language, training on a different language can yield\nsurprisingly good results. However, currently there are no established\nguidelines for choosing the training (source) language. In attempt to solve\nthis issue we thoroughly analyze a state-of-the-art multilingual model and try\nto determine what impacts good transfer between languages. As opposed to the\nmajority of multilingual NLP literature, we don't only train on English, but on\na group of almost 30 languages. We show that looking at particular syntactic\nfeatures is 2-4 times more helpful in predicting the performance than an\naggregated syntactic similarity. We find out that the importance of syntactic\nfeatures strongly differs depending on the downstream task - no single feature\nis a good performance predictor for all NLP tasks. As a result, one should not\nexpect that for a target language $L_1$ there is a single language $L_2$ that\nis the best choice for any NLP task (for instance, for Bulgarian, the best\nsource language is French on POS tagging, Russian on NER and Thai on NLI). We\ndiscuss the most important linguistic features affecting the transfer quality\nusing statistical and machine learning methods.\n",
+      "similarity": 0.040941336507927834,
+      "distance": 23.42519187927246,
+      "rank": 8
+    },
+    {
+      "id": "arxiv_23291",
+      "title": "XNLI: Evaluating Cross-lingual Sentence Representations",
+      "abstract": "  State-of-the-art natural language processing systems rely on supervision in\nthe form of annotated data to learn competent models. These models are\ngenerally trained on data in a single language (usually English), and cannot be\ndirectly used beyond that language. Since collecting data in every language is\nnot realistic, there has been a growing interest in cross-lingual language\nunderstanding (XLU) and low-resource cross-language transfer. In this work, we\nconstruct an evaluation set for XLU by extending the development and test sets\nof the Multi-Genre Natural Language Inference Corpus (MultiNLI) to 15\nlanguages, including low-resource languages such as Swahili and Urdu. We hope\nthat our dataset, dubbed XNLI, will catalyze research in cross-lingual sentence\nunderstanding by providing an informative standard evaluation task. In\naddition, we provide several baselines for multilingual sentence understanding,\nincluding two based on machine translation systems, and two that use parallel\ndata to train aligned multilingual bag-of-words and LSTM encoders. We find that\nXNLI represents a practical and challenging evaluation suite, and that directly\ntranslating the test data yields the best performance among available\nbaselines.\n",
+      "similarity": 0.040611008662511695,
+      "distance": 23.623865127563477,
+      "rank": 9
+    },
+    {
+      "id": "arxiv_80849",
+      "title": "Memorisation versus Generalisation in Pre-trained Language Models",
+      "abstract": "  State-of-the-art pre-trained language models have been shown to memorise\nfacts and perform well with limited amounts of training data. To gain a better\nunderstanding of how these models learn, we study their generalisation and\nmemorisation capabilities in noisy and low-resource scenarios. We find that the\ntraining of these models is almost unaffected by label noise and that it is\npossible to reach near-optimal results even on extremely noisy datasets.\nHowever, our experiments also show that they mainly learn from high-frequency\npatterns and largely fail when tested on low-resource tasks such as few-shot\nlearning and rare entity recognition. To mitigate such limitations, we propose\nan extension based on prototypical networks that improves performance in\nlow-resource named entity recognition tasks.\n",
+      "similarity": 0.04052352679154918,
+      "distance": 23.67702293395996,
+      "rank": 10
+    },
+    {
+      "id": "arxiv_102874",
+      "title": "NU HLT at CMCL 2022 Shared Task: Multilingual and Crosslingual\n  Prediction of Human Reading Behavior in Universal Language Space",
+      "abstract": "  In this paper, we present a unified model that works for both multilingual\nand crosslingual prediction of reading times of words in various languages. The\nsecret behind the success of this model is in the preprocessing step where all\nwords are transformed to their universal language representation via the\nInternational Phonetic Alphabet (IPA). To the best of our knowledge, this is\nthe first study to favorable exploit this phonological property of language for\nthe two tasks. Various feature types were extracted covering basic frequencies,\nn-grams, information theoretic, and psycholinguistically-motivated predictors\nfor model training. A finetuned Random Forest model obtained best performance\nfor both tasks with 3.8031 and 3.9065 MAE scores for mean first fixation\nduration (FFDAvg) and mean total reading time (TRTAvg) respectively.\n",
+      "similarity": 0.04048117725015408,
+      "distance": 23.702838897705078,
+      "rank": 11
+    },
+    {
+      "id": "arxiv_14800",
+      "title": "Long-Short Range Context Neural Networks for Language Modeling",
+      "abstract": "  The goal of language modeling techniques is to capture the statistical and\nstructural properties of natural languages from training corpora. This task\ntypically involves the learning of short range dependencies, which generally\nmodel the syntactic properties of a language and/or long range dependencies,\nwhich are semantic in nature. We propose in this paper a new multi-span\narchitecture, which separately models the short and long context information\nwhile it dynamically merges them to perform the language modeling task. This is\ndone through a novel recurrent Long-Short Range Context (LSRC) network, which\nexplicitly models the local (short) and global (long) context using two\nseparate hidden states that evolve in time. This new architecture is an\nadaptation of the Long-Short Term Memory network (LSTM) to take into account\nthe linguistic properties. Extensive experiments conducted on the Penn Treebank\n(PTB) and the Large Text Compression Benchmark (LTCB) corpus showed a\nsignificant reduction of the perplexity when compared to state-of-the-art\nlanguage modeling techniques.\n",
+      "similarity": 0.040361461597188016,
+      "distance": 23.77610969543457,
+      "rank": 12
+    },
+    {
+      "id": "arxiv_48631",
+      "title": "Limits of Detecting Text Generated by Large-Scale Language Models",
+      "abstract": "  Some consider large-scale language models that can generate long and coherent\npieces of text as dangerous, since they may be used in misinformation\ncampaigns. Here we formulate large-scale language model output detection as a\nhypothesis testing problem to classify text as genuine or generated. We show\nthat error exponents for particular language models are bounded in terms of\ntheir perplexity, a standard measure of language generation performance. Under\nthe assumption that human language is stationary and ergodic, the formulation\nis extended from considering specific language models to considering maximum\nlikelihood language models, among the class of k-order Markov approximations;\nerror probabilities are characterized. Some discussion of incorporating\nsemantic side information is also given.\n",
+      "similarity": 0.040194076746301266,
+      "distance": 23.879287719726562,
+      "rank": 13
+    },
+    {
+      "id": "arxiv_56222",
+      "title": "WikiBERT models: deep transfer learning for many languages",
+      "abstract": "  Deep neural language models such as BERT have enabled substantial recent\nadvances in many natural language processing tasks. Due to the effort and\ncomputational cost involved in their pre-training, language-specific models are\ntypically introduced only for a small number of high-resource languages such as\nEnglish. While multilingual models covering large numbers of languages are\navailable, recent work suggests monolingual training can produce better models,\nand our understanding of the tradeoffs between mono- and multilingual training\nis incomplete. In this paper, we introduce a simple, fully automated pipeline\nfor creating language-specific BERT models from Wikipedia data and introduce 42\nnew such models, most for languages up to now lacking dedicated deep neural\nlanguage models. We assess the merits of these models using the\nstate-of-the-art UDify parser on Universal Dependencies data, contrasting\nperformance with results using the multilingual BERT model. We find that UDify\nusing WikiBERT models outperforms the parser using mBERT on average, with the\nlanguage-specific models showing substantially improved performance for some\nlanguages, yet limited improvement or a decrease in performance for others. We\nalso present preliminary results as first steps toward an understanding of the\nconditions under which language-specific models are most beneficial. All of the\nmethods and models introduced in this work are available under open licenses\nfrom https://github.com/turkunlp/wikibert.\n",
+      "similarity": 0.04008334284534945,
+      "distance": 23.94801902770996,
+      "rank": 14
+    },
+    {
+      "id": "arxiv_106762",
+      "title": "Scalable Training of Language Models using JAX pjit and TPUv4",
+      "abstract": "  Modern large language models require distributed training strategies due to\ntheir size. The challenges of efficiently and robustly training them are met\nwith rapid developments on both software and hardware frontiers. In this\ntechnical report, we explore challenges and design decisions associated with\ndeveloping a scalable training framework, and present a quantitative analysis\nof efficiency improvements coming from adopting new software and hardware\nsolutions.\n",
+      "similarity": 0.040076963596396245,
+      "distance": 23.951990127563477,
+      "rank": 15
+    },
+    {
+      "id": "arxiv_29774",
+      "title": "Efficient Contextual Representation Learning Without Softmax Layer",
+      "abstract": "  Contextual representation models have achieved great success in improving\nvarious downstream tasks. However, these language-model-based encoders are\ndifficult to train due to the large parameter sizes and high computational\ncomplexity. By carefully examining the training procedure, we find that the\nsoftmax layer (the output layer) causes significant inefficiency due to the\nlarge vocabulary size. Therefore, we redesign the learning objective and\npropose an efficient framework for training contextual representation models.\nSpecifically, the proposed approach bypasses the softmax layer by performing\nlanguage modeling with dimension reduction, and allows the models to leverage\npre-trained word embeddings. Our framework reduces the time spent on the output\nlayer to a negligible level, eliminates almost all the trainable parameters of\nthe softmax layer and performs language modeling without truncating the\nvocabulary. When applied to ELMo, our method achieves a 4 times speedup and\neliminates 80% trainable parameters while achieving competitive performance on\ndownstream tasks.\n",
+      "similarity": 0.04005606602380927,
+      "distance": 23.965007781982422,
+      "rank": 16
+    },
+    {
+      "id": "arxiv_47298",
+      "title": "A Continuous Space Neural Language Model for Bengali Language",
+      "abstract": "  Language models are generally employed to estimate the probability\ndistribution of various linguistic units, making them one of the fundamental\nparts of natural language processing. Applications of language models include a\nwide spectrum of tasks such as text summarization, translation and\nclassification. For a low resource language like Bengali, the research in this\narea so far can be considered to be narrow at the very least, with some\ntraditional count based models being proposed. This paper attempts to address\nthe issue and proposes a continuous-space neural language model, or more\nspecifically an ASGD weight dropped LSTM language model, along with techniques\nto efficiently train it for Bengali Language. The performance analysis with\nsome currently existing count based models illustrated in this paper also shows\nthat the proposed architecture outperforms its counterparts by achieving an\ninference perplexity as low as 51.2 on the held out data set for Bengali.\n",
+      "similarity": 0.03977674138563094,
+      "distance": 24.14031982421875,
+      "rank": 17
+    },
+    {
+      "id": "arxiv_66008",
+      "title": "On the importance of pre-training data volume for compact language\n  models",
+      "abstract": "  Recent advances in language modeling have led to computationally intensive\nand resource-demanding state-of-the-art models. In an effort towards\nsustainable practices, we study the impact of pre-training data volume on\ncompact language models. Multiple BERT-based models are trained on gradually\nincreasing amounts of French text. Through fine-tuning on the French Question\nAnswering Dataset (FQuAD), we observe that well-performing models are obtained\nwith as little as 100 MB of text. In addition, we show that past critically low\namounts of pre-training data, an intermediate pre-training step on the\ntask-specific corpus does not yield substantial improvements.\n",
+      "similarity": 0.03961787634556888,
+      "distance": 24.241130828857422,
+      "rank": 18
+    },
+    {
+      "id": "arxiv_76228",
+      "title": "When Attention Meets Fast Recurrence: Training Language Models with\n  Reduced Compute",
+      "abstract": "  Large language models have become increasingly difficult to train because of\nthe growing computation time and cost. In this work, we present SRU++, a\nhighly-efficient architecture that combines fast recurrence and attention for\nsequence modeling. SRU++ exhibits strong modeling capacity and training\nefficiency. On standard language modeling tasks such as Enwik8, Wiki-103 and\nBillion Word datasets, our model obtains better bits-per-character and\nperplexity while using 3x-10x less training cost compared to top-performing\nTransformer models. For instance, our model achieves a state-of-the-art result\non the Enwik8 dataset using 1.6 days of training on an 8-GPU machine. We\nfurther demonstrate that SRU++ requires minimal attention for near\nstate-of-the-art performance. Our results suggest jointly leveraging fast\nrecurrence with little attention as a promising direction for accelerating\nmodel training and inference.\n",
+      "similarity": 0.039584434708801235,
+      "distance": 24.262454986572266,
+      "rank": 19
+    },
+    {
+      "id": "arxiv_96954",
+      "title": "DPRK-BERT: The Supreme Language Model",
+      "abstract": "  Deep language models have achieved remarkable success in the NLP domain. The\nstandard way to train a deep language model is to employ unsupervised learning\nfrom scratch on a large unlabeled corpus. However, such large corpora are only\navailable for widely-adopted and high-resource languages and domains. This\nstudy presents the first deep language model, DPRK-BERT, for the DPRK language.\nWe achieve this by compiling the first unlabeled corpus for the DPRK language\nand fine-tuning a preexisting the ROK language model. We compare the proposed\nmodel with existing approaches and show significant improvements on two DPRK\ndatasets. We also present a cross-lingual version of this model which yields\nbetter generalization across the two Korean languages. Finally, we provide\nvarious NLP tools related to the DPRK language that would foster future\nresearch.\n",
+      "similarity": 0.039336555758499384,
+      "distance": 24.421646118164062,
+      "rank": 20
+    },
+    {
+      "id": "arxiv_31535",
+      "title": "Rare Words: A Major Problem for Contextualized Embeddings And How to Fix\n  it by Attentive Mimicking",
+      "abstract": "  Pretraining deep neural network architectures with a language modeling\nobjective has brought large improvements for many natural language processing\ntasks. Exemplified by BERT, a recently proposed such architecture, we\ndemonstrate that despite being trained on huge amounts of data, deep language\nmodels still struggle to understand rare words. To fix this problem, we adapt\nAttentive Mimicking, a method that was designed to explicitly learn embeddings\nfor rare words, to deep language models. In order to make this possible, we\nintroduce one-token approximation, a procedure that enables us to use Attentive\nMimicking even when the underlying language model uses subword-based\ntokenization, i.e., it does not assign embeddings to all words. To evaluate our\nmethod, we create a novel dataset that tests the ability of language models to\ncapture semantic properties of words without any task-specific fine-tuning.\nUsing this dataset, we show that adding our adapted version of Attentive\nMimicking to BERT does indeed substantially improve its understanding of rare\nwords.\n",
+      "similarity": 0.039265079880765635,
+      "distance": 24.46792221069336,
+      "rank": 21
+    },
+    {
+      "id": "arxiv_59741",
+      "title": "Learning Spoken Language Representations with Neural Lattice Language\n  Modeling",
+      "abstract": "  Pre-trained language models have achieved huge improvement on many NLP tasks.\nHowever, these methods are usually designed for written text, so they do not\nconsider the properties of spoken language. Therefore, this paper aims at\ngeneralizing the idea of language model pre-training to lattices generated by\nrecognition systems. We propose a framework that trains neural lattice language\nmodels to provide contextualized representations for spoken language\nunderstanding tasks. The proposed two-stage pre-training approach reduces the\ndemands of speech data and has better efficiency. Experiments on intent\ndetection and dialogue act recognition datasets demonstrate that our proposed\nmethod consistently outperforms strong baselines when evaluated on spoken\ninputs. The code is available at https://github.com/MiuLab/Lattice-ELMo.\n",
+      "similarity": 0.039249368406088066,
+      "distance": 24.478116989135742,
+      "rank": 22
+    },
+    {
+      "id": "arxiv_40285",
+      "title": "Portuguese Named Entity Recognition using BERT-CRF",
+      "abstract": "  Recent advances in language representation using neural networks have made it\nviable to transfer the learned internal states of a trained model to downstream\nnatural language processing tasks, such as named entity recognition (NER) and\nquestion answering. It has been shown that the leverage of pre-trained language\nmodels improves the overall performance on many tasks and is highly beneficial\nwhen labeled data is scarce. In this work, we train Portuguese BERT models and\nemploy a BERT-CRF architecture to the NER task on the Portuguese language,\ncombining the transfer capabilities of BERT with the structured predictions of\nCRF. We explore feature-based and fine-tuning training strategies for the BERT\nmodel. Our fine-tuning approach obtains new state-of-the-art results on the\nHAREM I dataset, improving the F1-score by 1 point on the selective scenario (5\nNE classes) and by 4 points on the total scenario (10 NE classes).\n",
+      "similarity": 0.03920510887985756,
+      "distance": 24.506879806518555,
+      "rank": 23
+    },
+    {
+      "id": "arxiv_49579",
+      "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "abstract": "  Language model pre-training has been shown to capture a surprising amount of\nworld knowledge, crucial for NLP tasks such as question answering. However,\nthis knowledge is stored implicitly in the parameters of a neural network,\nrequiring ever-larger networks to cover more facts.\n  To capture knowledge in a more modular and interpretable way, we augment\nlanguage model pre-training with a latent knowledge retriever, which allows the\nmodel to retrieve and attend over documents from a large corpus such as\nWikipedia, used during pre-training, fine-tuning and inference. For the first\ntime, we show how to pre-train such a knowledge retriever in an unsupervised\nmanner, using masked language modeling as the learning signal and\nbackpropagating through a retrieval step that considers millions of documents.\n  We demonstrate the effectiveness of Retrieval-Augmented Language Model\npre-training (REALM) by fine-tuning on the challenging task of Open-domain\nQuestion Answering (Open-QA). We compare against state-of-the-art models for\nboth explicit and implicit knowledge storage on three popular Open-QA\nbenchmarks, and find that we outperform all previous methods by a significant\nmargin (4-16% absolute accuracy), while also providing qualitative benefits\nsuch as interpretability and modularity.\n",
+      "similarity": 0.0391401014784293,
+      "distance": 24.549243927001953,
+      "rank": 24
+    },
+    {
+      "id": "arxiv_69112",
+      "title": "Towards Semi-Supervised Semantics Understanding from Speech",
+      "abstract": "  Much recent work on Spoken Language Understanding (SLU) falls short in at\nleast one of three ways: models were trained on oracle text input and neglected\nthe Automatics Speech Recognition (ASR) outputs, models were trained to predict\nonly intents without the slot values, or models were trained on a large amount\nof in-house data. We proposed a clean and general framework to learn semantics\ndirectly from speech with semi-supervision from transcribed speech to address\nthese. Our framework is built upon pretrained end-to-end (E2E) ASR and\nself-supervised language models, such as BERT, and fine-tuned on a limited\namount of target SLU corpus. In parallel, we identified two inadequate settings\nunder which SLU models have been tested: noise-robustness and E2E semantics\nevaluation. We tested the proposed framework under realistic environmental\nnoises and with a new metric, the slots edit F1 score, on two public SLU\ncorpora. Experiments show that our SLU framework with speech as input can\nperform on par with those with oracle text as input in semantics understanding,\nwhile environmental noises are present, and a limited amount of labeled\nsemantics data is available.\n",
+      "similarity": 0.03906015379011738,
+      "distance": 24.601537704467773,
+      "rank": 25
+    },
+    {
+      "id": "arxiv_100272",
+      "title": "An Application of Pseudo-Log-Likelihoods to Natural Language Scoring",
+      "abstract": "  Language models built using semi-supervised machine learning on large corpora\nof natural language have very quickly enveloped the fields of natural language\ngeneration and understanding. In this paper we apply a zero-shot approach\nindependently developed by a number of researchers now gaining recognition as a\nsignificant alternative to fine-tuning for evaluation on common sense tasks. A\nlanguage model with relatively few parameters and training steps compared to a\nmore recent language model (T5) can outperform it on a recent large data set\n(TimeDial), while displaying robustness in its performance across a similar\nclass of language tasks. Surprisingly, this result is achieved by using a\nhyperparameter-free zero-shot method with the smaller model, compared to\nfine-tuning to the larger model. We argue that robustness of the smaller model\nought to be understood in terms of compositionality, in a sense that we draw\nfrom recent literature on a class of similar models. We identify a practical\ncost for our method and model: high GPU-time for natural language evaluation.\nThe zero-shot measurement technique that produces remarkable stability, both\nfor ALBERT and other BERT variants, is an application of pseudo-log-likelihoods\nto masked language models for the relative measurement of probability for\nsubstitution alternatives in forced choice language tasks such as the Winograd\nSchema Challenge, Winogrande, and others. One contribution of this paper is to\nbring together a number of similar, but independent strands of research. We\nproduce some absolute state-of-the-art results for common sense reasoning in\nbinary choice tasks, performing better than any published result in the\nliterature, including fine-tuned efforts. We show a remarkable consistency of\nthe model's performance under adversarial settings, which we argue is best\nexplained by the model's compositionality of representations.\n",
+      "similarity": 0.03902773384813703,
+      "distance": 24.622804641723633,
+      "rank": 26
+    },
+    {
+      "id": "arxiv_88610",
+      "title": "Towards Structured Dynamic Sparse Pre-Training of BERT",
+      "abstract": "  Identifying algorithms for computational efficient unsupervised training of\nlarge language models is an important and active area of research. In this\nwork, we develop and study a straightforward, dynamic always-sparse\npre-training approach for BERT language modeling task, which leverages periodic\ncompression steps based on magnitude pruning followed by random parameter\nre-allocation. This approach enables us to achieve Pareto improvements in terms\nof the number of floating-point operations (FLOPs) over statically sparse and\ndense models across a broad spectrum of network sizes. Furthermore, we\ndemonstrate that training remains FLOP-efficient when using coarse-grained\nblock sparsity, making it particularly promising for efficient execution on\nmodern hardware accelerators.\n",
+      "similarity": 0.03890500424195207,
+      "distance": 24.70363426208496,
+      "rank": 27
+    },
+    {
+      "id": "arxiv_40296",
+      "title": "Do Massively Pretrained Language Models Make Better Storytellers?",
+      "abstract": "  Large neural language models trained on massive amounts of text have emerged\nas a formidable strategy for Natural Language Understanding tasks. However, the\nstrength of these models as Natural Language Generators is less clear. Though\nanecdotal evidence suggests that these models generate better quality text,\nthere has been no detailed study characterizing their generation abilities. In\nthis work, we compare the performance of an extensively pretrained model,\nOpenAI GPT2-117 (Radford et al., 2019), to a state-of-the-art neural story\ngeneration model (Fan et al., 2018). By evaluating the generated text across a\nwide variety of automatic metrics, we characterize the ways in which pretrained\nmodels do, and do not, make better storytellers. We find that although GPT2-117\nconditions more strongly on context, is more sensitive to ordering of events,\nand uses more unusual words, it is just as likely to produce repetitive and\nunder-diverse text when using likelihood-maximizing decoding algorithms.\n",
+      "similarity": 0.03848622003229011,
+      "distance": 24.983325958251953,
+      "rank": 28
+    },
+    {
+      "id": "arxiv_65138",
+      "title": "RecoBERT: A Catalog Language Model for Text-Based Recommendations",
+      "abstract": "  Language models that utilize extensive self-supervised pre-training from\nunlabeled text, have recently shown to significantly advance the\nstate-of-the-art performance in a variety of language understanding tasks.\nHowever, it is yet unclear if and how these recent models can be harnessed for\nconducting text-based recommendations. In this work, we introduce RecoBERT, a\nBERT-based approach for learning catalog-specialized language models for\ntext-based item recommendations. We suggest novel training and inference\nprocedures for scoring similarities between pairs of items, that don't require\nitem similarity labels. Both the training and the inference techniques were\ndesigned to utilize the unlabeled structure of textual catalogs, and minimize\nthe discrepancy between them. By incorporating four scores during inference,\nRecoBERT can infer text-based item-to-item similarities more accurately than\nother techniques. In addition, we introduce a new language understanding task\nfor wine recommendations using similarities based on professional wine reviews.\nAs an additional contribution, we publish annotated recommendations dataset\ncrafted by human wine experts. Finally, we evaluate RecoBERT and compare it to\nvarious state-of-the-art NLP models on wine and fashion recommendations tasks.\n",
+      "similarity": 0.038401055654020175,
+      "distance": 25.040950775146484,
+      "rank": 29
+    },
+    {
+      "id": "arxiv_78298",
+      "title": "Real-time low-resource phoneme recognition on edge devices",
+      "abstract": "  While speech recognition has seen a surge in interest and research over the\nlast decade, most machine learning models for speech recognition either require\nlarge training datasets or lots of storage and memory. Combined with the\nprominence of English as the number one language in which audio data is\navailable, this means most other languages currently lack good speech\nrecognition models.\n  The method presented in this paper shows how to create and train models for\nspeech recognition in any language which are not only highly accurate, but also\nrequire very little storage, memory and training data when compared with\ntraditional models. This allows training models to recognize any language and\ndeploying them on edge devices such as mobile phones or car displays for fast\nreal-time speech recognition.\n",
+      "similarity": 0.03832653021242141,
+      "distance": 25.09158706665039,
+      "rank": 30
+    },
+    {
+      "id": "arxiv_96499",
+      "title": "TunBERT: Pretrained Contextualized Text Representation for Tunisian\n  Dialect",
+      "abstract": "  Pretrained contextualized text representation models learn an effective\nrepresentation of a natural language to make it machine understandable. After\nthe breakthrough of the attention mechanism, a new generation of pretrained\nmodels have been proposed achieving good performances since the introduction of\nthe Transformer. Bidirectional Encoder Representations from Transformers (BERT)\nhas become the state-of-the-art model for language understanding. Despite their\nsuccess, most of the available models have been trained on Indo-European\nlanguages however similar research for under-represented languages and dialects\nremains sparse.\n  In this paper, we investigate the feasibility of training monolingual\nTransformer-based language models for under represented languages, with a\nspecific focus on the Tunisian dialect. We evaluate our language model on\nsentiment analysis task, dialect identification task and reading comprehension\nquestion-answering task. We show that the use of noisy web crawled data instead\nof structured data (Wikipedia, articles, etc.) is more convenient for such\nnon-standardized language. Moreover, results indicate that a relatively small\nweb crawled dataset leads to performances that are as good as those obtained\nusing larger datasets. Finally, our best performing TunBERT model reaches or\nimproves the state-of-the-art in all three downstream tasks. We release the\nTunBERT pretrained model and the datasets used for fine-tuning.\n",
+      "similarity": 0.038248101995716814,
+      "distance": 25.14508819580078,
+      "rank": 31
+    },
+    {
+      "id": "arxiv_66103",
+      "title": "Style Attuned Pre-training and Parameter Efficient Fine-tuning for\n  Spoken Language Understanding",
+      "abstract": "  Neural models have yielded state-of-the-art results in deciphering spoken\nlanguage understanding (SLU) problems; however, these models require a\nsignificant amount of domain-specific labeled examples for training, which is\nprohibitively expensive. While pre-trained language models like BERT have been\nshown to capture a massive amount of knowledge by learning from unlabeled\ncorpora and solve SLU using fewer labeled examples for adaption, the encoding\nof knowledge is implicit and agnostic to downstream tasks. Such encoding\nresults in model inefficiencies in parameter usage: an entirely new model is\nrequired for every domain. To address these challenges, we introduce a novel\nSLU framework, comprising a conversational language modeling (CLM) pre-training\ntask and a light encoder architecture. The CLM pre-training enables networks to\ncapture the representation of the language in conversation style with the\npresence of ASR errors. The light encoder architecture separates the shared\npre-trained networks from the mappings of generally encoded knowledge to\nspecific domains of SLU, allowing for the domain adaptation to be performed\nsolely at the light encoder and thus increasing efficiency. With the framework,\nwe match the performance of state-of-the-art SLU results on Alexa internal\ndatasets and on two public ones (ATIS, SNIPS), adding only 4.4% parameters per\ntask.\n",
+      "similarity": 0.03821529120419554,
+      "distance": 25.16753578186035,
+      "rank": 32
+    },
+    {
+      "id": "arxiv_23360",
+      "title": "Curriculum-Based Neighborhood Sampling For Sequence Prediction",
+      "abstract": "  The task of multi-step ahead prediction in language models is challenging\nconsidering the discrepancy between training and testing. At test time, a\nlanguage model is required to make predictions given past predictions as input,\ninstead of the past targets that are provided during training. This difference,\nknown as exposure bias, can lead to the compounding of errors along a generated\nsequence at test time.\n  In order to improve generalization in neural language models and address\ncompounding errors, we propose a curriculum learning based method that\ngradually changes an initially deterministic teacher policy to a gradually more\nstochastic policy, which we refer to as \\textit{Nearest-Neighbor Replacement\nSampling}. A chosen input at a given timestep is replaced with a sampled\nnearest neighbor of the past target with a truncated probability proportional\nto the cosine similarity between the original word and its top $k$ most similar\nwords. This allows the teacher to explore alternatives when the teacher\nprovides a sub-optimal policy or when the initial policy is difficult for the\nlearner to model. The proposed strategy is straightforward, online and requires\nlittle additional memory requirements. We report our main findings on two\nlanguage modelling benchmarks and find that the proposed approach performs\nparticularly well when used in conjunction with scheduled sampling, that too\nattempts to mitigate compounding errors in language models.\n",
+      "similarity": 0.03814924693714857,
+      "distance": 25.21283721923828,
+      "rank": 33
+    },
+    {
+      "id": "arxiv_35318",
+      "title": "Scalable Syntax-Aware Language Models Using Knowledge Distillation",
+      "abstract": "  Prior work has shown that, on small amounts of training data, syntactic\nneural language models learn structurally sensitive generalisations more\nsuccessfully than sequential language models. However, their computational\ncomplexity renders scaling difficult, and it remains an open question whether\nstructural biases are still necessary when sequential models have access to\never larger amounts of training data. To answer this question, we introduce an\nefficient knowledge distillation (KD) technique that transfers knowledge from a\nsyntactic language model trained on a small corpus to an LSTM language model,\nhence enabling the LSTM to develop a more structurally sensitive representation\nof the larger training data it learns from. On targeted syntactic evaluations,\nwe find that, while sequential LSTMs perform much better than previously\nreported, our proposed technique substantially improves on this baseline,\nyielding a new state of the art. Our findings and analysis affirm the\nimportance of structural biases, even in models that learn from large amounts\nof data.\n",
+      "similarity": 0.03811497055527506,
+      "distance": 25.23641014099121,
+      "rank": 34
+    },
+    {
+      "id": "arxiv_52926",
+      "title": "XtremeDistil: Multi-stage Distillation for Massive Multilingual Models",
+      "abstract": "  Deep and large pre-trained language models are the state-of-the-art for\nvarious natural language processing tasks. However, the huge size of these\nmodels could be a deterrent to use them in practice. Some recent and concurrent\nworks use knowledge distillation to compress these huge models into shallow\nones. In this work we study knowledge distillation with a focus on\nmulti-lingual Named Entity Recognition (NER). In particular, we study several\ndistillation strategies and propose a stage-wise optimization scheme leveraging\nteacher internal representations that is agnostic of teacher architecture and\nshow that it outperforms strategies employed in prior works. Additionally, we\ninvestigate the role of several factors like the amount of unlabeled data,\nannotation resources, model architecture and inference latency to name a few.\nWe show that our approach leads to massive compression of MBERT-like teacher\nmodels by upto 35x in terms of parameters and 51x in terms of latency for batch\ninference while retaining 95% of its F1-score for NER over 41 languages.\n",
+      "similarity": 0.03807889709717844,
+      "distance": 25.26126480102539,
+      "rank": 35
+    },
+    {
+      "id": "arxiv_62227",
+      "title": "LRSpeech: Extremely Low-Resource Speech Synthesis and Recognition",
+      "abstract": "  Speech synthesis (text to speech, TTS) and recognition (automatic speech\nrecognition, ASR) are important speech tasks, and require a large amount of\ntext and speech pairs for model training. However, there are more than 6,000\nlanguages in the world and most languages are lack of speech training data,\nwhich poses significant challenges when building TTS and ASR systems for\nextremely low-resource languages. In this paper, we develop LRSpeech, a TTS and\nASR system under the extremely low-resource setting, which can support rare\nlanguages with low data cost. LRSpeech consists of three key techniques: 1)\npre-training on rich-resource languages and fine-tuning on low-resource\nlanguages; 2) dual transformation between TTS and ASR to iteratively boost the\naccuracy of each other; 3) knowledge distillation to customize the TTS model on\na high-quality target-speaker voice and improve the ASR model on multiple\nvoices. We conduct experiments on an experimental language (English) and a\ntruly low-resource language (Lithuanian) to verify the effectiveness of\nLRSpeech. Experimental results show that LRSpeech 1) achieves high quality for\nTTS in terms of both intelligibility (more than 98% intelligibility rate) and\nnaturalness (above 3.5 mean opinion score (MOS)) of the synthesized speech,\nwhich satisfy the requirements for industrial deployment, 2) achieves promising\nrecognition accuracy for ASR, and 3) last but not least, uses extremely\nlow-resource training data. We also conduct comprehensive analyses on LRSpeech\nwith different amounts of data resources, and provide valuable insights and\nguidances for industrial deployment. We are currently deploying LRSpeech into a\ncommercialized cloud speech service to support TTS on more rare languages.\n",
+      "similarity": 0.038072686437709245,
+      "distance": 25.265548706054688,
+      "rank": 36
+    },
+    {
+      "id": "arxiv_39596",
+      "title": "Learning Dynamic Author Representations with Temporal Language Models",
+      "abstract": "  Language models are at the heart of numerous works, notably in the text\nmining and information retrieval communities. These statistical models aim at\nextracting word distributions, from simple unigram models to recurrent\napproaches with latent variables that capture subtle dependencies in texts.\nHowever, those models are learned from word sequences only, and authors'\nidentities, as well as publication dates, are seldom considered. We propose a\nneural model, based on recurrent language modeling, which aims at capturing\nlanguage diffusion tendencies in author communities through time. By\nconditioning language models with author and temporal vector states, we are\nable to leverage the latent dependencies between the text contexts. This allows\nus to beat several temporal and non-temporal language baselines on two\nreal-world corpora, and to learn meaningful author representations that vary\nthrough time.\n",
+      "similarity": 0.03804101485563565,
+      "distance": 25.287416458129883,
+      "rank": 37
+    },
+    {
+      "id": "arxiv_13701",
+      "title": "Transfer Learning for Speech Recognition on a Budget",
+      "abstract": "  End-to-end training of automated speech recognition (ASR) systems requires\nmassive data and compute resources. We explore transfer learning based on model\nadaptation as an approach for training ASR models under constrained GPU memory,\nthroughput and training data. We conduct several systematic experiments\nadapting a Wav2Letter convolutional neural network originally trained for\nEnglish ASR to the German language. We show that this technique allows faster\ntraining on consumer-grade resources while requiring less training data in\norder to achieve the same accuracy, thereby lowering the cost of training ASR\nmodels in other languages. Model introspection revealed that small adaptations\nto the network's weights were sufficient for good performance, especially for\ninner layers.\n",
+      "similarity": 0.037893585899418304,
+      "distance": 25.389690399169922,
+      "rank": 38
+    },
+    {
+      "id": "arxiv_40999",
+      "title": "Distilling BERT into Simple Neural Networks with Unlabeled Transfer Data",
+      "abstract": "  Recent advances in pre-training huge models on large amounts of text through\nself supervision have obtained state-of-the-art results in various natural\nlanguage processing tasks. However, these huge and expensive models are\ndifficult to use in practise for downstream tasks. Some recent efforts use\nknowledge distillation to compress these models. However, we see a gap between\nthe performance of the smaller student models as compared to that of the large\nteacher. In this work, we leverage large amounts of in-domain unlabeled\ntransfer data in addition to a limited amount of labeled training instances to\nbridge this gap for distilling BERT. We show that simple RNN based student\nmodels even with hard distillation can perform at par with the huge teachers\ngiven the transfer set. The student performance can be further improved with\nsoft distillation and leveraging teacher intermediate representations. We show\nthat our student models can compress the huge teacher by up to 26x while still\nmatching or even marginally exceeding the teacher performance in low-resource\nsettings with small amount of labeled data. Additionally, for the multilingual\nextension of this work with XtremeDistil (Mukherjee and Hassan Awadallah,\n2020), we demonstrate massive distillation of multilingual BERT-like teacher\nmodels by upto 35x in terms of parameter compression and 51x in terms of\nlatency speedup for batch inference while retaining 95% of its F1-score for NER\nover 41 languages.\n",
+      "similarity": 0.037837214845893356,
+      "distance": 25.429006576538086,
+      "rank": 39
+    },
+    {
+      "id": "arxiv_105109",
+      "title": "Factual Consistency of Multilingual Pretrained Language Models",
+      "abstract": "  Pretrained language models can be queried for factual knowledge, with\npotential applications in knowledge base acquisition and tasks that require\ninference. However, for that, we need to know how reliable this knowledge is,\nand recent work has shown that monolingual English language models lack\nconsistency when predicting factual knowledge, that is, they fill-in-the-blank\ndifferently for paraphrases describing the same fact. In this paper, we extend\nthe analysis of consistency to a multilingual setting. We introduce a resource,\nmParaRel, and investigate (i) whether multilingual language models such as\nmBERT and XLM-R are more consistent than their monolingual counterparts; and\n(ii) if such models are equally consistent across languages. We find that mBERT\nis as inconsistent as English BERT in English paraphrases, but that both mBERT\nand XLM-R exhibit a high degree of inconsistency in English and even more so\nfor all the other 45 languages.\n",
+      "similarity": 0.03781773339568389,
+      "distance": 25.4426212310791,
+      "rank": 40
+    },
+    {
+      "id": "arxiv_82189",
+      "title": "Neural Language Models for Nineteenth-Century English",
+      "abstract": "  We present four types of neural language models trained on a large historical\ndataset of books in English, published between 1760-1900 and comprised of ~5.1\nbillion tokens. The language model architectures include static (word2vec and\nfastText) and contextualized models (BERT and Flair). For each architecture, we\ntrained a model instance using the whole dataset. Additionally, we trained\nseparate instances on text published before 1850 for the two static models, and\nfour instances considering different time slices for BERT. Our models have\nalready been used in various downstream tasks where they consistently improved\nperformance. In this paper, we describe how the models have been created and\noutline their reuse potential.\n",
+      "similarity": 0.037650240861492844,
+      "distance": 25.56025505065918,
+      "rank": 41
+    },
+    {
+      "id": "arxiv_73249",
+      "title": "Training Data Leakage Analysis in Language Models",
+      "abstract": "  Recent advances in neural network based language models lead to successful\ndeployments of such models, improving user experience in various applications.\nIt has been demonstrated that strong performance of language models comes along\nwith the ability to memorize rare training samples, which poses serious privacy\nthreats in case the model is trained on confidential user content. In this\nwork, we introduce a methodology that investigates identifying the user content\nin the training data that could be leaked under a strong and realistic threat\nmodel. We propose two metrics to quantify user-level data leakage by measuring\na model's ability to produce unique sentence fragments within training data.\nOur metrics further enable comparing different models trained on the same data\nin terms of privacy. We demonstrate our approach through extensive numerical\nstudies on both RNN and Transformer based models. We further illustrate how the\nproposed metrics can be utilized to investigate the efficacy of mitigations\nlike differentially private training or API hardening.\n",
+      "similarity": 0.03762387890043617,
+      "distance": 25.57886505126953,
+      "rank": 42
+    },
+    {
+      "id": "arxiv_67384",
+      "title": "Detecting and Exorcising Statistical Demons from Language Models with\n  Anti-Models of Negative Data",
+      "abstract": "  It's been said that \"Language Models are Unsupervised Multitask Learners.\"\nIndeed, self-supervised language models trained on \"positive\" examples of\nEnglish text generalize in desirable ways to many natural language tasks. But\nif such models can stray so far from an initial self-supervision objective, a\nwayward model might generalize in undesirable ways too, say to nonsensical\n\"negative\" examples of unnatural language. A key question in this work is: do\nlanguage models trained on (positive) training data also generalize to\n(negative) test data? We use this question as a contrivance to assess the\nextent to which language models learn undesirable properties of text, such as\nn-grams, that might interfere with the learning of more desirable properties of\ntext, such as syntax. We find that within a model family, as the number of\nparameters, training epochs, and data set size increase, so does a model's\nability to generalize to negative n-gram data, indicating standard\nself-supervision generalizes too far. We propose a form of inductive bias that\nattenuates such undesirable signals with negative data distributions\nautomatically learned from positive data. We apply the method to remove n-gram\nsignals from LSTMs and find that doing so causes them to favor syntactic\nsignals, as demonstrated by large error reductions (up to 46% on the hardest\ncases) on a syntactic subject-verb agreement task.\n",
+      "similarity": 0.03758821118390663,
+      "distance": 25.60408592224121,
+      "rank": 43
+    },
+    {
+      "id": "arxiv_53327",
+      "title": "The Cost of Training NLP Models: A Concise Overview",
+      "abstract": "  We review the cost of training large-scale language models, and the drivers\nof these costs. The intended audience includes engineers and scientists\nbudgeting their model-training experiments, as well as non-practitioners trying\nto make sense of the economics of modern-day Natural Language Processing (NLP).\n",
+      "similarity": 0.03756190638309823,
+      "distance": 25.622716903686523,
+      "rank": 44
+    },
+    {
+      "id": "arxiv_5629",
+      "title": "Incremental Adaptation Strategies for Neural Network Language Models",
+      "abstract": "  It is today acknowledged that neural network language models outperform\nbackoff language models in applications like speech recognition or statistical\nmachine translation. However, training these models on large amounts of data\ncan take several days. We present efficient techniques to adapt a neural\nnetwork language model to new data. Instead of training a completely new model\nor relying on mixture approaches, we propose two new methods: continued\ntraining on resampled data or insertion of adaptation layers. We present\nexperimental results in an CAT environment where the post-edits of professional\ntranslators are used to improve an SMT system. Both methods are very fast and\nachieve significant improvements without overfitting the small adaptation data.\n",
+      "similarity": 0.03755574214867887,
+      "distance": 25.627086639404297,
+      "rank": 45
+    },
+    {
+      "id": "arxiv_95868",
+      "title": "Interpreting Language Models Through Knowledge Graph Extraction",
+      "abstract": "  Transformer-based language models trained on large text corpora have enjoyed\nimmense popularity in the natural language processing community and are\ncommonly used as a starting point for downstream tasks. While these models are\nundeniably useful, it is a challenge to quantify their performance beyond\ntraditional accuracy metrics. In this paper, we compare BERT-based language\nmodels through snapshots of acquired knowledge at sequential stages of the\ntraining process. Structured relationships from training corpora may be\nuncovered through querying a masked language model with probing tasks. We\npresent a methodology to unveil a knowledge acquisition timeline by generating\nknowledge graph extracts from cloze \"fill-in-the-blank\" statements at various\nstages of RoBERTa's early training. We extend this analysis to a comparison of\npretrained variations of BERT models (DistilBERT, BERT-base, RoBERTa). This\nwork proposes a quantitative framework to compare language models through\nknowledge graph extraction (GED, Graph2Vec) and showcases a part-of-speech\nanalysis (POSOR) to identify the linguistic strengths of each model variant.\nUsing these metrics, machine learning practitioners can compare models,\ndiagnose their models' behavioral strengths and weaknesses, and identify new\ntargeted datasets to improve model performance.\n",
+      "similarity": 0.037437727024523734,
+      "distance": 25.711023330688477,
+      "rank": 46
+    },
+    {
+      "id": "arxiv_79743",
+      "title": "How to Train BERT with an Academic Budget",
+      "abstract": "  While large language models a la BERT are used ubiquitously in NLP,\npretraining them is considered a luxury that only a few well-funded industry\nlabs can afford. How can one train such models with a more modest budget? We\npresent a recipe for pretraining a masked language model in 24 hours using a\nsingle low-end deep learning server. We demonstrate that through a combination\nof software optimizations, design choices, and hyperparameter tuning, it is\npossible to produce models that are competitive with BERT-base on GLUE tasks at\na fraction of the original pretraining cost.\n",
+      "similarity": 0.03739867334746046,
+      "distance": 25.738916397094727,
+      "rank": 47
+    },
+    {
+      "id": "arxiv_112667",
+      "title": "AST-Probe: Recovering abstract syntax trees from hidden representations of pre-trained language models",
+      "abstract": "The objective of pre-trained language models is to learn contextual\nrepresentations of textual data. Pre-trained language models have become\nmainstream in natural language processing and code modeling. Using probes, a\ntechnique to study the linguistic properties of hidden vector spaces, previous\nworks have shown that these pre-trained language models encode simple\nlinguistic properties in their hidden representations. However, none of the\nprevious work assessed whether these models encode the whole grammatical\nstructure of a programming language. In this paper, we prove the existence of a\n\\textit{syntactic subspace}, lying in the hidden representations of pre-trained\nlanguage models, which contain the syntactic information of the programming\nlanguage. We show that this subspace can be extracted from the models'\nrepresentations and define a novel probing method, the AST-Probe, that enables\nrecovering the whole abstract syntax tree (AST) of an input code snippet. In\nour experimentations, we show that this syntactic subspace exists in five\nstate-of-the-art pre-trained language models. In addition, we highlight that\nthe middle layers of the models are the ones that encode most of the AST\ninformation. Finally, we estimate the optimal size of this syntactic subspace\nand show that its dimension is substantially lower than those of the models'\nrepresentation spaces. This suggests that pre-trained language models use a\nsmall part of their representation spaces to encode syntactic information of\nthe programming languages.",
+      "similarity": 0.0373786627186823,
+      "distance": 25.753231048583984,
+      "rank": 48
+    },
+    {
+      "id": "arxiv_59463",
+      "title": "Facts as Experts: Adaptable and Interpretable Neural Memory over\n  Symbolic Knowledge",
+      "abstract": "  Massive language models are the core of modern NLP modeling and have been\nshown to encode impressive amounts of commonsense and factual information.\nHowever, that knowledge exists only within the latent parameters of the model,\ninaccessible to inspection and interpretation, and even worse, factual\ninformation memorized from the training corpora is likely to become stale as\nthe world changes. Knowledge stored as parameters will also inevitably exhibit\nall of the biases inherent in the source materials. To address these problems,\nwe develop a neural language model that includes an explicit interface between\nsymbolically interpretable factual information and subsymbolic neural\nknowledge. We show that this model dramatically improves performance on two\nknowledge-intensive question-answering tasks. More interestingly, the model can\nbe updated without re-training by manipulating its symbolic representations. In\nparticular this model allows us to add new facts and overwrite existing ones in\nways that are not possible for earlier models.\n",
+      "similarity": 0.03736436311722986,
+      "distance": 25.763469696044922,
+      "rank": 49
+    },
+    {
+      "id": "arxiv_71081",
+      "title": "Globetrotter: Connecting Languages by Connecting Images",
+      "abstract": "  Machine translation between many languages at once is highly challenging,\nsince training with ground truth requires supervision between all language\npairs, which is difficult to obtain. Our key insight is that, while languages\nmay vary drastically, the underlying visual appearance of the world remains\nconsistent. We introduce a method that uses visual observations to bridge the\ngap between languages, rather than relying on parallel corpora or topological\nproperties of the representations. We train a model that aligns segments of\ntext from different languages if and only if the images associated with them\nare similar and each image in turn is well-aligned with its textual\ndescription. We train our model from scratch on a new dataset of text in over\nfifty languages with accompanying images. Experiments show that our method\noutperforms previous work on unsupervised word and sentence translation using\nretrieval. Code, models and data are available on globetrotter.cs.columbia.edu.\n",
+      "similarity": 0.03736374801106357,
+      "distance": 25.7639102935791,
+      "rank": 50
+    },
+    {
+      "id": "arxiv_8099",
+      "title": "Strategies for Training Large Vocabulary Neural Language Models",
+      "abstract": "  Training neural network language models over large vocabularies is still\ncomputationally very costly compared to count-based models such as Kneser-Ney.\nAt the same time, neural language models are gaining popularity for many\napplications such as speech recognition and machine translation whose success\ndepends on scalability. We present a systematic comparison of strategies to\nrepresent and train large vocabularies, including softmax, hierarchical\nsoftmax, target sampling, noise contrastive estimation and self normalization.\nWe further extend self normalization to be a proper estimator of likelihood and\nintroduce an efficient variant of softmax. We evaluate each method on three\npopular benchmarks, examining performance on rare words, the speed/accuracy\ntrade-off and complementarity to Kneser-Ney.\n",
+      "similarity": 0.0373421309789375,
+      "distance": 25.779403686523438,
+      "rank": 51
+    },
+    {
+      "id": "arxiv_97919",
+      "title": "VL-Adapter: Parameter-Efficient Transfer Learning for\n  Vision-and-Language Tasks",
+      "abstract": "  Recently, fine-tuning language models pre-trained on large text corpora have\nprovided huge improvements on vision-and-language (V&L) tasks as well as on\npure language tasks. However, fine-tuning the entire parameter set of\npre-trained models becomes impractical since the model size is growing rapidly.\nHence, in this paper, we introduce adapter-based parameter-efficient transfer\nlearning techniques to V&L models such as VL-BART and VLT5. We evaluate our\nmethods in a unified multi-task setup on both image-text and video-text\nbenchmarks. For the image-text tasks, we use four diverse V&L datasets: VQAv2,\nGQA, NLVR2 , and MSCOCO image captioning. For video-text tasks, we use TVQA,\nHow2QA, TVC, and YC2C. With careful training and thorough experiments, we\nbenchmark three popular adapter-based methods (Adapter, Hyperformer, Compacter)\nagainst the standard full fine-tuning and the recently proposed prompt-tuning\napproach. We also enhance the efficiency and performance of adapters by sharing\ntheir weights to attain knowledge across tasks. Our results demonstrate that\ntraining the adapter with the weight-sharing technique (4.18% of total\nparameters for image-text tasks and 3.39% for video-text tasks) can match the\nperformance of fine-tuning the entire model. Lastly, we present a comprehensive\nanalysis including the combination of adapter and task-specific prompts and the\nimpact of V&L pre-training on adapters. Our code is available at:\nhttps://github.com/ylsung/VL_adapter.\n",
+      "similarity": 0.03732654913886043,
+      "distance": 25.79058265686035,
+      "rank": 52
+    },
+    {
+      "id": "arxiv_112084",
+      "title": "Alexa Teacher Model: Pretraining and Distilling Multi-Billion-Parameter\n  Encoders for Natural Language Understanding Systems",
+      "abstract": "  We present results from a large-scale experiment on pretraining encoders with\nnon-embedding parameter counts ranging from 700M to 9.3B, their subsequent\ndistillation into smaller models ranging from 17M-170M parameters, and their\napplication to the Natural Language Understanding (NLU) component of a virtual\nassistant system. Though we train using 70% spoken-form data, our teacher\nmodels perform comparably to XLM-R and mT5 when evaluated on the written-form\nCross-lingual Natural Language Inference (XNLI) corpus. We perform a second\nstage of pretraining on our teacher models using in-domain data from our\nsystem, improving error rates by 3.86% relative for intent classification and\n7.01% relative for slot filling. We find that even a 170M-parameter model\ndistilled from our Stage 2 teacher model has 2.88% better intent classification\nand 7.69% better slot filling error rates when compared to the 2.3B-parameter\nteacher trained only on public data (Stage 1), emphasizing the importance of\nin-domain data for pretraining. When evaluated offline using labeled NLU data,\nour 17M-parameter Stage 2 distilled model outperforms both XLM-R Base (85M\nparams) and DistillBERT (42M params) by 4.23% to 6.14%, respectively. Finally,\nwe present results from a full virtual assistant experimentation platform,\nwhere we find that models trained using our pretraining and distillation\npipeline outperform models distilled from 85M-parameter teachers by 3.74%-4.91%\non an automatic measurement of full-system user dissatisfaction.\n",
+      "similarity": 0.03729998554352367,
+      "distance": 25.809661865234375,
+      "rank": 53
+    },
+    {
+      "id": "arxiv_113401",
+      "title": "Alexa Teacher Model: Pretraining and Distilling Multi-Billion-Parameter Encoders for Natural Language Understanding Systems",
+      "abstract": "We present results from a large-scale experiment on pretraining encoders with\nnon-embedding parameter counts ranging from 700M to 9.3B, their subsequent\ndistillation into smaller models ranging from 17M-170M parameters, and their\napplication to the Natural Language Understanding (NLU) component of a virtual\nassistant system. Though we train using 70% spoken-form data, our teacher\nmodels perform comparably to XLM-R and mT5 when evaluated on the written-form\nCross-lingual Natural Language Inference (XNLI) corpus. We perform a second\nstage of pretraining on our teacher models using in-domain data from our\nsystem, improving error rates by 3.86% relative for intent classification and\n7.01% relative for slot filling. We find that even a 170M-parameter model\ndistilled from our Stage 2 teacher model has 2.88% better intent classification\nand 7.69% better slot filling error rates when compared to the 2.3B-parameter\nteacher trained only on public data (Stage 1), emphasizing the importance of\nin-domain data for pretraining. When evaluated offline using labeled NLU data,\nour 17M-parameter Stage 2 distilled model outperforms both XLM-R Base (85M\nparams) and DistillBERT (42M params) by 4.23% to 6.14%, respectively. Finally,\nwe present results from a full virtual assistant experimentation platform,\nwhere we find that models trained using our pretraining and distillation\npipeline outperform models distilled from 85M-parameter teachers by 3.74%-4.91%\non an automatic measurement of full-system user dissatisfaction.",
+      "similarity": 0.03729998554352367,
+      "distance": 25.809661865234375,
+      "rank": 54
+    },
+    {
+      "id": "arxiv_67494",
+      "title": "ST-BERT: Cross-modal Language Model Pre-training For End-to-end Spoken\n  Language Understanding",
+      "abstract": "  Language model pre-training has shown promising results in various downstream\ntasks. In this context, we introduce a cross-modal pre-trained language model,\ncalled Speech-Text BERT (ST-BERT), to tackle end-to-end spoken language\nunderstanding (E2E SLU) tasks. Taking phoneme posterior and subword-level text\nas an input, ST-BERT learns a contextualized cross-modal alignment via our two\nproposed pre-training tasks: Cross-modal Masked Language Modeling (CM-MLM) and\nCross-modal Conditioned Language Modeling (CM-CLM). Experimental results on\nthree benchmarks present that our approach is effective for various SLU\ndatasets and shows a surprisingly marginal performance degradation even when 1%\nof the training data are available. Also, our method shows further SLU\nperformance gain via domain-adaptive pre-training with domain-specific\nspeech-text pair data.\n",
+      "similarity": 0.03729781761867441,
+      "distance": 25.811220169067383,
+      "rank": 55
+    },
+    {
+      "id": "arxiv_41707",
+      "title": "Training Compact Models for Low Resource Entity Tagging using\n  Pre-trained Language Models",
+      "abstract": "  Training models on low-resource named entity recognition tasks has been shown\nto be a challenge, especially in industrial applications where deploying\nupdated models is a continuous effort and crucial for business operations. In\nsuch cases there is often an abundance of unlabeled data, while labeled data is\nscarce or unavailable. Pre-trained language models trained to extract\ncontextual features from text were shown to improve many natural language\nprocessing (NLP) tasks, including scarcely labeled tasks, by leveraging\ntransfer learning. However, such models impose a heavy memory and computational\nburden, making it a challenge to train and deploy such models for inference\nuse. In this work-in-progress we combined the effectiveness of transfer\nlearning provided by pre-trained masked language models with a semi-supervised\napproach to train a fast and compact model using labeled and unlabeled\nexamples. Preliminary evaluations show that the compact models can achieve\ncompetitive accuracy with 36x compression rate when compared with a\nstate-of-the-art pre-trained language model, and run significantly faster in\ninference, allowing deployment of such models in production environments or on\nedge devices.\n",
+      "similarity": 0.0372738916682023,
+      "distance": 25.82843017578125,
+      "rank": 56
+    },
+    {
+      "id": "arxiv_34490",
+      "title": "Regularization Advantages of Multilingual Neural Language Models for Low\n  Resource Domains",
+      "abstract": "  Neural language modeling (LM) has led to significant improvements in several\napplications, including Automatic Speech Recognition. However, they typically\nrequire large amounts of training data, which is not available for many domains\nand languages. In this study, we propose a multilingual neural language model\narchitecture, trained jointly on the domain-specific data of several\nlow-resource languages. The proposed multilingual LM consists of language\nspecific word embeddings in the encoder and decoder, and one language specific\nLSTM layer, plus two LSTM layers with shared parameters across the languages.\nThis multilingual LM model facilitates transfer learning across the languages,\nacting as an extra regularizer in very low-resource scenarios. We integrate our\nproposed multilingual approach with a state-of-the-art highly-regularized\nneural LM, and evaluate on the conversational data domain for four languages\nover a range of training data sizes. Compared to monolingual LMs, the results\nshow significant improvements of our proposed multilingual LM when the amount\nof available training data is limited, indicating the advantages of\ncross-lingual parameter sharing in very low-resource language modeling.\n",
+      "similarity": 0.03717421827062117,
+      "distance": 25.90036392211914,
+      "rank": 57
+    },
+    {
+      "id": "arxiv_106778",
+      "title": "METRO: Efficient Denoising Pretraining of Large Scale Autoencoding\n  Language Models with Model Generated Signals",
+      "abstract": "  We present an efficient method of pretraining large-scale autoencoding\nlanguage models using training signals generated by an auxiliary model.\nOriginated in ELECTRA, this training strategy has demonstrated\nsample-efficiency to pretrain models at the scale of hundreds of millions of\nparameters. In this work, we conduct a comprehensive empirical study, and\npropose a recipe, namely \"Model generated dEnoising TRaining Objective\"\n(METRO), which incorporates some of the best modeling techniques developed\nrecently to speed up, stabilize, and enhance pretrained language models without\ncompromising model effectiveness. The resultant models, METRO-LM, consisting of\nup to 5.4 billion parameters, achieve new state-of-the-art on the GLUE,\nSuperGLUE, and SQuAD benchmarks. More importantly, METRO-LM are efficient in\nthat they often outperform previous large models with significantly smaller\nmodel sizes and lower pretraining cost.\n",
+      "similarity": 0.03716607540795717,
+      "distance": 25.90625762939453,
+      "rank": 58
+    },
+    {
+      "id": "arxiv_67503",
+      "title": "A Survey on Recent Approaches for Natural Language Processing in\n  Low-Resource Scenarios",
+      "abstract": "  Deep neural networks and huge language models are becoming omnipresent in\nnatural language applications. As they are known for requiring large amounts of\ntraining data, there is a growing body of work to improve the performance in\nlow-resource settings. Motivated by the recent fundamental changes towards\nneural models and the popular pre-train and fine-tune paradigm, we survey\npromising approaches for low-resource natural language processing. After a\ndiscussion about the different dimensions of data availability, we give a\nstructured overview of methods that enable learning when training data is\nsparse. This includes mechanisms to create additional labeled data like data\naugmentation and distant supervision as well as transfer learning settings that\nreduce the need for target supervision. A goal of our survey is to explain how\nthese methods differ in their requirements as understanding them is essential\nfor choosing a technique suited for a specific low-resource setting. Further\nkey aspects of this work are to highlight open issues and to outline promising\ndirections for future research.\n",
+      "similarity": 0.037106338598453796,
+      "distance": 25.949573516845703,
+      "rank": 59
+    },
+    {
+      "id": "arxiv_70675",
+      "title": "GottBERT: a pure German Language Model",
+      "abstract": "  Lately, pre-trained language models advanced the field of natural language\nprocessing (NLP). The introduction of Bidirectional Encoders for Transformers\n(BERT) and its optimized version RoBERTa have had significant impact and\nincreased the relevance of pre-trained models. First, research in this field\nmainly started on English data followed by models trained with multilingual\ntext corpora. However, current research shows that multilingual models are\ninferior to monolingual models. Currently, no German single language RoBERTa\nmodel is yet published, which we introduce in this work (GottBERT). The German\nportion of the OSCAR data set was used as text corpus. In an evaluation we\ncompare its performance on the two Named Entity Recognition (NER) tasks Conll\n2003 and GermEval 2014 as well as on the text classification tasks GermEval\n2018 (fine and coarse) and GNAD with existing German single language BERT\nmodels and two multilingual ones. GottBERT was pre-trained related to the\noriginal RoBERTa model using fairseq. All downstream tasks were trained using\nhyperparameter presets taken from the benchmark of German BERT. The experiments\nwere setup utilizing FARM. Performance was measured by the $F_{1}$ score.\nGottBERT was successfully pre-trained on a 256 core TPU pod using the RoBERTa\nBASE architecture. Even without extensive hyper-parameter optimization, in all\nNER and one text classification task, GottBERT already outperformed all other\ntested German and multilingual models. In order to support the German NLP\nfield, we publish GottBERT under the AGPLv3 license.\n",
+      "similarity": 0.03705625654401045,
+      "distance": 25.98599624633789,
+      "rank": 60
+    },
+    {
+      "id": "arxiv_74014",
+      "title": "KoreALBERT: Pretraining a Lite BERT Model for Korean Language\n  Understanding",
+      "abstract": "  A Lite BERT (ALBERT) has been introduced to scale up deep bidirectional\nrepresentation learning for natural languages. Due to the lack of pretrained\nALBERT models for Korean language, the best available practice is the\nmultilingual model or resorting back to the any other BERT-based model. In this\npaper, we develop and pretrain KoreALBERT, a monolingual ALBERT model\nspecifically for Korean language understanding. We introduce a new training\nobjective, namely Word Order Prediction (WOP), and use alongside the existing\nMLM and SOP criteria to the same architecture and model parameters. Despite\nhaving significantly fewer model parameters (thus, quicker to train), our\npretrained KoreALBERT outperforms its BERT counterpart on 6 different NLU\ntasks. Consistent with the empirical results in English by Lan et al.,\nKoreALBERT seems to improve downstream task performance involving\nmulti-sentence encoding for Korean language. The pretrained KoreALBERT is\npublicly available to encourage research and application development for Korean\nNLP.\n",
+      "similarity": 0.03704791656700198,
+      "distance": 25.9920711517334,
+      "rank": 61
+    },
+    {
+      "id": "arxiv_81511",
+      "title": "MATE-KD: Masked Adversarial TExt, a Companion to Knowledge Distillation",
+      "abstract": "  The advent of large pre-trained language models has given rise to rapid\nprogress in the field of Natural Language Processing (NLP). While the\nperformance of these models on standard benchmarks has scaled with size,\ncompression techniques such as knowledge distillation have been key in making\nthem practical. We present, MATE-KD, a novel text-based adversarial training\nalgorithm which improves the performance of knowledge distillation. MATE-KD\nfirst trains a masked language model based generator to perturb text by\nmaximizing the divergence between teacher and student logits. Then using\nknowledge distillation a student is trained on both the original and the\nperturbed training samples. We evaluate our algorithm, using BERT-based models,\non the GLUE benchmark and demonstrate that MATE-KD outperforms competitive\nadversarial learning and data augmentation baselines. On the GLUE test set our\n6 layer RoBERTa based model outperforms BERT-Large.\n",
+      "similarity": 0.03702781394167594,
+      "distance": 26.006725311279297,
+      "rank": 62
+    },
+    {
+      "id": "arxiv_67179",
+      "title": "German's Next Language Model",
+      "abstract": "  In this work we present the experiments which lead to the creation of our\nBERT and ELECTRA based German language models, GBERT and GELECTRA. By varying\nthe input training data, model size, and the presence of Whole Word Masking\n(WWM) we were able to attain SoTA performance across a set of document\nclassification and named entity recognition (NER) tasks for both models of base\nand large size. We adopt an evaluation driven approach in training these models\nand our results indicate that both adding more data and utilizing WWM improve\nmodel performance. By benchmarking against existing German models, we show that\nthese models are the best German models to date. Our trained models will be\nmade publicly available to the research community.\n",
+      "similarity": 0.03701330327960339,
+      "distance": 26.01731300354004,
+      "rank": 63
+    },
+    {
+      "id": "arxiv_39647",
+      "title": "Large-Scale Multilingual Speech Recognition with a Streaming End-to-End\n  Model",
+      "abstract": "  Multilingual end-to-end (E2E) models have shown great promise in expansion of\nautomatic speech recognition (ASR) coverage of the world's languages. They have\nshown improvement over monolingual systems, and have simplified training and\nserving by eliminating language-specific acoustic, pronunciation, and language\nmodels. This work presents an E2E multilingual system which is equipped to\noperate in low-latency interactive applications, as well as handle a key\nchallenge of real world data: the imbalance in training data across languages.\nUsing nine Indic languages, we compare a variety of techniques, and find that a\ncombination of conditioning on a language vector and training language-specific\nadapter layers produces the best model. The resulting E2E multilingual model\nachieves a lower word error rate (WER) than both monolingual E2E models (eight\nof nine languages) and monolingual conventional systems (all nine languages).\n",
+      "similarity": 0.0369759171460963,
+      "distance": 26.04463005065918,
+      "rank": 64
+    },
+    {
+      "id": "arxiv_61753",
+      "title": "Multi-node Bert-pretraining: Cost-efficient Approach",
+      "abstract": "  Recently, large scale Transformer-based language models such as BERT, GPT-2,\nand XLNet have brought about exciting leaps in state-of-the-art results for\nmany Natural Language Processing (NLP) tasks. One of the common trends in these\nrecent models is a significant increase in model complexity, which introduces\nboth more weights and computation. Moreover, with the advent of large-scale\nunsupervised datasets, training time is further extended due to the increased\namount of data samples within a single training epoch. As a result, to train\nthese models within a reasonable time, machine learning (ML) programmers often\nrequire advanced hardware setups such as the premium GPU-enabled NVIDIA DGX\nworkstations or specialized accelerators such as Google's TPU Pods. Our work\naddresses this limitation and demonstrates that the BERT pre-trained model can\nbe trained within 2 weeks on an academic-size cluster of widely available GPUs\nthrough careful algorithmic and software optimizations. In this paper, we\npresent these optimizations on how to improve single device training\nthroughput, distribute the training workload over multiple nodes and GPUs, and\novercome the communication bottleneck introduced by the large data exchanges\nover the network. We show that we are able to perform pre-training on BERT\nwithin a reasonable time budget (12 days) in an academic setting, but with a\nmuch less expensive and less aggressive hardware resource requirement than in\npreviously demonstrated industrial settings based on NVIDIA DGX machines or\nGoogle's TPU Pods.\n",
+      "similarity": 0.036965642810789956,
+      "distance": 26.052146911621094,
+      "rank": 65
+    },
+    {
+      "id": "arxiv_79784",
+      "title": "Language Models are Few-Shot Butlers",
+      "abstract": "  Pretrained language models demonstrate strong performance in most NLP tasks\nwhen fine-tuned on small task-specific datasets. Hence, these autoregressive\nmodels constitute ideal agents to operate in text-based environments where\nlanguage understanding and generative capabilities are essential. Nonetheless,\ncollecting expert demonstrations in such environments is a time-consuming\nendeavour. We introduce a two-stage procedure to learn from a small set of\ndemonstrations and further improve by interacting with an environment. We show\nthat language models fine-tuned with only 1.2% of the expert demonstrations and\na simple reinforcement learning algorithm achieve a 51% absolute improvement in\nsuccess rate over existing methods in the ALFWorld environment.\n",
+      "similarity": 0.036894557052162276,
+      "distance": 26.10426902770996,
+      "rank": 66
+    },
+    {
+      "id": "arxiv_73325",
+      "title": "KDLSQ-BERT: A Quantized Bert Combining Knowledge Distillation with\n  Learned Step Size Quantization",
+      "abstract": "  Recently, transformer-based language models such as BERT have shown\ntremendous performance improvement for a range of natural language processing\ntasks. However, these language models usually are computation expensive and\nmemory intensive during inference. As a result, it is difficult to deploy them\non resource-restricted devices. To improve the inference performance, as well\nas reduce the model size while maintaining the model accuracy, we propose a\nnovel quantization method named KDLSQ-BERT that combines knowledge distillation\n(KD) with learned step size quantization (LSQ) for language model quantization.\nThe main idea of our method is that the KD technique is leveraged to transfer\nthe knowledge from a \"teacher\" model to a \"student\" model when exploiting LSQ\nto quantize that \"student\" model during the quantization training process.\nExtensive experiment results on GLUE benchmark and SQuAD demonstrate that our\nproposed KDLSQ-BERT not only performs effectively when doing different bit\n(e.g. 2-bit $\\sim$ 8-bit) quantization, but also outperforms the existing BERT\nquantization methods, and even achieves comparable performance as the\nfull-precision base-line model while obtaining 14.9x compression ratio. Our\ncode will be public available.\n",
+      "similarity": 0.036888916157307,
+      "distance": 26.108413696289062,
+      "rank": 67
+    },
+    {
+      "id": "arxiv_97000",
+      "title": "A General Language Assistant as a Laboratory for Alignment",
+      "abstract": "  Given the broad capabilities of large language models, it should be possible\nto work towards a general-purpose, text-based assistant that is aligned with\nhuman values, meaning that it is helpful, honest, and harmless. As an initial\nforay in this direction we study simple baseline techniques and evaluations,\nsuch as prompting. We find that the benefits from modest interventions increase\nwith model size, generalize to a variety of alignment evaluations, and do not\ncompromise the performance of large models. Next we investigate scaling trends\nfor several training objectives relevant to alignment, comparing imitation\nlearning, binary discrimination, and ranked preference modeling. We find that\nranked preference modeling performs much better than imitation learning, and\noften scales more favorably with model size. In contrast, binary discrimination\ntypically performs and scales very similarly to imitation learning. Finally we\nstudy a `preference model pre-training' stage of training, with the goal of\nimproving sample efficiency when finetuning on human preferences.\n",
+      "similarity": 0.03673802330896292,
+      "distance": 26.219755172729492,
+      "rank": 68
+    },
+    {
+      "id": "arxiv_106559",
+      "title": "Adapting BigScience Multilingual Model to Unseen Languages",
+      "abstract": "  We benchmark different strategies of adding new languages (German and Korean)\ninto the BigScience's pretrained multilingual language model with 1.3 billion\nparameters that currently supports 13 languages. We investigate the factors\nthat affect the language adaptability of the model and the trade-offs between\ncomputational costs and expected performance.\n",
+      "similarity": 0.03671233931856894,
+      "distance": 26.238798141479492,
+      "rank": 69
+    },
+    {
+      "id": "arxiv_52137",
+      "title": "Understanding Cross-Lingual Syntactic Transfer in Multilingual Recurrent\n  Neural Networks",
+      "abstract": "  It is now established that modern neural language models can be successfully\ntrained on multiple languages simultaneously without changes to the underlying\narchitecture. But what kind of knowledge is really shared among languages\nwithin these models? Does multilingual training mostly lead to an alignment of\nthe lexical representation spaces or does it also enable the sharing of purely\ngrammatical knowledge? In this paper we dissect different forms of\ncross-lingual transfer and look for its most determining factors, using a\nvariety of models and probing tasks. We find that exposing our LMs to a related\nlanguage does not always increase grammatical knowledge in the target language,\nand that optimal conditions for lexical-semantic transfer may not be optimal\nfor syntactic transfer.\n",
+      "similarity": 0.03670020697626493,
+      "distance": 26.247802734375,
+      "rank": 70
+    },
+    {
+      "id": "arxiv_64155",
+      "title": "Differentially Private Language Models Benefit from Public Pre-training",
+      "abstract": "  Language modeling is a keystone task in natural language processing. When\ntraining a language model on sensitive information, differential privacy (DP)\nallows us to quantify the degree to which our private data is protected.\nHowever, training algorithms which enforce differential privacy often lead to\ndegradation in model quality. We study the feasibility of learning a language\nmodel which is simultaneously high-quality and privacy preserving by tuning a\npublic base model on a private corpus. We find that DP fine-tuning boosts the\nperformance of language models in the private domain, making the training of\nsuch models possible.\n",
+      "similarity": 0.036646820918621155,
+      "distance": 26.28749656677246,
+      "rank": 71
+    },
+    {
+      "id": "arxiv_106127",
+      "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+      "abstract": "  Large language models can encode a wealth of semantic knowledge about the\nworld. Such knowledge could be extremely useful to robots aiming to act upon\nhigh-level, temporally extended instructions expressed in natural language.\nHowever, a significant weakness of language models is that they lack real-world\nexperience, which makes it difficult to leverage them for decision making\nwithin a given embodiment. For example, asking a language model to describe how\nto clean a spill might result in a reasonable narrative, but it may not be\napplicable to a particular agent, such as a robot, that needs to perform this\ntask in a particular environment. We propose to provide real-world grounding by\nmeans of pretrained skills, which are used to constrain the model to propose\nnatural language actions that are both feasible and contextually appropriate.\nThe robot can act as the language model's \"hands and eyes,\" while the language\nmodel supplies high-level semantic knowledge about the task. We show how\nlow-level skills can be combined with large language models so that the\nlanguage model provides high-level knowledge about the procedures for\nperforming complex and temporally-extended instructions, while value functions\nassociated with these skills provide the grounding necessary to connect this\nknowledge to a particular physical environment. We evaluate our method on a\nnumber of real-world robotic tasks, where we show the need for real-world\ngrounding and that this approach is capable of completing long-horizon,\nabstract, natural language instructions on a mobile manipulator. The project's\nwebsite and the video can be found at https://say-can.github.io/\n",
+      "similarity": 0.03663021423960733,
+      "distance": 26.299867630004883,
+      "rank": 72
+    },
+    {
+      "id": "arxiv_74002",
+      "title": "Language Modelling as a Multi-Task Problem",
+      "abstract": "  In this paper, we propose to study language modelling as a multi-task\nproblem, bringing together three strands of research: multi-task learning,\nlinguistics, and interpretability. Based on hypotheses derived from linguistic\ntheory, we investigate whether language models adhere to learning principles of\nmulti-task learning during training. To showcase the idea, we analyse the\ngeneralisation behaviour of language models as they learn the linguistic\nconcept of Negative Polarity Items (NPIs). Our experiments demonstrate that a\nmulti-task setting naturally emerges within the objective of the more general\ntask of language modelling.We argue that this insight is valuable for\nmulti-task learning, linguistics and interpretability research and can lead to\nexciting new findings in all three domains.\n",
+      "similarity": 0.03661776526783788,
+      "distance": 26.30914878845215,
+      "rank": 73
+    },
+    {
+      "id": "arxiv_67215",
+      "title": "Beyond English-Centric Multilingual Machine Translation",
+      "abstract": "  Existing work in translation demonstrated the potential of massively\nmultilingual machine translation by training a single model able to translate\nbetween any pair of languages. However, much of this work is English-Centric by\ntraining only on data which was translated from or to English. While this is\nsupported by large sources of training data, it does not reflect translation\nneeds worldwide. In this work, we create a true Many-to-Many multilingual\ntranslation model that can translate directly between any pair of 100\nlanguages. We build and open source a training dataset that covers thousands of\nlanguage directions with supervised data, created through large-scale mining.\nThen, we explore how to effectively increase model capacity through a\ncombination of dense scaling and language-specific sparse parameters to create\nhigh quality models. Our focus on non-English-Centric models brings gains of\nmore than 10 BLEU when directly translating between non-English directions\nwhile performing competitively to the best single systems of WMT. We\nopen-source our scripts so that others may reproduce the data, evaluation, and\nfinal M2M-100 model.\n",
+      "similarity": 0.03659070147787803,
+      "distance": 26.329347610473633,
+      "rank": 74
+    },
+    {
+      "id": "arxiv_98161",
+      "title": "Lacuna Reconstruction: Self-supervised Pre-training for Low-Resource\n  Historical Document Transcription",
+      "abstract": "  We present a self-supervised pre-training approach for learning rich visual\nlanguage representations for both handwritten and printed historical document\ntranscription. After supervised fine-tuning of our pre-trained encoder\nrepresentations for low-resource document transcription on two languages, (1) a\nheterogeneous set of handwritten Islamicate manuscript images and (2) early\nmodern English printed documents, we show a meaningful improvement in\nrecognition accuracy over the same supervised model trained from scratch with\nas few as 30 line image transcriptions for training. Our masked language\nmodel-style pre-training strategy, where the model is trained to be able to\nidentify the true masked visual representation from distractors sampled from\nwithin the same line, encourages learning robust contextualized language\nrepresentations invariant to scribal writing style and printing noise present\nacross documents.\n",
+      "similarity": 0.03658978216542631,
+      "distance": 26.330034255981445,
+      "rank": 75
+    },
+    {
+      "id": "arxiv_36774",
+      "title": "To Tune or Not To Tune? How About the Best of Both Worlds?",
+      "abstract": "  The introduction of pre-trained language models has revolutionized natural\nlanguage research communities. However, researchers still know relatively\nlittle regarding their theoretical and empirical properties. In this regard,\nPeters et al. perform several experiments which demonstrate that it is better\nto adapt BERT with a light-weight task-specific head, rather than building a\ncomplex one on top of the pre-trained language model, and freeze the parameters\nin the said language model. However, there is another option to adopt. In this\npaper, we propose a new adaptation method which we first train the task model\nwith the BERT parameters frozen and then fine-tune the entire model together.\nOur experimental results show that our model adaptation method can achieve 4.7%\naccuracy improvement in semantic similarity task, 0.99% accuracy improvement in\nsequence labeling task and 0.72% accuracy improvement in the text\nclassification task.\n",
+      "similarity": 0.036580974429781095,
+      "distance": 26.33661460876465,
+      "rank": 76
+    },
+    {
+      "id": "arxiv_26277",
+      "title": "Tuplemax Loss for Language Identification",
+      "abstract": "  In many scenarios of a language identification task, the user will specify a\nsmall set of languages which he/she can speak instead of a large set of all\npossible languages. We want to model such prior knowledge into the way we train\nour neural networks, by replacing the commonly used softmax loss function with\na novel loss function named tuplemax loss. As a matter of fact, a typical\nlanguage identification system launched in North America has about 95% users\nwho could speak no more than two languages. Using the tuplemax loss, our system\nachieved a 2.33% error rate, which is a relative 39.4% improvement over the\n3.85% error rate of standard softmax loss method.\n",
+      "similarity": 0.0365697908896658,
+      "distance": 26.344974517822266,
+      "rank": 77
+    },
+    {
+      "id": "arxiv_54323",
+      "title": "A New Data Normalization Method to Improve Dialogue Generation by\n  Minimizing Long Tail Effect",
+      "abstract": "  Recent neural models have shown significant progress in dialogue generation.\nMost generation models are based on language models. However, due to the Long\nTail Phenomenon in linguistics, the trained models tend to generate words that\nappear frequently in training datasets, leading to a monotonous issue. To\naddress this issue, we analyze a large corpus from Wikipedia and propose three\nfrequency-based data normalization methods. We conduct extensive experiments\nbased on transformers and three datasets respectively collected from social\nmedia, subtitles, and the industrial application. Experimental results\ndemonstrate significant improvements in diversity and informativeness (defined\nas the numbers of nouns and verbs) of generated responses. More specifically,\nthe unigram and bigram diversity are increased by 2.6%-12.6% and 2.2%-18.9% on\nthe three datasets, respectively. Moreover, the informativeness, i.e. the\nnumbers of nouns and verbs, are increased by 4.0%-7.0% and 1.4%-12.1%,\nrespectively. Additionally, the simplicity and effectiveness enable our methods\nto be adapted to different generation models without much extra computational\ncost.\n",
+      "similarity": 0.036569127695788115,
+      "distance": 26.345470428466797,
+      "rank": 78
+    },
+    {
+      "id": "arxiv_43462",
+      "title": "SMART: Robust and Efficient Fine-Tuning for Pre-trained Natural Language\n  Models through Principled Regularized Optimization",
+      "abstract": "  Transfer learning has fundamentally changed the landscape of natural language\nprocessing (NLP) research. Many existing state-of-the-art models are first\npre-trained on a large text corpus and then fine-tuned on downstream tasks.\nHowever, due to limited data resources from downstream tasks and the extremely\nlarge capacity of pre-trained models, aggressive fine-tuning often causes the\nadapted model to overfit the data of downstream tasks and forget the knowledge\nof the pre-trained model. To address the above issue in a more principled\nmanner, we propose a new computational framework for robust and efficient\nfine-tuning for pre-trained language models. Specifically, our proposed\nframework contains two important ingredients: 1. Smoothness-inducing\nregularization, which effectively manages the capacity of the model; 2. Bregman\nproximal point optimization, which is a class of trust-region methods and can\nprevent knowledge forgetting. Our experiments demonstrate that our proposed\nmethod achieves the state-of-the-art performance on multiple NLP benchmarks.\n",
+      "similarity": 0.03652192933266367,
+      "distance": 26.380809783935547,
+      "rank": 79
+    },
+    {
+      "id": "arxiv_94750",
+      "title": "Recent Advances in Natural Language Processing via Large Pre-Trained\n  Language Models: A Survey",
+      "abstract": "  Large, pre-trained transformer-based language models such as BERT have\ndrastically changed the Natural Language Processing (NLP) field. We present a\nsurvey of recent work that uses these large language models to solve NLP tasks\nvia pre-training then fine-tuning, prompting, or text generation approaches. We\nalso present approaches that use pre-trained language models to generate data\nfor training augmentation or other purposes. We conclude with discussions on\nlimitations and suggested directions for future research.\n",
+      "similarity": 0.036507540375770975,
+      "distance": 26.3916015625,
+      "rank": 80
+    },
+    {
+      "id": "arxiv_12741",
+      "title": "Sequence-to-Sequence Models Can Directly Translate Foreign Speech",
+      "abstract": "  We present a recurrent encoder-decoder deep neural network architecture that\ndirectly translates speech in one language into text in another. The model does\nnot explicitly transcribe the speech into text in the source language, nor does\nit require supervision from the ground truth source language transcription\nduring training. We apply a slightly modified sequence-to-sequence with\nattention architecture that has previously been used for speech recognition and\nshow that it can be repurposed for this more complex task, illustrating the\npower of attention-based models. A single model trained end-to-end obtains\nstate-of-the-art performance on the Fisher Callhome Spanish-English speech\ntranslation task, outperforming a cascade of independently trained\nsequence-to-sequence speech recognition and machine translation models by 1.8\nBLEU points on the Fisher test set. In addition, we find that making use of the\ntraining data in both languages by multi-task training sequence-to-sequence\nspeech translation and recognition models with a shared encoder network can\nimprove performance by a further 1.4 BLEU points.\n",
+      "similarity": 0.036471214141499585,
+      "distance": 26.41888427734375,
+      "rank": 81
+    },
+    {
+      "id": "arxiv_97622",
+      "title": "From Good to Best: Two-Stage Training for Cross-lingual Machine Reading\n  Comprehension",
+      "abstract": "  Cross-lingual Machine Reading Comprehension (xMRC) is challenging due to the\nlack of training data in low-resource languages. The recent approaches use\ntraining data only in a resource-rich language like English to fine-tune\nlarge-scale cross-lingual pre-trained language models. Due to the big\ndifference between languages, a model fine-tuned only by a source language may\nnot perform well for target languages. Interestingly, we observe that while the\ntop-1 results predicted by the previous approaches may often fail to hit the\nground-truth answers, the correct answers are often contained in the top-k\npredicted results. Based on this observation, we develop a two-stage approach\nto enhance the model performance. The first stage targets at recall: we design\na hard-learning (HL) algorithm to maximize the likelihood that the top-k\npredictions contain the accurate answer. The second stage focuses on precision:\nan answer-aware contrastive learning (AA-CL) mechanism is developed to learn\nthe fine difference between the accurate answer and other candidates. Our\nextensive experiments show that our model significantly outperforms a series of\nstrong baselines on two cross-lingual MRC benchmark datasets.\n",
+      "similarity": 0.03645942063312472,
+      "distance": 26.427753448486328,
+      "rank": 82
+    },
+    {
+      "id": "arxiv_7884",
+      "title": "Sequence Level Training with Recurrent Neural Networks",
+      "abstract": "  Many natural language processing applications use language models to generate\ntext. These models are typically trained to predict the next word in a\nsequence, given the previous words and some context such as an image. However,\nat test time the model is expected to generate the entire sequence from\nscratch. This discrepancy makes generation brittle, as errors may accumulate\nalong the way. We address this issue by proposing a novel sequence level\ntraining algorithm that directly optimizes the metric used at test time, such\nas BLEU or ROUGE. On three different tasks, our approach outperforms several\nstrong baselines for greedy generation. The method is also competitive when\nthese baselines employ beam search, while being several times faster.\n",
+      "similarity": 0.03644898783786997,
+      "distance": 26.435604095458984,
+      "rank": 83
+    },
+    {
+      "id": "arxiv_79807",
+      "title": "Supervising Model Attention with Human Explanations for Robust Natural\n  Language Inference",
+      "abstract": "  Natural Language Inference (NLI) models are known to learn from biases and\nartefacts within their training data, impacting how well they generalise to\nother unseen datasets. Existing de-biasing approaches focus on preventing the\nmodels from learning these biases, which can result in restrictive models and\nlower performance. We instead investigate teaching the model how a human would\napproach the NLI task, in order to learn features that will generalise better\nto previously unseen examples. Using natural language explanations, we\nsupervise the model's attention weights to encourage more attention to be paid\nto the words present in the explanations, significantly improving model\nperformance. Our experiments show that the in-distribution improvements of this\nmethod are also accompanied by out-of-distribution improvements, with the\nsupervised models learning from features that generalise better to other NLI\ndatasets. Analysis of the model indicates that human explanations encourage\nincreased attention on the important words, with more attention paid to words\nin the premise and less attention paid to punctuation and stop-words.\n",
+      "similarity": 0.03640407798886022,
+      "distance": 26.469449996948242,
+      "rank": 84
+    },
+    {
+      "id": "arxiv_111164",
+      "title": "DynaMaR: Dynamic Prompt with Mask Token Representation",
+      "abstract": "  Recent research has shown that large language models pretrained using\nunsupervised approaches can achieve significant performance improvement on many\ndownstream tasks. Typically when adapting these language models to downstream\ntasks, like a classification or regression task, we employ a fine-tuning\nparadigm in which the sentence representation from the language model is input\nto a task-specific head; the model is then fine-tuned end-to-end. However, with\nthe emergence of models like GPT-3, prompt-based fine-tuning has been proven to\nbe a successful approach for few-shot tasks. Inspired by this work, we study\ndiscrete prompt technologies in practice. There are two issues that arise with\nthe standard prompt approach. First, it can overfit on the prompt template.\nSecond, it requires manual effort to formulate the downstream task as a\nlanguage model problem. In this paper, we propose an improvement to\nprompt-based fine-tuning that addresses these two issues. We refer to our\napproach as DynaMaR -- Dynamic Prompt with Mask Token Representation. Results\nshow that DynaMaR can achieve an average improvement of 10% in few-shot\nsettings and improvement of 3.7% in data-rich settings over the standard\nfine-tuning approach on four e-commerce applications.\n",
+      "similarity": 0.03635345743992996,
+      "distance": 26.507699966430664,
+      "rank": 85
+    },
+    {
+      "id": "arxiv_114289",
+      "title": "DynaMaR: Dynamic Prompt with Mask Token Representation",
+      "abstract": "Recent research has shown that large language models pretrained using\nunsupervised approaches can achieve significant performance improvement on many\ndownstream tasks. Typically when adapting these language models to downstream\ntasks, like a classification or regression task, we employ a fine-tuning\nparadigm in which the sentence representation from the language model is input\nto a task-specific head; the model is then fine-tuned end-to-end. However, with\nthe emergence of models like GPT-3, prompt-based fine-tuning has been proven to\nbe a successful approach for few-shot tasks. Inspired by this work, we study\ndiscrete prompt technologies in practice. There are two issues that arise with\nthe standard prompt approach. First, it can overfit on the prompt template.\nSecond, it requires manual effort to formulate the downstream task as a\nlanguage model problem. In this paper, we propose an improvement to\nprompt-based fine-tuning that addresses these two issues. We refer to our\napproach as DynaMaR -- Dynamic Prompt with Mask Token Representation. Results\nshow that DynaMaR can achieve an average improvement of 10% in few-shot\nsettings and improvement of 3.7% in data-rich settings over the standard\nfine-tuning approach on four e-commerce applications.",
+      "similarity": 0.03635345743992996,
+      "distance": 26.507699966430664,
+      "rank": 86
+    },
+    {
+      "id": "arxiv_93422",
+      "title": "Trajectory Prediction with Linguistic Representations",
+      "abstract": "  Language allows humans to build mental models that interpret what is\nhappening around them resulting in more accurate long-term predictions. We\npresent a novel trajectory prediction model that uses linguistic intermediate\nrepresentations to forecast trajectories, and is trained using trajectory\nsamples with partially-annotated captions. The model learns the meaning of each\nof the words without direct per-word supervision. At inference time, it\ngenerates a linguistic description of trajectories which captures maneuvers and\ninteractions over an extended time interval. This generated description is used\nto refine predictions of the trajectories of multiple agents. We train and\nvalidate our model on the Argoverse dataset, and demonstrate improved accuracy\nresults in trajectory prediction. In addition, our model is more interpretable:\nit presents part of its reasoning in plain language as captions, which can aid\nmodel development and can aid in building confidence in the model before\ndeploying it.\n",
+      "similarity": 0.036294427857479744,
+      "distance": 26.552438735961914,
+      "rank": 87
+    },
+    {
+      "id": "arxiv_34534",
+      "title": "Improving Neural Language Models by Segmenting, Attending, and\n  Predicting the Future",
+      "abstract": "  Common language models typically predict the next word given the context. In\nthis work, we propose a method that improves language modeling by learning to\nalign the given context and the following phrase. The model does not require\nany linguistic annotation of phrase segmentation. Instead, we define syntactic\nheights and phrase segmentation rules, enabling the model to automatically\ninduce phrases, recognize their task-specific heads, and generate phrase\nembeddings in an unsupervised learning manner. Our method can easily be applied\nto language models with different network architectures since an independent\nmodule is used for phrase induction and context-phrase alignment, and no change\nis required in the underlying language modeling network. Experiments have shown\nthat our model outperformed several strong baseline models on different data\nsets. We achieved a new state-of-the-art performance of 17.4 perplexity on the\nWikitext-103 dataset. Additionally, visualizing the outputs of the phrase\ninduction module showed that our model is able to learn approximate\nphrase-level structural knowledge without any annotation.\n",
+      "similarity": 0.036292955578911504,
+      "distance": 26.553556442260742,
+      "rank": 88
+    },
+    {
+      "id": "arxiv_109001",
+      "title": "SKILL: Structured Knowledge Infusion for Large Language Models",
+      "abstract": "  Large language models (LLMs) have demonstrated human-level performance on a\nvast spectrum of natural language tasks. However, it is largely unexplored\nwhether they can better internalize knowledge from a structured data, such as a\nknowledge graph, or from text. In this work, we propose a method to infuse\nstructured knowledge into LLMs, by directly training T5 models on factual\ntriples of knowledge graphs (KGs). We show that models pre-trained on Wikidata\nKG with our method outperform the T5 baselines on FreebaseQA and WikiHop, as\nwell as the Wikidata-answerable subset of TriviaQA and NaturalQuestions. The\nmodels pre-trained on factual triples compare competitively with the ones on\nnatural language sentences that contain the same knowledge. Trained on a\nsmaller size KG, WikiMovies, we saw 3x improvement of exact match score on\nMetaQA task compared to T5 baseline. The proposed method has an advantage that\nno alignment between the knowledge graph and text corpus is required in\ncurating training data. This makes our method particularly useful when working\nwith industry-scale knowledge graphs.\n",
+      "similarity": 0.03627017561725047,
+      "distance": 26.57086181640625,
+      "rank": 89
+    },
+    {
+      "id": "arxiv_116439",
+      "title": "SKILL: Structured Knowledge Infusion for Large Language Models",
+      "abstract": "Large language models (LLMs) have demonstrated human-level performance on a\nvast spectrum of natural language tasks. However, it is largely unexplored\nwhether they can better internalize knowledge from a structured data, such as a\nknowledge graph, or from text. In this work, we propose a method to infuse\nstructured knowledge into LLMs, by directly training T5 models on factual\ntriples of knowledge graphs (KGs). We show that models pre-trained on Wikidata\nKG with our method outperform the T5 baselines on FreebaseQA and WikiHop, as\nwell as the Wikidata-answerable subset of TriviaQA and NaturalQuestions. The\nmodels pre-trained on factual triples compare competitively with the ones on\nnatural language sentences that contain the same knowledge. Trained on a\nsmaller size KG, WikiMovies, we saw 3x improvement of exact match score on\nMetaQA task compared to T5 baseline. The proposed method has an advantage that\nno alignment between the knowledge graph and text corpus is required in\ncurating training data. This makes our method particularly useful when working\nwith industry-scale knowledge graphs.",
+      "similarity": 0.03627017561725047,
+      "distance": 26.57086181640625,
+      "rank": 90
+    },
+    {
+      "id": "arxiv_82639",
+      "title": "Maximizing Parallelism in Distributed Training for Huge Neural Networks",
+      "abstract": "  The recent Natural Language Processing techniques have been refreshing the\nstate-of-the-art performance at an incredible speed. Training huge language\nmodels is therefore an imperative demand in both industry and academy. However,\nhuge language models impose challenges to both hardware and software. Graphical\nprocessing units (GPUs) are iterated frequently to meet the exploding demand,\nand a variety of ASICs like TPUs are spawned. However, there is still a tension\nbetween the fast growth of the extremely huge models and the fact that Moore's\nlaw is approaching the end. To this end, many model parallelism techniques are\nproposed to distribute the model parameters to multiple devices, so as to\nalleviate the tension on both memory and computation. Our work is the first to\nintroduce a 3-dimensional model parallelism for expediting huge language\nmodels. By reaching a perfect load balance, our approach presents smaller\nmemory and communication cost than existing state-of-the-art 1-D and 2-D model\nparallelism. Our experiments on 64 TACC's V100 GPUs show that our 3-D\nparallelism outperforms the 1-D and 2-D parallelism with 2.32x and 1.57x\nspeedup, respectively.\n",
+      "similarity": 0.0362562224964533,
+      "distance": 26.581472396850586,
+      "rank": 91
+    },
+    {
+      "id": "arxiv_31065",
+      "title": "Massively Multilingual Adversarial Speech Recognition",
+      "abstract": "  We report on adaptation of multilingual end-to-end speech recognition models\ntrained on as many as 100 languages. Our findings shed light on the relative\nimportance of similarity between the target and pretraining languages along the\ndimensions of phonetics, phonology, language family, geographical location, and\northography. In this context, experiments demonstrate the effectiveness of two\nadditional pretraining objectives in encouraging language-independent encoder\nrepresentations: a context-independent phoneme objective paired with a\nlanguage-adversarial classification objective.\n",
+      "similarity": 0.036242104736342505,
+      "distance": 26.59221649169922,
+      "rank": 92
+    },
+    {
+      "id": "arxiv_104301",
+      "title": "Are discrete units necessary for Spoken Language Modeling?",
+      "abstract": "  Recent work in spoken language modeling shows the possibility of learning a\nlanguage unsupervisedly from raw audio without any text labels. The approach\nrelies first on transforming the audio into a sequence of discrete units (or\npseudo-text) and then training a language model directly on such pseudo-text.\nIs such a discrete bottleneck necessary, potentially introducing irreversible\nerrors in the encoding of the speech signal, or could we learn a language model\nwithout discrete units at all? In this work, show that discretization is indeed\nessential for good results in spoken language modeling, but that can omit the\ndiscrete bottleneck if we use using discrete target features from a higher\nlevel than the input features. We also show that an end-to-end model trained\nwith discrete target like HuBERT achieves similar results as the best language\nmodel trained on pseudo-text on a set of zero-shot spoken language modeling\nmetrics from the Zero Resource Speech Challenge 2021.\n",
+      "similarity": 0.03618762418426721,
+      "distance": 26.633756637573242,
+      "rank": 93
+    },
+    {
+      "id": "arxiv_74974",
+      "title": "AuGPT: Auxiliary Tasks and Data Augmentation for End-To-End Dialogue\n  with Pre-Trained Language Models",
+      "abstract": "  Attention-based pre-trained language models such as GPT-2 brought\nconsiderable progress to end-to-end dialogue modelling. However, they also\npresent considerable risks for task-oriented dialogue, such as lack of\nknowledge grounding or diversity. To address these issues, we introduce\nmodified training objectives for language model finetuning, and we employ\nmassive data augmentation via back-translation to increase the diversity of the\ntraining data. We further examine the possibilities of combining data from\nmultiples sources to improve performance on the target dataset. We carefully\nevaluate our contributions with both human and automatic methods. Our model\nsubstantially outperforms the baseline on the MultiWOZ data and shows\ncompetitive performance with state of the art in both automatic and human\nevaluation.\n",
+      "similarity": 0.03618387294180102,
+      "distance": 26.636621475219727,
+      "rank": 94
+    },
+    {
+      "id": "arxiv_43945",
+      "title": "Sparse associative memory based on contextual code learning for\n  disambiguating word senses",
+      "abstract": "  In recent literature, contextual pretrained Language Models (LMs)\ndemonstrated their potential in generalizing the knowledge to several Natural\nLanguage Processing (NLP) tasks including supervised Word Sense Disambiguation\n(WSD), a challenging problem in the field of Natural Language Understanding\n(NLU). However, word representations from these models are still very dense,\ncostly in terms of memory footprint, as well as minimally interpretable. In\norder to address such issues, we propose a new supervised biologically inspired\ntechnique for transferring large pre-trained language model representations\ninto a compressed representation, for the case of WSD. Our produced\nrepresentation contributes to increase the general interpretability of the\nframework and to decrease memory footprint, while enhancing performance.\n",
+      "similarity": 0.03617773576841358,
+      "distance": 26.64130973815918,
+      "rank": 95
+    },
+    {
+      "id": "arxiv_98703",
+      "title": "Distilling the Knowledge of Romanian BERTs Using Multiple Teachers",
+      "abstract": "  Running large-scale pre-trained language models in computationally\nconstrained environments remains a challenging problem yet to be addressed,\nwhile transfer learning from these models has become prevalent in Natural\nLanguage Processing tasks. Several solutions, including knowledge distillation,\nnetwork quantization, or network pruning have been previously proposed;\nhowever, these approaches focus mostly on the English language, thus widening\nthe gap when considering low-resource languages. In this work, we introduce\nthree light and fast versions of distilled BERT models for the Romanian\nlanguage: Distil-BERT-base-ro, Distil-RoBERT-base, and\nDistilMulti-BERT-base-ro. The first two models resulted from the individual\ndistillation of knowledge from two base versions of Romanian BERTs available in\nliterature, while the last one was obtained by distilling their ensemble. To\nour knowledge, this is the first attempt to create publicly available Romanian\ndistilled BERT models, which were thoroughly evaluated on five tasks:\npart-of-speech tagging, named entity recognition, sentiment analysis, semantic\ntextual similarity, and dialect identification. Our experimental results argue\nthat the three distilled models offer performance comparable to their teachers,\nwhile being twice as fast on a GPU and ~35% smaller. In addition, we further\ntest the similarity between the predictions of our students versus their\nteachers by measuring their label and probability loyalty, together with\nregression loyalty - a new metric introduced in this work.\n",
+      "similarity": 0.036157369189464675,
+      "distance": 26.656879425048828,
+      "rank": 96
+    },
+    {
+      "id": "arxiv_31666",
+      "title": "TextCaps : Handwritten Character Recognition with Very Small Datasets",
+      "abstract": "  Many localized languages struggle to reap the benefits of recent advancements\nin character recognition systems due to the lack of substantial amount of\nlabeled training data. This is due to the difficulty in generating large\namounts of labeled data for such languages and inability of deep learning\ntechniques to properly learn from small number of training samples. We solve\nthis problem by introducing a technique of generating new training samples from\nthe existing samples, with realistic augmentations which reflect actual\nvariations that are present in human hand writing, by adding random controlled\nnoise to their corresponding instantiation parameters. Our results with a mere\n200 training samples per class surpass existing character recognition results\nin the EMNIST-letter dataset while achieving the existing results in the three\ndatasets: EMNIST-balanced, EMNIST-digits, and MNIST. We also develop a strategy\nto effectively use a combination of loss functions to improve reconstructions.\nOur system is useful in character recognition for localized languages that lack\nmuch labeled training data and even in other related more general contexts such\nas object recognition.\n",
+      "similarity": 0.036157254485036636,
+      "distance": 26.656967163085938,
+      "rank": 97
+    },
+    {
+      "id": "arxiv_41441",
+      "title": "Structured Pruning of Large Language Models",
+      "abstract": "  Large language models have recently achieved state of the art performance\nacross a wide variety of natural language tasks. Meanwhile, the size of these\nmodels and their latency have significantly increased, which makes their usage\ncostly, and raises an interesting question: do language models need to be\nlarge? We study this question through the lens of model compression. We present\na generic, structured pruning approach by parameterizing each weight matrix\nusing its low-rank factorization, and adaptively removing rank-1 components\nduring training. On language modeling tasks, our structured approach\noutperforms other unstructured and block-structured pruning baselines at\nvarious compression levels, while achieving significant speedups during both\ntraining and inference. We also demonstrate that our method can be applied to\npruning adaptive word embeddings in large language models, and to pruning the\nBERT model on several downstream fine-tuning classification benchmarks.\n",
+      "similarity": 0.03614757455806114,
+      "distance": 26.66437339782715,
+      "rank": 98
+    },
+    {
+      "id": "arxiv_94998",
+      "title": "Adversarial GLUE: A Multi-Task Benchmark for Robustness Evaluation of\n  Language Models",
+      "abstract": "  Large-scale pre-trained language models have achieved tremendous success\nacross a wide range of natural language understanding (NLU) tasks, even\nsurpassing human performance. However, recent studies reveal that the\nrobustness of these models can be challenged by carefully crafted textual\nadversarial examples. While several individual datasets have been proposed to\nevaluate model robustness, a principled and comprehensive benchmark is still\nmissing. In this paper, we present Adversarial GLUE (AdvGLUE), a new multi-task\nbenchmark to quantitatively and thoroughly explore and evaluate the\nvulnerabilities of modern large-scale language models under various types of\nadversarial attacks. In particular, we systematically apply 14 textual\nadversarial attack methods to GLUE tasks to construct AdvGLUE, which is further\nvalidated by humans for reliable annotations. Our findings are summarized as\nfollows. (i) Most existing adversarial attack algorithms are prone to\ngenerating invalid or ambiguous adversarial examples, with around 90% of them\neither changing the original semantic meanings or misleading human annotators\nas well. Therefore, we perform a careful filtering process to curate a\nhigh-quality benchmark. (ii) All the language models and robust training\nmethods we tested perform poorly on AdvGLUE, with scores lagging far behind the\nbenign accuracy. We hope our work will motivate the development of new\nadversarial attacks that are more stealthy and semantic-preserving, as well as\nnew robust language models against sophisticated adversarial attacks. AdvGLUE\nis available at https://adversarialglue.github.io.\n",
+      "similarity": 0.03614620139058854,
+      "distance": 26.665424346923828,
+      "rank": 99
+    },
+    {
+      "id": "arxiv_114762",
+      "title": "Cross-View Language Modeling: Towards Unified Cross-Lingual Cross-Modal Pre-training",
+      "abstract": "In this paper, we introduce Cross-View Language Modeling, a simple and\neffective language model pre-training framework that unifies cross-lingual\ncross-modal pre-training with shared architectures and objectives. Our approach\nis motivated by a key observation that cross-lingual and cross-modal\npre-training share the same goal of aligning two different views of the same\nobject into a common semantic space. To this end, the cross-view language\nmodeling framework considers both multi-modal data (i.e., image-caption pairs)\nand multi-lingual data (i.e., parallel sentence pairs) as two different views\nof the same object, and trains the model to align the two views by maximizing\nthe mutual information between them with conditional masked language modeling\nand contrastive learning. We pre-train CCLM, a Cross-lingual Cross-modal\nLanguage Model, with the cross-view language modeling framework. Empirical\nresults on IGLUE, a multi-lingual multi-modal benchmark, and two multi-lingual\nimage-text retrieval datasets show that while conceptually simpler, CCLM\nsignificantly outperforms the prior state-of-the-art with an average absolute\nimprovement of over 10%. Notably, CCLM is the first multi-lingual multi-modal\nmodel that surpasses the translate-test performance of representative English\nvision-language models by zero-shot cross-lingual transfer.",
+      "similarity": 0.036142800072935265,
+      "distance": 26.668027877807617,
+      "rank": 100
+    }
+  ]
+}
